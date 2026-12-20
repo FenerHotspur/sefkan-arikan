@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copenhagen Activity Directory — Sefkan Arıkan</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../css/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">道</span>
+        <span>SEFKAN ARIKAN</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a class="active" href="./index.html">Copenhagen</a>
+        <a href="../kung-fu/index.html">Kung Fu</a>
+        <a href="../culture/index.html">Culture</a>
+        <a href="../dating/index.html">Dating &amp; Social</a>
+        <a href="../ai/index.html">AI Search</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">København · Local Directory</span>
+        <h1>Copenhagen Activity Directory</h1>
+        <p>
+          Official event calendars, city walks, cultural landmarks, and verified public feeds for
+          exploring Copenhagen year-round. Automatically checked daily for broken links and expired dates.
+        </p>
+        <div class="toolbar" role="search">
+          <input id="search-input" class="search-input" type="search" placeholder="Search Copenhagen activities, parks, walking tours, events..." aria-label="Search Copenhagen directory" />
+          <div class="filter-pills" role="group" aria-label="Category filter">
+            <button class="pill active" type="button" data-cat="copenhagen">Copenhagen</button>
+            <button class="pill" type="button" data-cat="all">All Categories</button>
+            <button class="pill" type="button" data-cat="culture">Culture</button>
+            <button class="pill" type="button" data-cat="dating">Social</button>
+            <button class="pill" type="button" data-cat="kung-fu">Kung Fu</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Verified Copenhagen Records</h2>
+          <span class="meta">Source-backed &amp; timestamped</span>
+        </div>
+        <div class="grid" id="events-grid">
+          <div class="notice jade">Loading Copenhagen directory...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Sefkan Arıkan</strong> · Copenhagen Directory</div>
+      <div><a href="../index.html">← Back to Overview</a></div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script>window.EcosystemApp.init({ basePath: "../", defaultCategory: "copenhagen", mode: "home" });</script>
+</body>
+</html>

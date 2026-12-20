@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Copenhagen",
+  "feeds": [
+    {
+      "id": "visitcopenhagen-rss",
+      "name": "VisitCopenhagen Official Guide",
+      "category": "copenhagen",
+      "type": "directory",
+      "url": "https://www.visitcopenhagen.com/copenhagen/activities/events",
+      "enabled": true
+    },
+    {
+      "id": "dr-kultur",
+      "name": "DR Kultur RSS",
+      "category": "culture",
+      "type": "rss",
+      "url": "https://www.dr.dk/nyheder/service/feeds/kultur",
+      "enabled": true
+    },
+    {
+      "id": "politiken-kultur",
+      "name": "Politiken Kultur (Directory Reference)",
+      "category": "culture",
+      "type": "directory",
+      "url": "https://politiken.dk/kultur/",
+      "enabled": true
+    },
+    {
+      "id": "meetup-cph",
+      "name": "Copenhagen Social & Interest Groups",
+      "category": "dating",
+      "type": "directory",
+      "url": "https://www.meetup.com/find/dk--copenhagen/",
+      "enabled": true
+    }
+  ]
+}

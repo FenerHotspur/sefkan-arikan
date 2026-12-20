@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kung Fu &amp; Mindfulness Library — Sefkan Arıkan</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../css/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">道</span>
+        <span>SEFKAN ARIKAN</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../copenhagen/index.html">Copenhagen</a>
+        <a class="active" href="./index.html">Kung Fu</a>
+        <a href="../culture/index.html">Culture</a>
+        <a href="../dating/index.html">Dating &amp; Social</a>
+        <a href="../ai/index.html">AI Search</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">武 · 禪 · 心 — Knowledge Library</span>
+        <h1>Kung Fu, Mindfulness &amp; Philosophy</h1>
+        <p>
+          Source-grounded research notes covering traditional Chinese martial arts history, Wing Chun
+          mechanics, MBSR mindfulness, psychological resilience, and Daoist philosophy. Legends are
+          distinguished from documented historical sources.
+        </p>
+        <div class="toolbar" role="search">
+          <input id="search-input" class="search-input" type="search" placeholder="Search Wing Chun, Shaolin, MBSR, resilience, Daoism..." aria-label="Search Kung Fu library" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Verified Knowledge Records</h2>
+          <span class="meta">Loaded from <code>data/kungfu.json</code></span>
+        </div>
+        <div class="grid" id="kungfu-grid">
+          <div class="notice jade">Loading Kung Fu &amp; mindfulness library...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Daily Practice Reference</h2>
+          <span class="meta">Evidence-aware, non-medical routine</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>The 5-Minute Mindfulness Practice</h3>
+            <p style="margin-top:8px">
+              1. Take a comfortable, upright seated posture.<br />
+              2. Bring steady attention to natural breathing.<br />
+              3. Notice passing thoughts without fighting or judging them.<br />
+              4. Gently return focus to the breath.<br />
+              5. Close with one calm moment of reflection.
+            </p>
+            <div class="card-foot"><span>Source: UMass MBSR framework</span><a href="https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr" target="_blank" rel="noopener noreferrer">Reference ↗</a></div>
+          </article>
+          <article class="card">
+            <h3>Core Wing Chun Principles</h3>
+            <p style="margin-top:8px">
+              Prioritize structure over brute force, centerline awareness, relaxed balance, economy of motion,
+              timing, and continuous respectful practice. Treat martial arts training as long-term character
+              development rather than quick performance.
+            </p>
+            <div class="card-foot"><span>Updated via daily workflow</span><a href="https://www.dif.dk/" target="_blank" rel="noopener noreferrer">DIF Directory ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Sefkan Arıkan</strong> · Kung Fu &amp; Mind Library</div>
+      <div><a href="../index.html">← Back to Overview</a></div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script>window.EcosystemApp.init({ basePath: "../", mode: "kungfu" });</script>
+</body>
+</html>

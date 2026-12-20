@@ -1,0 +1,95 @@
+{
+  "updated_at": "2026-12-20T13:38:00Z",
+  "timezone": "Europe/Copenhagen",
+  "events": [
+    {
+      "id": "cph-visit-events",
+      "title": "VisitCopenhagen — Official Event Calendar",
+      "category": "copenhagen",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Officiel opdateret oversigt over koncerter, udstillinger, festivaler og oplevelser i København.",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/activities/events",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-louisiana",
+      "title": "Louisiana Museum of Modern Art — Udstillinger & Video Art",
+      "category": "culture",
+      "city": "Humlebæk / Greater Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Samtidskunst, videokunst, filmvisninger og arkitektur nord for København.",
+      "source_url": "https://louisiana.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-vega",
+      "title": "VEGA — Koncerter & Live Musik i København",
+      "category": "culture",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Livekoncerter og internationale turnéer på Vesterbro i København.",
+      "source_url": "https://www.vega.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cinemateket",
+      "title": "Cinemateket — Film & Retro-biograf",
+      "category": "culture",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Det Danske Filminstituts biograf med klassikere, instruktørserier og særvisninger.",
+      "source_url": "https://www.dfi.dk/cinemateket",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "social-meetup-cph",
+      "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+      "category": "dating",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Afslappede sociale møder, gåture, sprogudveksling og interessegrupper i København.",
+      "source_url": "https://www.meetup.com/find/dk--copenhagen/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-cph-dojo-search",
+      "title": "København Kung Fu & Wing Chun — Kluboversigt (DIF)",
+      "category": "kung-fu",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Officiel indgang til idræts- og kampkunstforeninger i Danmark.",
+      "source_url": "https://www.dif.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "media-global-journeys",
+      "title": "Global Journeys (@sjourneydk) — Street Videos & Copenhagen",
+      "category": "copenhagen",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "517 abonnenter · 72 videoer — inkl. 'The Opera Park in Copenhagen — Walking Tour 4K 60'.",
+      "source_url": "https://www.youtube.com/watch?v=bXdbNbVrRQU",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "media-ba-dagaen",
+      "title": "BA. Dågæn (@3405kmtilHolte) — Hverdagsobservationer i Danmark",
+      "category": "culture",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "4.01K abonnenter · 6K videoer fra hverdagslivet i Danmark.",
+      "source_url": "https://www.youtube.com/@3405kmtilHolte",
+      "last_verified": "2026-12-20"
+    }
+  ],
+  "archived": []
+}

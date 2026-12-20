@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concerts, Cinema &amp; Video Art — Sefkan Arıkan</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../css/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">道</span>
+        <span>SEFKAN ARIKAN</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../copenhagen/index.html">Copenhagen</a>
+        <a href="../kung-fu/index.html">Kung Fu</a>
+        <a class="active" href="./index.html">Culture</a>
+        <a href="../dating/index.html">Dating &amp; Social</a>
+        <a href="../ai/index.html">AI Search</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Copenhagen · Music, Film &amp; Visual Art</span>
+        <h1>Concerts, Cinema &amp; Video Art</h1>
+        <p>
+          Verified cultural institutions across Copenhagen and Greater Copenhagen — live concerts,
+          art-house cinema, contemporary exhibitions, and moving-image works.
+        </p>
+        <div class="toolbar" role="search">
+          <input id="search-input" class="search-input" type="search" placeholder="Search VEGA, Louisiana, Cinemateket, concerts, film, video art..." aria-label="Search culture events" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Active Cultural Sources &amp; Events</h2>
+          <span class="meta">Filtered to category: <code>culture</code></span>
+        </div>
+        <div class="grid" id="events-grid">
+          <div class="notice jade">Loading cultural events and directories...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Sefkan Arıkan</strong> · Culture, Cinema &amp; Video Art</div>
+      <div><a href="../index.html">← Back to Overview</a></div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script>window.EcosystemApp.init({ basePath: "../", defaultCategory: "culture", mode: "home" });</script>
+</body>
+</html>

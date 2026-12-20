@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-12-20T13:38:00Z",
+  "items": [
+    {
+      "id": "kf-shahar-2008",
+      "title": "The Shaolin Monastery: History, Religion, and the Chinese Martial Arts",
+      "category": "history",
+      "summary": "Meir Shahar (2008, University of Hawai'i Press) skelner kildekritisk mellem dokumenteret kloster- og militærhistorie og senere Bodhidharma-myter.",
+      "tags": ["Shaolin", "Historie", "Kildekritik"],
+      "source_url": "https://www.perlego.com/book/1318539/the-shaolin-monastery-history-religion-and-the-chinese-martial-arts-pdf",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-wing-chun-structure",
+      "title": "Wing Chun Grundprincipper: Centerlinje, Struktur & Økonomi",
+      "category": "wing-chun",
+      "summary": "Fokus på stabil fodstilling, korteste linje, afslappet kraftoverførsel og rolig afstandsvurdering frem for rå muskelkraft.",
+      "tags": ["Wing Chun", "Struktur", "Balance"],
+      "source_url": "https://github.com/FenerHotspur/sefkan-arikan",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-reborn-2",
+      "title": "Kung-Fu Reborn 2 (Indie Game Development)",
+      "category": "creation",
+      "summary": "2D side-scrolling kampspil under udvikling i Unity med genbrug af assets fra det oprindelige Godot-projekt.",
+      "tags": ["Unity", "C#", "Kung Fu"],
+      "source_url": "https://github.com/FenerHotspur",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-mindfulness-mbsr",
+      "title": "Mindfulness-Based Stress Reduction (MBSR)",
+      "category": "mindfulness",
+      "summary": "Evidensbaseret 8-ugers introduktion til opmærksomheds- og åndedrætstræning udviklet af Jon Kabat-Zinn ved UMass.",
+      "tags": ["MBSR", "Åndedræt", "Forskning"],
+      "source_url": "https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-apa-resilience",
+      "title": "Psykologisk Robusthed (APA)",
+      "category": "wellbeing",
+      "summary": "American Psychological Association definerer robusthed som lærbare strategier og tankevaner — ikke et fast medfødt karaktertræk.",
+      "tags": ["Resilience", "Psykologi", "APA"],
+      "source_url": "https://www.apa.org/topics/resilience",
+      "last_verified": "2026-12-20"
+    }
+  ]
+}

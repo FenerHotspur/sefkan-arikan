@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-20T13:40:48Z",
+  "week": "2026-W50",
+  "picks": [
+    {
+      "id": "cph-visit-events",
+      "title": "VisitCopenhagen — Official Event Calendar",
+      "category": "copenhagen",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Officiel opdateret oversigt over koncerter, udstillinger, festivaler og oplevelser i København.",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/activities/events",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-louisiana",
+      "title": "Louisiana Museum of Modern Art — Udstillinger & Video Art",
+      "category": "culture",
+      "city": "Humlebæk / Greater Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Samtidskunst, videokunst, filmvisninger og arkitektur nord for København.",
+      "source_url": "https://louisiana.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "social-meetup-cph",
+      "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+      "category": "dating",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Afslappede sociale møder, gåture, sprogudveksling og interessegrupper i København.",
+      "source_url": "https://www.meetup.com/find/dk--copenhagen/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-cph-dojo-search",
+      "title": "København Kung Fu & Wing Chun — Kluboversigt (DIF)",
+      "category": "kung-fu",
+      "city": "Copenhagen",
+      "date": null,
+      "evergreen": true,
+      "summary": "Officiel indgang til idræts- og kampkunstforeninger i Danmark.",
+      "source_url": "https://www.dif.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "kf-shahar-2008",
+      "title": "The Shaolin Monastery: History, Religion, and the Chinese Martial Arts",
+      "category": "kung-fu",
+      "date": null,
+      "evergreen": true,
+      "summary": "Meir Shahar (2008, University of Hawai'i Press) skelner kildekritisk mellem dokumenteret kloster- og militærhistorie og senere Bodhidharma-myter.",
+      "source_url": "https://www.perlego.com/book/1318539/the-shaolin-monastery-history-religion-and-the-chinese-martial-arts-pdf",
+      "last_verified": "2026-12-20"
+    }
+  ]
+}
