@@ -1,4 +1,4 @@
-name: Verify Data & Cleanup Expired Events
+name: Verify Data, Cleanup & Daily Radar
 
 on:
   schedule:
@@ -24,17 +24,20 @@ jobs:
       - name: Archive expired dated events
         run: python3 scripts/cleanup_expired.py
 
+      - name: Generate SEFKAN DAILY RADAR report
+        run: python3 scripts/generate_daily_radar.py
+
       - name: Validate JSON schema & URLs
         run: python3 scripts/validate_data.py
 
-      - name: Commit cleanup changes if any
+      - name: Commit verified updates if any
         run: |
           if [ -n "$(git status --porcelain data/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/events.json
-            git commit -m "chore(data): archive expired events [skip ci]"
+            git add data/events.json data/radar_latest.json data/radar_latest.md data/radar_archive.json
+            git commit -m "chore(data): daily cleanup & SEFKAN DAILY RADAR [skip ci]"
             git push
           else
-            echo "No expired events to archive."
+            echo "No daily changes to commit."
           fi
