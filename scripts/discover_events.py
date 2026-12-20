@@ -44,7 +44,13 @@ def main():
     with open(EVENTS_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    existing = {e["source_url"]: e for e in data.get("events", []) if e.get("source_url")}
+    # Keep every existing record, even when several share one source URL
+    # (e.g. a venue and its exhibitions). URLs are only used to skip duplicates.
+    records = list(data.get("events", []))
+    by_url = {}
+    for e in records:
+        if e.get("source_url"):
+            by_url.setdefault(e["source_url"], []).append(e)
     added = 0
     errors = 0
 
@@ -54,10 +60,11 @@ def main():
         try:
             items = fetch_rss(feed["url"])
             for title, link, desc in items:
-                if link in existing:
-                    existing[link]["last_verified"] = today
+                if link in by_url:
+                    for e in by_url[link]:
+                        e["last_verified"] = today
                     continue
-                existing[link] = {
+                rec = {
                     "id": stable_id(feed["category"], link),
                     "title": title,
                     "category": feed["category"],
@@ -68,14 +75,16 @@ def main():
                     "source_url": link,
                     "last_verified": today,
                 }
+                records.append(rec)
+                by_url[link] = [rec]
                 added += 1
         except Exception as exc:
             errors += 1
             print(f"[WARN] Could not fetch {feed['id']}: {exc}", file=sys.stderr)
 
     # Preserve existing verified records — never overwrite with empty data
-    if existing:
-        data["events"] = list(existing.values())
+    if records:
+        data["events"] = records
         data["updated_at"] = now_iso
         tmp = EVENTS_PATH + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:

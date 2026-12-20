@@ -272,6 +272,54 @@
       "summary": "Som tre-årig blev Justin Timberlake angiveligt misbrugt, fortæller popstjernen i ny dokumentar.",
       "source_url": "https://www.dr.dk/nyheder/udland/justin-timberlake-siger-i-dokumentar-han-blev-misbrugt-som-barn",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cc-refshaleoen",
+      "title": "Copenhagen Contemporary — Installation & Video Art",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Refshaleøen",
+      "venue": "Copenhagen Contemporary",
+      "address": "Refshalevej 173A, 1432 København K",
+      "date": null,
+      "evergreen": true,
+      "price": "18+: 140 DKK / Student: 95 DKK",
+      "is_free": false,
+      "tags": [
+        "video art",
+        "museum",
+        "exhibition",
+        "refshaleøen",
+        "dating-friendly"
+      ],
+      "summary": "International art center showing large-scale installations, performances, and moving-image works. Permanent James Turrell 'Aftershock' work on view.",
+      "ticket_url": "https://copenhagencontemporary.org/en/visit",
+      "source_url": "https://copenhagencontemporary.org/en",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cc-greenland-2026",
+      "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Refshaleøen",
+      "venue": "Copenhagen Contemporary",
+      "address": "Refshalevej 173A, 1432 København K",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "evergreen": false,
+      "price": "18+: 140 DKK / Student: 95 DKK",
+      "is_free": false,
+      "tags": [
+        "exhibition",
+        "refshaleøen",
+        "art",
+        "dating-friendly"
+      ],
+      "summary": "Exhibition running through 31 December 2026 at Copenhagen Contemporary (Refshaleøen).",
+      "ticket_url": "https://copenhagencontemporary.org/en/visit",
+      "source_url": "https://copenhagencontemporary.org/en",
+      "last_verified": "2026-12-20"
     }
   ],
   "archived": []

@@ -75,5 +75,145 @@
     "Skip clichés and lists of what you dislike. Share 2–3 concrete things a match can actually ask you about.",
     "Suggest a specific, easy first meeting within a few days of good conversation instead of endless texting.",
     "Keep messaging warm, concise, and balanced — match the other person's energy and pacing."
-  ]
+  ],
+  "i18n": {
+    "tr": {
+      "principles": [
+        {
+          "title": "Gösteriş Yerine Sakin Bir Duruş",
+          "summary": "Etkilemeye çalışmak yerine ayakları yere basan biri olarak gel. Dikkatli dinlemek, göz teması ve içten merak, ezberlenmiş cümlelerden çok daha güçlü bir bağ kurar."
+        },
+        {
+          "title": "Karşılıklı İlgi ve Açık Rıza",
+          "summary": "Hevesli ve karşılıklı bir çaba ara. Tereddüdü ya da kibar bir hayırı baskı yapmadan, ikna etmeye çalışmadan hemen kabul et."
+        },
+        {
+          "title": "Ortak Bir Şeye Odaklanan Buluşmalar",
+          "summary": "İlk buluşmalar, karşılıklı oturup sorgu gibi geçen bir sohbetten çok, birlikte izlenen ya da yapılan bir şeyin etrafında daha doğal akar: bir sanat sergisi, liman yürüyüşü, kutu oyunu ya da film."
+        },
+        {
+          "title": "Dürüst Profil ve Net Sınırlar",
+          "summary": "Güncel ve doğal fotoğraflar kullan, gerçekten sevdiğin şeyleri anlat (Kung Fu, kültür, Kopenhag yürüyüşleri, sinema). Profil ile gerçek hayat arasındaki tutarlılık hemen güven oluşturur."
+        }
+      ],
+      "conversation_starters": [
+        "Kafanı dinlemek istediğinde tekrar tekrar döndüğün küçük bir Kopenhag köşesi var mı?",
+        "Son zamanlarda izlediğin ve aklından çıkmayan bir film, konser ya da sergi oldu mu?",
+        "Kahve ve yürüyüşle sakin sabahları mı, canlı müzikle geç geceleri mi tercih edersin?",
+        "Son zamanlarda sırf ilgini çektiği için öğrendiğin ya da çalıştığın bir şey var mı?",
+        "Bir pazar günü Indre By'da ya da Nørrebro'da iki boş saatimiz olsa ne yapmayı seçerdin?"
+      ],
+      "first_date_ideas": [
+        {
+          "title": "Refshaleøen'de Sanat ve Liman Yürüyüşü",
+          "description": "Copenhagen Contemporary'yi ziyaret edin (perşembe akşamları 21.00'e kadar açık), ardından su kenarında sakin bir yürüyüş yapın."
+        },
+        {
+          "title": "Rahat Kutu Oyunları ve Çay",
+          "description": "Bastard Café'de hafif, iki kişilik ortak bir oyun seçin — eğlenceli, baskısız ve oynarken sohbet etmesi kolay."
+        },
+        {
+          "title": "Cinemateket Gösterimi ve Film Sonrası Kahve",
+          "description": "Cinemateket'te bağımsız ya da klasik bir film izleyin, sonra bir saat kadar film hakkında konuşun."
+        },
+        {
+          "title": "Ortak Akşam Yemeği veya Atölye",
+          "description": "Folkehuset Absalon'da rahat bir topluluk akşamına, masa tenisi maçına ya da yaratıcı bir atölyeye katılın."
+        }
+      ],
+      "confidence_exercises": [
+        {
+          "title": "1. Küçük Selamlaşmalar",
+          "summary": "Her gün bir kişiye (barista, komşu, iş arkadaşı) içten ve düşük riskli bir iltifat ya da selam ver; sohbetin devam etmesini hiç beklemeden."
+        },
+        {
+          "title": "2. İçeri Girmeden Önce Topraklanma Nefesi",
+          "summary": "Bir sosyal etkinlikten ya da buluşmadan önce üç yavaş nefes al (4 saniye al, 4 tut, 4 ver); gerginliği azaltır ve omuzları gevşetir."
+        },
+        {
+          "title": "3. Bir Adım Daha Derin Soru Sor",
+          "summary": "Konuyu hemen değiştirmek yerine, karşındakinin anlattığı şey hakkında meraklı bir takip sorusu sor ('Bununla nasıl ilgilenmeye başladın?')."
+        },
+        {
+          "title": "4. Olgular ile Varsayımları Ayır",
+          "summary": "Bir sosyal etkileşimden sonra gözlemlenebilir olguları kaygılı yorumlardan ayır — farkındalık pratiğinden alınmış sakin bir zihinsel alışkanlık."
+        }
+      ],
+      "profile_guidance": [
+        "4–5 güncel ve net fotoğraf koy: doğal ışıkta sıcak bir portre, bir boy fotoğrafı ve gerçek hobilerini gösteren 1–2 kare (seyahat, dövüş sanatları, kültür, doğa).",
+        "Klişeleri ve sevmediklerin listesini atla. Karşındakinin gerçekten sorabileceği 2–3 somut şey paylaş.",
+        "Sonu gelmeyen mesajlaşma yerine, iyi bir sohbetten birkaç gün sonra somut ve kolay bir ilk buluşma öner.",
+        "Mesajlarını sıcak, kısa ve dengeli tut — karşındakinin enerjisine ve hızına uy."
+      ]
+    },
+    "da": {
+      "principles": [
+        {
+          "title": "Rolig nærvær frem for at præstere",
+          "summary": "Mød op afklaret i stedet for at prøve at imponere. Opmærksom lytning, øjenkontakt og ægte nysgerrighed skaber langt stærkere forbindelse end indøvede replikker."
+        },
+        {
+          "title": "Gensidig interesse & klart samtykke",
+          "summary": "Kig efter begejstret, gensidig indsats. Respektér tøven eller et høfligt nej med det samme, uden pres eller overtalelse."
+        },
+        {
+          "title": "Dates med fælles fokus",
+          "summary": "De første dates flyder mere naturligt omkring noget, I ser på eller laver sammen — en kunstudstilling, en tur langs havnen, et brætspil eller en film — frem for et stift interview ansigt til ansigt."
+        },
+        {
+          "title": "Ærlig profil & klare grænser",
+          "summary": "Brug nye, naturlige billeder, og beskriv det, du virkelig holder af (Kung Fu, kultur, gåture i København, film). Sammenhæng mellem profil og virkelighed skaber hurtigt tillid."
+        }
+      ],
+      "conversation_starters": [
+        "Er der et lille hjørne af København, du bliver ved med at vende tilbage til, når du skal lade op?",
+        "Har du for nylig set en film, koncert eller udstilling, der virkelig blev hængende bagefter?",
+        "Foretrækker du stille morgener med kaffe og en gåtur eller sene aftener med livemusik?",
+        "Er der noget, du har lært eller øvet dig på for nylig, bare fordi det interesserede dig?",
+        "Hvis vi havde to frie timer en søndag i Indre By eller på Nørrebro, hvad ville du så vælge?"
+      ],
+      "first_date_ideas": [
+        {
+          "title": "Kunst og havnetur på Refshaleøen",
+          "description": "Besøg Copenhagen Contemporary (åbent til kl. 21 torsdag aften), og tag derefter en rolig gåtur langs vandet."
+        },
+        {
+          "title": "Hyggelige brætspil & te",
+          "description": "Vælg et let samarbejdsspil for to på Bastard Café — legende, uden pres og nemt at snakke henover."
+        },
+        {
+          "title": "Film i Cinemateket & kaffe bagefter",
+          "description": "Se en indie- eller klassikerforestilling i Cinemateket, og snak om filmen en times tid bagefter."
+        },
+        {
+          "title": "Fællesspisning eller workshop",
+          "description": "Deltag i en afslappet fællesaften, en omgang bordtennis eller en kreativ workshop i Folkehuset Absalon."
+        }
+      ],
+      "confidence_exercises": [
+        {
+          "title": "1. Små hilsner",
+          "summary": "Giv én ægte, uforpligtende kompliment eller hilsen om dagen (barista, nabo, kollega) helt uden forventning om at fortsætte samtalen."
+        },
+        {
+          "title": "2. Rolig vejrtrækning før du går ind",
+          "summary": "Før et socialt arrangement eller en date: tag tre langsomme åndedrag (4 sekunder ind, hold 4, 4 ud) for at dæmpe nerverne og løsne skuldrene."
+        },
+        {
+          "title": "3. Stil ét uddybende spørgsmål",
+          "summary": "I stedet for hurtigt at skifte emne, så stil ét nysgerrigt opfølgende spørgsmål til det, den anden lige har fortalt ('Hvordan kom du ind på det?')."
+        },
+        {
+          "title": "4. Skeln mellem fakta og antagelser",
+          "summary": "Efter en social situation: skil det, du faktisk observerede, fra de nervøse fortolkninger — en rolig tankevane hentet fra mindfulness."
+        }
+      ],
+      "profile_guidance": [
+        "Brug 4–5 nye, tydelige billeder: ét varmt portræt i naturligt lys, ét helfigursbillede og 1–2, der viser ægte interesser (rejser, kampkunst, kultur, natur).",
+        "Drop klichéer og lister over, hvad du ikke kan lide. Del 2–3 konkrete ting, som en match faktisk kan spørge ind til.",
+        "Foreslå et konkret, let første møde inden for få dage efter en god samtale i stedet for endeløs skrivning.",
+        "Hold beskederne varme, korte og afbalancerede — tilpas dig den andens energi og tempo."
+      ]
+    }
+  }
 }

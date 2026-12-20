@@ -128,17 +128,24 @@
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
       const t = (k) => (window.I18N ? window.I18N.t(k) : k);
       let cached = null;
+      const pick = (key) => {
+        const base = cached[key] || [];
+        const lang = window.I18N && window.I18N.getLang ? window.I18N.getLang() : "en";
+        const loc = (cached.i18n && cached.i18n[lang] && cached.i18n[lang][key]) || null;
+        if (!loc) return base;
+        return base.map((item, i) => (typeof item === "string" ? (loc[i] || item) : Object.assign({}, item, loc[i] || {})));
+      };
       const render = () => {
         if (!cached) return;
-        document.getElementById("dating-principles").innerHTML = (cached.principles || [])
+        document.getElementById("dating-principles").innerHTML = pick("principles")
           .map((p) => `<article class="card"><div><h3>${esc(p.title)}</h3><p style="margin-top:8px">${esc(p.summary)}</p></div></article>`).join("");
-        document.getElementById("dating-ideas").innerHTML = (cached.first_date_ideas || [])
+        document.getElementById("dating-ideas").innerHTML = pick("first_date_ideas")
           .map((i) => `<article class="card"><div><div class="badge-row"><span class="badge">${esc(i.area)}</span></div><h3 style="margin-top:10px">${esc(i.title)}</h3><p style="margin-top:8px">${esc(i.description)}</p></div><div class="card-foot"><span>${esc(t("card_verified_venue"))}</span><a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer">${esc(t("card_official"))}</a></div></article>`).join("");
-        document.getElementById("dating-starters").innerHTML = (cached.conversation_starters || [])
+        document.getElementById("dating-starters").innerHTML = pick("conversation_starters")
           .map((s) => `<li>${esc(s)}</li>`).join("");
-        document.getElementById("dating-profile").innerHTML = (cached.profile_guidance || [])
+        document.getElementById("dating-profile").innerHTML = pick("profile_guidance")
           .map((s) => `<li>${esc(s)}</li>`).join("");
-        document.getElementById("dating-exercises").innerHTML = (cached.confidence_exercises || [])
+        document.getElementById("dating-exercises").innerHTML = pick("confidence_exercises")
           .map((e) => `<article class="card"><div><h3>${esc(e.title)}</h3><p style="margin-top:8px">${esc(e.summary)}</p></div></article>`).join("");
       };
       try {
