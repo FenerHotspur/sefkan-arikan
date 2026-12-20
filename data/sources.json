@@ -16,7 +16,8 @@
       "category": "culture",
       "type": "rss",
       "url": "https://www.dr.dk/nyheder/service/feeds/kultur",
-      "enabled": true
+      "enabled": false,
+      "disabled_reason": "Returns news articles, not events (disabled 2026-12-20)."
     },
     {
       "id": "politiken-kultur",

@@ -3,246 +3,350 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sefkan Arıkan — Autonomous Discovery &amp; Knowledge Ecosystem</title>
-  <meta name="description" content="A unified, light-themed autonomous platform for Copenhagen events, Kung Fu research, dating and social discovery, concerts, cinema, video art, and transparent dataset search — with full Turkish, English, and Danish support." />
+  <title>Sefkan Arıkan — White Martial Arts Editorial &amp; Discovery</title>
+  <meta name="description" content="White Martial Arts Editorial platform uniting Wing Tsun learning, Copenhagen cultural discovery, respectful social events, private reflections, and GitHub observatory — in English, Turkish, and Danish." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-  <link rel="stylesheet" href="./css/theme.css" />
+  <link rel="stylesheet" href="./css/editorial.css" />
 </head>
-<body data-page-title-key="home_title">
-  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="./index.html">
-        <span class="brand-mark" aria-hidden="true">道</span>
-        <span>SEFKAN ARIKAN</span>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand" href="#top">
+        <span class="seal-mark" aria-hidden="true">武</span>
+        <span class="brand-text">
+          <span class="brand-name">Sefkan Arıkan</span>
+          <span class="brand-sub" data-i18n="brand_sub">Copenhagen · Editorial Archive</span>
+        </span>
       </a>
-      <div class="nav-right">
-        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
-          <a class="active" href="./index.html" data-i18n="nav_overview">Overview</a>
-          <a href="./radar/index.html" data-i18n="nav_radar">Daily Radar</a>
-          <a href="./copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
-          <a href="./kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
-          <a href="./culture/index.html" data-i18n="nav_culture">Culture</a>
-          <a href="./dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
-          <a href="./ai/index.html" data-i18n="nav_ai">AI Search</a>
+      <div class="nav-wrap">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#pages" data-i18n="nav_pages">Pages</a>
+          <a href="#kungfu" data-i18n="nav_kungfu">Kung-Fu</a>
+          <a href="#copenhagen" data-i18n="nav_cph">Copenhagen</a>
+          <a href="#social" data-i18n="nav_social">Social</a>
+          <a href="#notebook" data-i18n="nav_notebook">Notebook</a>
+          <a href="#observatory" data-i18n="nav_obs">Observatory</a>
+          <a href="#search" data-i18n="nav_search">Search</a>
         </nav>
-        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+        <div class="lang-switch" role="group" aria-label="Language selector">
           <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
           <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
           <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
         </div>
       </div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow" data-i18n="home_eyebrow">Copenhagen · Autonomous GitHub Ecosystem · Light Theme</span>
-        <h1 data-i18n="home_h1">The Way of the Mind, Culture &amp; Martial Arts</h1>
-        <p data-i18n="home_lead">
-          One self-updating repository uniting Copenhagen discovery, traditional Kung Fu research,
-          concerts, cinema, video art, and social activities — powered by verified public sources
-          and GitHub Actions. Every record carries its source URL and last-verified timestamp.
-        </p>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <nav aria-label="Mobile">
+      <a href="#pages" data-i18n="nav_pages">Pages</a>
+          <a href="#kungfu" data-i18n="nav_kungfu">Kung-Fu</a>
+      <a href="#copenhagen" data-i18n="nav_cph">Copenhagen</a>
+      <a href="#social" data-i18n="nav_social">Social</a>
+      <a href="#notebook" data-i18n="nav_notebook">Notebook</a>
+      <a href="#observatory" data-i18n="nav_obs">Observatory</a>
+      <a href="#search" data-i18n="nav_search">Search</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language selector">
+      <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+      <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+    </div>
+  </div>
 
-        <div class="stats-strip" aria-label="Live dataset metrics" data-i18n-aria="metrics_aria">
-          <div class="stat-box">
-            <strong id="stat-events">—</strong>
-            <span data-i18n="stat_active">Active Records</span>
-          </div>
-          <div class="stat-box">
-            <strong id="stat-kungfu">—</strong>
-            <span data-i18n="stat_kungfu">Kung Fu &amp; Mind Entries</span>
-          </div>
-          <div class="stat-box">
-            <strong id="stat-archived">—</strong>
-            <span data-i18n="stat_archived">Archived Expired</span>
-          </div>
-          <div class="stat-box">
-            <strong id="stat-updated">—</strong>
-            <span data-i18n="stat_updated">Last Dataset Update</span>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="issue-line" data-i18n="hero_issue">Vol. 01 · White Martial Arts Editorial</span>
+          <h1 data-i18n="hero_h1" data-html="true">Discipline, Culture &amp; <em>Quiet</em> Discovery.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">A calm, light-filled personal platform uniting Wing Tsun scholarship, Copenhagen cultural life, respectful social discovery, private reflections, and open-source craft — updated autonomously from verified public sources.</p>
+          <div class="hero-actions">
+            <a href="#kungfu" class="btn" data-i18n="cta_kf">Explore Wing Tsun →</a>
+            <a href="#search" class="btn outline" data-i18n="cta_search">Unified Search</a>
           </div>
         </div>
-
-        <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Search events, Kung Fu, Copenhagen venues, concerts..." aria-label="Search ecosystem" data-i18n-placeholder="search_placeholder" data-i18n-aria="search_aria" />
-          <div class="filter-pills" role="group" aria-label="Filter by category" data-i18n-aria="filter_aria">
-            <button class="pill active" type="button" data-cat="all" aria-pressed="true" data-i18n="cat_all">All</button>
-            <button class="pill" type="button" data-cat="copenhagen" aria-pressed="false" data-i18n="cat_copenhagen">Copenhagen</button>
-            <button class="pill" type="button" data-cat="culture" aria-pressed="false" data-i18n="cat_culture">Culture</button>
-            <button class="pill" type="button" data-cat="dating" aria-pressed="false" data-i18n="cat_dating">Dating &amp; Social</button>
-            <button class="pill" type="button" data-cat="kung-fu" aria-pressed="false" data-i18n="cat_kungfu">Kung Fu</button>
-          </div>
+        <div class="hero-media">
+          <img src="./assets/editorial-hero.jpg" alt="Sunlit white architectural martial arts studio with a wooden Wing Chun dummy" />
+          <span class="hero-caption" data-i18n="hero_cap">Studio Study · Daylight &amp; Wooden Dummy</span>
         </div>
       </div>
     </section>
 
-    <section class="section" id="directory">
+    <!-- Live Metrics Rail -->
+    <div class="rail" aria-label="Platform overview metrics">
+      <div class="container rail-grid">
+        <div class="rail-item"><strong id="stat-events">22</strong><span data-i18n="r_active">Active Events</span></div>
+        <div class="rail-item"><strong id="stat-kf">11</strong><span data-i18n="r_kf">Kung-Fu Entries</span></div>
+        <div class="rail-item"><strong id="stat-repos">26</strong><span data-i18n="r_repos">Public Repos</span></div>
+        <div class="rail-item"><strong id="stat-week">0</strong><span data-i18n="r_week">Sessions This Week</span></div>
+        <div class="rail-item"><strong id="stat-updated">2026-12-20</strong><span data-i18n="r_updated">Last Verified</span></div>
+      </div>
+    </div>
+
+    <!-- 01 Personal Identity -->
+    <section class="band" id="identity">
       <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="explore_title">Explore Modules</h2>
-          <span class="meta" data-i18n="explore_meta">7 Dedicated Sections</span>
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s1_num">01 / Personal Identity</span>
+            <h2 data-i18n="s1_h2" data-html="true">Sefkan <em>Arıkan</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s1_copy">Independent creator, software architect, and martial arts student based in Copenhagen — building thoughtful software, games, and autonomous public knowledge archives.</p>
         </div>
-        <div class="grid">
+        <div class="grid-2">
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge" data-i18n="badge_directory">Directory</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_cph_title">Copenhagen Discovery</h3>
-              <p style="margin-top:8px" data-i18n="mod_cph_desc">Verified city portals, public event calendars, cultural venues, and everyday activities across København.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_cph_foot">Live dataset</span>
-              <a href="./copenhagen/index.html" data-i18n="open_link">Open →</a>
+              <h3 data-i18n="id_bio_t">Vision &amp; Practice</h3>
+              <p style="margin-top:10px" data-i18n="id_bio_p">Guided by restraint, source criticism, and steady daily practice. Every project on this platform prioritizes clarity over noise, verified facts over hype, and privacy by default.</p>
             </div>
           </article>
-
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge gold" data-i18n="badge_library">Library</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_kf_title">Kung Fu &amp; Mindfulness</h3>
-              <p style="margin-top:8px" data-i18n="mod_kf_desc">Searchable research library covering Wing Chun, Shaolin history, MBSR, resilience, and Daoist philosophy.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_kf_foot">Source-cited</span>
-              <a href="./kung-fu/index.html" data-i18n="open_link">Open →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div>
-              <div class="badge-row"><span class="badge" data-i18n="badge_culture">Culture</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_culture_title">Concerts, Cinema &amp; Video Art</h3>
-              <p style="margin-top:8px" data-i18n="mod_culture_desc">Live music venues, Cinemateket film screenings, contemporary art museums, and video-art exhibitions.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_culture_foot">Auto-updated</span>
-              <a href="./culture/index.html" data-i18n="open_link">Open →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div>
-              <div class="badge-row"><span class="badge neutral" data-i18n="badge_social">Social</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_dating_title">Dating &amp; Social Discovery</h3>
-              <p style="margin-top:8px" data-i18n="mod_dating_desc">Low-pressure, respectful social meetups, community gatherings, and date-friendly cultural spots.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_dating_foot">Public groups</span>
-              <a href="./dating/index.html" data-i18n="open_link">Open →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div>
-              <div class="badge-row"><span class="badge" data-i18n="badge_search">Search</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_ai_title">Dataset AI Interface</h3>
-              <p style="margin-top:8px" data-i18n="mod_ai_desc">Transparent client-side query tool across live JSON data, plus documented server-side Ollama/API activation.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_ai_foot">Zero exposed keys</span>
-              <a href="./ai/index.html" data-i18n="open_link">Open →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div>
-              <div class="badge-row"><span class="badge gold" data-i18n="badge_daily">Daily Report</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_radar_title">SEFKAN DAILY RADAR</h3>
-              <p style="margin-top:8px" data-i18n="mod_radar_desc">Daily verified summary of Copenhagen activities, concerts, exhibitions, Kung Fu, and dating-friendly social picks with archive.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_radar_foot">Auto-generated daily</span>
-              <a href="./radar/index.html" data-i18n="open_link">Open →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div>
-              <div class="badge-row"><span class="badge neutral" data-i18n="badge_automation">Automation</span></div>
-              <h3 style="margin-top:10px" data-i18n="mod_arch_title">Architecture &amp; Workflows</h3>
-              <p style="margin-top:8px" data-i18n="mod_arch_desc">Documentation for all 6 GitHub Actions workflows, validation rules, privacy boundaries, and deployment.</p>
-            </div>
-            <div class="card-foot">
-              <span data-i18n="mod_arch_foot">Open docs</span>
-              <a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer" data-i18n="read_link">Read →</a>
+              <h3 data-i18n="id_focus_t">Current Interests</h3>
+              <ul class="clean-list">
+                <li data-i18n="id_f1">Wing Tsun structure, forms, and historically grounded martial arts study.</li>
+                <li data-i18n="id_f2">Copenhagen concerts, independent cinema, exhibitions, and contemporary video art.</li>
+                <li data-i18n="id_f3">Autonomous GitHub Actions pipelines, static editorial web apps, and game development.</li>
+                <li data-i18n="id_f4">MBSR mindfulness, psychological resilience, and calm daily reflection.</li>
+              </ul>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="recommendations">
+    <!-- Platform pages -->
+    <section class="band white" id="pages">
       <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="recs_title">Weekly Recommendations</h2>
-          <span class="meta" id="recs-meta" data-i18n="recs_meta_default">Updated every Sunday via GitHub Actions</span>
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="pg_num">Platform</span>
+            <h2 data-i18n="pg_h2" data-html="true">Explore the <em>Pages</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="pg_copy">Six dedicated pages with live data, each available in English, Turkish and Danish.</p>
         </div>
-        <div class="grid" id="recs-grid" aria-live="polite">
-          <div class="notice jade" data-i18n="recs_loading">Loading weekly recommendations from data/recommendations.json...</div>
+        <div class="grid-3">
+          <a class="card page-card" href="./radar/" data-subpage="radar">
+            <div class="card-meta"><span class="tag jade">radar/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_radar_t">pg_radar</h3><p style="margin-top:8px" data-i18n="pg_radar_d">pg_radar</p></div>
+          </a>
+          <a class="card page-card" href="./copenhagen/" data-subpage="copenhagen">
+            <div class="card-meta"><span class="tag jade">copenhagen/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_cph_t">pg_cph</h3><p style="margin-top:8px" data-i18n="pg_cph_d">pg_cph</p></div>
+          </a>
+          <a class="card page-card" href="./kung-fu/" data-subpage="kung-fu">
+            <div class="card-meta"><span class="tag jade">kung-fu/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_kf_t">pg_kf</h3><p style="margin-top:8px" data-i18n="pg_kf_d">pg_kf</p></div>
+          </a>
+          <a class="card page-card" href="./culture/" data-subpage="culture">
+            <div class="card-meta"><span class="tag jade">culture/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_culture_t">pg_culture</h3><p style="margin-top:8px" data-i18n="pg_culture_d">pg_culture</p></div>
+          </a>
+          <a class="card page-card" href="./dating/" data-subpage="dating">
+            <div class="card-meta"><span class="tag jade">dating/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_dating_t">pg_dating</h3><p style="margin-top:8px" data-i18n="pg_dating_d">pg_dating</p></div>
+          </a>
+          <a class="card page-card" href="./ai/" data-subpage="ai">
+            <div class="card-meta"><span class="tag jade">ai/</span><span>→</span></div>
+            <div><h3 data-i18n="pg_ai_t">pg_ai</h3><p style="margin-top:8px" data-i18n="pg_ai_d">pg_ai</p></div>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="events">
+    <!-- 02 Kung-Fu & Wing Tsun -->
+    <section class="band white" id="kungfu">
       <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="events_title">Active Events &amp; Verified Sources</h2>
-          <span class="meta" data-i18n="events_meta">Expired dated items auto-filtered &amp; archived</span>
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s2_num">02 / Kung-Fu &amp; Wing Tsun</span>
+            <h2 data-i18n="s2_h2" data-html="true">The Learning <em>Library</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s2_copy">Structured Wing Tsun curriculum, documented history, masters, and philosophy. Legends are clearly distinguished from peer-reviewed historical scholarship.</p>
         </div>
-        <div class="grid" id="events-grid" aria-live="polite">
-          <div class="notice jade" data-i18n="events_loading">Loading live dataset from data/events.json...</div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="kungfu-preview">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="kf_preview_title">Kung Fu &amp; Mind Knowledge Preview</h2>
-          <a href="./kung-fu/index.html" class="meta" data-i18n="kf_view_all">View full library →</a>
+        <div class="split">
+          <figure>
+            <img src="./assets/editorial-study.jpg" alt="Calligraphy brush, cream notebook, and cinnabar red seal on warm ivory linen" loading="lazy" />
+            <figcaption data-i18n="kf_cap">Editorial Plate · Study, Notebook &amp; Cinnabar Seal</figcaption>
+          </figure>
+          <div class="split-prose">
+            <h3 data-i18n="kf_prose_h">Structure before force. Clarity before speed.</h3>
+            <p data-i18n="kf_prose_p1">Wing Tsun (Wing Chun) is approached here as a living discipline of geometry, centerline awareness, relaxed balance, and calm attention — never as theatrical mythology.</p>
+            <p data-i18n="kf_prose_p2">Every historical reference labels its evidence level: from Meir Shahar's peer-reviewed Shaolin monograph and documented 19th-century Red Boat opera records to Ip Man's Hong Kong era.</p>
+          </div>
         </div>
-        <div class="grid" id="kungfu-grid" aria-live="polite">
-          <div class="notice jade" data-i18n="kf_loading">Loading knowledge library from data/kungfu.json...</div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="quick-query">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="quick_title">Quick Dataset Search</h2>
-          <span class="meta" data-i18n="quick_meta">Client-side search across verified public records</span>
+        <div class="tabs" role="tablist" aria-label="Kung-Fu categories">
+          <button class="tab active" type="button" data-kf-tab="all" data-i18n="tab_all">All</button>
+          <button class="tab" type="button" data-kf-tab="forms" data-i18n="tab_forms">Forms</button>
+          <button class="tab" type="button" data-kf-tab="wing-chun" data-i18n="tab_wc">Principles</button>
+          <button class="tab" type="button" data-kf-tab="history" data-i18n="tab_history">History</button>
+          <button class="tab" type="button" data-kf-tab="masters" data-i18n="tab_masters">Masters</button>
+          <button class="tab" type="button" data-kf-tab="mindfulness" data-i18n="tab_mind">Mindfulness</button>
         </div>
-        <div class="ai-box">
-          <p style="margin-bottom:14px;color:var(--ink-secondary);font-size:0.9rem">
-            <span data-i18n="quick_desc_prefix">Search the live public JSON datasets below. For full conversational AI powered by a private backend or local Ollama model, visit the </span><a href="./ai/index.html" data-i18n="quick_desc_link">AI Search &amp; Configuration</a><span data-i18n="quick_desc_suffix"> page.</span>
-          </p>
-          <form class="ai-form" id="ai-query-form">
-            <input id="ai-query-input" class="search-input" type="text" placeholder="Try: Copenhagen, Wing Chun, Louisiana, VEGA, Meetup, MBSR..." aria-label="Query dataset" data-i18n-placeholder="quick_placeholder" />
-            <button class="btn" type="submit" data-i18n="quick_btn">Search Dataset</button>
+
+        <div class="grid-3" id="kf-grid" aria-live="polite"></div>
+
+        <div class="panel" style="margin-top:36px">
+          <h3 data-i18n="j_title">Training Journal &amp; Weekly Progress</h3>
+          <p class="hint" data-i18n="j_hint">Stored privately in your browser only (localStorage). Nothing is uploaded to GitHub.</p>
+          <form class="form-row" id="journal-form">
+            <input class="field" id="j-focus" type="text" placeholder="Session focus" data-ph="j_focus_ph" required />
+            <input class="field" id="j-minutes" type="number" min="5" max="240" value="30" placeholder="Minutes" data-ph="j_min_ph" required />
+            <button class="btn jade" type="submit" data-i18n="j_add">Log Session</button>
           </form>
-          <div class="ai-results" id="ai-query-results" aria-live="polite"></div>
+          <div class="week-bar" id="week-bar" aria-label="Weekly training progress"></div>
+          <div class="log-list" id="journal-list" aria-live="polite"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- 03 Copenhagen Discovery -->
+    <section class="band" id="copenhagen">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s3_num">03 / Copenhagen Discovery</span>
+            <h2 data-i18n="s3_h2" data-html="true">Cultural Life &amp; <em>Radar</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s3_copy">Verified concerts, contemporary art museums, cinema, workshops, and community gatherings across Copenhagen and Greater Copenhagen — with direct official links.</p>
+        </div>
+
+        <div class="split">
+          <div class="split-prose">
+            <h3 data-i18n="cph_h">Quality over noise. Every link verified.</h3>
+            <p data-i18n="cph_p">Expired dated events are filtered out and archived daily by GitHub Actions. Each entry carries its official venue source and last-verified date.</p>
+          </div>
+          <figure>
+            <img src="./assets/editorial-copenhagen.jpg" alt="Bright minimalist Copenhagen contemporary art gallery courtyard" loading="lazy" />
+            <figcaption data-i18n="cph_cap">Copenhagen · Contemporary Gallery Courtyard</figcaption>
+          </figure>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Copenhagen categories">
+          <button class="tab active" type="button" data-cph-tab="all" data-i18n="cph_all">All</button>
+          <button class="tab" type="button" data-cph-tab="copenhagen" data-i18n="cph_cph">Copenhagen</button>
+          <button class="tab" type="button" data-cph-tab="culture" data-i18n="cph_cult">Culture</button>
+          <button class="tab" type="button" data-cph-tab="dating" data-i18n="cph_dat">Social</button>
+        </div>
+
+        <div class="grid-3" id="cph-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 04 Social & Dating Discovery -->
+    <section class="band white" id="social">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s4_num">04 / Social &amp; Dating Discovery</span>
+            <h2 data-i18n="s4_h2" data-html="true">Respectful <em>Connection</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s4_copy">Public cultural activities, conversation starters, first-date ideas, and ethical principles built around consent, honesty, and shared attention. Zero private profiles collected.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><div><h3 data-i18n="soc_p_t">Core Principles</h3><ul class="clean-list" id="soc-principles"></ul></div></article>
+          <article class="card"><div><h3 data-i18n="soc_i_t">Copenhagen First-Date Ideas</h3><ul class="clean-list" id="soc-ideas"></ul></div></article>
+          <article class="card"><div><h3 data-i18n="soc_c_t">Conversation Starters</h3><ul class="clean-list" id="soc-starters"></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Private Notebook & Reflections -->
+    <section class="band" id="notebook">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s5_num">05 / Private Notebook &amp; Reflections</span>
+            <h2 data-i18n="s5_h2" data-html="true">Personal <em>Archive</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s5_copy">A quiet browser-only space for reflections, goals, weekly reviews, and study notes. Private by default — never committed to any public repository.</p>
+        </div>
+        <div class="panel">
+          <h3 data-i18n="n_title">New Reflection or Note</h3>
+          <p class="hint" data-i18n="n_hint">Saved strictly on this device. Export JSON anytime for personal backup.</p>
+          <form id="note-form" style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+            <div style="display:grid;grid-template-columns:1fr 200px;gap:10px">
+              <input class="field" id="n-title" type="text" placeholder="Note title" data-ph="n_title_ph" required />
+              <select class="field" id="n-tag">
+                <option value="Reflection" data-i18n="n_tag_sel">Reflection</option>
+                <option value="Goal" data-i18n="n_tag_goal">Goal</option>
+                <option value="Kung-Fu Study" data-i18n="n_tag_study">Kung-Fu Study</option>
+                <option value="Weekly Review" data-i18n="n_tag_rev">Weekly Review</option>
+              </select>
+            </div>
+            <textarea class="field" id="n-body" placeholder="Write clearly without rushing..." data-ph="n_body_ph" required></textarea>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn" type="submit" data-i18n="n_save">Save Note</button>
+              <button class="btn outline" type="button" id="n-export" data-i18n="n_export">Export JSON</button>
+            </div>
+          </form>
+          <div class="log-list" id="note-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 GitHub Project Observatory -->
+    <section class="band white" id="observatory">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s6_num">06 / Project Observatory</span>
+            <h2 data-i18n="s6_h2" data-html="true">GitHub <em>Ecosystem</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s6_copy">Live snapshot of active public repositories under FenerHotspur — deployment status, last push date, primary stack, and direct links.</p>
+        </div>
+        <div class="grid-3" id="obs-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 07 Unified Smart Search -->
+    <section class="band" id="search">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="sec-num" data-i18n="s7_num">07 / Unified Smart Search</span>
+            <h2 data-i18n="s7_h2" data-html="true">Search <em>Everything</em></h2>
+          </div>
+          <p class="band-copy" data-i18n="s7_copy">Zero-cost client-side search across Kung-Fu knowledge, Copenhagen events, dating ideas, GitHub projects, and your private notebook. No paid AI APIs or exposed keys.</p>
+        </div>
+        <form class="search-bar" id="sr-form" role="search">
+          <input class="field" id="sr-input" type="search" placeholder="Search Wing Tsun, Ip Man, Louisiana, VEGA, Bastard Café, Aether9..." data-ph="sr_ph" aria-label="Unified search" />
+          <button class="btn" type="submit" data-i18n="sr_btn">Search</button>
+        </form>
+        <div id="sr-results" aria-live="polite"></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Sefkan Arıkan</strong> · <code>FenerHotspur/sefkan-arikan</code>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-word">Sefkan Arıkan</div>
+        <div class="footer-links">
+          <a href="https://fenerhotspur.github.io/" target="_blank" rel="noopener noreferrer">Digital Universe ↗</a>
+          <a href="https://github.com/FenerHotspur/sefkan-arikan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.youtube.com/@sjourneydk" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        </div>
       </div>
-      <div>
-        <span data-i18n="footer_note">Public data only · Zero API keys in frontend ·</span>
-        <a href="https://github.com/FenerHotspur/sefkan-arikan" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
-        <a href="https://www.youtube.com/@sjourneydk" target="_blank" rel="noopener noreferrer">YouTube (@sjourneydk) ↗</a>
+      <div class="footer-bottom">
+        <span data-i18n="footer_note">White Martial Arts Editorial · Public data only · Zero API keys in frontend</span>
+        <span>Copenhagen · FenerHotspur/sefkan-arikan</span>
       </div>
     </div>
   </footer>
 
-  <script src="./js/i18n.js"></script>
-  <script src="./js/app.js"></script>
-  <script>window.EcosystemApp.init({ basePath: "./", defaultCategory: "all", mode: "home" });</script>
+  <script src="./js/editorial.js"></script>
 </body>
 </html>

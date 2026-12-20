@@ -1,0 +1,107 @@
+{
+  "updated_at": "2026-12-20T19:13:28Z",
+  "owner": "FenerHotspur",
+  "total_public_repos": 26,
+  "featured": [
+    {
+      "name": "sefkan-arikan",
+      "description": "Active project in the FenerHotspur ecosystem.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/sefkan-arikan",
+      "pages_url": "https://fenerhotspur.github.io/sefkan-arikan/",
+      "pushed_at": "2026-12-20",
+      "default_branch": "main"
+    },
+    {
+      "name": "Fenerhotspur.github.io",
+      "description": "GitHub Pages site for FenerHotspur projects.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/Fenerhotspur.github.io",
+      "pages_url": "https://fenerhotspur.github.io/",
+      "pushed_at": "2026-12-20",
+      "default_branch": "main"
+    },
+    {
+      "name": "arda-guler-tracker",
+      "description": "Active project in the FenerHotspur ecosystem.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/arda-guler-tracker",
+      "pages_url": "https://fenerhotspur.github.io/arda-guler-tracker/",
+      "pushed_at": "2026-12-20",
+      "default_branch": "main"
+    },
+    {
+      "name": "karincatube",
+      "description": "KarıncaTube: Turkish retro TV with classic films, TRT archive and live channels for web and Android TV.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/karincatube",
+      "pages_url": "https://fenerhotspur.github.io/karincatube/",
+      "pushed_at": "2026-12-20",
+      "default_branch": "main"
+    },
+    {
+      "name": "anttube",
+      "description": "Holte Station: Danish retro TV with endless channels for web, iPad and Android TV.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/anttube",
+      "pages_url": "https://fenerhotspur.github.io/anttube/",
+      "pushed_at": "2026-12-20",
+      "default_branch": "main"
+    },
+    {
+      "name": "alperen-sengun-tracker",
+      "description": "Active project in the FenerHotspur ecosystem.",
+      "language": "HTML",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/alperen-sengun-tracker",
+      "pages_url": "https://fenerhotspur.github.io/alperen-sengun-tracker/",
+      "pushed_at": "2026-12-19",
+      "default_branch": "main"
+    },
+    {
+      "name": "Holte",
+      "description": "Book app: reader, quizzes, atlas and nearby libraries. Key-free version of Bbliotek. React, Capacitor.",
+      "language": "TypeScript",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/Holte",
+      "pages_url": "https://fenerhotspur.github.io/Holte/",
+      "pushed_at": "2026-12-17",
+      "default_branch": "main"
+    },
+    {
+      "name": "RetroVision-Danmark",
+      "description": "Retro-futuristic Android TV app: live TV (M3U/Xtream), VHS store, Plex and archive sections.",
+      "language": "Java",
+      "has_pages": true,
+      "url": "https://github.com/FenerHotspur/RetroVision-Danmark",
+      "pages_url": "https://fenerhotspur.github.io/RetroVision-Danmark/",
+      "pushed_at": "2026-12-17",
+      "default_branch": "main"
+    },
+    {
+      "name": "cykelbud",
+      "description": "Cykelbud: 1-4 player Copenhagen bike-courier couch game (early prototype). Unity, C#.",
+      "language": "C#",
+      "has_pages": false,
+      "url": "https://github.com/FenerHotspur/cykelbud",
+      "pages_url": null,
+      "pushed_at": "2026-12-16",
+      "default_branch": "main"
+    },
+    {
+      "name": "aether9",
+      "description": "First-person lunar-lander cockpit game set in an alternate 1969 space race. Unreal Engine 5.8, C++, Windows PC.",
+      "language": "Python",
+      "has_pages": false,
+      "url": "https://github.com/FenerHotspur/aether9",
+      "pages_url": null,
+      "pushed_at": "2026-12-16",
+      "default_branch": "dev/aether9-ana"
+    }
+  ]
+}
