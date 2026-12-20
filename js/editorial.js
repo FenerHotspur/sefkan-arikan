@@ -407,6 +407,13 @@
   const readStore = (k) => { try { return JSON.parse(localStorage.getItem(k) || "[]"); } catch (_) { return []; } };
   const writeStore = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} };
 
+  function dPick(key) {
+    const base = state.dating[key] || [];
+    const loc = state.dating.i18n && state.dating.i18n[lang] && state.dating.i18n[lang][key];
+    if (!loc) return base;
+    return base.map((item, i) => (typeof item === "string" ? (loc[i] || item) : Object.assign({}, item, loc[i] || {})));
+  }
+
   function applyStaticI18n() {
     document.documentElement.lang = lang;
     document.title = t("page_title");
@@ -500,9 +507,9 @@
     const pEl = document.getElementById("soc-principles");
     const iEl = document.getElementById("soc-ideas");
     const cEl = document.getElementById("soc-starters");
-    if (pEl) pEl.innerHTML = (state.dating.principles || []).map((p) => `<li><strong>${esc(p.title)}:</strong> ${esc(p.summary)}</li>`).join("");
-    if (iEl) iEl.innerHTML = (state.dating.first_date_ideas || []).map((i) => `<li><strong>${esc(i.title)}</strong> (${esc(i.area)}) — <a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--cinnabar)">${esc(t("official_link"))}</a></li>`).join("");
-    if (cEl) cEl.innerHTML = (state.dating.conversation_starters || []).map((s) => `<li>${esc(s)}</li>`).join("");
+    if (pEl) pEl.innerHTML = dPick("principles").map((p) => `<li><strong>${esc(p.title)}:</strong> ${esc(p.summary)}</li>`).join("");
+    if (iEl) iEl.innerHTML = dPick("first_date_ideas").map((i) => `<li><strong>${esc(i.title)}</strong> (${esc(i.area)}) — <a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--cinnabar)">${esc(t("official_link"))}</a></li>`).join("");
+    if (cEl) cEl.innerHTML = dPick("conversation_starters").map((s) => `<li>${esc(s)}</li>`).join("");
   }
 
   function renderNotebook() {
