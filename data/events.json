@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:30:00Z",
+  "updated_at": "2026-12-20T19:09:51Z",
   "timezone": "Europe/Copenhagen",
   "events": [
     {
@@ -88,54 +88,6 @@
       "evergreen": true,
       "summary": "4.01K abonnenter · 6K videoer fra hverdagslivet i Danmark.",
       "source_url": "https://www.youtube.com/@3405kmtilHolte",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "id": "cult-cc-refshaleoen",
-      "title": "Copenhagen Contemporary — Installation & Video Art",
-      "category": "culture",
-      "city": "Copenhagen",
-      "area": "Refshaleøen",
-      "venue": "Copenhagen Contemporary",
-      "address": "Refshalevej 173A, 1432 København K",
-      "date": null,
-      "evergreen": true,
-      "price": "18+: 140 DKK / Student: 95 DKK",
-      "is_free": false,
-      "tags": [
-        "video art",
-        "museum",
-        "exhibition",
-        "refshaleøen",
-        "dating-friendly"
-      ],
-      "summary": "International art center showing large-scale installations, performances, and moving-image works. Permanent James Turrell 'Aftershock' work on view.",
-      "ticket_url": "https://copenhagencontemporary.org/en/visit",
-      "source_url": "https://copenhagencontemporary.org/en",
-      "last_verified": "2026-12-20"
-    },
-    {
-      "id": "cult-cc-greenland-2026",
-      "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-      "category": "culture",
-      "city": "Copenhagen",
-      "area": "Refshaleøen",
-      "venue": "Copenhagen Contemporary",
-      "address": "Refshalevej 173A, 1432 København K",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "evergreen": false,
-      "price": "18+: 140 DKK / Student: 95 DKK",
-      "is_free": false,
-      "tags": [
-        "exhibition",
-        "refshaleøen",
-        "art",
-        "dating-friendly"
-      ],
-      "summary": "Exhibition running through 31 December 2026 at Copenhagen Contemporary (Refshaleøen).",
-      "ticket_url": "https://copenhagencontemporary.org/en/visit",
-      "source_url": "https://copenhagencontemporary.org/en",
       "last_verified": "2026-12-20"
     },
     {
@@ -231,6 +183,94 @@
       "summary": "Independent concert venue welcoming rising artists and alternative music since 1973 in Freetown Christiania.",
       "ticket_url": "https://loppen.dk/",
       "source_url": "https://loppen.dk/",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-2e606649e0",
+      "title": "Japansk julemand elsker Danmark",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Discovered via DR Kultur RSS.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/reels/japansk-julemand-elsker-danmark",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-f5bcf4c07d",
+      "title": "'Dune' undskylder for 'misforståelse' efter kinesisk aflysning af filmpremiere",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Hovedrollens kostume har angiveligt vakt vrede hos kinesiske myndigheder efter designers kommentar om, at den var inspireret af Dalai Lama.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/dune-undskylder-misforstaaelse-efter-kinesisk-aflysning-af-filmpremiere",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-004eb73f41",
+      "title": "Kongelige forbilleder kan lokke unge i Forsvaret",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Discovered via DR Kultur RSS.",
+      "source_url": "https://www.dr.dk/nyheder/indland/reels/kongelige-forbilleder-kan-lokke-unge-i-forsvaret",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-2e310df71d",
+      "title": "'Der gik tre minutter, så svingede vi. Sjovt nok. Vi er jo et mærkeligt par'",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Pernille Højmarks juleoptræden har givet hende omtale i amerikanske musikmedier. Spøjst nok, for hun er ikke et udpræget julemenneske.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/anbefalinger/der-gik-tre-minutter-saa-svingede-vi-sjovt-nok-vi-er-jo-et-maerkeligt-par",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-f0cfc33c8f",
+      "title": "'Her kan børnen virkelig få en forbindelse til julemanden'",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Discovered via DR Kultur RSS.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/reels/her-kan-boernen-virkelig-faa-en-forbindelse-til-julemanden",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-adc970432c",
+      "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Elton John-nummer når toppen af hitlisten – 53 år efter sangen første gang blev udgivet.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-b735fbe371",
+      "title": "Datingprogram endte i kæmpe kærlighedssucces: Sådan går det parrene i dag",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Fem par forlod datingprogrammet 'Dragehjerter' sammen. Men ikke alle par er sammen i dag.",
+      "source_url": "https://www.dr.dk/nyheder/kultur/datingprogram-endte-i-kaempe-kaerlighedssucces-saadan-gaar-det-parrene-i-dag",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "culture-554bfa3cc1",
+      "title": "Justin Timberlake siger i dokumentar, at han blev misbrugt som barn",
+      "category": "culture",
+      "city": "Copenhagen / Denmark",
+      "date": null,
+      "evergreen": false,
+      "summary": "Som tre-årig blev Justin Timberlake angiveligt misbrugt, fortæller popstjernen i ny dokumentar.",
+      "source_url": "https://www.dr.dk/nyheder/udland/justin-timberlake-siger-i-dokumentar-han-blev-misbrugt-som-barn",
       "last_verified": "2026-12-20"
     }
   ],
