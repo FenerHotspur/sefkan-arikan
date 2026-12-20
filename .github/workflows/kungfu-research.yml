@@ -1,0 +1,25 @@
+name: Kung Fu & Copenhagen Research Check
+
+on:
+  schedule:
+    # Daily 06:00 UTC (07:00 CET / 08:00 CEST Europe/Copenhagen)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate knowledge library and sources registry
+        run: python3 scripts/validate_data.py
