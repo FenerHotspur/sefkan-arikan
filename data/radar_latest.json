@@ -1,0 +1,407 @@
+{
+  "title": "SEFKAN DAILY RADAR",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:29:48Z",
+  "timezone": "Europe/Copenhagen",
+  "counts": {
+    "total_active": 14,
+    "new_discoveries": 14,
+    "previously_known": 0,
+    "happening_today": 0,
+    "next_7_days": 0,
+    "plan_ahead": 2,
+    "evergreen_directories": 12,
+    "kung_fu_entries": 5
+  },
+  "classification": {
+    "new_discoveries": [
+      {
+        "id": "cph-visit-events",
+        "title": "VisitCopenhagen — Official Event Calendar",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/activities/events"
+      },
+      {
+        "id": "cult-louisiana",
+        "title": "Louisiana Museum of Modern Art — Udstillinger & Video Art",
+        "source_url": "https://louisiana.dk/"
+      },
+      {
+        "id": "cult-vega",
+        "title": "VEGA — Koncerter & Live Musik i København",
+        "source_url": "https://www.vega.dk/"
+      },
+      {
+        "id": "cult-cinemateket",
+        "title": "Cinemateket — Film & Retro-biograf",
+        "source_url": "https://www.dfi.dk/cinemateket"
+      },
+      {
+        "id": "social-meetup-cph",
+        "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+        "source_url": "https://www.meetup.com/find/dk--copenhagen/"
+      },
+      {
+        "id": "kf-cph-dojo-search",
+        "title": "København Kung Fu & Wing Chun — Kluboversigt (DIF)",
+        "source_url": "https://www.dif.dk/"
+      },
+      {
+        "id": "media-global-journeys",
+        "title": "Global Journeys (@sjourneydk) — Street Videos & Copenhagen",
+        "source_url": "https://www.youtube.com/watch?v=bXdbNbVrRQU"
+      },
+      {
+        "id": "media-ba-dagaen",
+        "title": "BA. Dågæn (@3405kmtilHolte) — Hverdagsobservationer i Danmark",
+        "source_url": "https://www.youtube.com/@3405kmtilHolte"
+      },
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "dating-bastard-cafe",
+        "title": "Bastard Café — Board Game Social Evenings",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/bastard-cafe-gdk1083952"
+      },
+      {
+        "id": "dating-absalon-vesterbro",
+        "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      },
+      {
+        "id": "cult-loppen-christiania",
+        "title": "Loppen — Alternative & Underground Live Music",
+        "source_url": "https://loppen.dk/"
+      }
+    ],
+    "previously_known": [],
+    "happening_today": [],
+    "next_7_days": [],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "date": "2026-12-31",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
+      }
+    ]
+  },
+  "sections": {
+    "copenhagen_highlights": [
+      {
+        "id": "cph-visit-events",
+        "title": "VisitCopenhagen — Official Event Calendar",
+        "category": "copenhagen",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/activities/events"
+      },
+      {
+        "id": "cult-louisiana",
+        "title": "Louisiana Museum of Modern Art — Udstillinger & Video Art",
+        "category": "culture",
+        "area": "Humlebæk / Greater Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://louisiana.dk/"
+      },
+      {
+        "id": "cult-vega",
+        "title": "VEGA — Koncerter & Live Musik i København",
+        "category": "culture",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.vega.dk/"
+      },
+      {
+        "id": "cult-cinemateket",
+        "title": "Cinemateket — Film & Retro-biograf",
+        "category": "culture",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.dfi.dk/cinemateket"
+      },
+      {
+        "id": "social-meetup-cph",
+        "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+        "category": "dating",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.meetup.com/find/dk--copenhagen/"
+      },
+      {
+        "id": "media-global-journeys",
+        "title": "Global Journeys (@sjourneydk) — Street Videos & Copenhagen",
+        "category": "copenhagen",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.youtube.com/watch?v=bXdbNbVrRQU"
+      }
+    ],
+    "concerts_and_music": [
+      {
+        "id": "cult-loppen-christiania",
+        "title": "Loppen — Alternative & Underground Live Music",
+        "category": "culture",
+        "area": "Christianshavn",
+        "date": null,
+        "price": "Varies by concert",
+        "source_url": "https://loppen.dk/"
+      }
+    ],
+    "exhibitions_and_art": [
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": null,
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2026-12-31",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2027-02-12",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      }
+    ],
+    "cinema_and_video_art": [
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": null,
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      }
+    ],
+    "kung_fu_and_mind": [
+      {
+        "id": "kf-shahar-2008",
+        "title": "The Shaolin Monastery: History, Religion, and the Chinese Martial Arts",
+        "category": "history",
+        "area": "",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.perlego.com/book/1318539/the-shaolin-monastery-history-religion-and-the-chinese-martial-arts-pdf"
+      },
+      {
+        "id": "kf-wing-chun-structure",
+        "title": "Wing Chun Grundprincipper: Centerlinje, Struktur & Økonomi",
+        "category": "wing-chun",
+        "area": "",
+        "date": null,
+        "price": null,
+        "source_url": "https://github.com/FenerHotspur/sefkan-arikan"
+      },
+      {
+        "id": "kf-reborn-2",
+        "title": "Kung-Fu Reborn 2 (Indie Game Development)",
+        "category": "creation",
+        "area": "",
+        "date": null,
+        "price": null,
+        "source_url": "https://github.com/FenerHotspur"
+      },
+      {
+        "id": "kf-mindfulness-mbsr",
+        "title": "Mindfulness-Based Stress Reduction (MBSR)",
+        "category": "mindfulness",
+        "area": "",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr"
+      },
+      {
+        "id": "kf-apa-resilience",
+        "title": "Psykologisk Robusthed (APA)",
+        "category": "wellbeing",
+        "area": "",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.apa.org/topics/resilience"
+      }
+    ],
+    "workshops_and_learning": [
+      {
+        "id": "dating-absalon-vesterbro",
+        "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+        "category": "dating",
+        "area": "Vesterbro",
+        "date": null,
+        "price": "Varies by activity (many events affordable/low-cost)",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      }
+    ],
+    "social_and_meet_people": [
+      {
+        "id": "social-meetup-cph",
+        "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+        "category": "dating",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.meetup.com/find/dk--copenhagen/"
+      },
+      {
+        "id": "dating-bastard-cafe",
+        "title": "Bastard Café — Board Game Social Evenings",
+        "category": "dating",
+        "area": "Nørrebro / Valby",
+        "date": null,
+        "price": "Check café / membership pricing on site",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/bastard-cafe-gdk1083952"
+      },
+      {
+        "id": "dating-absalon-vesterbro",
+        "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+        "category": "dating",
+        "area": "Vesterbro",
+        "date": null,
+        "price": "Varies by activity (many events affordable/low-cost)",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      }
+    ],
+    "dating_friendly": [
+      {
+        "id": "social-meetup-cph",
+        "title": "Meetup Copenhagen — Sociale grupper & sprogcaféer",
+        "category": "dating",
+        "area": "Copenhagen",
+        "date": null,
+        "price": null,
+        "source_url": "https://www.meetup.com/find/dk--copenhagen/"
+      },
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": null,
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2026-12-31",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "dating-bastard-cafe",
+        "title": "Bastard Café — Board Game Social Evenings",
+        "category": "dating",
+        "area": "Nørrebro / Valby",
+        "date": null,
+        "price": "Check café / membership pricing on site",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/bastard-cafe-gdk1083952"
+      },
+      {
+        "id": "dating-absalon-vesterbro",
+        "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+        "category": "dating",
+        "area": "Vesterbro",
+        "date": null,
+        "price": "Varies by activity (many events affordable/low-cost)",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      }
+    ],
+    "free_or_affordable": [
+      {
+        "id": "dating-absalon-vesterbro",
+        "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+        "category": "dating",
+        "area": "Vesterbro",
+        "date": null,
+        "price": "Varies by activity (many events affordable/low-cost)",
+        "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      },
+      {
+        "id": "cult-loppen-christiania",
+        "title": "Loppen — Alternative & Underground Live Music",
+        "category": "culture",
+        "area": "Christianshavn",
+        "date": null,
+        "price": "Varies by concert",
+        "source_url": "https://loppen.dk/"
+      }
+    ],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2026-12-31",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2027-02-12",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      }
+    ]
+  },
+  "notification_status": "ready_no_external_channel_connected",
+  "seen_ids": [
+    "cph-visit-events",
+    "cult-louisiana",
+    "cult-vega",
+    "cult-cinemateket",
+    "social-meetup-cph",
+    "kf-cph-dojo-search",
+    "media-global-journeys",
+    "media-ba-dagaen",
+    "cult-cc-refshaleoen",
+    "cult-cc-greenland-2026",
+    "cult-cc-women-pioneers-2027",
+    "dating-bastard-cafe",
+    "dating-absalon-vesterbro",
+    "cult-loppen-christiania"
+  ]
+}

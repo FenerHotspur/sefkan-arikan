@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:38:00Z",
+  "updated_at": "2026-12-20T14:30:00Z",
   "timezone": "Europe/Copenhagen",
   "events": [
     {
@@ -88,6 +88,149 @@
       "evergreen": true,
       "summary": "4.01K abonnenter · 6K videoer fra hverdagslivet i Danmark.",
       "source_url": "https://www.youtube.com/@3405kmtilHolte",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cc-refshaleoen",
+      "title": "Copenhagen Contemporary — Installation & Video Art",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Refshaleøen",
+      "venue": "Copenhagen Contemporary",
+      "address": "Refshalevej 173A, 1432 København K",
+      "date": null,
+      "evergreen": true,
+      "price": "18+: 140 DKK / Student: 95 DKK",
+      "is_free": false,
+      "tags": [
+        "video art",
+        "museum",
+        "exhibition",
+        "refshaleøen",
+        "dating-friendly"
+      ],
+      "summary": "International art center showing large-scale installations, performances, and moving-image works. Permanent James Turrell 'Aftershock' work on view.",
+      "ticket_url": "https://copenhagencontemporary.org/en/visit",
+      "source_url": "https://copenhagencontemporary.org/en",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cc-greenland-2026",
+      "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Refshaleøen",
+      "venue": "Copenhagen Contemporary",
+      "address": "Refshalevej 173A, 1432 København K",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "evergreen": false,
+      "price": "18+: 140 DKK / Student: 95 DKK",
+      "is_free": false,
+      "tags": [
+        "exhibition",
+        "refshaleøen",
+        "art",
+        "dating-friendly"
+      ],
+      "summary": "Exhibition running through 31 December 2026 at Copenhagen Contemporary (Refshaleøen).",
+      "ticket_url": "https://copenhagencontemporary.org/en/visit",
+      "source_url": "https://copenhagencontemporary.org/en",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-cc-women-pioneers-2027",
+      "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Refshaleøen",
+      "venue": "Copenhagen Contemporary",
+      "address": "Refshalevej 173A, 1432 København K",
+      "date": "2027-02-12",
+      "evergreen": false,
+      "price": "18+: 140 DKK / Student: 95 DKK",
+      "is_free": false,
+      "tags": [
+        "exhibition",
+        "installation art",
+        "refshaleøen",
+        "plan-ahead"
+      ],
+      "summary": "Upcoming major exhibition opening 12 February 2027 at Copenhagen Contemporary.",
+      "ticket_url": "https://copenhagencontemporary.org/en/visit",
+      "source_url": "https://copenhagencontemporary.org/en",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "dating-bastard-cafe",
+      "title": "Bastard Café — Board Game Social Evenings",
+      "category": "dating",
+      "city": "Copenhagen",
+      "area": "Nørrebro / Valby",
+      "venue": "Bastard Café",
+      "address": "Borgmestervangen 21, 2200 København N / Valgårdsvej 4, 2500 Valby",
+      "date": null,
+      "evergreen": true,
+      "price": "Check café / membership pricing on site",
+      "is_free": false,
+      "tags": [
+        "board games",
+        "social café",
+        "nørrebro",
+        "valby",
+        "dating-friendly"
+      ],
+      "summary": "Sociable board-game café with 7,500+ games across Nørrebro and Valby. Relaxed setting for meeting new people or casual first dates.",
+      "ticket_url": "https://bastardcafe.dk/",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/bastard-cafe-gdk1083952",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "dating-absalon-vesterbro",
+      "title": "Folkehuset Absalon — Communal Dinners, Workshops & Social Events",
+      "category": "dating",
+      "city": "Copenhagen",
+      "area": "Vesterbro",
+      "venue": "Folkehuset Absalon",
+      "address": "Sønder Boulevard 73, 1720 København V",
+      "date": null,
+      "evergreen": true,
+      "price": "Varies by activity (many events affordable/low-cost)",
+      "is_free": false,
+      "tags": [
+        "community",
+        "workshops",
+        "dance",
+        "vesterbro",
+        "food",
+        "dating-friendly"
+      ],
+      "summary": "Former church turned welcoming Vesterbro community house featuring daily communal dinners, table tennis, dance classes, craft workshops, and talks.",
+      "ticket_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cult-loppen-christiania",
+      "title": "Loppen — Alternative & Underground Live Music",
+      "category": "culture",
+      "city": "Copenhagen",
+      "area": "Christianshavn",
+      "venue": "Loppen",
+      "address": "Freetown Christiania, Christianshavn, København",
+      "date": null,
+      "evergreen": true,
+      "price": "Varies by concert",
+      "is_free": false,
+      "tags": [
+        "alternative music",
+        "underground",
+        "concerts",
+        "christianshavn"
+      ],
+      "summary": "Independent concert venue welcoming rising artists and alternative music since 1973 in Freetown Christiania.",
+      "ticket_url": "https://loppen.dk/",
+      "source_url": "https://loppen.dk/",
       "last_verified": "2026-12-20"
     }
   ],

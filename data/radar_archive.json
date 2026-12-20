@@ -1,0 +1,72 @@
+{
+  "reports": [
+    {
+      "date": "2026-12-20",
+      "generated_at": "2026-12-20T14:29:48Z",
+      "counts": {
+        "total_active": 14,
+        "new_discoveries": 14,
+        "previously_known": 0,
+        "happening_today": 0,
+        "next_7_days": 0,
+        "plan_ahead": 2,
+        "evergreen_directories": 12,
+        "kung_fu_entries": 5
+      },
+      "seen_ids": [
+        "cph-visit-events",
+        "cult-louisiana",
+        "cult-vega",
+        "cult-cinemateket",
+        "social-meetup-cph",
+        "kf-cph-dojo-search",
+        "media-global-journeys",
+        "media-ba-dagaen",
+        "cult-cc-refshaleoen",
+        "cult-cc-greenland-2026",
+        "cult-cc-women-pioneers-2027",
+        "dating-bastard-cafe",
+        "dating-absalon-vesterbro",
+        "cult-loppen-christiania"
+      ],
+      "highlights": [
+        {
+          "id": "cph-visit-events",
+          "title": "VisitCopenhagen — Official Event Calendar",
+          "category": "copenhagen",
+          "area": "Copenhagen",
+          "date": null,
+          "price": null,
+          "source_url": "https://www.visitcopenhagen.com/copenhagen/activities/events"
+        },
+        {
+          "id": "cult-louisiana",
+          "title": "Louisiana Museum of Modern Art — Udstillinger & Video Art",
+          "category": "culture",
+          "area": "Humlebæk / Greater Copenhagen",
+          "date": null,
+          "price": null,
+          "source_url": "https://louisiana.dk/"
+        },
+        {
+          "id": "cult-vega",
+          "title": "VEGA — Koncerter & Live Musik i København",
+          "category": "culture",
+          "area": "Copenhagen",
+          "date": null,
+          "price": null,
+          "source_url": "https://www.vega.dk/"
+        },
+        {
+          "id": "cult-cinemateket",
+          "title": "Cinemateket — Film & Retro-biograf",
+          "category": "culture",
+          "area": "Copenhagen",
+          "date": null,
+          "price": null,
+          "source_url": "https://www.dfi.dk/cinemateket"
+        }
+      ]
+    }
+  ]
+}

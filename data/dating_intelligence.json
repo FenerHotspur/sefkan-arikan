@@ -1,0 +1,79 @@
+{
+  "updated_at": "2026-12-20",
+  "ethics": "All dating and social guidance prioritizes mutual interest, explicit consent, honesty, calm confidence, and respect. No scraping of private profiles, no personal data collection, and no manipulative tactics.",
+  "principles": [
+    {
+      "title": "Calm Presence Over Performance",
+      "summary": "Show up grounded rather than trying to impress. Curated listening, eye contact, and genuine curiosity build far stronger connection than rehearsed lines."
+    },
+    {
+      "title": "Mutual Interest & Clear Consent",
+      "summary": "Look for enthusiastic, reciprocal effort. Respect hesitation or a polite no immediately, without pressure or persuasion."
+    },
+    {
+      "title": "Shared Attention Dates",
+      "summary": "Early dates flow more naturally around something you both observe or do together — an art exhibition, harbor walk, board game, or film — rather than a stiff face-to-face interview."
+    },
+    {
+      "title": "Honest Profile & Clear Boundaries",
+      "summary": "Use recent, natural photos and describe what you genuinely enjoy (Kung Fu, culture, Copenhagen walks, cinema). Consistency between profile and real life builds instant trust."
+    }
+  ],
+  "conversation_starters": [
+    "What's a small corner of Copenhagen you keep returning to when you want to reset?",
+    "Have you seen any film, concert, or exhibition recently that actually stayed with you afterward?",
+    "Do you prefer low-key mornings with coffee and a walk, or late nights with live music?",
+    "What's something you learned or practiced recently just because it interested you?",
+    "If we had two free hours on a Sunday in Indre By or Nørrebro, what would you pick?"
+  ],
+  "first_date_ideas": [
+    {
+      "title": "Refshaleøen Art & Harbor Walk",
+      "area": "Refshaleøen",
+      "description": "Visit Copenhagen Contemporary (Thursday evenings stay open until 21:00) followed by a calm walk along the waterfront.",
+      "source_url": "https://copenhagencontemporary.org/en/visit"
+    },
+    {
+      "title": "Casual Board Games & Tea",
+      "area": "Nørrebro / Valby",
+      "description": "Pick a light, cooperative 2-player game at Bastard Café — playful, low-pressure, and easy to talk over.",
+      "source_url": "https://bastardcafe.dk/"
+    },
+    {
+      "title": "Cinemateket Screening & Post-Film Coffee",
+      "area": "Indre By",
+      "description": "Catch an indie or classic screening at Cinemateket, then talk about the film for an hour afterward.",
+      "source_url": "https://www.dfi.dk/cinemateket"
+    },
+    {
+      "title": "Communal Dinner or Workshop",
+      "area": "Vesterbro",
+      "description": "Join a relaxed community evening, table tennis match, or creative workshop at Folkehuset Absalon.",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+    }
+  ],
+  "confidence_exercises": [
+    {
+      "title": "1. Micro-Greetings",
+      "summary": "Offer one genuine, low-stakes compliment or greeting per day (barista, neighbor, colleague) with zero expectation of continuing the conversation."
+    },
+    {
+      "title": "2. Grounding Breath Before Entering",
+      "summary": "Before a social event or date, take three slow breaths (4 seconds in, 4 hold, 4 out) to settle nerves and lower shoulder tension."
+    },
+    {
+      "title": "3. Ask One Follow-Up Deeper",
+      "summary": "Instead of switching topics quickly, ask one curious follow-up about what the other person just shared ('What made you get into that?')."
+    },
+    {
+      "title": "4. Debrief Facts vs. Assumptions",
+      "summary": "After a social interaction, separate observable facts from anxious interpretations — a calm mental habit borrowed from mindfulness practice."
+    }
+  ],
+  "profile_guidance": [
+    "Include 4–5 recent, clear photos: one warm portrait in natural light, one full-body shot, and 1–2 showing genuine hobbies (travel, martial arts, culture, outdoors).",
+    "Skip clichés and lists of what you dislike. Share 2–3 concrete things a match can actually ask you about.",
+    "Suggest a specific, easy first meeting within a few days of good conversation instead of endless texting.",
+    "Keep messaging warm, concise, and balanced — match the other person's energy and pacing."
+  ]
+}

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dating &amp; Social Discovery — Sefkan Arıkan</title>
+  <title>Dating Intelligence &amp; Social Discovery — Sefkan Arıkan</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
@@ -16,6 +16,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="../index.html">Overview</a>
+        <a href="../radar/index.html">Daily Radar</a>
         <a href="../copenhagen/index.html">Copenhagen</a>
         <a href="../kung-fu/index.html">Kung Fu</a>
         <a href="../culture/index.html">Culture</a>
@@ -28,14 +29,15 @@
   <main>
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Copenhagen · Social &amp; Connection</span>
-        <h1>Dating &amp; Social Discovery</h1>
+        <span class="eyebrow">Copenhagen · Respectful Connection &amp; Social Discovery</span>
+        <h1>Dating Intelligence &amp; Social Discovery</h1>
         <p>
-          Low-pressure, respectful social gatherings, public interest groups, and authentic Copenhagen
-          venues suited for conversation and shared cultural experiences.
+          Grounded dating advice, conversation starters, first-date ideas, social confidence
+          exercises, and verified Copenhagen venues built around mutual interest, consent, honesty,
+          and respect.
         </p>
         <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Search social events, Meetup, walking, café, exhibition..." aria-label="Search social and dating activities" />
+          <input id="search-input" class="search-input" type="search" placeholder="Search Bastard Café, Absalon, Meetup, board games, workshops..." aria-label="Search social and dating activities" />
         </div>
       </div>
     </section>
@@ -43,7 +45,7 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Active Dating &amp; Social Sources</h2>
+          <h2>Active Dating &amp; Social Venues</h2>
           <span class="meta">Filtered to category: <code>dating</code></span>
         </div>
         <div class="grid" id="events-grid">
@@ -55,31 +57,81 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Calm Date Principles</h2>
-          <span class="meta">Respectful &amp; grounded approach</span>
+          <h2>Core Dating Principles</h2>
+          <span class="meta">Consent, clarity &amp; calm confidence</span>
+        </div>
+        <div class="grid-2" id="dating-principles"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>First-Date Ideas in Copenhagen</h2>
+          <span class="meta">Shared-attention venues</span>
+        </div>
+        <div class="grid-2" id="dating-ideas"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Conversation Starters &amp; Profile Guidance</h2>
+          <span class="meta">Practical communication</span>
         </div>
         <div class="grid-2">
           <article class="card">
-            <h3>Shared Attention Over Pressure</h3>
-            <p style="margin-top:8px">Exhibitions, walking tours, film screenings at Cinemateket, or quiet daytime cafés take pressure off forced conversation and give both people something genuine to react to.</p>
+            <h3>Natural Conversation Starters</h3>
+            <ul id="dating-starters" style="margin-top:10px;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--ink-secondary)"></ul>
           </article>
           <article class="card">
-            <h3>Public Venues &amp; Clear Boundaries</h3>
-            <p style="margin-top:8px">All recommendations listed in this repository stick to authorized public directories and venues. Personal dating notes or private contacts are never stored in this public repo.</p>
+            <h3>Profile Presentation Guidance</h3>
+            <ul id="dating-profile" style="margin-top:10px;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--ink-secondary)"></ul>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Social Confidence Exercises</h2>
+          <span class="meta">Grounded, non-manipulative habits</span>
+        </div>
+        <div class="grid-2" id="dating-exercises"></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · Dating &amp; Social Discovery</div>
+      <div><strong>Sefkan Arıkan</strong> · Dating Intelligence &amp; Social Discovery</div>
       <div><a href="../index.html">← Back to Overview</a></div>
     </div>
   </footer>
 
   <script src="../js/app.js"></script>
-  <script>window.EcosystemApp.init({ basePath: "../", defaultCategory: "dating", mode: "home" });</script>
+  <script>
+    window.EcosystemApp.init({ basePath: "../", defaultCategory: "dating", mode: "home" });
+    (async () => {
+      const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      try {
+        const d = await fetch("../data/dating_intelligence.json", { cache: "no-store" }).then((r) => r.json());
+        document.getElementById("dating-principles").innerHTML = (d.principles || [])
+          .map((p) => `<article class="card"><div><h3>${esc(p.title)}</h3><p style="margin-top:8px">${esc(p.summary)}</p></div></article>`).join("");
+        document.getElementById("dating-ideas").innerHTML = (d.first_date_ideas || [])
+          .map((i) => `<article class="card"><div><div class="badge-row"><span class="badge">${esc(i.area)}</span></div><h3 style="margin-top:10px">${esc(i.title)}</h3><p style="margin-top:8px">${esc(i.description)}</p></div><div class="card-foot"><span>Verified venue</span><a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer">Official site ↗</a></div></article>`).join("");
+        document.getElementById("dating-starters").innerHTML = (d.conversation_starters || [])
+          .map((s) => `<li>${esc(s)}</li>`).join("");
+        document.getElementById("dating-profile").innerHTML = (d.profile_guidance || [])
+          .map((s) => `<li>${esc(s)}</li>`).join("");
+        document.getElementById("dating-exercises").innerHTML = (d.confidence_exercises || [])
+          .map((e) => `<article class="card"><div><h3>${esc(e.title)}</h3><p style="margin-top:8px">${esc(e.summary)}</p></div></article>`).join("");
+      } catch (err) {
+        document.getElementById("dating-principles").innerHTML = `<div class="notice">Could not load dating_intelligence.json.</div>`;
+      }
+    })();
+  </script>
 </body>
 </html>
