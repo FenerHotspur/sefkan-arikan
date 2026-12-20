@@ -1,38 +1,48 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Dataset Search &amp; Configuration — Sefkan Arıkan</title>
+  <meta name="description" content="Transparent client-side keyword search over live public JSON datasets plus secure local Ollama and serverless AI setup documentation." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="ai_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html">Overview</a>
-        <a href="../copenhagen/index.html">Copenhagen</a>
-        <a href="../kung-fu/index.html">Kung Fu</a>
-        <a href="../culture/index.html">Culture</a>
-        <a href="../dating/index.html">Dating &amp; Social</a>
-        <a class="active" href="./index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a href="../index.html" data-i18n="nav_overview">Overview</a>
+          <a href="../radar/index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a href="../copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="../kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a href="../culture/index.html" data-i18n="nav_culture">Culture</a>
+          <a href="../dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a class="active" href="./index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Transparent Search · Server-Side AI Ready</span>
-        <h1>Dataset Search &amp; AI Architecture</h1>
-        <p>
+        <span class="eyebrow" data-i18n="ai_eyebrow">Transparent Search · Server-Side AI Ready</span>
+        <h1 data-i18n="ai_h1">Dataset Search &amp; AI Architecture</h1>
+        <p data-i18n="ai_lead">
           This page provides honest, client-side keyword search over the repository's live public
-          JSON datasets. It is <strong>not</strong> a disguised static chatbot. Full conversational AI
+          JSON datasets. It is not a disguised static chatbot. Full conversational AI
           requires a private server-side backend or local Ollama endpoint so zero API keys or private
           personal memories ever enter this public repository.
         </p>
@@ -42,16 +52,16 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Search Live Public Datasets</h2>
-          <span class="meta">Queries <code>events.json</code> &amp; <code>kungfu.json</code></span>
+          <h2 data-i18n="ai_sec_title">Search Live Public Datasets</h2>
+          <span class="meta" data-i18n="ai_sec_meta">Queries events.json &amp; kungfu.json</span>
         </div>
         <div class="ai-box">
           <form class="ai-form" id="ai-query-form">
-            <input id="ai-query-input" class="search-input" type="text" placeholder="Ask by keyword: Wing Chun, Copenhagen, VEGA, Louisiana, Meetup, MBSR..." aria-label="Search ecosystem datasets" />
-            <button class="btn" type="submit">Search</button>
+            <input id="ai-query-input" class="search-input" type="text" placeholder="Ask by keyword: Wing Chun, Copenhagen, VEGA, Louisiana, Meetup, MBSR..." aria-label="Search ecosystem datasets" data-i18n-placeholder="ai_placeholder" />
+            <button class="btn" type="submit" data-i18n="ai_btn">Search</button>
           </form>
-          <div class="ai-results" id="ai-query-results">
-            <div class="notice jade">Enter a keyword above to search active events, venues, and Kung Fu research entries.</div>
+          <div class="ai-results" id="ai-query-results" aria-live="polite">
+            <div class="notice jade" data-i18n="ai_prompt_hint">Enter a keyword above to search active events, venues, and Kung Fu research entries.</div>
           </div>
         </div>
       </div>
@@ -60,27 +70,27 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Activating Real Conversational AI</h2>
-          <span class="meta">Non-sensitive configuration guide</span>
+          <h2 data-i18n="ai_act_title">Activating Real Conversational AI</h2>
+          <span class="meta" data-i18n="ai_act_meta">Non-sensitive configuration guide</span>
         </div>
         <div class="grid-2">
           <article class="card">
-            <h3>Option A — Local Ollama (Free &amp; Private)</h3>
-            <p style="margin-top:8px">
-              Run <code>ollama serve</code> locally on your own machine with a model such as Llama 3 or Mistral.
+            <h3 data-i18n="ai_opt_a_title">Option A — Local Ollama (Free &amp; Private)</h3>
+            <p style="margin-top:8px" data-i18n="ai_opt_a_desc">
+              Run ollama serve locally on your own machine with a model such as Llama 3 or Mistral.
               Keep your prompt history and personal memory strictly on disk outside GitHub. Point a local
-              proxy (e.g., FastAPI) at <code>data/events.json</code> and <code>data/kungfu.json</code> for RAG queries.
+              proxy (e.g., FastAPI) at data/events.json and data/kungfu.json for RAG queries.
             </p>
-            <div class="card-foot"><span>Zero cost · 100% private</span><span>See docs/ARCHITECTURE.md</span></div>
+            <div class="card-foot"><span data-i18n="ai_opt_a_foot">Zero cost · 100% private</span><a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer" data-i18n="ai_read_arch">Read architecture →</a></div>
           </article>
           <article class="card">
-            <h3>Option B — Hosted Serverless Backend</h3>
-            <p style="margin-top:8px">
+            <h3 data-i18n="ai_opt_b_title">Option B — Hosted Serverless Backend</h3>
+            <p style="margin-top:8px" data-i18n="ai_opt_b_desc">
               Deploy a minimal serverless endpoint (Cloudflare Workers, Vercel, or Cloud Run) holding
               your LLM API key in encrypted server secrets. Restrict CORS to your GitHub Pages origin
               and never commit keys, tokens, or personal health data into public commits or JS files.
             </p>
-            <div class="card-foot"><span>Requires user-supplied API key</span><a href="../docs/ARCHITECTURE.md">Read architecture →</a></div>
+            <div class="card-foot"><span data-i18n="ai_opt_b_foot">Requires user-supplied API key</span><a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer" data-i18n="ai_read_arch">Read architecture →</a></div>
           </article>
         </div>
       </div>
@@ -89,11 +99,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · AI Search &amp; Config</div>
-      <div><a href="../index.html">← Back to Overview</a></div>
+      <div><strong>Sefkan Arıkan</strong> · <span data-i18n="nav_ai">AI Search</span></div>
+      <div><a href="../index.html" data-i18n="back_overview">← Back to Overview</a></div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/app.js"></script>
   <script>window.EcosystemApp.init({ basePath: "../", mode: "home" });</script>
 </body>

@@ -64,7 +64,7 @@ def main():
                     "city": "Copenhagen / Denmark",
                     "date": None,
                     "evergreen": False,
-                    "summary": desc or f"Opdaget via {feed['name']}.",
+                    "summary": desc or f"Discovered via {feed['name']}.",
                     "source_url": link,
                     "last_verified": today,
                 }

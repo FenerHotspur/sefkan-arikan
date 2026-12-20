@@ -1,47 +1,57 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Copenhagen Activity Directory — Sefkan Arıkan</title>
+  <meta name="description" content="Official Copenhagen event calendars, city walks, cultural landmarks, and verified public feeds with EN/TR/DA language support." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="cph_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html">Overview</a>
-        <a class="active" href="./index.html">Copenhagen</a>
-        <a href="../kung-fu/index.html">Kung Fu</a>
-        <a href="../culture/index.html">Culture</a>
-        <a href="../dating/index.html">Dating &amp; Social</a>
-        <a href="../ai/index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a href="../index.html" data-i18n="nav_overview">Overview</a>
+          <a href="../radar/index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a class="active" href="./index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="../kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a href="../culture/index.html" data-i18n="nav_culture">Culture</a>
+          <a href="../dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a href="../ai/index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">København · Local Directory</span>
-        <h1>Copenhagen Activity Directory</h1>
-        <p>
+        <span class="eyebrow" data-i18n="cph_eyebrow">København · Local Directory</span>
+        <h1 data-i18n="cph_h1">Copenhagen Activity Directory</h1>
+        <p data-i18n="cph_lead">
           Official event calendars, city walks, cultural landmarks, and verified public feeds for
           exploring Copenhagen year-round. Automatically checked daily for broken links and expired dates.
         </p>
         <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Search Copenhagen activities, parks, walking tours, events..." aria-label="Search Copenhagen directory" />
-          <div class="filter-pills" role="group" aria-label="Category filter">
-            <button class="pill active" type="button" data-cat="copenhagen">Copenhagen</button>
-            <button class="pill" type="button" data-cat="all">All Categories</button>
-            <button class="pill" type="button" data-cat="culture">Culture</button>
-            <button class="pill" type="button" data-cat="dating">Social</button>
-            <button class="pill" type="button" data-cat="kung-fu">Kung Fu</button>
+          <input id="search-input" class="search-input" type="search" placeholder="Search Copenhagen activities, parks, walking tours, events..." aria-label="Search Copenhagen directory" data-i18n-placeholder="cph_placeholder" />
+          <div class="filter-pills" role="group" aria-label="Category filter" data-i18n-aria="filter_aria">
+            <button class="pill active" type="button" data-cat="copenhagen" aria-pressed="true" data-i18n="cat_copenhagen">Copenhagen</button>
+            <button class="pill" type="button" data-cat="all" aria-pressed="false" data-i18n="cat_all_long">All Categories</button>
+            <button class="pill" type="button" data-cat="culture" aria-pressed="false" data-i18n="cat_culture">Culture</button>
+            <button class="pill" type="button" data-cat="dating" aria-pressed="false" data-i18n="cat_dating_short">Social</button>
+            <button class="pill" type="button" data-cat="kung-fu" aria-pressed="false" data-i18n="cat_kungfu">Kung Fu</button>
           </div>
         </div>
       </div>
@@ -50,11 +60,11 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Verified Copenhagen Records</h2>
-          <span class="meta">Source-backed &amp; timestamped</span>
+          <h2 data-i18n="cph_sec_title">Verified Copenhagen Records</h2>
+          <span class="meta" data-i18n="cph_sec_meta">Source-backed &amp; timestamped</span>
         </div>
-        <div class="grid" id="events-grid">
-          <div class="notice jade">Loading Copenhagen directory...</div>
+        <div class="grid" id="events-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="cph_loading">Loading Copenhagen directory...</div>
         </div>
       </div>
     </section>
@@ -62,11 +72,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · Copenhagen Directory</div>
-      <div><a href="../index.html">← Back to Overview</a></div>
+      <div><strong>Sefkan Arıkan</strong> · <span data-i18n="nav_copenhagen">Copenhagen</span></div>
+      <div><a href="../index.html" data-i18n="back_overview">← Back to Overview</a></div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/app.js"></script>
   <script>window.EcosystemApp.init({ basePath: "../", defaultCategory: "copenhagen", mode: "home" });</script>
 </body>

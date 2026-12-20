@@ -1,72 +1,69 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SEFKAN DAILY RADAR — Copenhagen Activities &amp; Reports</title>
+  <meta name="description" content="Automated daily curated summary of verified Copenhagen activities, exhibitions, concerts, cinema, Kung Fu, workshops, and social gatherings." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="radar_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html">Overview</a>
-        <a class="active" href="./index.html">Daily Radar</a>
-        <a href="../copenhagen/index.html">Copenhagen</a>
-        <a href="../kung-fu/index.html">Kung Fu</a>
-        <a href="../culture/index.html">Culture</a>
-        <a href="../dating/index.html">Dating &amp; Social</a>
-        <a href="../ai/index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a href="../index.html" data-i18n="nav_overview">Overview</a>
+          <a class="active" href="./index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a href="../copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="../kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a href="../culture/index.html" data-i18n="nav_culture">Culture</a>
+          <a href="../dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a href="../ai/index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Automated Daily Report · Europe/Copenhagen</span>
-        <h1>SEFKAN DAILY RADAR</h1>
-        <p>
+        <span class="eyebrow" data-i18n="radar_eyebrow">Automated Daily Report · Europe/Copenhagen</span>
+        <h1 data-i18n="radar_h1">SEFKAN DAILY RADAR</h1>
+        <p data-i18n="radar_lead">
           Daily curated summary of verified Copenhagen activities, exhibitions, concerts,
           alternative music, cinema, Kung Fu resources, workshops, and dating-friendly social
           gatherings. Every recommendation carries its official source link.
         </p>
 
         <div class="stats-strip" aria-label="Daily radar metrics">
-          <div class="stat-box"><strong id="radar-total">—</strong><span>Active Verified</span></div>
-          <div class="stat-box"><strong id="radar-new">—</strong><span>New Discoveries</span></div>
-          <div class="stat-box"><strong id="radar-soon">—</strong><span>Today / Next 7 Days</span></div>
-          <div class="stat-box"><strong id="radar-ahead">—</strong><span>Plan Ahead</span></div>
+          <div class="stat-box"><strong id="radar-total">—</strong><span data-i18n="radar_stat_total">Active Verified</span></div>
+          <div class="stat-box"><strong id="radar-new">—</strong><span data-i18n="radar_stat_new">New Discoveries</span></div>
+          <div class="stat-box"><strong id="radar-soon">—</strong><span data-i18n="radar_stat_soon">Today / Next 7 Days</span></div>
+          <div class="stat-box"><strong id="radar-ahead">—</strong><span data-i18n="radar_stat_ahead">Plan Ahead</span></div>
         </div>
-        <div class="notice jade" id="radar-meta" style="margin-top:20px">Loading latest daily radar report...</div>
+        <div class="notice jade" id="radar-meta" aria-live="polite" style="margin-top:20px" data-i18n="radar_loading_meta">Loading latest daily radar report...</div>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Latest Report Sections</h2>
-          <span class="meta">Source-backed · Notification-ready</span>
+          <h2 data-i18n="radar_sec_title">Latest Report Sections</h2>
+          <span class="meta" data-i18n="radar_sec_meta">Source-backed · Notification-ready</span>
         </div>
-        <div id="radar-sections" class="grid-2">
-          <div class="notice">Loading sections from <code>data/radar_latest.json</code>...</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>Daily Report Archive</h2>
-          <span class="meta">Rolling 30-day history</span>
-        </div>
-        <div id="radar-archive" class="grid">
-          <div class="notice">Loading archive from <code>data/radar_archive.json</code>...</div>
+        <div id="radar-sections" class="grid-2" aria-live="polite">
+          <div class="notice" data-i18n="radar_loading_sec">Loading sections from data/radar_latest.json...</div>
         </div>
       </div>
     </section>
@@ -74,14 +71,25 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Notification Delivery Status</h2>
-          <span class="meta">Zero secrets in public repository</span>
+          <h2 data-i18n="radar_arch_title">Daily Report Archive</h2>
+          <span class="meta" data-i18n="radar_arch_meta">Rolling 30-day history</span>
+        </div>
+        <div id="radar-archive" class="grid" aria-live="polite">
+          <div class="notice" data-i18n="radar_loading_arch">Loading archive from data/radar_archive.json...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="radar_notif_title">Notification Delivery Status</h2>
+          <span class="meta" data-i18n="radar_notif_meta">Zero secrets in public repository</span>
         </div>
         <div class="notice">
-          <strong>Status:</strong> Daily report generation is automated via <code>verify-and-cleanup.yml</code>
-          and writes a notification-ready summary to <code>data/radar_latest.md</code>. External delivery
-          (Telegram, Discord, or Email) is <strong>not yet connected</strong> — see
-          <a href="../docs/NOTIFICATION_SETUP.md">docs/NOTIFICATION_SETUP.md</a> for free, secret-safe setup steps.
+          <span data-i18n="radar_notif_body">Status: Daily report generation is automated via verify-and-cleanup.yml and writes a notification-ready summary to data/radar_latest.md. External delivery (Telegram, Discord, or Email) is not yet connected — see </span>
+          <a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/NOTIFICATION_SETUP.md" target="_blank" rel="noopener noreferrer">docs/NOTIFICATION_SETUP.md</a>
+          <span data-i18n="radar_notif_suffix"> for free, secret-safe setup steps.</span>
         </div>
       </div>
     </section>
@@ -89,55 +97,56 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · SEFKAN DAILY RADAR</div>
-      <div><a href="../index.html">← Back to Overview</a></div>
+      <div><strong>Sefkan Arıkan</strong> · <span data-i18n="radar_h1">SEFKAN DAILY RADAR</span></div>
+      <div><a href="../index.html" data-i18n="back_overview">← Back to Overview</a></div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script>
     (async () => {
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-      try {
-        const [latest, archive] = await Promise.all([
-          fetch("../data/radar_latest.json", { cache: "no-store" }).then((r) => r.json()),
-          fetch("../data/radar_archive.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ reports: [] }))
-        ]);
+      const t = (k, v) => (window.I18N ? window.I18N.t(k, v) : k);
+      let latest = null;
+      let archive = null;
 
+      const render = () => {
+        if (!latest) return;
         const c = latest.counts || {};
         document.getElementById("radar-total").textContent = String(c.total_active ?? 0);
         document.getElementById("radar-new").textContent = String(c.new_discoveries ?? 0);
         document.getElementById("radar-soon").textContent = String((c.happening_today ?? 0) + (c.next_7_days ?? 0));
         document.getElementById("radar-ahead").textContent = String(c.plan_ahead ?? 0);
         document.getElementById("radar-meta").innerHTML =
-          `<strong>Latest Report:</strong> ${esc(latest.date)} · Generated ${esc(latest.generated_at)} · ` +
-          `<a href="../data/radar_latest.md" target="_blank" rel="noopener noreferrer">Markdown Summary ↗</a>`;
+          `<strong>${esc(t("radar_latest_label"))}</strong> ${esc(latest.date)} · ${esc(t("radar_generated_label"))} ${esc(latest.generated_at)} · ` +
+          `<a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/data/radar_latest.md" target="_blank" rel="noopener noreferrer">${esc(t("radar_md_link"))}</a>`;
 
-        const labels = {
-          copenhagen_highlights: "1. Copenhagen Highlights",
-          concerts_and_music: "2. Concerts & Alternative Music",
-          exhibitions_and_art: "3. Exhibitions & Visual Art",
-          cinema_and_video_art: "4. Cinema & Video Art",
-          kung_fu_and_mind: "5. Kung Fu, Wing Chun & Mind",
-          workshops_and_learning: "6. Workshops & Learning",
-          social_and_meet_people: "7. Social Gatherings",
-          dating_friendly: "8. Dating-Friendly Picks",
-          free_or_affordable: "9. Free or Affordable",
-          plan_ahead: "10. Worth Planning Ahead"
-        };
+        const sectionKeys = [
+          ["copenhagen_highlights", "radar_sec_1"],
+          ["concerts_and_music", "radar_sec_2"],
+          ["exhibitions_and_art", "radar_sec_3"],
+          ["cinema_and_video_art", "radar_sec_4"],
+          ["kung_fu_and_mind", "radar_sec_5"],
+          ["workshops_and_learning", "radar_sec_6"],
+          ["social_and_meet_people", "radar_sec_7"],
+          ["dating_friendly", "radar_sec_8"],
+          ["free_or_affordable", "radar_sec_9"],
+          ["plan_ahead", "radar_sec_10"]
+        ];
 
         const secWrap = document.getElementById("radar-sections");
-        secWrap.innerHTML = Object.entries(labels).map(([key, title]) => {
+        secWrap.innerHTML = sectionKeys.map(([key, labelKey]) => {
           const items = (latest.sections && latest.sections[key]) || [];
           const body = items.length
             ? `<ul style="margin-top:10px;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--ink-secondary)">` +
-              items.map((it) => `<li><strong>${esc(it.title)}</strong>${it.area ? ` (${esc(it.area)})` : ""}${it.date ? ` · <code>${esc(it.date)}</code>` : ""} — <a href="${esc(it.source_url)}" target="_blank" rel="noopener noreferrer">Source ↗</a></li>`).join("") +
+              items.map((it) => `<li><strong>${esc(it.title)}</strong>${it.area ? ` (${esc(it.area)})` : ""}${it.date ? ` · <code>${esc(it.date)}</code>` : ""} — <a href="${esc(it.source_url)}" target="_blank" rel="noopener noreferrer">${esc(t("card_source"))}</a></li>`).join("") +
               `</ul>`
-            : `<p style="margin-top:8px;font-size:0.88rem;color:var(--ink-muted)">No dated items currently matched this category.</p>`;
-          return `<article class="card"><div><h3>${esc(title)}</h3>${body}</div></article>`;
+            : `<p style="margin-top:8px;font-size:0.88rem;color:var(--ink-muted)">${esc(t("radar_empty_sec"))}</p>`;
+          return `<article class="card"><div><h3>${esc(t(labelKey))}</h3>${body}</div></article>`;
         }).join("");
 
         const archWrap = document.getElementById("radar-archive");
-        const reports = archive.reports || [];
+        const reports = (archive && archive.reports) || [];
         archWrap.innerHTML = reports.length
           ? reports.map((r) => `
             <article class="card">
@@ -146,12 +155,21 @@
                   <span class="badge">${esc(r.date)}</span>
                   <span style="font-family:var(--mono);font-size:0.68rem;color:var(--ink-muted)">${esc((r.generated_at || "").slice(11, 16))} UTC</span>
                 </div>
-                <p style="margin-top:10px">${esc(r.counts?.total_active ?? 0)} active · ${esc(r.counts?.new_discoveries ?? 0)} new · ${esc(r.counts?.plan_ahead ?? 0)} plan-ahead</p>
+                <p style="margin-top:10px">${esc(t("radar_arch_counts", { active: r.counts?.total_active ?? 0, new: r.counts?.new_discoveries ?? 0, ahead: r.counts?.plan_ahead ?? 0 }))}</p>
               </div>
             </article>`).join("")
-          : `<div class="notice">Archive populates automatically after each daily run.</div>`;
+          : `<div class="notice">${esc(t("radar_empty_arch"))}</div>`;
+      };
+
+      try {
+        [latest, archive] = await Promise.all([
+          fetch("../data/radar_latest.json", { cache: "no-store" }).then((r) => r.json()),
+          fetch("../data/radar_archive.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ reports: [] }))
+        ]);
+        render();
+        window.addEventListener("i18n:change", render);
       } catch (err) {
-        document.getElementById("radar-meta").textContent = "Could not load radar report JSON. Run scripts/generate_daily_radar.py.";
+        document.getElementById("radar-meta").textContent = t("radar_err");
       }
     })();
   </script>

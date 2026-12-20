@@ -1,41 +1,51 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concerts, Cinema &amp; Video Art — Sefkan Arıkan</title>
+  <meta name="description" content="Verified cultural institutions across Copenhagen — live concerts, art-house cinema, contemporary exhibitions, and moving-image works with EN/TR/DA support." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="culture_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html">Overview</a>
-        <a href="../copenhagen/index.html">Copenhagen</a>
-        <a href="../kung-fu/index.html">Kung Fu</a>
-        <a class="active" href="./index.html">Culture</a>
-        <a href="../dating/index.html">Dating &amp; Social</a>
-        <a href="../ai/index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a href="../index.html" data-i18n="nav_overview">Overview</a>
+          <a href="../radar/index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a href="../copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="../kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a class="active" href="./index.html" data-i18n="nav_culture">Culture</a>
+          <a href="../dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a href="../ai/index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Copenhagen · Music, Film &amp; Visual Art</span>
-        <h1>Concerts, Cinema &amp; Video Art</h1>
-        <p>
+        <span class="eyebrow" data-i18n="culture_eyebrow">Copenhagen · Music, Film &amp; Visual Art</span>
+        <h1 data-i18n="culture_h1">Concerts, Cinema &amp; Video Art</h1>
+        <p data-i18n="culture_lead">
           Verified cultural institutions across Copenhagen and Greater Copenhagen — live concerts,
           art-house cinema, contemporary exhibitions, and moving-image works.
         </p>
         <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Search VEGA, Louisiana, Cinemateket, concerts, film, video art..." aria-label="Search culture events" />
+          <input id="search-input" class="search-input" type="search" placeholder="Search VEGA, Louisiana, Cinemateket, concerts, film, video art..." aria-label="Search culture events" data-i18n-placeholder="culture_placeholder" />
         </div>
       </div>
     </section>
@@ -43,11 +53,11 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Active Cultural Sources &amp; Events</h2>
-          <span class="meta">Filtered to category: <code>culture</code></span>
+          <h2 data-i18n="culture_sec_title">Active Cultural Sources &amp; Events</h2>
+          <span class="meta" data-i18n="culture_sec_meta">Filtered to category: culture</span>
         </div>
-        <div class="grid" id="events-grid">
-          <div class="notice jade">Loading cultural events and directories...</div>
+        <div class="grid" id="events-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="culture_loading">Loading cultural events and directories...</div>
         </div>
       </div>
     </section>
@@ -55,11 +65,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · Culture, Cinema &amp; Video Art</div>
-      <div><a href="../index.html">← Back to Overview</a></div>
+      <div><strong>Sefkan Arıkan</strong> · <span data-i18n="nav_culture">Culture</span></div>
+      <div><a href="../index.html" data-i18n="back_overview">← Back to Overview</a></div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/app.js"></script>
   <script>window.EcosystemApp.init({ basePath: "../", defaultCategory: "culture", mode: "home" });</script>
 </body>

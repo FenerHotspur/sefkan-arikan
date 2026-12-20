@@ -1,70 +1,78 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sefkan Arıkan — Autonomous Discovery &amp; Knowledge Ecosystem</title>
-  <meta name="description" content="A unified, light-themed autonomous platform for Copenhagen events, Kung Fu research, dating and social discovery, concerts, cinema, video art, and transparent dataset search." />
+  <meta name="description" content="A unified, light-themed autonomous platform for Copenhagen events, Kung Fu research, dating and social discovery, concerts, cinema, video art, and transparent dataset search — with full Turkish, English, and Danish support." />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="stylesheet" href="./css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="home_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="./index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a class="active" href="./index.html">Overview</a>
-        <a href="./radar/index.html">Daily Radar</a>
-        <a href="./copenhagen/index.html">Copenhagen</a>
-        <a href="./kung-fu/index.html">Kung Fu</a>
-        <a href="./culture/index.html">Culture</a>
-        <a href="./dating/index.html">Dating &amp; Social</a>
-        <a href="./ai/index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a class="active" href="./index.html" data-i18n="nav_overview">Overview</a>
+          <a href="./radar/index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a href="./copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="./kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a href="./culture/index.html" data-i18n="nav_culture">Culture</a>
+          <a href="./dating/index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a href="./ai/index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Copenhagen · Autonomous GitHub Ecosystem · Light Theme</span>
-        <h1>The Way of the Mind, Culture &amp; Martial Arts</h1>
-        <p>
+        <span class="eyebrow" data-i18n="home_eyebrow">Copenhagen · Autonomous GitHub Ecosystem · Light Theme</span>
+        <h1 data-i18n="home_h1">The Way of the Mind, Culture &amp; Martial Arts</h1>
+        <p data-i18n="home_lead">
           One self-updating repository uniting Copenhagen discovery, traditional Kung Fu research,
           concerts, cinema, video art, and social activities — powered by verified public sources
           and GitHub Actions. Every record carries its source URL and last-verified timestamp.
         </p>
 
-        <div class="stats-strip" aria-label="Live dataset metrics">
+        <div class="stats-strip" aria-label="Live dataset metrics" data-i18n-aria="metrics_aria">
           <div class="stat-box">
             <strong id="stat-events">—</strong>
-            <span>Active Records</span>
+            <span data-i18n="stat_active">Active Records</span>
           </div>
           <div class="stat-box">
             <strong id="stat-kungfu">—</strong>
-            <span>Kung Fu &amp; Mind Entries</span>
+            <span data-i18n="stat_kungfu">Kung Fu &amp; Mind Entries</span>
           </div>
           <div class="stat-box">
             <strong id="stat-archived">—</strong>
-            <span>Archived Expired</span>
+            <span data-i18n="stat_archived">Archived Expired</span>
           </div>
           <div class="stat-box">
             <strong id="stat-updated">—</strong>
-            <span>Last Dataset Update</span>
+            <span data-i18n="stat_updated">Last Dataset Update</span>
           </div>
         </div>
 
         <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Søg på tværs af events, Kung Fu, steder i København, koncerter..." aria-label="Search ecosystem" />
-          <div class="filter-pills" role="group" aria-label="Filter by category">
-            <button class="pill active" type="button" data-cat="all">All</button>
-            <button class="pill" type="button" data-cat="copenhagen">Copenhagen</button>
-            <button class="pill" type="button" data-cat="culture">Culture</button>
-            <button class="pill" type="button" data-cat="dating">Dating &amp; Social</button>
-            <button class="pill" type="button" data-cat="kung-fu">Kung Fu</button>
+          <input id="search-input" class="search-input" type="search" placeholder="Search events, Kung Fu, Copenhagen venues, concerts..." aria-label="Search ecosystem" data-i18n-placeholder="search_placeholder" data-i18n-aria="search_aria" />
+          <div class="filter-pills" role="group" aria-label="Filter by category" data-i18n-aria="filter_aria">
+            <button class="pill active" type="button" data-cat="all" aria-pressed="true" data-i18n="cat_all">All</button>
+            <button class="pill" type="button" data-cat="copenhagen" aria-pressed="false" data-i18n="cat_copenhagen">Copenhagen</button>
+            <button class="pill" type="button" data-cat="culture" aria-pressed="false" data-i18n="cat_culture">Culture</button>
+            <button class="pill" type="button" data-cat="dating" aria-pressed="false" data-i18n="cat_dating">Dating &amp; Social</button>
+            <button class="pill" type="button" data-cat="kung-fu" aria-pressed="false" data-i18n="cat_kungfu">Kung Fu</button>
           </div>
         </div>
       </div>
@@ -73,91 +81,91 @@
     <section class="section" id="directory">
       <div class="container">
         <div class="section-head">
-          <h2>Explore Modules</h2>
-          <span class="meta">6 Dedicated Sections</span>
+          <h2 data-i18n="explore_title">Explore Modules</h2>
+          <span class="meta" data-i18n="explore_meta">7 Dedicated Sections</span>
         </div>
         <div class="grid">
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge">Directory</span></div>
-              <h3 style="margin-top:10px">Copenhagen Discovery</h3>
-              <p style="margin-top:8px">Verified city portals, public event calendars, cultural venues, and everyday activities across København.</p>
+              <div class="badge-row"><span class="badge" data-i18n="badge_directory">Directory</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_cph_title">Copenhagen Discovery</h3>
+              <p style="margin-top:8px" data-i18n="mod_cph_desc">Verified city portals, public event calendars, cultural venues, and everyday activities across København.</p>
             </div>
             <div class="card-foot">
-              <span>Live dataset</span>
-              <a href="./copenhagen/index.html">Open →</a>
+              <span data-i18n="mod_cph_foot">Live dataset</span>
+              <a href="./copenhagen/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge gold">Library</span></div>
-              <h3 style="margin-top:10px">Kung Fu &amp; Mindfulness</h3>
-              <p style="margin-top:8px">Searchable research library covering Wing Chun, Shaolin history, MBSR, resilience, and Daoist philosophy.</p>
+              <div class="badge-row"><span class="badge gold" data-i18n="badge_library">Library</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_kf_title">Kung Fu &amp; Mindfulness</h3>
+              <p style="margin-top:8px" data-i18n="mod_kf_desc">Searchable research library covering Wing Chun, Shaolin history, MBSR, resilience, and Daoist philosophy.</p>
             </div>
             <div class="card-foot">
-              <span>Source-cited</span>
-              <a href="./kung-fu/index.html">Open →</a>
+              <span data-i18n="mod_kf_foot">Source-cited</span>
+              <a href="./kung-fu/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge">Culture</span></div>
-              <h3 style="margin-top:10px">Concerts, Cinema &amp; Video Art</h3>
-              <p style="margin-top:8px">Live music venues, Cinemateket film screenings, contemporary art museums, and video-art exhibitions.</p>
+              <div class="badge-row"><span class="badge" data-i18n="badge_culture">Culture</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_culture_title">Concerts, Cinema &amp; Video Art</h3>
+              <p style="margin-top:8px" data-i18n="mod_culture_desc">Live music venues, Cinemateket film screenings, contemporary art museums, and video-art exhibitions.</p>
             </div>
             <div class="card-foot">
-              <span>Auto-updated</span>
-              <a href="./culture/index.html">Open →</a>
+              <span data-i18n="mod_culture_foot">Auto-updated</span>
+              <a href="./culture/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge neutral">Social</span></div>
-              <h3 style="margin-top:10px">Dating &amp; Social Discovery</h3>
-              <p style="margin-top:8px">Low-pressure, respectful social meetups, community gatherings, and date-friendly cultural spots.</p>
+              <div class="badge-row"><span class="badge neutral" data-i18n="badge_social">Social</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_dating_title">Dating &amp; Social Discovery</h3>
+              <p style="margin-top:8px" data-i18n="mod_dating_desc">Low-pressure, respectful social meetups, community gatherings, and date-friendly cultural spots.</p>
             </div>
             <div class="card-foot">
-              <span>Public groups</span>
-              <a href="./dating/index.html">Open →</a>
+              <span data-i18n="mod_dating_foot">Public groups</span>
+              <a href="./dating/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge">Search</span></div>
-              <h3 style="margin-top:10px">Dataset AI Interface</h3>
-              <p style="margin-top:8px">Transparent client-side query tool across live JSON data, plus documented server-side Ollama/API activation.</p>
+              <div class="badge-row"><span class="badge" data-i18n="badge_search">Search</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_ai_title">Dataset AI Interface</h3>
+              <p style="margin-top:8px" data-i18n="mod_ai_desc">Transparent client-side query tool across live JSON data, plus documented server-side Ollama/API activation.</p>
             </div>
             <div class="card-foot">
-              <span>Zero exposed keys</span>
-              <a href="./ai/index.html">Open →</a>
+              <span data-i18n="mod_ai_foot">Zero exposed keys</span>
+              <a href="./ai/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge gold">Daily Report</span></div>
-              <h3 style="margin-top:10px">SEFKAN DAILY RADAR</h3>
-              <p style="margin-top:8px">Daily verified summary of Copenhagen activities, concerts, exhibitions, Kung Fu, and dating-friendly social picks with archive.</p>
+              <div class="badge-row"><span class="badge gold" data-i18n="badge_daily">Daily Report</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_radar_title">SEFKAN DAILY RADAR</h3>
+              <p style="margin-top:8px" data-i18n="mod_radar_desc">Daily verified summary of Copenhagen activities, concerts, exhibitions, Kung Fu, and dating-friendly social picks with archive.</p>
             </div>
             <div class="card-foot">
-              <span>Auto-generated daily</span>
-              <a href="./radar/index.html">Open →</a>
+              <span data-i18n="mod_radar_foot">Auto-generated daily</span>
+              <a href="./radar/index.html" data-i18n="open_link">Open →</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="badge-row"><span class="badge neutral">Automation</span></div>
-              <h3 style="margin-top:10px">Architecture &amp; Workflows</h3>
-              <p style="margin-top:8px">Documentation for all 6 GitHub Actions workflows, validation rules, privacy boundaries, and deployment.</p>
+              <div class="badge-row"><span class="badge neutral" data-i18n="badge_automation">Automation</span></div>
+              <h3 style="margin-top:10px" data-i18n="mod_arch_title">Architecture &amp; Workflows</h3>
+              <p style="margin-top:8px" data-i18n="mod_arch_desc">Documentation for all 6 GitHub Actions workflows, validation rules, privacy boundaries, and deployment.</p>
             </div>
             <div class="card-foot">
-              <span>Open docs</span>
-              <a href="./docs/ARCHITECTURE.md">Read →</a>
+              <span data-i18n="mod_arch_foot">Open docs</span>
+              <a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer" data-i18n="read_link">Read →</a>
             </div>
           </article>
         </div>
@@ -167,11 +175,11 @@
     <section class="section" id="recommendations">
       <div class="container">
         <div class="section-head">
-          <h2>Weekly Recommendations</h2>
-          <span class="meta" id="recs-meta">Updated every Sunday via GitHub Actions</span>
+          <h2 data-i18n="recs_title">Weekly Recommendations</h2>
+          <span class="meta" id="recs-meta" data-i18n="recs_meta_default">Updated every Sunday via GitHub Actions</span>
         </div>
-        <div class="grid" id="recs-grid">
-          <div class="notice jade">Loading weekly recommendations from <code>data/recommendations.json</code>...</div>
+        <div class="grid" id="recs-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="recs_loading">Loading weekly recommendations from data/recommendations.json...</div>
         </div>
       </div>
     </section>
@@ -179,11 +187,11 @@
     <section class="section" id="events">
       <div class="container">
         <div class="section-head">
-          <h2>Active Events &amp; Verified Sources</h2>
-          <span class="meta">Expired dated items auto-filtered &amp; archived</span>
+          <h2 data-i18n="events_title">Active Events &amp; Verified Sources</h2>
+          <span class="meta" data-i18n="events_meta">Expired dated items auto-filtered &amp; archived</span>
         </div>
-        <div class="grid" id="events-grid">
-          <div class="notice jade">Loading live dataset from <code>data/events.json</code>...</div>
+        <div class="grid" id="events-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="events_loading">Loading live dataset from data/events.json...</div>
         </div>
       </div>
     </section>
@@ -191,11 +199,11 @@
     <section class="section" id="kungfu-preview">
       <div class="container">
         <div class="section-head">
-          <h2>Kung Fu &amp; Mind Knowledge Preview</h2>
-          <a href="./kung-fu/index.html" class="meta">View full library →</a>
+          <h2 data-i18n="kf_preview_title">Kung Fu &amp; Mind Knowledge Preview</h2>
+          <a href="./kung-fu/index.html" class="meta" data-i18n="kf_view_all">View full library →</a>
         </div>
-        <div class="grid" id="kungfu-grid">
-          <div class="notice jade">Loading knowledge library from <code>data/kungfu.json</code>...</div>
+        <div class="grid" id="kungfu-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="kf_loading">Loading knowledge library from data/kungfu.json...</div>
         </div>
       </div>
     </section>
@@ -203,18 +211,18 @@
     <section class="section" id="quick-query">
       <div class="container">
         <div class="section-head">
-          <h2>Quick Dataset Search</h2>
-          <span class="meta">Client-side search across verified public records</span>
+          <h2 data-i18n="quick_title">Quick Dataset Search</h2>
+          <span class="meta" data-i18n="quick_meta">Client-side search across verified public records</span>
         </div>
         <div class="ai-box">
           <p style="margin-bottom:14px;color:var(--ink-secondary);font-size:0.9rem">
-            Search the live public JSON datasets below. For full conversational AI powered by a private backend or local Ollama model, visit the <a href="./ai/index.html">AI Search &amp; Configuration</a> page.
+            <span data-i18n="quick_desc_prefix">Search the live public JSON datasets below. For full conversational AI powered by a private backend or local Ollama model, visit the </span><a href="./ai/index.html" data-i18n="quick_desc_link">AI Search &amp; Configuration</a><span data-i18n="quick_desc_suffix"> page.</span>
           </p>
           <form class="ai-form" id="ai-query-form">
-            <input id="ai-query-input" class="search-input" type="text" placeholder="Try: Copenhagen, Wing Chun, Louisiana, VEGA, Meetup, MBSR..." aria-label="Query dataset" />
-            <button class="btn" type="submit">Search Dataset</button>
+            <input id="ai-query-input" class="search-input" type="text" placeholder="Try: Copenhagen, Wing Chun, Louisiana, VEGA, Meetup, MBSR..." aria-label="Query dataset" data-i18n-placeholder="quick_placeholder" />
+            <button class="btn" type="submit" data-i18n="quick_btn">Search Dataset</button>
           </form>
-          <div class="ai-results" id="ai-query-results"></div>
+          <div class="ai-results" id="ai-query-results" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -223,16 +231,17 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>Sefkan Arıkan</strong> · Autonomous GitHub Ecosystem (<code>FenerHotspur/sefkan-arikan</code>)
+        <strong>Sefkan Arıkan</strong> · <code>FenerHotspur/sefkan-arikan</code>
       </div>
       <div>
-        Public data only · Zero API keys in frontend ·
+        <span data-i18n="footer_note">Public data only · Zero API keys in frontend ·</span>
         <a href="https://github.com/FenerHotspur/sefkan-arikan" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
         <a href="https://www.youtube.com/@sjourneydk" target="_blank" rel="noopener noreferrer">YouTube (@sjourneydk) ↗</a>
       </div>
     </div>
   </footer>
 
+  <script src="./js/i18n.js"></script>
   <script src="./js/app.js"></script>
   <script>window.EcosystemApp.init({ basePath: "./", defaultCategory: "all", mode: "home" });</script>
 </body>

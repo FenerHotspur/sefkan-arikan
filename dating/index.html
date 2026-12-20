@@ -1,43 +1,52 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dating Intelligence &amp; Social Discovery — Sefkan Arıkan</title>
+  <meta name="description" content="Respectful dating advice, conversation starters, Copenhagen first-date ideas, social confidence exercises, and verified social venues." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="stylesheet" href="../css/theme.css" />
 </head>
-<body>
+<body data-page-title-key="dating_title">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
-        <span class="brand-mark">道</span>
+        <span class="brand-mark" aria-hidden="true">道</span>
         <span>SEFKAN ARIKAN</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html">Overview</a>
-        <a href="../radar/index.html">Daily Radar</a>
-        <a href="../copenhagen/index.html">Copenhagen</a>
-        <a href="../kung-fu/index.html">Kung Fu</a>
-        <a href="../culture/index.html">Culture</a>
-        <a class="active" href="./index.html">Dating &amp; Social</a>
-        <a href="../ai/index.html">AI Search</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria="nav_aria">
+          <a href="../index.html" data-i18n="nav_overview">Overview</a>
+          <a href="../radar/index.html" data-i18n="nav_radar">Daily Radar</a>
+          <a href="../copenhagen/index.html" data-i18n="nav_copenhagen">Copenhagen</a>
+          <a href="../kung-fu/index.html" data-i18n="nav_kungfu">Kung Fu</a>
+          <a href="../culture/index.html" data-i18n="nav_culture">Culture</a>
+          <a class="active" href="./index.html" data-i18n="nav_dating">Dating &amp; Social</a>
+          <a href="../ai/index.html" data-i18n="nav_ai">AI Search</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="lang_label">
+          <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr" aria-pressed="false">TR</button>
+          <button class="lang-btn" type="button" data-lang="da" aria-pressed="false">DA</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Copenhagen · Respectful Connection &amp; Social Discovery</span>
-        <h1>Dating Intelligence &amp; Social Discovery</h1>
-        <p>
+        <span class="eyebrow" data-i18n="dating_eyebrow">Copenhagen · Respectful Connection &amp; Social Discovery</span>
+        <h1 data-i18n="dating_h1">Dating Intelligence &amp; Social Discovery</h1>
+        <p data-i18n="dating_lead">
           Grounded dating advice, conversation starters, first-date ideas, social confidence
           exercises, and verified Copenhagen venues built around mutual interest, consent, honesty,
           and respect.
         </p>
         <div class="toolbar" role="search">
-          <input id="search-input" class="search-input" type="search" placeholder="Search Bastard Café, Absalon, Meetup, board games, workshops..." aria-label="Search social and dating activities" />
+          <input id="search-input" class="search-input" type="search" placeholder="Search Bastard Café, Absalon, Meetup, board games, workshops..." aria-label="Search social and dating activities" data-i18n-placeholder="dating_placeholder" />
         </div>
       </div>
     </section>
@@ -45,11 +54,11 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Active Dating &amp; Social Venues</h2>
-          <span class="meta">Filtered to category: <code>dating</code></span>
+          <h2 data-i18n="dating_venues_title">Active Dating &amp; Social Venues</h2>
+          <span class="meta" data-i18n="dating_venues_meta">Filtered to category: dating</span>
         </div>
-        <div class="grid" id="events-grid">
-          <div class="notice jade">Loading social discovery records...</div>
+        <div class="grid" id="events-grid" aria-live="polite">
+          <div class="notice jade" data-i18n="dating_loading">Loading social discovery records...</div>
         </div>
       </div>
     </section>
@@ -57,8 +66,8 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Core Dating Principles</h2>
-          <span class="meta">Consent, clarity &amp; calm confidence</span>
+          <h2 data-i18n="dating_principles_title">Core Dating Principles</h2>
+          <span class="meta" data-i18n="dating_principles_meta">Consent, clarity &amp; calm confidence</span>
         </div>
         <div class="grid-2" id="dating-principles"></div>
       </div>
@@ -67,8 +76,8 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>First-Date Ideas in Copenhagen</h2>
-          <span class="meta">Shared-attention venues</span>
+          <h2 data-i18n="dating_ideas_title">First-Date Ideas in Copenhagen</h2>
+          <span class="meta" data-i18n="dating_ideas_meta">Shared-attention venues</span>
         </div>
         <div class="grid-2" id="dating-ideas"></div>
       </div>
@@ -77,16 +86,16 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Conversation Starters &amp; Profile Guidance</h2>
-          <span class="meta">Practical communication</span>
+          <h2 data-i18n="dating_comm_title">Conversation Starters &amp; Profile Guidance</h2>
+          <span class="meta" data-i18n="dating_comm_meta">Practical communication</span>
         </div>
         <div class="grid-2">
           <article class="card">
-            <h3>Natural Conversation Starters</h3>
+            <h3 data-i18n="dating_starters_h3">Natural Conversation Starters</h3>
             <ul id="dating-starters" style="margin-top:10px;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--ink-secondary)"></ul>
           </article>
           <article class="card">
-            <h3>Profile Presentation Guidance</h3>
+            <h3 data-i18n="dating_profile_h3">Profile Presentation Guidance</h3>
             <ul id="dating-profile" style="margin-top:10px;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:0.9rem;color:var(--ink-secondary)"></ul>
           </article>
         </div>
@@ -96,8 +105,8 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Social Confidence Exercises</h2>
-          <span class="meta">Grounded, non-manipulative habits</span>
+          <h2 data-i18n="dating_ex_title">Social Confidence Exercises</h2>
+          <span class="meta" data-i18n="dating_ex_meta">Grounded, non-manipulative habits</span>
         </div>
         <div class="grid-2" id="dating-exercises"></div>
       </div>
@@ -106,30 +115,38 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Sefkan Arıkan</strong> · Dating Intelligence &amp; Social Discovery</div>
-      <div><a href="../index.html">← Back to Overview</a></div>
+      <div><strong>Sefkan Arıkan</strong> · <span data-i18n="nav_dating">Dating &amp; Social</span></div>
+      <div><a href="../index.html" data-i18n="back_overview">← Back to Overview</a></div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/app.js"></script>
   <script>
     window.EcosystemApp.init({ basePath: "../", defaultCategory: "dating", mode: "home" });
     (async () => {
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-      try {
-        const d = await fetch("../data/dating_intelligence.json", { cache: "no-store" }).then((r) => r.json());
-        document.getElementById("dating-principles").innerHTML = (d.principles || [])
+      const t = (k) => (window.I18N ? window.I18N.t(k) : k);
+      let cached = null;
+      const render = () => {
+        if (!cached) return;
+        document.getElementById("dating-principles").innerHTML = (cached.principles || [])
           .map((p) => `<article class="card"><div><h3>${esc(p.title)}</h3><p style="margin-top:8px">${esc(p.summary)}</p></div></article>`).join("");
-        document.getElementById("dating-ideas").innerHTML = (d.first_date_ideas || [])
-          .map((i) => `<article class="card"><div><div class="badge-row"><span class="badge">${esc(i.area)}</span></div><h3 style="margin-top:10px">${esc(i.title)}</h3><p style="margin-top:8px">${esc(i.description)}</p></div><div class="card-foot"><span>Verified venue</span><a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer">Official site ↗</a></div></article>`).join("");
-        document.getElementById("dating-starters").innerHTML = (d.conversation_starters || [])
+        document.getElementById("dating-ideas").innerHTML = (cached.first_date_ideas || [])
+          .map((i) => `<article class="card"><div><div class="badge-row"><span class="badge">${esc(i.area)}</span></div><h3 style="margin-top:10px">${esc(i.title)}</h3><p style="margin-top:8px">${esc(i.description)}</p></div><div class="card-foot"><span>${esc(t("card_verified_venue"))}</span><a href="${esc(i.source_url)}" target="_blank" rel="noopener noreferrer">${esc(t("card_official"))}</a></div></article>`).join("");
+        document.getElementById("dating-starters").innerHTML = (cached.conversation_starters || [])
           .map((s) => `<li>${esc(s)}</li>`).join("");
-        document.getElementById("dating-profile").innerHTML = (d.profile_guidance || [])
+        document.getElementById("dating-profile").innerHTML = (cached.profile_guidance || [])
           .map((s) => `<li>${esc(s)}</li>`).join("");
-        document.getElementById("dating-exercises").innerHTML = (d.confidence_exercises || [])
+        document.getElementById("dating-exercises").innerHTML = (cached.confidence_exercises || [])
           .map((e) => `<article class="card"><div><h3>${esc(e.title)}</h3><p style="margin-top:8px">${esc(e.summary)}</p></div></article>`).join("");
+      };
+      try {
+        cached = await fetch("../data/dating_intelligence.json", { cache: "no-store" }).then((r) => r.json());
+        render();
+        window.addEventListener("i18n:change", render);
       } catch (err) {
-        document.getElementById("dating-principles").innerHTML = `<div class="notice">Could not load dating_intelligence.json.</div>`;
+        document.getElementById("dating-principles").innerHTML = `<div class="notice">${esc(t("dating_err"))}</div>`;
       }
     })();
   </script>
