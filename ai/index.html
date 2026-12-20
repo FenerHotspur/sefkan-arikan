@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SEFKAN AI — Private, local-first Personal Life Intelligence & Companion." />
+  <meta name="theme-color" content="#0A0D0C" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0D0C'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23245C4A' stroke-width='4' stroke-dasharray='96 20'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23B99A5B'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <title>SEFKAN AI — Personal Life Intelligence</title>
+  <style>
+    :root {
+      --bg: #080A09;
+      --bg-sidebar: #0D100F;
+      --surface: #121615;
+      --surface-2: #181D1B;
+      --jade: #245C4A;
+      --jade-bright: #3A8A70;
+      --jade-soft: rgba(36, 92, 74, 0.22);
+      --bamboo: #A6B49A;
+      --ivory: #E9E3D5;
+      --muted: #8E988C;
+      --gold: #B99A5B;
+      --gold-soft: rgba(185, 154, 91, 0.14);
+      --danger: #B9504A;
+      --border: rgba(233, 227, 213, 0.085);
+      --border-strong: rgba(185, 154, 91, 0.28);
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --serif: "Instrument Serif", Georgia, serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      --radius: 16px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: var(--bg); color: var(--ivory); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    body { overflow: hidden; }
+    button, input, textarea, select { font: inherit; color: inherit; }
+    button { background: none; border: none; cursor: pointer; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+    .app {
+      display: grid;
+      grid-template-columns: 272px 1fr;
+      height: 100vh;
+      width: 100vw;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      padding: 20px 16px;
+      gap: 18px;
+      overflow-y: auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 4px 6px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-orb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--jade-bright);
+      background: radial-gradient(circle at 35% 35%, rgba(185, 154, 91, 0.45), rgba(36, 92, 74, 0.25));
+      display: grid;
+      place-items: center;
+      font-family: Georgia, serif;
+      font-size: 0.9rem;
+      color: var(--ivory);
+      flex-shrink: 0;
+    }
+    .brand h1 { font-size: 1rem; letter-spacing: 0.14em; font-weight: 700; line-height: 1.1; }
+    .brand span { display: block; font-family: var(--mono); font-size: 0.62rem; color: var(--bamboo); letter-spacing: 0.08em; margin-top: 2px; }
+
+    .nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.87rem;
+      color: var(--bamboo);
+      text-align: left;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-btn:hover { background: rgba(233, 227, 213, 0.045); color: var(--ivory); }
+    .nav-btn.active {
+      background: var(--jade-soft);
+      color: var(--ivory);
+      box-shadow: inset 0 0 0 1px rgba(58, 138, 112, 0.45);
+      font-weight: 600;
+    }
+    .nav-idx {
+      font-family: var(--mono);
+      font-size: 0.66rem;
+      color: var(--gold);
+      width: 18px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .sidebar-foot {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .lang-row {
+      display: flex;
+      gap: 4px;
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .lang-btn {
+      flex: 1;
+      padding: 5px 0;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      color: var(--bamboo);
+    }
+    .lang-btn.active { background: var(--gold); color: #080A09; font-weight: 700; }
+    .privacy-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 0.66rem;
+      color: var(--bamboo);
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(36, 92, 74, 0.14);
+      border: 1px solid rgba(58, 138, 112, 0.25);
+    }
+    .privacy-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--jade-bright); flex-shrink: 0; }
+
+    /* Main Area */
+    .main {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+      background:
+        radial-gradient(800px 440px at 85% -10%, rgba(36, 92, 74, 0.18), transparent 65%),
+        radial-gradient(600px 360px at 10% 110%, rgba(185, 154, 91, 0.08), transparent 65%),
+        var(--bg);
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 12px; }
+    .mobile-menu {
+      display: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      align-items: center;
+      justify-content: center;
+      color: var(--ivory);
+    }
+    .page-title { font-size: 1.15rem; font-weight: 600; letter-spacing: -0.015em; }
+    .page-sub { font-size: 0.78rem; color: var(--muted); }
+    .mode-chip {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      color: var(--gold);
+      background: var(--gold-soft);
+      white-space: nowrap;
+    }
+
+    .content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 26px 28px 36px;
+    }
+    .view { display: none; max-width: 1060px; margin-inline: auto; }
+    .view.active { display: block; }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; letter-spacing: -0.01em; }
+    .card p { font-size: 0.89rem; color: var(--bamboo); line-height: 1.65; }
+    .card-kicker { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; display: block; }
+    .card-jade {
+      background: linear-gradient(135deg, rgba(36, 92, 74, 0.24), var(--surface));
+      border-color: rgba(58, 138, 112, 0.4);
+    }
+    .safety-box {
+      margin-bottom: 18px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1px solid rgba(185, 80, 74, 0.4);
+      background: rgba(185, 80, 74, 0.1);
+      font-size: 0.84rem;
+      color: var(--ivory);
+      line-height: 1.6;
+    }
+    .safety-box strong { color: #F0ABA6; }
+
+    /* Buttons & Inputs */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-primary { background: var(--jade); color: var(--ivory); border: 1px solid var(--jade-bright); }
+    .btn-primary:hover { background: var(--jade-bright); transform: translateY(-1px); }
+    .btn-gold { background: var(--gold); color: #080A09; }
+    .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--ivory); }
+    .btn-ghost:hover { border-color: var(--gold); }
+    .btn-danger { border: 1px solid rgba(185, 80, 74, 0.45); color: #F0ABA6; }
+    .btn-danger:hover { background: rgba(185, 80, 74, 0.18); }
+
+    .field {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ivory);
+      font-size: 0.9rem;
+    }
+    .field:focus { border-color: var(--gold); outline: none; }
+    textarea.field { min-height: 92px; resize: vertical; line-height: 1.6; }
+    .field-label { display: block; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bamboo); margin: 12px 0 6px; }
+
+    /* Chat Interface */
+    .chat-wrap {
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 130px);
+      max-height: 760px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .chat-modes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-sidebar);
+    }
+    .pill-btn {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--bamboo);
+    }
+    .pill-btn.active { background: var(--jade-soft); border-color: var(--jade-bright); color: var(--ivory); }
+    .chat-log {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .msg {
+      max-width: 82%;
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+    .msg.ai {
+      align-self: flex-start;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--ivory);
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: var(--jade-soft);
+      border: 1px solid rgba(58, 138, 112, 0.45);
+      color: var(--ivory);
+    }
+    .msg-meta {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .chat-composer {
+      display: flex;
+      gap: 10px;
+      padding: 14px 16px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-sidebar);
+    }
+    .chat-input {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.92rem;
+    }
+    .quick-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    /* Memory Tags */
+    .mem-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      margin-bottom: 10px;
+    }
+    .tier-badge {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      color: var(--gold);
+      margin-bottom: 5px;
+    }
+
+    /* Goal rows */
+    .goal-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      margin-bottom: 10px;
+    }
+    .goal-item label { display: flex; align-items: center; gap: 10px; cursor: pointer; flex: 1; font-size: 0.92rem; }
+    .goal-item.done span { text-decoration: line-through; color: var(--muted); }
+
+    /* Breathing Circle */
+    .breath-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 14px 0; text-align: center; }
+    .breath-ring {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 2px solid var(--jade-bright);
+      display: grid;
+      place-items: center;
+      font-family: var(--mono);
+      font-size: 1.55rem;
+      transition: transform 4s ease-in-out, box-shadow 0.8s ease;
+    }
+    .breath-ring.inhale, .breath-ring.hold { transform: scale(1.1); box-shadow: 0 0 32px rgba(58, 138, 112, 0.35); }
+    .breath-ring.exhale { transform: scale(0.95); }
+
+    .list-clean { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .list-clean li { font-size: 0.88rem; color: var(--bamboo); padding-left: 14px; position: relative; line-height: 1.6; }
+    .list-clean li::before { content: "·"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+
+    @media (max-width: 900px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: 280px;
+        z-index: 100;
+        transform: translateX(-100%);
+        transition: transform 0.3s var(--ease);
+      }
+      .sidebar.open { transform: translateX(0); box-shadow: 24px 0 60px rgba(0, 0, 0, 0.7); }
+      .mobile-menu { display: inline-flex; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .topbar, .content { padding-inline: 16px; }
+      .msg { max-width: 94%; }
+      .mode-chip { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Hovednavigation">
+      <div class="brand">
+        <div class="brand-orb" aria-hidden="true">道</div>
+        <div>
+          <h1>SEFKAN AI</h1>
+          <span data-i18n="brand_sub">Personal Life Intelligence</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-btn active" data-view="companion"><span class="nav-idx">01</span><span data-i18n="nav_companion">Min AI-ledsager</span></button>
+        <button class="nav-btn" data-view="wellbeing"><span class="nav-idx">02</span><span data-i18n="nav_wellbeing">Mental Trivsel</span></button>
+        <button class="nav-btn" data-view="lifecoach"><span class="nav-idx">03</span><span data-i18n="nav_lifecoach">Life Coach</span></button>
+        <button class="nav-btn" data-view="dating"><span class="nav-idx">04</span><span data-i18n="nav_dating">Dating Coach</span></button>
+        <button class="nav-btn" data-view="kungfu"><span class="nav-idx">05</span><span data-i18n="nav_kungfu">Kung Fu Mentor</span></button>
+        <button class="nav-btn" data-view="philosophy"><span class="nav-idx">06</span><span data-i18n="nav_philosophy">Filosofi &amp; Mindfulness</span></button>
+        <button class="nav-btn" data-view="goals"><span class="nav-idx">07</span><span data-i18n="nav_goals">Personlige Mål</span></button>
+        <button class="nav-btn" data-view="memory"><span class="nav-idx">08</span><span data-i18n="nav_memory">Privat Hukommelse</span></button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="lang-row" role="group" aria-label="Sprog / Dil">
+          <button class="lang-btn active" data-lang="da" aria-pressed="true">DA</button>
+          <button class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <div class="privacy-pill">
+          <span class="privacy-dot" aria-hidden="true"></span>
+          <span data-i18n="privacy_badge">100% lokal · Ingen ekstern logning</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Åbn menu">☰</button>
+          <div>
+            <div class="page-title" id="page-title">Min AI-ledsager</div>
+            <div class="page-sub" data-i18n="subtitle">Your Personal Intelligence &amp; Life Companion.</div>
+          </div>
+        </div>
+        <span class="mode-chip" id="engine-status">LOCAL ENGINE · PRIVAT</span>
+      </header>
+
+      <div class="content">
+        <!-- 01: AI Companion -->
+        <section class="view active" id="view-companion">
+          <div class="chat-wrap">
+            <div class="chat-modes" role="group" aria-label="Samtaletilstand">
+              <button class="pill-btn active" data-mode="listen">Lyt</button>
+              <button class="pill-btn" data-mode="analyze">Analyser</button>
+              <button class="pill-btn" data-mode="encourage">Støt</button>
+              <button class="pill-btn" data-mode="challenge">Udfordr roligt</button>
+              <button class="pill-btn" data-mode="practical">Praktisk plan</button>
+            </div>
+            <div class="chat-log" id="chat-log"></div>
+            <form class="chat-composer" id="chat-form">
+              <input class="chat-input" id="chat-input" placeholder="Skriv på dansk eller tyrkisk..." autocomplete="off" />
+              <button class="btn btn-primary" type="submit" data-i18n="send">Send</button>
+            </form>
+          </div>
+          <div class="quick-prompts">
+            <button class="pill-btn quick" data-prompt="Jeg føler mig lidt presset i dag. Hjælp mig med at skelne fakta fra fortolkninger.">Fakta vs. fortolkning</button>
+            <button class="pill-btn quick" data-prompt="Hjælp mig med at lave en rolig dagsrutine med plads til hvile og Kung Fu.">Rolig dagsrutine</button>
+            <button class="pill-btn quick" data-prompt="Giv mig en autentisk og respektfuld åbningsbesked til en datingprofil.">Dating-samtale</button>
+            <button class="pill-btn quick" data-prompt="Hvordan kan jeg bruge Wing Chun-principper om balance i min hverdag?">Wing Chun &amp; hverdag</button>
+            <button class="pill-btn quick" data-prompt="Bugün kendimi biraz yorgun hissediyorum, bana nazik ve gerçekçi bir öneri ver.">Türkçe sohbet</button>
+          </div>
+        </section>
+
+        <!-- 02: Mental Wellbeing -->
+        <section class="view" id="view-wellbeing">
+          <div class="safety-box">
+            <strong>Vigtig afgrænsning &amp; akut hjælp:</strong> SEFKAN AI stiller ingen diagnoser, ændrer ikke medicin og erstatter ikke en psykiater eller psykolog. Ved akut krise i Danmark: ring <strong>112</strong>, kontakt <strong>Livslinien</strong> på <strong>70 201 201</strong> eller <strong>1813 / Psykiatrisk Skadestue</strong>.
+          </div>
+          <div class="grid-2">
+            <div class="card card-jade">
+              <span class="card-kicker">RO &amp; REALITETSTJEK</span>
+              <h3>Fakta vs. Fortolkning</h3>
+              <p>Når bekymringer eller mistænksomme tanker dukker op, hjælper det at skille det verificerbare fra usikre antagelser.</p>
+              <label class="field-label" for="wb-fact">Hvad ved jeg med sikkerhed?</label>
+              <textarea class="field" id="wb-fact" placeholder="Kun konkrete observationer og fakta..."></textarea>
+              <label class="field-label" for="wb-interp">Hvad er min fortolkning eller frygt lige nu?</label>
+              <textarea class="field" id="wb-interp" placeholder="Tanker, antagelser eller bekymringer..."></textarea>
+              <label class="field-label" for="wb-alt">Hvilke rolige, alternative forklaringer findes der?</label>
+              <textarea class="field" id="wb-alt" placeholder="Andre mulige forklaringer..."></textarea>
+              <div style="margin-top:14px"><button class="btn btn-primary" id="wb-save">Gem refleksion privat</button></div>
+            </div>
+            <div class="card">
+              <span class="card-kicker">TIDLIGE TEGN &amp; STABILITET</span>
+              <h3>Dagsstatus &amp; Belastning</h3>
+              <label class="field-label" for="wb-sleep">Søvnkvalitet i nat (1–5)</label>
+              <input class="field" id="wb-sleep" type="range" min="1" max="5" value="3" />
+              <label class="field-label" for="wb-stress">Indre pres / stressniveau (1–5)</label>
+              <input class="field" id="wb-stress" type="range" min="1" max="5" value="2" />
+              <label class="field-label" for="wb-note">Kort tjek-ind</label>
+              <textarea class="field" id="wb-note" placeholder="Hvordan har kroppen og sindet det lige nu?"></textarea>
+              <div style="margin-top:14px; display:flex; gap:10px; align-items:center;">
+                <button class="btn btn-gold" id="wb-checkin">Registrer tjek-ind</button>
+                <span id="wb-feedback" style="font-size:0.82rem; color:var(--bamboo)"></span>
+              </div>
+              <ul class="list-clean" style="margin-top:18px">
+                <li>Hvile og stabilitet er legitime mål — ikke dovenskab.</li>
+                <li>Hold kontakt til mennesker du stoler på, hvis presset stiger.</li>
+                <li>Drøft altid vedvarende ændringer med din behandler.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03: Life Coach -->
+        <section class="view" id="view-lifecoach">
+          <div class="grid-3">
+            <div class="card card-jade">
+              <span class="card-kicker">MORGEN</span>
+              <h3>Rolig opstart</h3>
+              <ul class="list-clean">
+                <li>Vand, lys og 3 minutters rolig vejrtrækning.</li>
+                <li>Vælg maks. 1–2 vigtige prioriteter for dagen.</li>
+                <li>Spørg: “Hvad er realistisk med den energi jeg har?”</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="card-kicker">FOKUS</span>
+              <h3>Disciplin uden selvpisk</h3>
+              <ul class="list-clean">
+                <li>Arbejd i rolige blokke på 25–45 min.</li>
+                <li>Skeln mellem produktiv struktur og unødvendigt pres.</li>
+                <li>Korte pauser uden skærm beskytter overblikket.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="card-kicker">AFTEN</span>
+              <h3>Restitution &amp; lukning</h3>
+              <ul class="list-clean">
+                <li>Notér én ting der gik godt — også hvis det var småt.</li>
+                <li>Lad uafsluttede opgaver ligge til i morgen.</li>
+                <li>Prioritér søvn som aktiv del af fremgangen.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" style="margin-top:18px">
+            <span class="card-kicker">UGENTLIG REFLEKSION</span>
+            <h3>Balance mellem indsats og hvile</h3>
+            <label class="field-label" for="lc-ref">Hvad gav dig energi i denne uge, og hvor skubbede du for hårdt?</label>
+            <textarea class="field" id="lc-ref" placeholder="Skriv frit uden filter..."></textarea>
+            <div style="margin-top:12px"><button class="btn btn-primary" id="lc-save">Gem i Privat Hukommelse</button></div>
+          </div>
+        </section>
+
+        <!-- 04: Dating Coach -->
+        <section class="view" id="view-dating">
+          <div class="grid-2">
+            <div class="card card-jade">
+              <span class="card-kicker">PRINCIPPER</span>
+              <h3>Ægte tiltrækning &amp; respekt</h3>
+              <p>Ingen manipulation, ingen jalousispil, ingen falske strategier. Målet er autentisk kontakt, gensidig interesse, tydelige grænser og følelsesmæssig modenhed.</p>
+              <ul class="list-clean">
+                <li><strong>Social selvtillid:</strong> Start småt, vær nysgerrig og lyt aktivt.</li>
+                <li><strong>Signaler med ydmyghed:</strong> Tolk aldrig kropssprog eller beskeder som 100% sikkerhed.</li>
+                <li><strong>Grænser:</strong> Respektér både dine egne og den andens grænser.</li>
+                <li><strong>Kommunikation:</strong> Udtryk romantisk interesse roligt, klart og uden pres.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="card-kicker">PRAKTISK VÆRKTØJ</span>
+              <h3>Byg en naturlig besked eller date-idé</h3>
+              <label class="field-label" for="dt-context">Hvad vil du skrive eller planlægge?</label>
+              <textarea class="field" id="dt-context" placeholder="Fx: Hun nævnte kaffe, rejser og film i sin profil..."></textarea>
+              <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="btn btn-gold" id="dt-gen">Lav naturligt forslag</button>
+                <button class="btn btn-ghost" id="dt-date">Første date-idéer</button>
+              </div>
+              <div id="dt-output" style="margin-top:14px; font-size:0.9rem; color:var(--ivory); line-height:1.65; white-space:pre-wrap"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05: Kung Fu Mentor -->
+        <section class="view" id="view-kungfu">
+          <div class="grid-2">
+            <div class="card card-jade">
+              <span class="card-kicker">WING CHUN &amp; DISCIPLIN</span>
+              <h3>Struktur, timing &amp; ro</h3>
+              <ul class="list-clean">
+                <li><strong>Centerlinje &amp; balance:</strong> Stabilitet starter i fødder og holdning — før fart.</li>
+                <li><strong>Økonomi i bevægelse:</strong> Enkle, direkte linjer frem for spænding og kraftspild.</li>
+                <li><strong>Sensitivitet &amp; timing:</strong> At mærke og tilpasse sig frem for at tvinge igennem.</li>
+                <li><strong>Restitution:</strong> Led, sener og søvn er lige så vigtige som selve træningen.</li>
+                <li><strong>Kreativ bro:</strong> Brug principperne fra træning i designet af <em>Kung-Fu Reborn 2</em>.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="card-kicker">TRÆNINGSLOG</span>
+              <h3>Log dagens session</h3>
+              <label class="field-label" for="kf-focus">Fokusområde</label>
+              <select class="field" id="kf-focus">
+                <option value="Siu Nim Tau / Struktur">Siu Nim Tau / Struktur</option>
+                <option value="Fodarbejde & Balance">Fodarbejde &amp; Balance</option>
+                <option value="Timing & Koordination">Timing &amp; Koordination</option>
+                <option value="Let cardio / Mobilitet">Let cardio / Mobilitet</option>
+                <option value="Restitution / Udstræk">Restitution / Udstræk</option>
+              </select>
+              <label class="field-label" for="kf-note">Hvad lærte du i dag?</label>
+              <textarea class="field" id="kf-note" placeholder="Kort teknisk observation..."></textarea>
+              <div style="margin-top:12px"><button class="btn btn-primary" id="kf-save">Gem træningsnotat</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06: Philosophy & Mindfulness -->
+        <section class="view" id="view-philosophy">
+          <div class="grid-2">
+            <div class="card">
+              <span class="card-kicker">4·4·4 PRAKSIS</span>
+              <h3>Åndedræt &amp; nærvær</h3>
+              <div class="breath-wrap">
+                <div class="breath-ring" id="breath-ring">01:00</div>
+                <div id="breath-phase" style="font-family:var(--serif); font-style:italic; font-size:1.35rem; color:var(--gold)">Klar</div>
+                <div style="display:flex; gap:10px">
+                  <button class="btn btn-primary" id="breath-start">Start</button>
+                  <button class="btn btn-ghost" id="breath-reset">Nulstil</button>
+                </div>
+              </div>
+            </div>
+            <div class="card card-jade">
+              <span class="card-kicker">TRADITIONER I HVERDAGEN</span>
+              <h3>Praktisk visdom</h3>
+              <ul class="list-clean">
+                <li><strong>Daoisme (Laozi &amp; Zhuangzi):</strong> Handle i takt med situationen (<em>wu wei</em>) i stedet for at forcere alt.</li>
+                <li><strong>Zen:</strong> Vend roligt tilbage til én konkret ting ad gangen.</li>
+                <li><strong>Stoicisme:</strong> Skeln mellem det du kan kontrollere, og det du ikke kan.</li>
+                <li><strong>Psykologi:</strong> Tanker er mentale hændelser — ikke automatisk objektive sandheder.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07: Personal Goals -->
+        <section class="view" id="view-goals">
+          <div class="card">
+            <span class="card-kicker">LANGSIGTET STRATEGI</span>
+            <h3>Personlige mål &amp; prioriteter</h3>
+            <p style="margin-bottom:14px">Hold listen lille (3–5 aktive mål). For mange samtidige krav skaber unødvendigt pres.</p>
+            <form id="goal-form" style="display:flex; gap:10px; margin-bottom:16px">
+              <input class="field" id="goal-input" placeholder="Tilføj et realistisk mål..." />
+              <button class="btn btn-gold" type="submit">Tilføj</button>
+            </form>
+            <div id="goals-list"></div>
+          </div>
+        </section>
+
+        <!-- 08: Private Memory & Security -->
+        <section class="view" id="view-memory">
+          <div class="grid-2" style="margin-bottom:18px">
+            <div class="card card-jade">
+              <span class="card-kicker">TILFØJ HUKOMMELSE</span>
+              <h3>5-trins kontekstklassificering</h3>
+              <label class="field-label" for="mem-tier">Type</label>
+              <select class="field" id="mem-tier">
+                <option value="Verificeret fakta">1 · Verificeret fakta</option>
+                <option value="Selvrapporteret">2 · Selvrapporteret</option>
+                <option value="Midlertidig tilstand">3 · Midlertidig tilstand</option>
+                <option value="AI-fortolkning">4 · AI-fortolkning</option>
+                <option value="Uverificeret antagelse">5 · Uverificeret antagelse</option>
+              </select>
+              <label class="field-label" for="mem-text">Indhold</label>
+              <textarea class="field" id="mem-text" placeholder="Skriv hvad systemet skal huske privat..."></textarea>
+              <div style="margin-top:12px"><button class="btn btn-primary" id="mem-add">Gem lokalt</button></div>
+            </div>
+            <div class="card">
+              <span class="card-kicker">VALGFRI LOKAL LLM (GRATIS)</span>
+              <h3>Ollama / Privat Server Endpoint</h3>
+              <p>Ingen API-nøgler gemmes i denne fil. Hvis du kører <a href="https://ollama.com" target="_blank" rel="noopener noreferrer">Ollama</a> lokalt, kan chatten tale direkte med din egen maskine.</p>
+              <label class="field-label" for="llm-url">Lokal Endpoint URL (valgfri)</label>
+              <input class="field" id="llm-url" placeholder="http://localhost:11434/api/chat" />
+              <label class="field-label" for="llm-model">Modelnavn</label>
+              <input class="field" id="llm-model" placeholder="llama3.2" />
+              <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap">
+                <button class="btn btn-gold" id="llm-save">Gem endpoint</button>
+                <button class="btn btn-ghost" id="export-all">↓ Eksportér alt (.json)</button>
+                <button class="btn btn-danger" id="wipe-all">Slet al data</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <span class="card-kicker">GEMTE POSTER (KUN I DIN BROWSER)</span>
+            <h3 style="margin-bottom:14px">Din private hukommelse</h3>
+            <div id="memory-list"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const STORE = {
+        memory: "sefkan_ai_memory_v1",
+        goals: "sefkan_ai_goals_v1",
+        chat: "sefkan_ai_chat_v1",
+        llm: "sefkan_ai_llm_v1"
+      };
+
+      const load = (k, fallback) => {
+        try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; }
+      };
+      const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+      let lang = "da";
+      let mode = "listen";
+      let memory = load(STORE.memory, [
+        { id: "m1", tier: "Verificeret fakta", text: "Interesse for Wing Chun / traditionel Kung Fu, spiludvikling (Kung-Fu Reborn 2, Aether9) og retro-tv projekter." },
+        { id: "m2", tier: "Selvrapporteret", text: "Psykologisk stabilitet, rolig dagsrytme og ærlig, respektfuld kommunikation er centrale prioriteter." }
+      ]);
+      let goals = load(STORE.goals, [
+        { id: "g1", text: "Hold en stabil søvn- og hvile-rytme uden unødvendigt pres", done: false },
+        { id: "g2", text: "Regelmæssig Kung Fu-træning med fokus på struktur og recovery", done: false },
+        { id: "g3", text: "Rolig, kontinuerlig fremgang på Kung-Fu Reborn 2", done: false }
+      ]);
+      let chatHistory = load(STORE.chat, [
+        { role: "ai", meta: "SEFKAN AI · KLAR", text: "Velkommen tilbage, Sefkan. Alt hvad du skriver her forbliver lokalt i din browser.\n\nHvad fylder mest lige nu — ro og mental balance, dagens rutine, Kung Fu, dating eller et projekt?" }
+      ]);
+
+      // Navigation
+      const sidebar = document.getElementById("sidebar");
+      const pageTitle = document.getElementById("page-title");
+      const navBtns = document.querySelectorAll(".nav-btn");
+      navBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = btn.dataset.view;
+          navBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + target));
+          pageTitle.textContent = btn.querySelector("[data-i18n]").textContent;
+          sidebar.classList.remove("open");
+        });
+      });
+      document.getElementById("mobile-menu").addEventListener("click", () => sidebar.classList.toggle("open"));
+
+      // Language Switch (DA / TR)
+      const I18N = {
+        da: {
+          brand_sub: "Personal Life Intelligence",
+          nav_companion: "Min AI-ledsager",
+          nav_wellbeing: "Mental Trivsel",
+          nav_lifecoach: "Life Coach",
+          nav_dating: "Dating Coach",
+          nav_kungfu: "Kung Fu Mentor",
+          nav_philosophy: "Filosofi & Mindfulness",
+          nav_goals: "Personlige Mål",
+          nav_memory: "Privat Hukommelse",
+          privacy_badge: "100% lokal · Ingen ekstern logning",
+          subtitle: "Your Personal Intelligence & Life Companion.",
+          send: "Send"
+        },
+        tr: {
+          brand_sub: "Kişisel Yaşam Zekâsı",
+          nav_companion: "AI Yol Arkadaşım",
+          nav_wellbeing: "Zihinsel İyi Oluş",
+          nav_lifecoach: "Yaşam Koçu",
+          nav_dating: "Dating Koçu",
+          nav_kungfu: "Kung Fu Mentoru",
+          nav_philosophy: "Felsefe & Farkındalık",
+          nav_goals: "Kişisel Hedefler",
+          nav_memory: "Özel Hafıza",
+          privacy_badge: "%100 yerel · Dışarı veri gitmez",
+          subtitle: "Kişisel Zekâ ve Yaşam Rehberin.",
+          send: "Gönder"
+        }
+      };
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          lang = btn.dataset.lang;
+          document.documentElement.lang = lang;
+          document.querySelectorAll(".lang-btn").forEach((b) => {
+            const on = b === btn;
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-pressed", String(on));
+          });
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const k = el.dataset.i18n;
+            if (I18N[lang][k]) el.textContent = I18N[lang][k];
+          });
+          const activeNav = document.querySelector(".nav-btn.active [data-i18n]");
+          if (activeNav) pageTitle.textContent = activeNav.textContent;
+        });
+      });
+
+      // Chat modes
+      document.querySelectorAll(".chat-modes .pill-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          mode = b.dataset.mode;
+          document.querySelectorAll(".chat-modes .pill-btn").forEach((x) => x.classList.toggle("active", x === b));
+        });
+      });
+
+      // Render Chat
+      const chatLog = document.getElementById("chat-log");
+      const renderChat = () => {
+        chatLog.innerHTML = chatHistory.map((m) =>
+          `<div class="msg ${m.role}"><span class="msg-meta">${m.meta || (m.role === "user" ? "SEFKAN" : "SEFKAN AI")}</span>${m.text.replace(/</g, "&lt;")}</div>`
+        ).join("");
+        chatLog.scrollTop = chatLog.scrollHeight;
+      };
+      renderChat();
+
+      // Context-aware local response engine (safe, calm, non-clinical)
+      const localRespond = (input) => {
+        const t = input.toLowerCase();
+        const isTr = lang === "tr" || /[ığüşöç]/.test(t) || t.includes("bugün") || t.includes("kendimi");
+
+        if (/selvmord|suicid|skade mig selv|ikke leve|kendime zarar|yaşamak istemiyorum/.test(t)) {
+          return isTr
+            ? "Bunu paylaştığın için teşekkür ederim. Şu an yalnız kalmaman çok önemli. Lütfen hemen güvendiğin bir yakınına ulaş veya acil destek hatlarını ara: Danimarka Acil: 112, Livslinien: 70 201 201, Türkiye Acil: 112."
+            : "Tak fordi du siger det højt. Du behøver ikke stå alene med det her. Kontakt gerne et menneske du stoler på lige nu, eller ring til akut hjælp i Danmark: 112, Livslinien 70 201 201 eller 1813 / Psykiatrisk Skadestue.";
+        }
+        if (/overvåg|forfølg|tanker læs|paranoid|mistænk|bange|korkuyorum|takip/.test(t)) {
+          return isTr
+            ? "Bu düşüncenin seni zorlamasını anlıyorum. Bu konuya sakin bakalım: Şu an kesin olarak bildiğimiz somut gerçekler neler, belirsiz olan kısımlar neler? Farklı ve daha basit açıklamalar da olabilir mi? İstersen bunu Mental İyi Oluş sekmesinde adım adım yazabilirsin; bu duygular yoğunlaşırsa bir sağlık uzmanıyla konuşmak da çok değerli olur."
+            : "Jeg kan godt forstå, det føles ubehageligt. Lad os tage det helt roligt uden at drage forhastede konklusioner: Hvad ved du med sikkerhed som konkret fakta lige nu, og hvad er usikkert? Kunne der være en mere almindelig forklaring? Du kan også bruge 'Fakta vs. Fortolkning'-skemaet under Mental Trivsel, og hvis uroen vokser, er det en god idé at tale med en fagperson.";
+        }
+        if (/dating|profil|besked|date|flirt|kæreste|ilişki|mesaj/.test(t)) {
+          return isTr
+            ? "En iyi başlangıç doğal, meraklı ve baskısız olandır. Profilindeki gerçek bir ayrıntıya değinen kısa bir soru sor. Karşı tarafın ilgisini tek bir mesajdan kesin sanmadan rahat ve saygılı ilerle. İstersen Dating Koçu sekmesinden doğrudan örnek mesaj üretebilirsin."
+            : "Det bedste udgangspunkt er ærligt, nysgerrigt og helt uden pres. Stil ét konkret spørgsmål til noget i hendes profil, du reelt finder interessant. Husk, at man ikke kan aflæse alt med sikkerhed ud fra én besked — lad samtalen udvikle sig naturligt.";
+        }
+        if (/kung fu|wing chun|træn|balance|antrenman|denge/.test(t)) {
+          return isTr
+            ? "Wing Chun'da hızdan önce yapı, merkez hattı ve denge gelir. Günlük hayatta da aynı ilke geçerli: tepki vermeden önce duruşunu ve nefesini kontrol et. Bugün 10 dakikalık temel duruş veya dinlenme/esneme de anlamlı bir çalışmadır."
+            : "I Wing Chun kommer struktur, centerlinje og balance før fart. Det samme gælder i hverdagen: find ro i holdning og åndedræt, før du reagerer. Selv 10 minutters rolig formtræning — eller bevidst restitution — tæller som god praksis.";
+        }
+        if (/presset|stress|træt|urolig|yorgun|baskı|stres/.test(t)) {
+          return isTr
+            ? "Yorgun veya baskı altında hissettiğinde kendine daha fazla yüklenmek çözüm değildir. Bugün için sadece tek bir küçük ve gerçekçi adım seç. Dinlenmek de gerçek bir başarıdır. İstersen 4·4·4 nefes egzersizini birlikte başlatabiliriz."
+            : "Når presset stiger, er løsningen sjældent at skrue kravene op. Vælg én lille, realistisk ting til i dag — og giv dig selv lov til reel hvile. Restitution er en legitim præstation. Vil du bruge 4·4·4 åndedrætspausen under Filosofi & Mindfulness?";
+        }
+
+        const modeNote = {
+          listen: isTr ? "Seni dinliyorum." : "Jeg lytter roligt.",
+          analyze: isTr ? "Bunu katmanlarına ayıralım." : "Lad os skille tingene roligt ad.",
+          encourage: isTr ? "Adım adım ilerlemen yeterli." : "Et roligt skridt ad gangen er nok.",
+          challenge: isTr ? "Nazikçe sorayım:" : "En konstruktiv modvægt:",
+          practical: isTr ? "Küçük ve uygulanabilir plan:" : "Et enkelt, realistisk næste skridt:"
+        }[mode] || "";
+
+        return isTr
+          ? `${modeNote} Şunu sormak isterim: Burada doğrudan kontrol edebileceğin kısım nedir ve şu an seni en çok ne rahatlatır? (Not: Ayarlardan yerel Ollama bağlarsan tam model yanıtları alabilirsin.)`
+          : `${modeNote} Hvad er den del af situationen, du faktisk har indflydelse på lige nu — og hvad ville give mest ro resten af dagen? (Tip: Tilslut evt. lokal Ollama under Privat Hukommelse for fuld lokal LLM-samtale.)`;
+      };
+
+      const handleSend = async (text) => {
+        if (!text.trim()) return;
+        chatHistory.push({ role: "user", meta: "SEFKAN", text: text.trim() });
+        save(STORE.chat, chatHistory);
+        renderChat();
+
+        const llm = load(STORE.llm, {});
+        let reply = "";
+        let meta = "SEFKAN AI · LOKAL";
+        if (llm.url && llm.model) {
+          try {
+            const memSummary = memory.map((m) => `[${m.tier}] ${m.text}`).join("\n");
+            const res = await fetch(llm.url, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                model: llm.model,
+                stream: false,
+                messages: [
+                  { role: "system", content: `You are SEFKAN AI, a calm, respectful, non-clinical personal life companion for Sefkan Arıkan. Respond in ${lang === "tr" ? "Turkish" : "Danish"}. Never diagnose, never change medication, never reinforce paranoia/delusions, never encourage manipulation in dating. Prioritize stability, rest, balance, and verified context:\n${memSummary}` },
+                  ...chatHistory.slice(-8).map((c) => ({ role: c.role === "ai" ? "assistant" : "user", content: c.text }))
+                ]
+              })
+            });
+            const data = await res.json();
+            reply = data?.message?.content || data?.choices?.[0]?.message?.content || "";
+            if (reply) meta = `SEFKAN AI · ${llm.model}`;
+          } catch {
+            reply = "";
+          }
+        }
+        if (!reply) reply = localRespond(text);
+        chatHistory.push({ role: "ai", meta, text: reply });
+        save(STORE.chat, chatHistory);
+        renderChat();
+      };
+
+      document.getElementById("chat-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const inp = document.getElementById("chat-input");
+        handleSend(inp.value);
+        inp.value = "";
+      });
+      document.querySelectorAll(".quick").forEach((b) => b.addEventListener("click", () => handleSend(b.dataset.prompt)));
+
+      // Memory helpers
+      const renderMemory = () => {
+        const list = document.getElementById("memory-list");
+        if (!memory.length) { list.innerHTML = `<p style="color:var(--muted)">Ingen gemte poster endnu.</p>`; return; }
+        list.innerHTML = memory.map((m) => `
+          <div class="mem-row">
+            <div>
+              <span class="tier-badge">${m.tier}</span>
+              <div style="font-size:0.9rem; line-height:1.55">${m.text.replace(/</g, "&lt;")}</div>
+            </div>
+            <button class="btn btn-danger" data-del-mem="${m.id}" style="padding:5px 10px; font-size:0.72rem">Slet</button>
+          </div>
+        `).join("");
+        list.querySelectorAll("[data-del-mem]").forEach((b) => b.addEventListener("click", () => {
+          memory = memory.filter((x) => x.id !== b.dataset.delMem);
+          save(STORE.memory, memory);
+          renderMemory();
+        }));
+      };
+      const addMemory = (tier, text) => {
+        if (!text.trim()) return;
+        memory.unshift({ id: "m" + Date.now(), tier, text: text.trim() });
+        save(STORE.memory, memory);
+        renderMemory();
+      };
+      document.getElementById("mem-add").addEventListener("click", () => {
+        addMemory(document.getElementById("mem-tier").value, document.getElementById("mem-text").value);
+        document.getElementById("mem-text").value = "";
+      });
+      renderMemory();
+
+      // Wellbeing saves
+      document.getElementById("wb-save").addEventListener("click", () => {
+        const f = document.getElementById("wb-fact").value.trim();
+        const i = document.getElementById("wb-interp").value.trim();
+        const a = document.getElementById("wb-alt").value.trim();
+        if (!f && !i && !a) return;
+        addMemory("Selvrapporteret", `Fakta vs. fortolkning — Fakta: ${f || "-"} | Fortolkning: ${i || "-"} | Alternativ: ${a || "-"}`);
+        document.getElementById("wb-fact").value = "";
+        document.getElementById("wb-interp").value = "";
+        document.getElementById("wb-alt").value = "";
+        document.getElementById("wb-feedback").textContent = "Gemt privat.";
+      });
+      document.getElementById("wb-checkin").addEventListener("click", () => {
+        const s = document.getElementById("wb-sleep").value;
+        const p = document.getElementById("wb-stress").value;
+        const n = document.getElementById("wb-note").value.trim();
+        addMemory("Midlertidig tilstand", `Tjek-ind — Søvn: ${s}/5, Pres: ${p}/5${n ? " · " + n : ""}`);
+        document.getElementById("wb-note").value = "";
+        document.getElementById("wb-feedback").textContent = "Tjek-ind registreret.";
+      });
+
+      // Life Coach & Kung Fu saves
+      document.getElementById("lc-save").addEventListener("click", () => {
+        const v = document.getElementById("lc-ref").value.trim();
+        if (!v) return;
+        addMemory("Selvrapporteret", `Ugentlig refleksion: ${v}`);
+        document.getElementById("lc-ref").value = "";
+      });
+      document.getElementById("kf-save").addEventListener("click", () => {
+        const f = document.getElementById("kf-focus").value;
+        const n = document.getElementById("kf-note").value.trim();
+        addMemory("Selvrapporteret", `Kung Fu log (${f}): ${n || "Gennemført."}`);
+        document.getElementById("kf-note").value = "";
+      });
+
+      // Dating Coach helper
+      document.getElementById("dt-gen").addEventListener("click", () => {
+        const ctx = document.getElementById("dt-context").value.trim();
+        document.getElementById("dt-output").textContent = ctx
+          ? `Et roligt, autentisk bud:\n“Hej! Jeg lagde mærke til, at du nævnte ${ctx.slice(0, 70)} — hvad fik dig egentlig i gang med det? Synes det lyder ret spændende.”\n\nTip: Hold det kort, naturligt og uden pres.`
+          : "Skriv kort, hvad I har til fælles, eller hvad der fangede din opmærksomhed i profilen.";
+      });
+      document.getElementById("dt-date").addEventListener("click", () => {
+        document.getElementById("dt-output").textContent =
+          "Rolige første-date idéer uden unødvendigt pres:\n• En kort gåtur med kaffe et sted med god stemning.\n• Et lille galleri eller museum med naturlige samtaleemner.\n• Aftal 60–90 minutter, så begge kan mærke energien frit.";
+      });
+
+      // Goals
+      const renderGoals = () => {
+        const gl = document.getElementById("goals-list");
+        gl.innerHTML = goals.map((g) => `
+          <div class="goal-item ${g.done ? "done" : ""}">
+            <label><input type="checkbox" ${g.done ? "checked" : ""} data-toggle-goal="${g.id}" /><span>${g.text.replace(/</g, "&lt;")}</span></label>
+            <button class="btn btn-danger" style="padding:4px 10px; font-size:0.72rem" data-del-goal="${g.id}">Slet</button>
+          </div>
+        `).join("");
+        gl.querySelectorAll("[data-toggle-goal]").forEach((cb) => cb.addEventListener("change", () => {
+          const item = goals.find((x) => x.id === cb.dataset.toggleGoal);
+          if (item) item.done = cb.checked;
+          save(STORE.goals, goals);
+          renderGoals();
+        }));
+        gl.querySelectorAll("[data-del-goal]").forEach((b) => b.addEventListener("click", () => {
+          goals = goals.filter((x) => x.id !== b.dataset.delGoal);
+          save(STORE.goals, goals);
+          renderGoals();
+        }));
+      };
+      document.getElementById("goal-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const inp = document.getElementById("goal-input");
+        if (!inp.value.trim()) return;
+        goals.push({ id: "g" + Date.now(), text: inp.value.trim(), done: false });
+        save(STORE.goals, goals);
+        inp.value = "";
+        renderGoals();
+      });
+      renderGoals();
+
+      // Breathing Timer
+      let bTimer = null, bSec = 60, bTick = 0;
+      const bRing = document.getElementById("breath-ring");
+      const bPhase = document.getElementById("breath-phase");
+      const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      const stepBreath = () => {
+        const m = bTick % 12;
+        bRing.classList.remove("inhale", "hold", "exhale");
+        if (m < 4) { bPhase.textContent = lang === "tr" ? "Nefes Al" : "Indånding"; bRing.classList.add("inhale"); }
+        else if (m < 8) { bPhase.textContent = lang === "tr" ? "Tut" : "Hold"; bRing.classList.add("hold"); }
+        else { bPhase.textContent = lang === "tr" ? "Ver" : "Udånding"; bRing.classList.add("exhale"); }
+      };
+      document.getElementById("breath-start").addEventListener("click", () => {
+        if (bTimer) { clearInterval(bTimer); bTimer = null; return; }
+        if (bSec === 0) bSec = 60;
+        stepBreath();
+        bTimer = setInterval(() => {
+          bSec--; bTick++;
+          bRing.textContent = fmt(bSec);
+          if (bSec <= 0) { clearInterval(bTimer); bTimer = null; bPhase.textContent = lang === "tr" ? "Tamamlandı" : "Færdig"; bRing.classList.remove("inhale", "hold", "exhale"); }
+          else stepBreath();
+        }, 1000);
+      });
+      document.getElementById("breath-reset").addEventListener("click", () => {
+        clearInterval(bTimer); bTimer = null; bSec = 60; bTick = 0;
+        bRing.textContent = "01:00"; bPhase.textContent = lang === "tr" ? "Hazır" : "Klar";
+        bRing.classList.remove("inhale", "hold", "exhale");
+      });
+
+      // Local LLM settings & Export/Wipe
+      const savedLlm = load(STORE.llm, {});
+      if (savedLlm.url) document.getElementById("llm-url").value = savedLlm.url;
+      if (savedLlm.model) document.getElementById("llm-model").value = savedLlm.model;
+      const updateEngineChip = () => {
+        const cur = load(STORE.llm, {});
+        document.getElementById("engine-status").textContent = cur.url && cur.model ? `OLLAMA · ${cur.model.toUpperCase()}` : "LOCAL ENGINE · PRIVAT";
+      };
+      updateEngineChip();
+
+      document.getElementById("llm-save").addEventListener("click", () => {
+        save(STORE.llm, {
+          url: document.getElementById("llm-url").value.trim(),
+          model: document.getElementById("llm-model").value.trim()
+        });
+        updateEngineChip();
+      });
+
+      document.getElementById("export-all").addEventListener("click", () => {
+        const dump = { exportedAt: new Date().toISOString(), memory, goals, chatHistory };
+        const blob = new Blob([JSON.stringify(dump, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "sefkan-ai-private-backup.json";
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+
+      document.getElementById("wipe-all").addEventListener("click", () => {
+        if (!confirm("Slet al lokal hukommelse, mål og samtalehistorik fra denne browser?")) return;
+        Object.values(STORE).forEach((k) => localStorage.removeItem(k));
+        location.reload();
+      });
+    })();
+  </script>
+</body>
+</html>
