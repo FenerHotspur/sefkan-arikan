@@ -34,44 +34,25 @@ jobs:
       - name: Analyse
         run: |
           cd o; cat > /tmp/a.py <<'P'
-          import json,re,glob,xml.etree.ElementTree as ET,urllib.robotparser as rp
-          def sec(t): print("##",t)
-          for f in ("bibkk","bibfrb","bibhv"):
-              d=json.load(open(f+".json")); sec(f"{f} n={len(d)} keys={list(d[0])}")
-              if f=="bibkk":
-                  for e in d[:2]: print("##",json.dumps(e,ensure_ascii=False)[:1500])
-              from collections import Counter
-              c=Counter(x if isinstance(x,str) else str(x) for e in d for x in (e.get("categories") or [e.get("category")] )if x); print("##",c.most_common(30))
-              c=Counter(str(e.get("state")) for e in d); print("## state",c); print("## dates",min(e["date_time"]["start"] for e in d),max(e["date_time"]["start"] for e in d))
-          def lds(h):
-              return re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>',h,re.S)
-          for f in ("loppen","kbhallen","vega","cc","glyp","pump","amager","smk","huset","drkh"):
-              h=open(f+".html",errors="ignore").read(); L=lds(h)
-              sec(f"{f} len={len(h)} ld={len(L)} next={'__NEXT_DATA__' in h} rsc={'self.__next_f' in h} micro={h.count('schema.org/')}")
-              for x in L[:3]: print("##   LD",re.sub(r"\s+"," ",x)[:900])
-              m=re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>',h,re.S)
-              if m:
-                  print("##   NEXT",len(m[1])); j=json.loads(m[1]); 
-                  def walk(o,p="",d=0):
-                      if d>7: return
-                      if isinstance(o,list):
-                          if len(o)>8 and isinstance(o[0],dict): print("##   LIST",p,len(o),json.dumps(o[0],ensure_ascii=False)[:700]); return
-                          for i,x in enumerate(o[:6]): walk(x,p+f"[{i}]",d+1)
-                      elif isinstance(o,dict):
-                          for k,v in o.items(): walk(v,p+"."+k,d+1)
-                  walk(j.get("props",{}))
-              if f in("loppen","pump","amager","drkh","smk"):
-                  k=[m.start() for m in re.finditer(r'2027|jan(uar)?\b|2026-12',h)][:200]
-                  if k: q=k[len(k)//2]; print("##   HTML",re.sub(r"\s+"," ",h[max(0,q-700):q+500]))
-          for f in ("pumpwp","amagerwp"):
-              try: d=json.load(open(f+".json")); print("##",f,{k:v.get("rest_base") for k,v in d.items()})
-              except Exception as e: print("##",f,e)
-          for f in sorted(glob.glob("robots-*")):
-              t=open(f,errors="ignore").read(); r=rp.RobotFileParser(); r.parse(t.splitlines())
-              h=f[7:-4]; paths={"bibliotek.kk.dk":"/api/v1/events","fkb.dk":"/api/v1/events","hvidovrebib.dk":"/api/v1/events","vega.dk":"/kalender","kbhallen.dk":"/kalender/","www.goodnewsnetwork.org":"/feed/","reasonstobecheerful.world":"/feed/","www.nasa.gov":"/news-release/feed/","news.mit.edu":"/rss/feed","news.mongabay.com":"/feed/","videnskab.dk":"/feed/","stateofgreen.com":"/en/feed/","www.magasinetkbh.dk":"/rss.xml","www.goodgoodgood.co":"/articles/rss.xml","www.dr.dk":"/nyheder/service/feeds/viden","copenhagencontemporary.org":"/en/events/","glyptoteket.dk":"/kalender/","amagerbio.dk":"/","pumpehuset.dk":"/program/","www.smk.dk":"/kalender/"}
-              u="https://"+h+paths.get(h,"/"); print("## robots",u,r.can_fetch("SefkanEcosystemBot",u),r.crawl_delay("*"))
-          for i in range(1,14):
-              t=ET.parse(f"feed{i}.xml").getroot(); it=t.findall(".//item"); print("## FEED",i,t.findtext(".//channel/title"),len(it),"| ©",(t.findtext(".//channel/copyright") or "")[:200])
-              for x in it[:14]: print("##    ",(x.findtext("pubDate") or "")[:16],"|",(x.findtext("title") or "")[:140])
+          import json,re,html
+          J=lambda o,n=2500: print("##",json.dumps(o,ensure_ascii=False)[:n])
+          d=json.load(open("bibkk.json")); a=[e for e in d if e["state"]=="Active" and e["date_time"]["start"]>"2026-12-22"]
+          e=dict(a[5]); 
+          for k in("body","image","originalImage","organizer","description"): e.pop(k,None)
+          J(e)
+          import collections
+          for f in("bibkk","bibfrb","bibhv"):
+              d=json.load(open(f+".json"))
+              print("##",f,collections.Counter(json.dumps(x.get("ticket_categories"),ensure_ascii=False)[:120] for x in d).most_common(6)); print("##",collections.Counter(x for e in d for x in e["audiences"]).most_common(10)); print("##",collections.Counter(x["title"] for x in d if x["date_time"]["start"][:7] in("2026-12","2027-01")).most_common(45))
+          h=open("vega.html").read(); j=json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>',h,re.S)[1])["props"]["pageProps"]["initialEvents"]
+          print("## vega",{k:v for k,v in j.items() if k!="data"}); ev=j["data"][0]; print("##",list(ev)); J({k:v for k,v in ev.items() if k not in("venue","genre","secondaryGenre","content")},3500)
+          h=open("smk.html").read(); 
+          for m in list(re.finditer(r'"recurrences":\{"',h))[:1]: print("## SMK",re.sub(r"\s+"," ",h[max(0,m.start()-3000):m.start()+300]))
+          print("## smk scripts",[x[:200] for x in re.findall(r'<script[^>]*>(.{0,200})',h,re.S)][:25])
+          h=html.unescape(open("drkh.html").read()); m=re.search(r'"orderDate"',h); print("## DRKH",re.sub(r"\s+"," ",h[m.start()-3500:m.start()+300]))
+          h=open("amager.html").read(); i=h.index('id="concertcalendar_'); print("## AB",re.sub(r"\s+"," ",h[i:i+2600]))
+          h=open("loppen.html").read(); i=h.index('class="event teaser'); print("## LOP",re.sub(r"\s+"," ",h[i:i+1200]))
+          h=open("cc.html").read(); i=[m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]; print("## CC",len(i),h[i[0]-600:i[0]+600] if i else "")
+          h=open("glyp.html").read(); i=[m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]; print("## GL",len(i),h[i[0]-900:i[0]+500] if i else "")
           P
           python3 /tmp/a.py
