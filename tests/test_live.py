@@ -1,0 +1,122 @@
+"""Offline tests of the rules that keep the live data honest. Run: python3 -m unittest discover tests"""
+import datetime as dt
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import discover_city_events as city
+import discover_news as news
+import livelib
+import verify_city_updates as verify
+
+DAY = dt.timedelta(days=1)
+
+
+def event(source="vega", title="Koncert", days=1, **kw):
+    return city.record(source, source, title, f"https://x.dk/{title}-{days}", livelib.now().replace(hour=20, minute=0) + days * DAY, venue="Sal", kinds=["music"], **kw)
+
+
+class Sandbox(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        data = Path(self.dir.name)
+        for m in (mock.patch.object(livelib, "DATA", data), mock.patch.object(verify, "DATA", data)):
+            m.start()
+            self.addCleanup(m.stop)
+        self.addCleanup(self.dir.cleanup)
+        self.data = data
+
+    def run_city(self, sources):
+        with mock.patch.object(city, "SOURCES", {k: (k, "venue", fn) for k, fn in sources.items()}):
+            city.main()
+        return livelib.load("city_events.json", {})["events"], livelib.load("status/city.json", {})
+
+
+def broken():
+    raise RuntimeError("HTTP 503")
+    yield
+
+
+class City(Sandbox):
+    def test_failed_source_keeps_its_last_valid_events(self):
+        self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
+        events, status = self.run_city({"a": broken, "b": lambda: [event("b", "B"), event("b", "C")]})
+        self.assertEqual({e["title"] for e in events}, {"A", "B", "C"})
+        self.assertFalse(status["sources"]["a"]["ok"])
+        self.assertTrue(status["sources"]["b"]["ok"])
+
+    def test_empty_answer_counts_as_failure(self):
+        self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
+        events, status = self.run_city({"a": lambda: [], "b": lambda: [event("b", "B")]})
+        self.assertIn("A", {e["title"] for e in events})
+        self.assertFalse(status["sources"]["a"]["ok"])
+
+    def test_unchanged_data_is_not_written_again(self):
+        self.run_city({"a": lambda: [event("a", "A")]})
+        before = (self.data / "city_events.json").read_bytes(), (self.data / "status/city.json").read_bytes()
+        self.run_city({"a": lambda: [event("a", "A")]})
+        self.assertEqual(before, ((self.data / "city_events.json").read_bytes(), (self.data / "status/city.json").read_bytes()))
+
+    def test_nothing_at_all_leaves_the_dataset_untouched(self):
+        self.run_city({"a": lambda: [event("a", "A")]})
+        before = (self.data / "city_events.json").read_bytes()
+        (self.data / "x").touch()
+        with mock.patch.object(city, "load", lambda n, d: d), self.assertRaises(SystemExit):
+            self.run_city({"a": broken})
+        self.assertEqual(before, (self.data / "city_events.json").read_bytes())
+
+    def test_past_events_duplicates_and_repeats(self):
+        today = livelib.now().date().isoformat()
+        merged, dupes = city.merge([event(days=-1), event(days=1), event(days=1), event(days=3), event("loppen", "KONCERT!", days=1)], today)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(len(merged[0]["dates"]), 2)
+        self.assertEqual(dupes, 2)
+
+    def test_hidden_when_link_is_broken(self):
+        livelib._write(self.data / "status/links.json", {"broken_events": [event("a", "A")["url"]]})
+        events, _ = self.run_city({"a": lambda: [event("a", "A"), event("a", "B")]})
+        self.assertEqual([e["title"] for e in events], ["B"])
+
+    def test_midnight_means_time_not_announced_and_free_is_never_guessed(self):
+        r = city.record("a", "a", "X", "https://x.dk", dt.datetime(2027, 1, 23, tzinfo=livelib.CPH))
+        self.assertEqual(r["start"], "2027-01-23")
+        self.assertIsNone(r["free"])
+        self.assertTrue(event(price=city.price_of([0, 0]))["free"])
+
+
+class News(unittest.TestCase):
+    def test_block_list(self):
+        for bad in ("Two killed in attack", "Politisk strid om ny plan", "Eating walnuts can lower cholesterol", "Forsker advarer om fejl", "Good News in History, December 21"):
+            self.assertTrue(news.BLOCK.search(bad), bad)
+        for good in ("Return of otters to Kuala Lumpur’s Klang River", "73.000 ton sten skal få fisk tilbage i havet", "Dansk professor løser matematisk LEGO-gåde"):
+            self.assertFalse(news.BLOCK.search(good), good)
+
+    def test_undated_old_and_future_items_are_left_out(self):
+        rfc = lambda d: (livelib.now() + d).strftime("%a, %d %b %Y %H:%M:%S %z")
+        item = lambda title, date: f"<item><title>{title}</title><link>https://x.org/{title[:5]}</link>{f'<pubDate>{date}</pubDate>' if date else ''}</item>"
+        feed = "<rss><channel>" + item("Fresh story about otters", rfc(-DAY)) + item("Undated story here", None) + item("Older story about bees", rfc(-60 * DAY)) + item("Tomorrow never knows", rfc(2 * DAY)) + "</channel></rss>"
+        with mock.patch.object(news, "fetch", lambda u: feed.encode()):
+            got, total = news.collect("world", "x", ("X", "u", "en", "people", None))
+        self.assertEqual((len(got), total), (1, 4))
+
+
+class Honesty(unittest.TestCase):
+    def status(self, ok, change_h, success_h=1):
+        ago = lambda h: livelib.stamp(livelib.now() - dt.timedelta(hours=h))
+        return {"last_success": ago(success_h), "last_change": ago(change_h), "sources": {str(i): {"name": str(i), "ok": x} for i, x in enumerate(ok)}}
+
+    def test_states(self):
+        self.assertEqual(verify.state(self.status([1, 1, 1], 2))[0], "updated")
+        self.assertEqual(verify.state(self.status([1, 1, 1], 60))[0], "monitoring")
+        self.assertEqual(verify.state(self.status([1, 1, 1], 60, 40))[0], "attention")
+        self.assertEqual(verify.state(self.status([1, 0, 0], 2))[0], "attention")
+        self.assertEqual(verify.state(self.status([0, 0], 2))[0], "unavailable")
+        self.assertEqual(verify.state({})[0], "unavailable")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,35 @@
+name: Publish data
+description: Validate, commit only real changes, and redeploy the website when something was committed.
+inputs:
+  message:
+    description: Commit message
+    required: true
+  token:
+    description: GITHUB_TOKEN with contents and actions write access
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        MESSAGE: ${{ inputs.message }}
+        GH_TOKEN: ${{ inputs.token }}
+      run: |
+        python3 scripts/validate_data.py
+        python3 scripts/validate_live.py
+        git add data
+        if git diff --cached --quiet; then
+          echo "Nothing changed. No commit, no deployment."
+          exit 0
+        fi
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git commit -m "$MESSAGE [skip ci]"
+        # Someone may have pushed meanwhile. On a real conflict stop: the next run collects again.
+        for i in 1 2 3; do
+          git push && break
+          [ "$i" = 3 ] && exit 1
+          sleep 5; git pull --rebase
+        done
+        # Commits made with GITHUB_TOKEN start no workflow, so the deployment is requested explicitly.
+        if [ "$GITHUB_REF_NAME" = main ]; then gh workflow run deploy-pages.yml --ref main; fi

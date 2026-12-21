@@ -1,0 +1,41 @@
+name: World Live Update
+
+on:
+  schedule:
+    # Every 3 hours (UTC)
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+# All data jobs share one queue, so two runs never write at the same time.
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # A run may have waited in the queue: always start from the newest data.
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect good news
+        run: python3 scripts/discover_news.py
+
+      - name: Build the World Live Bar
+        run: python3 scripts/generate_live_feed.py
+
+      - uses: ./.github/actions/publish-data
+        with:
+          message: "chore(data): world and Denmark news"
+          token: ${{ github.token }}

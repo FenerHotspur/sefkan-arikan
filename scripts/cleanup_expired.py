@@ -28,9 +28,12 @@ def main():
                 pass
         active.append(ev)
 
-    if newly_archived:
+    # Weekly housekeeping happens here daily: archived records are dropped after half a year.
+    keep_from = (today - dt.timedelta(days=180)).isoformat()
+    kept = [e for e in archived if (e.get("date") or e.get("last_verified") or keep_from)[:10] >= keep_from]
+    if newly_archived or len(kept) != len(archived):
         data["events"] = active
-        data["archived"] = archived + newly_archived
+        data["archived"] = kept + newly_archived
         tmp = EVENTS_PATH + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)

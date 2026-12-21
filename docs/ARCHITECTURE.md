@@ -24,16 +24,15 @@ All cron schedules run in UTC with `Europe/Copenhagen` equivalents noted in each
 
 | Workflow | Schedule (UTC) | Permissions | Purpose |
 | --- | --- | --- | --- |
-| `discover-events.yml` | Every 6 hours (`0 */6 * * *`) | `contents: write` | Runs `discover_events.py`, validates schema, commits only changed verified data |
+| `city-discovery.yml`, `world-live-update.yml`, `weather-update.yml`, `site-health.yml` | See [LIVE_SYSTEM.md](LIVE_SYSTEM.md) | `contents: write`, `actions: write` | Live data and its audit |
 | `verify-and-cleanup.yml` | Daily `04:00` | `contents: write` | Archives expired dated events via `cleanup_expired.py`, preserves evergreen records |
-| `check-links.yml` | Daily `05:00` | `contents: read` | Checks external `source_url` availability via `check_links.py` |
 | `kungfu-research.yml` | Daily `06:00` | `contents: read` | Validates `kungfu.json` and `sources.json` schema and source URLs |
 | `weekly-recommendations.yml` | Sunday `07:00` | `contents: write` | Rebuilds `data/recommendations.json` for the homepage |
 | `deploy-pages.yml` | Push to `main` | `contents: read`, `pages: write`, `id-token: write` | Publishes the static site to GitHub Pages |
 
 ## Data Safety & Integrity Guarantees
 
-1. **Preserve on failure**: `discover_events.py` never replaces existing verified data with empty or failed responses.
+1. **Preserve on failure**: Collectors never replace existing verified data with empty or failed responses.
 2. **Validate before commit**: Data-writing workflows run `scripts/validate_data.py` before committing.
 3. **Provenance on every record**: Every record carries `source_url` and `last_verified`.
 4. **Least privilege**: Workflows only request `contents: write` when committing `data/*.json`.

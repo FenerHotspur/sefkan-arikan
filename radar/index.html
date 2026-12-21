@@ -6,10 +6,23 @@
   <title>SEFKAN DAILY RADAR — Copenhagen Activities &amp; Reports</title>
   <meta name="description" content="Automated daily curated summary of verified Copenhagen activities, exhibitions, concerts, cinema, Kung Fu, workshops, and social gatherings." />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
-  <link rel="stylesheet" href="../css/theme.css" />
+  <link rel="stylesheet" href="../css/theme.css?v=c75da4e5" />
+  <!-- live:head -->
+  <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="../css/live.css?v=70d9e591" />
+  <link rel="canonical" href="https://fenerhotspur.github.io/sefkan-arikan/radar/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sefkan Arıkan" />
+  <meta property="og:title" content="SEFKAN DAILY RADAR — Copenhagen Activities &amp; Reports" />
+  <meta property="og:description" content="Automated daily curated summary of verified Copenhagen activities, exhibitions, concerts, cinema, Kung Fu, workshops, and social gatherings." />
+  <meta property="og:url" content="https://fenerhotspur.github.io/sefkan-arikan/radar/" />
+  <meta property="og:image" content="https://fenerhotspur.github.io/sefkan-arikan/assets/editorial-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- /live:head -->
 </head>
 <body data-page-title-key="radar_title">
   <a class="skip-link" href="#main-content" data-i18n="skip_content">Skip to main content</a>
+  <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../index.html">
@@ -54,6 +67,10 @@
         </div>
         <div class="notice jade" id="radar-meta" aria-live="polite" style="margin-top:20px" data-i18n="radar_loading_meta">Loading latest daily radar report...</div>
       </div>
+    </section>
+
+    <section class="lv-band">
+      <div class="lv lv-wrap" data-live="health"></div>
     </section>
 
     <section class="section">
@@ -102,7 +119,7 @@
     </div>
   </footer>
 
-  <script src="../js/i18n.js"></script>
+  <script src="../js/i18n.js?v=6f2f39ca"></script>
   <script>
     (async () => {
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -173,5 +190,6 @@
       }
     })();
   </script>
+  <!-- live:script --><script src="../js/live.js?v=862b9179"></script><!-- /live:script -->
 </body>
 </html>

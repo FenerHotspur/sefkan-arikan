@@ -1,0 +1,18 @@
+{
+ "section": "weather",
+ "last_checked": "2026-12-21T17:42:08Z",
+ "last_success": "2026-12-21T17:42:08Z",
+ "last_change": "2026-12-21T17:42:08Z",
+ "counts": {
+  "total": 72
+ },
+ "sources": {
+  "open-meteo": {
+   "name": "Open-Meteo",
+   "ok": true,
+   "records": 72,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:08Z"
+  }
+ }
+}

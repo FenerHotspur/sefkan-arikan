@@ -1,53 +1,55 @@
 #!/usr/bin/env python3
-"""Check external URLs across JSON datasets for broken HTTP responses."""
+"""Check source links and write data/status/links.json.
+
+Curated links are reported. A city event whose page is gone (404/410 twice) is hidden by the next
+collection. Sites that refuse automated checks count as restricted, never as broken.
+"""
 import json
-import os
-import sys
+import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-UA = "Mozilla/5.0 (compatible; SefkanLinkChecker/1.0; +https://github.com/FenerHotspur/sefkan-arikan)"
+from livelib import DATA, UA, _write, load, now, stamp
 
-
-def collect_urls():
-    urls = set()
-    for fn in ("events.json", "kungfu.json"):
-        d = json.load(open(os.path.join(DATA, fn), encoding="utf-8"))
-        for list_key in ("events", "items"):
-            for rec in d.get(list_key, []):
-                u = rec.get("source_url")
-                if u:
-                    urls.add(u)
-    return sorted(urls)
+EVENT_LIMIT = 80  # the soonest events; the rest are checked as their date approaches
 
 
-def check_url(url: str) -> str:
-    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+def probe(url, method):
     try:
-        with urllib.request.urlopen(req, timeout=10) as r:
-            return f"OK {r.status}"
+        with urllib.request.urlopen(urllib.request.Request(url, method=method, headers={"User-Agent": UA}), timeout=15) as r:
+            return r.status
     except urllib.error.HTTPError as e:
-        # Some sites block HEAD (403/405); treat as reachable-but-restricted warning
-        if e.code in (403, 405, 429):
-            return f"WARN {e.code} (bot protection)"
-        return f"FAIL {e.code}"
-    except Exception as exc:
-        return f"WARN ({exc})"
+        return e.code
+    except Exception:
+        return 0
+
+
+def check(url):
+    code = probe(url, "HEAD")
+    if code in (404, 405, 410):  # some servers answer HEAD wrongly
+        time.sleep(2)
+        code = probe(url, "GET")
+    return "ok" if 200 <= code < 400 else "broken" if code in (404, 410) else "restricted"
 
 
 def main():
-    urls = collect_urls()
-    failures = 0
-    for u in urls:
-        status = check_url(u)
-        print(f"  {status:26s} {u}")
-        if status.startswith("FAIL"):
-            failures += 1
-    print(f"Checked {len(urls)} URLs, {failures} hard failures.")
-    if failures:
-        sys.exit(1)
+    curated = {r["source_url"] for name, k in (("events.json", "events"), ("kungfu.json", "items")) for r in load(name, {}).get(k, [])}
+    today = now().date().isoformat()
+    events = [e["url"] for e in load("city_events.json", {"events": []})["events"] if e["start"][:10] >= today][:EVENT_LIMIT]
+    # Links hidden earlier are checked again, so an event returns when its page does.
+    events = list(dict.fromkeys(events + load("status/links.json", {}).get("broken_events", [])))
+    urls = sorted(curated | set(events))
+    with ThreadPoolExecutor(6) as pool:
+        result = dict(zip(urls, pool.map(check, urls)))
+    doc = {"last_checked": stamp(), "checked": len(urls), "ok": sum(v == "ok" for v in result.values()),
+           "restricted": sorted(u for u in curated if result[u] == "restricted"),
+           "broken_curated": sorted(u for u in curated if result[u] == "broken"),
+           "broken_events": sorted(u for u in events if result[u] == "broken")}
+    _write(DATA / "status" / "links.json", doc)
+    print(json.dumps({k: v if not isinstance(v, list) else len(v) for k, v in doc.items()}))
+    for u in doc["broken_curated"]:
+        print(f"::warning::Broken curated link: {u}")
 
 
 if __name__ == "__main__":

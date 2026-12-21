@@ -1,0 +1,79 @@
+{
+ "section": "city",
+ "last_checked": "2026-12-21T17:42:25Z",
+ "last_success": "2026-12-21T17:42:25Z",
+ "last_change": "2026-12-21T17:42:25Z",
+ "counts": {
+  "total": 404,
+  "new": 404,
+  "updated": 0,
+  "expired_removed": 0,
+  "duplicates_merged": 3,
+  "broken_links_hidden": 0
+ },
+ "sources": {
+  "kk-bibliotek": {
+   "name": "Københavns Biblioteker",
+   "ok": true,
+   "records": 168,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "frb-bibliotek": {
+   "name": "Frederiksberg Bibliotek",
+   "ok": true,
+   "records": 61,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "hvidovre-bibliotek": {
+   "name": "Hvidovre Bibliotekerne",
+   "ok": true,
+   "records": 48,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "vega": {
+   "name": "VEGA",
+   "ok": true,
+   "records": 25,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "kbhallen": {
+   "name": "K.B. Hallen",
+   "ok": true,
+   "records": 22,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "loppen": {
+   "name": "Loppen",
+   "ok": true,
+   "records": 32,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "drkoncerthuset": {
+   "name": "DR Koncerthuset",
+   "ok": true,
+   "records": 216,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "amagerbio": {
+   "name": "Amager Bio & BETA",
+   "ok": true,
+   "records": 66,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  },
+  "smk": {
+   "name": "SMK",
+   "ok": true,
+   "records": 76,
+   "error": null,
+   "last_ok": "2026-12-21T17:42:25Z"
+  }
+ }
+}

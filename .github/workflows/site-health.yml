@@ -1,0 +1,49 @@
+name: Site Health
+
+on:
+  schedule:
+    # Twice a day (UTC): link check and full audit against the live website
+    - cron: "23 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+# All data jobs share one queue, so two runs never write at the same time.
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # A run may have waited in the queue: always start from the newest data.
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check links
+        run: python3 scripts/check_links.py
+
+      - name: Verify that sections and website are really updated
+        id: audit
+        continue-on-error: true
+        run: python3 scripts/verify_city_updates.py --live https://fenerhotspur.github.io/sefkan-arikan
+
+      - uses: ./.github/actions/publish-data
+        with:
+          message: "chore(data): site health report"
+          token: ${{ github.token }}
+
+      - name: Report a section that needs attention
+        if: steps.audit.outcome == 'failure'
+        run: |
+          echo "::error::A section needs attention. The table in the run summary shows which one and why."
+          exit 1
