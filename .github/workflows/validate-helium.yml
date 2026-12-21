@@ -1,0 +1,34 @@
+name: Validate Helium
+
+on:
+  push:
+    paths:
+      - "data/helium.json"
+      - "helium.html"
+      - "js/helium.js"
+      - "prompts/**"
+      - "worker/**"
+      - "scripts/validate_helium.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate content and check for keys
+        run: python3 scripts/validate_helium.py
+
+      - name: Test private server
+        working-directory: worker
+        run: npm ci && npm test

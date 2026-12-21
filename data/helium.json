@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-21",
+  "review_status": "Afventer menneskelig gennemgang",
+  "author_attribution": "Sefkan Arıkan – udarbejdet med AI-hjælp",
+  "profiles": [
+    { "id": "helium", "title": "Helium", "text": "Varm samtale om det, der fylder.", "greeting": "Hej, hvor dejligt at høre fra dig. Hvordan har du det i dag?", "instructions": "Brug din almindelige, varme samtalestil.", "style": "warm, soft and calm, like a good friend who listens", "gemini_voice": "Sulafat", "openai_voice": "marin" },
+    { "id": "ro", "title": "Ro", "text": "Stress, uro og en pause midt på dagen.", "greeting": "Hej. Lad os tage det helt roligt. Hvad fylder mest lige nu?", "instructions": "Fokus er ro og stresshåndtering. Brug få ord og lavt tempo. Tilbyd én kort øvelse, når jeg er klar til det.", "style": "very calm, gentle and slow", "gemini_voice": "Vindemiatrix", "openai_voice": "marin" },
+    { "id": "fokus", "title": "Fokus", "text": "Kom i gang med én ting ad gangen.", "greeting": "Hej. Hvad vil du gerne have din opmærksomhed på i dag?", "instructions": "Fokus er koncentration, motivation og disciplin. Hjælp mig med at vælge én opgave og et første skridt på højst fem minutter. Vær klar og venlig, aldrig hård, og respektér træthed.", "style": "clear, warm and steady", "gemini_voice": "Despina", "openai_voice": "cedar" },
+    { "id": "refleksion", "title": "Refleksion", "text": "Sortér følelser, tanker og fakta.", "greeting": "Hej. Er der en tanke eller en situation, du gerne vil se nærmere på?", "instructions": "Fokus er refleksion. Hjælp mig stille med at skille følelse, tanke og fakta ad, og undersøg andre mulige forklaringer. Giv kun råd, hvis jeg beder om det.", "style": "thoughtful, soft and unhurried", "gemini_voice": "Achernar", "openai_voice": "marin" },
+    { "id": "aften", "title": "Aften", "text": "Læg dagen fra dig.", "greeting": "Godaften. Dagen er ved at være slut. Hvad har du lyst til at lægge fra dig?", "instructions": "Fokus er aftenro. Tal ekstra stille og kort. Begynd ikke på problemløsning, men tilbyd at tage det op i morgen. Lov ikke søvn.", "style": "very soft, quiet and slow, evening mood", "gemini_voice": "Achernar", "openai_voice": "marin" }
+  ],
+  "sessions": [
+    { "id": "mindfulness", "title": "Mindfulness", "goal": "Land i nuet", "steps": [
+      ["Find en stilling, der er behagelig. Du kan lukke øjnene eller lade blikket hvile på et punkt.", 20],
+      ["Mærk, hvor kroppen har kontakt med stolen eller gulvet. Du behøver ikke ændre noget.", 40],
+      ["Læg mærke til lydene omkring dig. Lad dem komme og gå.", 50],
+      ["Læg mærke til din vejrtrækning, præcis som den er. Find det sted, hvor du mærker den tydeligst.", 60],
+      ["Når tankerne vandrer, er det helt naturligt. Læg mærke til det, og vend stille tilbage.", 40],
+      ["Bevæg fingre og tæer. Åbn øjnene, når du er klar, og se dig roligt omkring.", 15] ], "after": "Hvad lagde du mærke til?" },
+    { "id": "meditation", "title": "Guidet meditation", "goal": "Ro og fordybelse", "steps": [
+      ["Sæt eller læg dig godt til rette. De næste minutter er der ikke noget, du skal nå.", 30],
+      ["Træk vejret roligt ind, og lad udåndingen være lang og blød. Gør det tre gange i dit eget tempo.", 40],
+      ["Mærk panden, kæben og skuldrene. Er der noget, som har lyst til at give lidt slip?", 60],
+      ["Flyt opmærksomheden til brystet og maven. Mærk bevægelsen, når du trækker vejret.", 70],
+      ["Lad opmærksomheden glide ned gennem benene til fødderne. Mærk tyngden.", 60],
+      ["Mærk nu hele kroppen på én gang. Du er her, og det er nok.", 80],
+      ["Kommer der en tanke, så se den som en sky på himlen. Du behøver ikke følge efter den.", 90],
+      ["Nu lader jeg dig være lidt i stilheden.", 60],
+      ["Mærk underlaget igen. Bevæg hænder og fødder, og vend tilbage i dit eget tempo.", 30] ], "after": "Hvordan føles det at være tilbage?" },
+    { "id": "afslapning", "title": "Mental afslapning", "goal": "Slip spænding i krop og hoved", "steps": [
+      ["Læg det fra dig, du har i hænderne. Spring de steder over, hvor du har ondt.", 25],
+      ["Knyt hænderne let. Hold et øjeblik.", 5],
+      ["Og giv slip. Mærk forskellen.", 40],
+      ["Løft skuldrene lidt op mod ørerne.", 5],
+      ["Lad dem falde ned igen, helt af sig selv.", 40],
+      ["Lad panden blive glat. Lad kæben hænge en lille smule.", 50],
+      ["Pres fødderne let mod underlaget.", 5],
+      ["Slip, og mærk, hvordan benene bliver tungere.", 45],
+      ["Forestil dig, at dagens opgaver ligger på et bord ved siden af dig. De bliver liggende, og du kan tage dem igen senere.", 70],
+      ["Tag den ro med, der er. Også hvis den kun er lille.", 20] ], "after": "Er der et sted i kroppen, der føles anderledes nu?" },
+    { "id": "andedraet", "title": "Åndedrætsbevidsthed", "goal": "Et roligt holdepunkt", "steps": [
+      ["Læg mærke til, at du trækker vejret. Det sker helt af sig selv. Bliver du svimmel eller utilpas, så stop, og kig dig omkring.", 40],
+      ["Hvor mærker du det bedst? Ved næsen, i brystet eller i maven? Bliv der.", 50],
+      ["Læg eventuelt en hånd på maven, og mærk den bevæge sig.", 45],
+      ["Lad udåndingen blive en anelse længere end indåndingen, hvis det føles rart.", 60],
+      ["Giv slip på det hele, og lad kroppen selv trække vejret.", 45] ], "after": "Hvordan er tempoet i dig nu?" },
+    { "id": "visualisering", "title": "Positiv visualisering", "goal": "Forbered dig på en situation", "steps": [
+      ["Tænk på en situation, du gerne vil møde lidt mere roligt. Vælg noget overkommeligt.", 30],
+      ["Forestil dig situationen. Hvor er du? Hvad kan du se og høre?", 60],
+      ["Se dig selv være til stede på en måde, du kan stå inde for. Du behøver ikke være perfekt.", 60],
+      ["Hvad er den første lille ting, du gør? Se det ske i roligt tempo.", 60],
+      ["Måske går noget anderledes end planlagt. Se dig selv holde en kort pause og fortsætte.", 60],
+      ["Hvilket ord vil du gerne tage med fra det, du så?", 30] ], "after": "Hvad er ét lille skridt, du kan tage i virkeligheden?" },
+    { "id": "koncentration", "title": "Fokustræning", "goal": "Øv dig i at vende tilbage", "steps": [
+      ["Find en lille ting i rummet, og lad blikket hvile på den.", 20],
+      ["Læg mærke til farven, formen og lyset. Er der en detalje, du ikke så først?", 60],
+      ["Tæl dine udåndinger fra én til ti. Mister du tallet, begynder du bare forfra ved én.", 90],
+      ["Når tankerne stikker af, så sig stille: tanke. Og vend tilbage. Det er selve træningen.", 60],
+      ["Tænk på én opgave, der venter. Hvad er det første, helt konkrete skridt?", 40] ], "after": "Hvad vil du give din opmærksomhed som det næste?" },
+    { "id": "taknemmelighed", "title": "Taknemmelighed", "goal": "Få øje på det, der også er godt", "steps": [
+      ["Tag et øjeblik, hvor du ikke skal præstere noget.", 30],
+      ["Tænk på noget småt fra i dag, som var rart. En kop kaffe, lidt lys eller en venlig besked.", 60],
+      ["Hvad gjorde det rart? Mærk efter, om det kan føles et sted i kroppen.", 50],
+      ["Er der et menneske, du sætter pris på? Hvad har personen betydet for dig?", 60],
+      ["Hvad har du selv gjort i dag, som fortjener et lille tak?", 50],
+      ["Det svære må gerne være der samtidig. Begge dele kan være sandt.", 20] ], "after": "Er der noget af det, du har lyst til at sige højt til nogen?" },
+    { "id": "restitution", "title": "Efter en lang dag", "goal": "Læg dagen fra dig", "steps": [
+      ["Du er nået hertil. Mere behøver du ikke nå lige nu.", 40],
+      ["Lad dagen passere stille forbi, som landskabet uden for et togvindue. Du behøver ikke stå af.", 70],
+      ["Er der noget, du stadig bærer på? Giv det ét ord, og læg det på hylden til i morgen.", 60],
+      ["Mærk hovedet, skuldrene, ryggen og benene. Lad underlaget bære dig.", 80],
+      ["Sig til dig selv: Jeg gjorde, hvad jeg kunne i dag. Eller find ord, der passer bedre til dig.", 50],
+      ["Nu er der bare ro. Du må gerne blive her.", 60] ], "after": "Hvad har du brug for resten af aftenen?" }
+  ]
+}

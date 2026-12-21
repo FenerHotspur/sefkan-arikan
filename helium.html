@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helium: stemmesamtale — Sefkan Arıkan</title>
+  <meta name="description" content="Mental træningsmakker med stemme: samtaler, guidede øvelser og private notater på dansk." />
+  <meta name="robots" content="noindex" />
+  <!-- Adressen på mellemserveren (worker/). Tom, indtil den er sat op. Nøgler må aldrig stå her. -->
+  <meta name="helium-server" content="" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/helium.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="container hdr-in">
+      <a class="brand" href="./index.html"><span class="seal-mark" aria-hidden="true"></span><span>Sefkan Arıkan · Helium</span></a>
+      <nav class="nav" aria-label="Hovednavigation">
+        <a href="#ovelser">Øvelser</a>
+        <a href="#gemt">Gemte samtaler</a>
+        <a href="#profil">Min profil</a>
+        <a href="./toolbox.html">Værktøjskasse</a>
+        <a class="urgent" href="#akut">Akut hjælp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="talk container" aria-labelledby="talkTitle">
+      <div class="stage">
+        <h1 id="talkTitle">Tal med Helium</h1>
+        <div class="orb" id="orb" data-state="idle"><span id="orbText">Klar</span></div>
+        <p class="status" id="status" role="status"></p>
+        <div class="row center">
+          <button class="btn" type="button" id="start">Start samtale</button>
+          <button class="btn secondary" type="button" id="stop" hidden>Stop</button>
+          <button class="btn secondary" type="button" id="save" hidden>Gem samtale</button>
+          <button class="btn secondary" type="button" id="fresh" hidden>Ny samtale</button>
+        </div>
+        <p class="fine">Helium er en AI og ikke en psykolog. Den kan tage fejl.</p>
+      </div>
+
+      <div class="side">
+        <fieldset>
+          <legend>Profil</legend>
+          <div class="choices" id="profiles"></div>
+        </fieldset>
+        <fieldset>
+          <legend>AI</legend>
+          <div class="choices three" id="providers"></div>
+          <p class="fine" id="providerNote"></p>
+        </fieldset>
+        <div class="crisis" id="crisis" role="alert" hidden>
+          <strong>Er du i fare lige nu?</strong>
+          <p>Ring <a href="tel:112">112</a>. Du kan også ringe til Livslinien på <a href="tel:+4570201201">70 201 201</a>. Vær sammen med et menneske, du er tryg ved.</p>
+        </div>
+        <ol class="log" id="log" aria-label="Samtalen"></ol>
+        <form class="write" id="write">
+          <label class="sr" for="text">Skriv i stedet for at tale</label>
+          <input id="text" type="text" maxlength="2000" placeholder="Skriv i stedet for at tale" autocomplete="off" disabled />
+          <button class="btn secondary" type="submit" id="send" disabled>Send</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="band" id="ovelser">
+      <div class="container">
+        <h2>Guidede øvelser</h2>
+        <p class="band-sub">Læses højt med rigtige pauser. Virker gratis uden AI. Brug dem aldrig, mens du kører bil.</p>
+        <div class="player" id="player" hidden>
+          <h3 id="playTitle"></h3>
+          <p class="line" id="playLine"></p>
+          <p class="fine" id="playInfo"></p>
+          <div class="row"><button class="btn" type="button" id="playNext">Næste trin</button><button class="btn secondary" type="button" id="playStop">Stop</button></div>
+        </div>
+        <ul class="sessions" id="sessions"></ul>
+      </div>
+    </section>
+
+    <section class="band" id="andre">
+      <div class="container">
+        <h2>Brug Helium i din egen AI-app</h2>
+        <p class="band-sub">Knappen kopierer Heliums instruktion og åbner appen. Sæt den ind som første besked, og slå så appens egen stemmefunktion til.</p>
+        <div class="row" id="apps"></div>
+        <p class="status" id="appStatus" role="status"></p>
+      </div>
+    </section>
+
+    <section class="band" id="gemt">
+      <div class="container">
+        <h2>Gemte samtaler</h2>
+        <p class="band-sub">Ligger kun i denne browser, aldrig på GitHub. Andre, der bruger samme enhed, kan læse dem.</p>
+        <p class="empty" id="savedEmpty">Du har ikke gemt nogen samtaler endnu. Tryk på "Gem samtale", når du har talt med Helium.</p>
+        <ul class="saved" id="saved"></ul>
+        <div class="row">
+          <button class="btn secondary" type="button" id="backup">Hent sikkerhedskopi</button>
+          <label class="btn secondary file">Indlæs sikkerhedskopi<input type="file" id="restore" accept="application/json,.json" /></label>
+        </div>
+        <p class="status" id="savedStatus" role="status"></p>
+      </div>
+    </section>
+
+    <section class="band" id="profil">
+      <div class="container two">
+        <form id="userForm">
+          <h2>Min profil</h2>
+          <p class="band-sub">Gemmes i denne browser og sendes kun med til den AI, du taler med.</p>
+          <label>Navn<input name="name" maxlength="40" autocomplete="given-name" /></label>
+          <label>Sprog<select name="language"><option value="da">Dansk</option><option value="tr">Tyrkisk</option><option value="en">Engelsk</option></select></label>
+          <label>Energi i dag<select name="energy"><option value="">Ikke valgt</option><option value="lav">Lav</option><option value="middel">Middel</option><option value="hoj">Høj</option></select></label>
+          <label>Det vil jeg gerne arbejde med<textarea name="about" maxlength="400" rows="3"></textarea></label>
+          <label>Oplæsning<select name="voice"><option value="device">Enhedens stemme (gratis)</option><option value="natural">Naturlig stemme (Gemini)</option></select></label>
+          <div class="row"><button class="btn" type="submit">Gem profil</button></div>
+          <p class="status" id="userStatus" role="status"></p>
+        </form>
+        <form id="serverForm">
+          <h2>Forbindelse</h2>
+          <p class="band-sub">Kun til dig. Skriv aldrig en API-nøgle her; den hører til i Cloudflare.</p>
+          <label>Serverens adresse<input name="server" type="url" placeholder="https://helium-stemme.….workers.dev" autocomplete="off" /></label>
+          <label>Adgangskode<input name="code" type="password" autocomplete="current-password" /></label>
+          <label class="check"><input name="remember" type="checkbox" /> Husk koden på denne enhed</label>
+          <div class="row"><button class="btn" type="submit">Forbind</button><button class="btn secondary" type="button" id="forget">Slet alt på denne enhed</button></div>
+          <p class="status" id="serverStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="band" id="akut">
+      <div class="container two">
+        <div>
+          <h2>Akut hjælp</h2>
+          <p class="big"><a href="tel:112">112</a> ved akut fare</p>
+          <p class="big"><a href="tel:+4570201201">70 201 201</a> Livslinien, også for pårørende</p>
+          <p><a href="https://www.livslinien.dk/" target="_blank" rel="noopener noreferrer">Åbningstider og chat</a> · Er du i et andet land, så brug det lokale nødnummer.</p>
+        </div>
+        <div>
+          <h2>Privatliv</h2>
+          <p>Det, du siger, sendes til den AI, du har valgt. Taler du med Gemini eller Claude, kan browseren også sende lyden til Apple eller Google for at skrive den ned. Udbyderne kan gemme data efter deres egne vilkår. Del ikke CPR-nummer eller oplysninger om andre.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container"><a href="./index.html">Til forsiden</a></footer>
+  <audio id="audio"></audio>
+  <noscript><p class="container">Siden kræver JavaScript.</p></noscript>
+  <script src="./js/helium.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "helium-stemme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "wrangler": "^4.40.0"
+  }
+}

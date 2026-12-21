@@ -1,0 +1,26 @@
+name = "helium-stemme"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+# Nøgler og adgangskode må ALDRIG stå her. De tilføjes som "Secrets" i Cloudflare (se README.md).
+[vars]
+ALLOWED_ORIGIN = "https://fenerhotspur.github.io"
+GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_TTS_MODEL = "gemini-3.8-flash-lite-tts"
+OPENAI_LIVE_MODEL = "gpt-realtime-2.1-mini"
+CLAUDE_MODEL = "claude-haiku-5-5"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+fallthrough = true
+
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 30, period = 60 }
+
+[observability]
+enabled = false
