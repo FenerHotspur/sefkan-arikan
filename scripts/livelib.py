@@ -53,7 +53,11 @@ def fetch(url, tries=3, timeout=30):
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read()
-                return gzip.decompress(body) if r.headers.get("Content-Encoding") == "gzip" else body
+                body = gzip.decompress(body) if r.headers.get("Content-Encoding") == "gzip" else body
+                if len(body) < 40_000 and b"One moment, please" in body:
+                    error = "the site asks for a browser check, which is respected and not bypassed"
+                    break
+                return body
         except urllib.error.HTTPError as e:
             error = f"HTTP {e.code}"
             if e.code in (400, 401, 403, 404, 410):
@@ -114,7 +118,7 @@ def save_status(section, changed, sources, counts):
         "last_change": t if changed else old.get("last_change"),
         "counts": counts if changed or not old else {**counts, "new": old["counts"].get("new", 0)},
         "sources": {
-            k: {**s, "last_ok": t if s["ok"] else (old.get("sources", {}).get(k) or {}).get("last_ok")}
+            k: {**s, "last_ok": t if s["ok"] and not s.get("resting") else (old.get("sources", {}).get(k) or {}).get("last_ok")}
             for k, s in sources.items()
         },
     }

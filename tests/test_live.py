@@ -30,6 +30,11 @@ class Sandbox(unittest.TestCase):
         self.addCleanup(self.dir.cleanup)
         self.data = data
 
+    def no_rest(self):
+        m = mock.patch.dict(city.REST, {"venue": 0})
+        m.start()
+        self.addCleanup(m.stop)
+
     def run_city(self, sources):
         with mock.patch.object(city, "SOURCES", {k: (k, "venue", fn) for k, fn in sources.items()}):
             city.main()
@@ -43,6 +48,7 @@ def broken():
 
 class City(Sandbox):
     def test_failed_source_keeps_its_last_valid_events(self):
+        self.no_rest()
         self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
         events, status = self.run_city({"a": broken, "b": lambda: [event("b", "B"), event("b", "C")]})
         self.assertEqual({e["title"] for e in events}, {"A", "B", "C"})
@@ -50,6 +56,7 @@ class City(Sandbox):
         self.assertTrue(status["sources"]["b"]["ok"])
 
     def test_empty_answer_counts_as_failure(self):
+        self.no_rest()
         self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
         events, status = self.run_city({"a": lambda: [], "b": lambda: [event("b", "B")]})
         self.assertIn("A", {e["title"] for e in events})
@@ -62,6 +69,7 @@ class City(Sandbox):
         self.assertEqual(before, ((self.data / "city_events.json").read_bytes(), (self.data / "status/city.json").read_bytes()))
 
     def test_nothing_at_all_leaves_the_dataset_untouched(self):
+        self.no_rest()
         self.run_city({"a": lambda: [event("a", "A")]})
         before = (self.data / "city_events.json").read_bytes()
         (self.data / "x").touch()
@@ -79,6 +87,29 @@ class City(Sandbox):
     def test_hidden_when_link_is_broken(self):
         livelib._write(self.data / "status/links.json", {"broken_events": [event("a", "A")["url"]]})
         events, _ = self.run_city({"a": lambda: [event("a", "A"), event("a", "B")]})
+        self.assertEqual([e["title"] for e in events], ["B"])
+
+    def test_venue_is_left_in_peace_after_a_successful_visit(self):
+        calls = []
+        def source():
+            calls.append(1)
+            return [event("a", "A")]
+        self.run_city({"a": source})
+        events, status = self.run_city({"a": source})
+        self.assertEqual((len(calls), len(events), status["sources"]["a"]["ok"]), (1, 1, True))
+        doc = livelib.load("status/city.json", {})
+        doc["sources"]["a"]["last_ok"] = livelib.stamp(livelib.now() - dt.timedelta(hours=11))
+        livelib._write(self.data / "status/city.json", doc)
+        self.run_city({"a": source})
+        self.assertEqual(len(calls), 2)
+
+    def test_long_unverified_events_disappear(self):
+        self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
+        doc = livelib.load("city_events.json", {})
+        for e in doc["events"]:
+            e["last_verified"] = (livelib.now() - 15 * DAY).date().isoformat()
+        livelib._write(self.data / "city_events.json", doc)
+        events, _ = self.run_city({"a": broken, "b": lambda: [event("b", "B")]})
         self.assertEqual([e["title"] for e in events], ["B"])
 
     def test_midnight_means_time_not_announced_and_free_is_never_guessed(self):

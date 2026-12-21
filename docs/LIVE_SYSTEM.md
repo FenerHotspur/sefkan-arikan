@@ -35,6 +35,7 @@ GitHub starts scheduled runs when it has capacity. Delays of hours happen, and a
 ## Rules
 
 - A failing source is retried, recorded and skipped. Its last valid records stay until they expire. Empty answers count as failures.
+- The library API is read every run. Venue pages are read again only 10 hours after a successful visit. A browser check ("One moment, please") is respected, never bypassed. An event nobody could confirm for 14 days is removed.
 - Unchanged data is not written. A status file is refreshed at most every 6 hours when nothing changed.
 - Midnight in a source means "time not announced", so only the date is shown. A price or "free" is shown only when the organiser states it.
 - Headlines pass a block list (conflict, crime, politics, fear, health promises). City planning is labelled "City news", not good news. Headlines are not translated or rewritten.

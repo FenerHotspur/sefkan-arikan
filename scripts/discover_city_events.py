@@ -18,6 +18,9 @@ LIBRARIES = {
     "hvidovre-bibliotek": ("Hvidovre Bibliotekerne", "https://hvidovrebib.dk"),
 }
 HORIZON = {"library": 45, "venue": 240}  # days ahead
+# Venue programmes change slowly, so their pages are read about twice a day. The library API is made for frequent use.
+REST = {"library": 0, "venue": 10}  # hours after a successful visit
+MAX_UNVERIFIED = 14  # days: an event nobody has confirmed for this long is no longer shown
 TOPICS = {
     "music": r"musik|koncert|jazz|\bkor\b|fællessang|morgensang|synger|\bdj\b|opera|orkester|symfoni|concert|music",
     "culture": r"kunst|udstilling|film|teater|forestilling|litteratur|forfatter|digt|poesi|performance|show|art\b|exhibition|omvisning|guided tour|historie|museum|foredrag|debat",
@@ -253,9 +256,17 @@ def main():
     today = t.date().isoformat()
     old = load("city_events.json", {"events": []})["events"]
     broken = set(load("status/links.json", {}).get("broken_events", []))
+    visited = load("status/city.json", {}).get("sources", {})
+    oldest = (t.date() - dt.timedelta(days=MAX_UNVERIFIED)).isoformat()
     fresh, sources = [], {}
     for sid, (name, kind, fn) in SOURCES.items():
         limit = (t.date() + dt.timedelta(days=HORIZON[kind])).isoformat()
+        kept = [r for r in old if r["source"] == sid and r["last_verified"] >= oldest]
+        seen = visited.get(sid, {})
+        if kept and seen.get("ok") and seen.get("last_ok") and (t - parse_iso(seen["last_ok"])).total_seconds() < REST[kind] * 3600:
+            fresh += kept
+            sources[sid] = {"name": name, "ok": True, "records": len(kept), "error": None, "resting": True}
+            continue
         try:
             got = [r for r in fn() if today <= r["start"][:10] <= limit and r["title"] and r["url"].startswith("https://")]
             if not got:
@@ -263,14 +274,13 @@ def main():
             fresh += got
             sources[sid] = {"name": name, "ok": True, "records": len(got), "error": None}
         except Exception as e:
-            kept = [r for r in old if r["source"] == sid]
             fresh += kept
             sources[sid] = {"name": name, "ok": False, "records": len(kept), "error": f"{type(e).__name__}: {e}"[:160]}
 
     events, dupes = merge(fresh, today)
     events = [e for e in events if e["url"] not in broken]
     before = {e["id"]: e for e in old}
-    verified = {sid for sid, s in sources.items() if s["ok"]}
+    verified = {sid for sid, s in sources.items() if s["ok"] and not s.get("resting")}
     for e in events:
         prev = before.get(e["id"])
         e["last_verified"] = today if e["source"] in verified else (prev or {}).get("last_verified", today)
