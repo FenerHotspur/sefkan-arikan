@@ -222,7 +222,8 @@ def merge(records, today):
             g["_d"][d["start"]] = d
     out = []
     for g in groups.values():
-        dates = [g["_d"][s] for s in sorted(g.pop("_d"))][:12]
+        by_start = g.pop("_d")
+        dates = [by_start[x] for x in sorted(by_start)][:12]
         if not dates:
             continue
         g.update(start=dates[0]["start"], end=dates[0]["end"], url=dates[0]["url"], dates=dates if len(dates) > 1 else None)

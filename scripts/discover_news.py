@@ -15,8 +15,8 @@ from livelib import CPH, fetch, key, load, now, parse_iso, save, save_status, te
 # Conflict, crime, politics, fear, adult themes, health promises and formats that are not news.
 BLOCK = re.compile(r"""\b(kill|dead(?!line)|death|die[sd]?\b|dying|murder|war\b|wars\b|attack|terror|abus|rape|assault|gun|shoot|prison|jail|crime|victim
 |crisis|crash|disaster|threat|scandal|lawsuit|sued|trump|biden|putin|israel|gaza|palestin|ukrain|russia|election|congress|minister|sex|stripper|drug\b|suicid
-|horoscope|good\ news\ in\ history|what\ we.re\ reading|commentary|podcast|sponsored|quiz|sale\b|deal\b|can\ lower|cures?\b|performance\ data|apod|webinar|extinct
-|død|dræb|krig|angreb|vold|misbrug|fængsl|kriminal|terror|krise|trussel|truer|skandal|minister|politiker|valg\b|folketing|regering|kritik|kritis|fejl|risik
+|horoscope|good\ news\ in\ history|what\ we.re\ reading|commentary|podcast|sponsored|quiz\w*|sale\b|deal\b|can\ lower|cures?\b|performance\ data|apod|webinar|extinct|pollut|cancer|estrang|illegal|cop\d\d|imagined|partnerships\ released
+|død|julequiz|eksploder|arktis|politisk|datingprogram|dræb|krig|angreb|vold|misbrug|fængsl|kriminal|terror|krise|trussel|truer|skandal|minister|politiker|valg\b|folketing|regering|kritik|kritis|fejl|risik
 |advar|frygt|skræm|undskyld|aflys|aflyst|forsinke|droppe|graven|på\ vej\ ned|gået\ glip|problem|hug\b|lukke|konkurs|hacker|analyse|live\b|debat|kræft|syg\b|sygdom|spændt|forsvar|ulv\b)""", re.I | re.X)
 
 WORLD = {
@@ -33,7 +33,7 @@ DENMARK = {
                      r"\bnyt?\b|\bnye\b|grøn|træ(er|kron)|\bpark|plads|åbner|havnebad|fordoble|genåbn|bilfri|cykel|bolig"),
     "videnskab": ("Videnskab.dk", "https://videnskab.dk/feed/", "da", "science", r"dansk|danmark|københavn|aarhus|aalborg|odense|dtu\b"),
     "stateofgreen": ("State of Green", "https://stateofgreen.com/en/feed/", "en", "nature", r"denmark|danish|copenhagen|aarhus|odense"),
-    "dr-viden": ("DR Viden", "https://www.dr.dk/nyheder/service/feeds/viden", "da", "science", r"redde|tilbage i|forskere|gennembrud|rekord|succes|opdage|grønnere|for første gang"),
+    "dr-viden": ("DR Viden", "https://www.dr.dk/nyheder/service/feeds/viden", "da", "science", r"redde|tilbage i|forskere|gennembrud|rekord|succes|opdage|for første gang"),
     "dr-kultur": ("DR Kultur", "https://www.dr.dk/nyheder/service/feeds/kultur", "da", "culture", r"rekord|vinder|pris(en|er)?\b|succes|genåbn|åbner|hædre|jubilæum|hyld"),
 }
 MAX_AGE = {"world": 14, "denmark": 45}
