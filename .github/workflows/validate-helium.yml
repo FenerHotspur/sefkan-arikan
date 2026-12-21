@@ -5,8 +5,9 @@ on:
     paths:
       - "data/helium.json"
       - "helium.html"
-      - "js/helium.js"
-      - "css/helium.css"
+      - "index.html"
+      - "js/**"
+      - "css/**"
       - "prompts/**"
       - "worker/**"
       - "scripts/validate_helium.py"

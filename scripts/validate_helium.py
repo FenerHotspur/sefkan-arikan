@@ -29,9 +29,11 @@ def main() -> int:
         assert "112" in text and "70 201 201" in text, f"Missing crisis numbers in {name}"
 
     # Browsers cache files for minutes. A content hash keeps the page and its code in step.
-    for name in ("css/helium.css", "js/helium.js"):
-        version = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8]
-        assert f"./{name}?v={version}" in page, f"helium.html must load {name}?v={version}"
+    for host, assets in (("helium.html", ("css/helium.css", "js/helium.js")), ("index.html", ("css/editorial.css", "js/editorial.js"))):
+        html = (ROOT / host).read_text(encoding="utf-8")
+        for name in assets:
+            version = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8]
+            assert f"{name}?v={version}" in html, f"{host} must load {name}?v={version}"
 
     for name in subprocess.run(["git", "ls-files", "-co", "--exclude-standard"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.splitlines():
         path = ROOT / name
