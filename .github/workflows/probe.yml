@@ -1,0 +1,93 @@
+name: Source probe (temporary)
+on:
+  push:
+    branches: ["world-live"]
+    paths: [".github/workflows/probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe
+        run: |
+          UA="Mozilla/5.0 (compatible; SefkanEcosystemBot/1.0; +https://github.com/FenerHotspur/sefkan-arikan)"
+          while read -r n u; do
+            [ -z "$u" ] && continue
+            c=$(curl -sSL -m 25 -A "$UA" -o /tmp/o -w '%{http_code} %{content_type} %{size_download}' "$u" 2>&1 | tail -1)
+            ld=$(grep -oE '"@type" *: *\[?"[A-Za-z]*Event"' /tmp/o | wc -l)
+            it=$(grep -oE '<item[ >]|<entry[ >]|BEGIN:VEVENT' /tmp/o | wc -l)
+            echo "## $n | $c | ldEvent=$ld items=$it | $(tr -d '\n' </tmp/o | head -c 160)"
+          done <<'U'
+          bib-kk https://bibliotek.kk.dk/api/v1/events
+          bib-frb https://fkb.dk/api/v1/events
+          bib-hvidovre https://hvidovrebib.dk/api/v1/events
+          vega https://vega.dk/kalender
+          vega2 https://www.vega.dk/
+          loppen https://loppen.dk/
+          loppen-tribe https://loppen.dk/wp-json/tribe/events/v1/events
+          pumpehuset https://pumpehuset.dk/program/
+          pumpehuset-wp https://pumpehuset.dk/wp-json/
+          rust https://rust.dk/program/
+          amager-bio https://amagerbio.dk/
+          huset https://huset-kbh.dk/
+          huset-tribe https://huset-kbh.dk/wp-json/tribe/events/v1/events
+          alice https://alicecph.com/
+          alice-tribe https://alicecph.com/wp-json/tribe/events/v1/events
+          jazzhusmontmartre https://jazzhusmontmartre.dk/
+          royalarena https://www.royalarena.dk/kalender
+          kbhallen https://kbhallen.dk/kalender/
+          tivoli https://www.tivoli.dk/program
+          drkoncert https://drkoncerthuset.dk/kalender/
+          kglteater https://kglteater.dk/det-sker/
+          absalon https://absaloncph.dk/kalender/
+          absalon-tribe https://absaloncph.dk/wp-json/tribe/events/v1/events
+          cinemateket https://www.dfi.dk/cinemateket/biograf/alle-film
+          smk https://www.smk.dk/kalender/
+          louisiana https://louisiana.dk/kalender/
+          copcontemp https://copenhagencontemporary.org/en/events/
+          glyptoteket https://glyptoteket.dk/kalender/
+          natmus https://natmus.dk/kalender/
+          bymuseum https://cphmuseum.kk.dk/kalender
+          kbhkultur https://kulturhusene.kk.dk/
+          kk-oplev https://www.kk.dk/nyheder
+          kk-rss https://www.kk.dk/rss.xml
+          visitcph https://www.visitcopenhagen.com/copenhagen/activities/events
+          visitcph-da https://www.visitcopenhagen.dk/koebenhavn/planlaeg-din-tur/begivenheder
+          kultunaut https://www.kultunaut.dk/perl/arrlist/type-nynaut?Area=Kbh.
+          billetto https://billetto.dk/search?text=copenhagen
+          luma https://lu.ma/copenhagen
+          meetup https://www.meetup.com/find/?location=dk--Copenhagen&source=EVENTS
+          eventbrite https://www.eventbrite.dk/d/denmark--copenhagen/events/
+          aok https://www.aok.dk/
+          gnn https://www.goodnewsnetwork.org/feed/
+          positive https://www.positive.news/feed/
+          cheerful https://reasonstobecheerful.world/feed/
+          upside https://www.theguardian.com/world/series/the-upside/rss
+          nasa https://www.nasa.gov/feed/
+          nasa-news https://www.nasa.gov/news-release/feed/
+          esa https://www.esa.int/rssfeed/Our_Activities/Space_News
+          unnews-culture https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml
+          unnews-sdg https://news.un.org/feed/subscribe/en/news/topic/sdgs/feed/rss.xml
+          mitnews https://news.mit.edu/rss/feed
+          unesco https://www.unesco.org/en/rss.xml
+          goodgood https://www.goodgoodgood.co/articles/rss.xml
+          mongabay https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=happy-upbeat-environmental
+          dr-kultur https://www.dr.dk/nyheder/service/feeds/kultur
+          dr-viden https://www.dr.dk/nyheder/service/feeds/viden
+          dr-seneste https://www.dr.dk/nyheder/service/feeds/senestenyt
+          ku https://nyheder.ku.dk/alle_nyheder/?get_rss=1
+          ku-en https://news.ku.dk/all_news/?get_rss=1
+          dtu https://www.dtu.dk/nyheder/rss
+          au https://newsroom.au.dk/rss
+          videnskab https://videnskab.dk/feed/
+          videnskab2 https://videnskab.dk/rss
+          stateofgreen https://stateofgreen.com/en/feed/
+          sciencenordic https://www.sciencenordic.com/rss
+          naturstyrelsen https://naturstyrelsen.dk/rss
+          kum https://kum.dk/rss
+          magasinetkbh https://www.magasinetkbh.dk/rss.xml
+          magasinetkbh2 https://magasinetkbh.dk/feed
+          cphpost https://cphpost.dk/feed/
+          openmeteo https://api.open-meteo.com/v1/forecast?latitude=55.6761&longitude=12.5683&current=temperature_2m
+          U
