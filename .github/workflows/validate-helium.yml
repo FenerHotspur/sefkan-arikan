@@ -6,6 +6,7 @@ on:
       - "data/helium.json"
       - "helium.html"
       - "js/helium.js"
+      - "css/helium.css"
       - "prompts/**"
       - "worker/**"
       - "scripts/validate_helium.py"

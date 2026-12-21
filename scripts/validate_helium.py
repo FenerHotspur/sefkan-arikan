@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Validate Helium: profiles, guided sessions, crisis numbers, and that no API keys are committed."""
+import hashlib
 import json
 import re
 import subprocess
@@ -26,6 +27,11 @@ def main() -> int:
     page = (ROOT / "helium.html").read_text(encoding="utf-8")
     for text, name in ((prompt, "prompt"), (page, "helium.html")):
         assert "112" in text and "70 201 201" in text, f"Missing crisis numbers in {name}"
+
+    # Browsers cache files for minutes. A content hash keeps the page and its code in step.
+    for name in ("css/helium.css", "js/helium.js"):
+        version = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8]
+        assert f"./{name}?v={version}" in page, f"helium.html must load {name}?v={version}"
 
     for name in subprocess.run(["git", "ls-files", "-co", "--exclude-standard"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.splitlines():
         path = ROOT / name
