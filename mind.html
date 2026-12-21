@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Human Mind Project — Sefkan Arıkan</title>
+  <meta name="description" content="A calm, scientifically grounded editorial library exploring philosophy, meditation, psychology, mental discipline, and practical daily exercises." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --paper: #FFFFFF;
+      --ink: #1E1D1B;
+      --muted: #5F5B54;
+      --line: #E6E0D6;
+      --jade: #2F5D50;
+      --jade-soft: #EEF4F1;
+      --seal: #A63429;
+      --seal-soft: #F9EFED;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: var(--jade); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+
+    /* Header */
+    .hdr { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 244, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .hdr-in { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 14px; flex-wrap: wrap; padding-block: 8px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+    .seal-mark { width: 10px; height: 10px; background: var(--seal); display: inline-block; }
+    .nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-size: 0.85rem; }
+    .nav a:hover { color: var(--ink); text-decoration: none; }
+    .langs { display: inline-flex; border: 1px solid var(--line); background: var(--paper); padding: 2px; gap: 2px; }
+    .lang-btn { border: 0; background: transparent; padding: 4px 10px; font-size: 0.78rem; color: var(--muted); }
+    .lang-btn.active { background: var(--ink); color: #fff; font-weight: 500; }
+
+    /* Hero */
+    .hero { padding: 82px 0 64px; border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 0.76rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--seal); margin-bottom: 14px; display: block; font-weight: 500; }
+    h1 { font-family: var(--serif); font-size: clamp(2.8rem, 5.6vw, 4.8rem); line-height: 1.02; font-weight: 500; max-width: 18ch; }
+    .hero p { margin-top: 20px; max-width: 60ch; color: var(--muted); font-size: 1.06rem; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 22px; background: var(--jade); border: 1px solid var(--jade); color: #fff; font-size: 0.9rem; font-weight: 500; }
+    .btn:hover { background: #244a3f; text-decoration: none; }
+    .btn.secondary { background: var(--paper); border-color: var(--line); color: var(--ink); }
+    .btn.secondary:hover { border-color: var(--ink); }
+    .btn.danger { background: var(--paper); border-color: #d6b6b2; color: var(--seal); }
+
+    .safety-banner { margin-top: 30px; padding: 14px 18px; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--seal); font-size: 0.88rem; color: var(--muted); max-width: 72ch; }
+
+    /* Sections */
+    .band { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .band-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+    .band h2 { font-family: var(--serif); font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 500; line-height: 1.08; }
+    .band-sub { max-width: 52ch; color: var(--muted); font-size: 0.94rem; }
+
+    /* Grids */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .card { background: var(--paper); border: 1px solid var(--line); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+    .card h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; line-height: 1.15; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.78rem; color: var(--muted); }
+    .ev-badge { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; font-size: 0.74rem; font-weight: 600; background: var(--jade-soft); color: var(--jade); border: 1px solid #cce0d7; }
+    .ev-badge.trad { background: var(--seal-soft); color: var(--seal); border-color: #ebd0cc; }
+    .detail-box { padding: 12px 14px; background: var(--bg); border-left: 2px solid var(--jade); font-size: 0.87rem; color: var(--ink); }
+    .limit-note { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+
+    /* Evidence legend */
+    .ev-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .ev-chip { background: var(--paper); border: 1px solid var(--line); padding: 6px 12px; font-size: 0.8rem; color: var(--muted); }
+    .ev-chip strong { color: var(--ink); margin-right: 4px; }
+
+    /* Filter bar */
+    .controls { display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+    .search { width: 100%; max-width: 420px; min-height: 44px; padding: 0 14px; background: var(--paper); border: 1px solid var(--line); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab { padding: 7px 14px; border: 1px solid var(--line); background: var(--paper); font-size: 0.84rem; color: var(--muted); }
+    .tab.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+    /* Daily Dashboard */
+    .timer-display { font-family: var(--serif); font-size: 3.4rem; font-weight: 500; line-height: 1; margin: 12px 0; font-variant-numeric: tabular-nums; }
+    .timer-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .preset { padding: 5px 12px; border: 1px solid var(--line); background: var(--bg); font-size: 0.82rem; }
+    .preset.active { border-color: var(--jade); background: var(--jade-soft); color: var(--jade); font-weight: 500; }
+    .journal-area { width: 100%; min-height: 108px; padding: 12px; border: 1px solid var(--line); background: var(--bg); resize: vertical; }
+    .habit-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+    .privacy-note { font-size: 0.78rem; color: var(--jade); }
+
+    /* Crisis table */
+    table { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); background: var(--bg); }
+
+    footer { padding: 40px 0; font-size: 0.84rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    @media (max-width: 960px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 660px) { .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; } table { display: block; overflow-x: auto; } }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="container hdr-in">
+      <a class="brand" href="./index.html"><span class="seal-mark" aria-hidden="true"></span><span>Sefkan Arıkan · Human Mind</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="./index.html" data-i18n="nav_home">Home</a>
+        <a href="#minds" data-i18n="nav_minds">Great Minds</a>
+        <a href="#practice" data-i18n="nav_practice">Practice</a>
+        <a href="#daily" data-i18n="nav_daily">Daily Space</a>
+        <a href="#journeys" data-i18n="nav_journeys">Journeys</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
+        <div class="langs" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" type="button" data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="tr">TR</button>
+          <button class="lang-btn" type="button" data-lang="da">DA</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="kicker" data-i18n="kicker">The Human Mind Project · Editorial Knowledge Library</span>
+        <h1 data-i18n="hero_title">Where timeless wisdom meets responsible science.</h1>
+        <p data-i18n="hero_lead">Practical ways to understand yourself, build mental resilience, steady your attention, and cultivate calm discipline — clearly separating scientific evidence from philosophical and spiritual traditions.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#minds" data-i18n="cta_minds">Explore Great Minds</a>
+          <a class="btn secondary" href="#daily" data-i18n="cta_daily">Open Daily Training Space</a>
+        </div>
+        <div class="safety-banner" data-i18n="safety">Educational material only — not medical care, psychotherapy, diagnosis, or crisis intervention. Never stop prescribed medication without speaking with a qualified clinician.</div>
+      </div>
+    </section>
+
+    <section class="band" id="pillars">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="p_kicker">01 / Core Framework</span>
+            <h2 data-i18n="p_title">Six Pillars &amp; Evidence Guide</h2>
+          </div>
+          <p class="band-sub" data-i18n="p_sub">Every entry in this library identifies both its origin and its evidence level (A–E).</p>
+        </div>
+        <div class="ev-legend" id="evLegend"></div>
+        <div class="grid-3" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <section class="band" id="minds">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="m_kicker">02 / Historical &amp; Scientific Library</span>
+            <h2 data-i18n="m_title">The Great Minds</h2>
+          </div>
+          <p class="band-sub" data-i18n="m_sub">Filter by tradition or search thinkers, concepts, and evidence levels. Zero invented quotations.</p>
+        </div>
+        <div class="controls">
+          <input id="mindSearch" class="search" type="search" placeholder="Search thinker, philosophy, or concept..." aria-label="Search Great Minds" />
+          <div id="traditionTabs" class="tabs" role="tablist" aria-label="Traditions"></div>
+        </div>
+        <div id="mindsGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <section class="band" id="practice">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="ex_kicker">03 / Practical Mental Training Center</span>
+            <h2 data-i18n="ex_title">Guided Beginner Exercises</h2>
+          </div>
+          <p class="band-sub" data-i18n="ex_sub">Gentle, accessible practices with clear steps, duration, and safety boundaries.</p>
+        </div>
+        <div id="exercisesGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <section class="band" id="daily">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="d_kicker">04 / Private On-Device Space</span>
+            <h2 data-i18n="d_title">Daily Mental Training Dashboard</h2>
+          </div>
+          <p class="band-sub privacy-note" data-i18n="d_privacy">Privacy first: no account required. Your journal and habits stay exclusively in your browser's localStorage and are never transmitted.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div>
+              <h3 data-i18n="timer_title">Meditation &amp; Focus Timer</h3>
+              <div class="timer-presets" id="timerPresets">
+                <button class="preset active" type="button" data-min="3">3 min</button>
+                <button class="preset" type="button" data-min="5">5 min</button>
+                <button class="preset" type="button" data-min="10">10 min</button>
+                <button class="preset" type="button" data-min="25">25 min</button>
+              </div>
+              <div class="timer-display" id="timerDisplay">03:00</div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button class="btn" type="button" id="timerToggle" data-i18n="t_start">Start</button>
+                <button class="btn secondary" type="button" id="timerReset" data-i18n="t_reset">Reset</button>
+              </div>
+            </div>
+            <div class="detail-box" id="dailyLessonBox"></div>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3 data-i18n="j_title">Daily Reflection &amp; Gratitude Journal</h3>
+              <p style="margin-bottom:10px;" data-i18n="j_sub">Saved privately on this device only.</p>
+              <textarea id="journalInput" class="journal-area" placeholder="One thing I learned, one thing I am grateful for, one calm step for tomorrow..."></textarea>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+                <button class="btn" type="button" id="saveJournalBtn" data-i18n="j_save">Save Locally</button>
+                <button class="btn secondary" type="button" id="exportJournalBtn" data-i18n="j_export">Export JSON</button>
+                <button class="btn danger" type="button" id="clearJournalBtn" data-i18n="j_clear">Clear Data</button>
+              </div>
+              <div id="journalStatus" style="margin-top:8px;font-size:0.82rem;color:var(--jade);" aria-live="polite"></div>
+            </div>
+            <div>
+              <h4 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);margin-bottom:6px;" data-i18n="hab_title">Today's Gentle Habits</h4>
+              <div id="habitsList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="journeys">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="jr_kicker">05 / Optional Self-Paced Paths</span>
+            <h2 data-i18n="jr_title">Learning Journeys</h2>
+          </div>
+          <p class="band-sub" data-i18n="jr_sub">Educational explorations at your own pace — not guaranteed treatment timelines.</p>
+        </div>
+        <div id="journeysGrid" class="grid-4"></div>
+      </div>
+    </section>
+
+    <section class="band" id="support">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="kicker" data-i18n="s_kicker">06 / Human Safety &amp; Crisis Resources</span>
+            <h2 data-i18n="s_title">When You Need Immediate Support</h2>
+          </div>
+          <p class="band-sub" data-i18n="s_sub">This website cannot provide emergency intervention. If you or someone else is in immediate danger, contact local emergency services right away.</p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Country / Region</th>
+              <th>Service</th>
+              <th>Number</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody id="crisisBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>Sefkan Arıkan · The Human Mind Project (Static, Privacy-First, Zero Tracking)</span>
+    <span><a href="./index.html">Back to main site</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {
+          nav_home: "Home", nav_minds: "Great Minds", nav_practice: "Practice", nav_daily: "Daily Space", nav_journeys: "Journeys", nav_support: "Support",
+          kicker: "The Human Mind Project · Editorial Knowledge Library",
+          hero_title: "Where timeless wisdom meets responsible science.",
+          hero_lead: "Practical ways to understand yourself, build mental resilience, steady your attention, and cultivate calm discipline — clearly separating scientific evidence from philosophical and spiritual traditions.",
+          cta_minds: "Explore Great Minds", cta_daily: "Open Daily Training Space",
+          safety: "Educational material only — not medical care, psychotherapy, diagnosis, or crisis intervention. Never stop prescribed medication without speaking with a qualified clinician.",
+          p_kicker: "01 / Core Framework", p_title: "Six Pillars & Evidence Guide", p_sub: "Every entry in this library identifies both its origin and its evidence level (A–E).",
+          m_kicker: "02 / Historical & Scientific Library", m_title: "The Great Minds", m_sub: "Filter by tradition or search thinkers, concepts, and evidence levels. Zero invented quotations.",
+          ex_kicker: "03 / Practical Mental Training Center", ex_title: "Guided Beginner Exercises", ex_sub: "Gentle, accessible practices with clear steps, duration, and safety boundaries.",
+          d_kicker: "04 / Private On-Device Space", d_title: "Daily Mental Training Dashboard", d_privacy: "Privacy first: no account required. Your journal and habits stay exclusively in your browser's localStorage and are never transmitted.",
+          timer_title: "Meditation & Focus Timer", t_start: "Start", t_pause: "Pause", t_reset: "Reset",
+          j_title: "Daily Reflection & Gratitude Journal", j_sub: "Saved privately on this device only.", j_save: "Save Locally", j_export: "Export JSON", j_clear: "Clear Data", hab_title: "Today's Gentle Habits",
+          jr_kicker: "05 / Optional Self-Paced Paths", jr_title: "Learning Journeys", jr_sub: "Educational explorations at your own pace — not guaranteed treatment timelines.",
+          s_kicker: "06 / Human Safety & Crisis Resources", s_title: "When You Need Immediate Support", s_sub: "This website cannot provide emergency intervention. If you or someone else is in immediate danger, contact local emergency services right away.",
+          all: "All Traditions", practice_lbl: "Everyday Practice", science_lbl: "Modern Context", limit_lbl: "Limitation", source_lbl: "Verified Reference ↗", lesson_lbl: "Daily Philosophical Lesson",
+          saved_ok: "Saved privately to this browser.", cleared_ok: "Local journal & habits cleared.", search_ph: "Search thinker, philosophy, or concept..."
+        },
+        tr: {
+          nav_home: "Ana Sayfa", nav_minds: "Büyük Zihinler", nav_practice: "Pratik", nav_daily: "Günlük Alan", nav_journeys: "Yolculuklar", nav_support: "Destek",
+          kicker: "İnsan Zihni Projesi · Editoryal Bilgi Kütüphanesi",
+          hero_title: "Zamansız bilgeliğin sorumlu bilimle buluştuğu yer.",
+          hero_lead: "Kendinizi tanımanın, zihinsel dayanıklılık geliştirmenin, dikkati toplamanın ve sakin disiplin kurmanın pratik yolları — bilimsel kanıtı felsefi ve manevi geleneklerden açıkça ayırarak.",
+          cta_minds: "Büyük Zihinleri Keşfet", cta_daily: "Günlük Çalışma Alanı",
+          safety: "Yalnızca eğitsel içeriktir — tıbbi tedavi, psikoterapi, teşhis veya kriz müdahalesi değildir. Reçeteli ilaçları bir uzmana danışmadan bırakmayın.",
+          p_kicker: "01 / Temel Çerçeve", p_title: "Altı Sütun ve Kanıt Rehberi", p_sub: "Kütüphanedeki her içerik hem kökenini hem de kanıt düzeyini (A–E) açıkça belirtir.",
+          m_kicker: "02 / Tarihsel ve Bilimsel Kütüphane", m_title: "Büyük Zihinler", m_sub: "Geleneğe göre filtreleyin veya düşünür, kavram ve kanıt düzeyine göre arayın. Uydurma alıntı yoktur.",
+          ex_kicker: "03 / Pratik Zihinsel Antrenman Merkezi", ex_title: "Rehberli Başlangıç Egzersizleri", ex_sub: "Açık adımlar, süre ve güvenlik sınırlarıyla nazik ve erişilebilir uygulamalar.",
+          d_kicker: "04 / Gizli Cihaz-İçi Alan", d_title: "Günlük Zihinsel Antrenman Panosu", d_privacy: "Önce gizlilik: hesap gerekmez. Günlüğünüz ve alışkanlıklarınız yalnızca tarayıcınızda (localStorage) tutulur ve asla dışarı gönderilmez.",
+          timer_title: "Meditasyon ve Odaklanma Zamanlayıcısı", t_start: "Başlat", t_pause: "Duraklat", t_reset: "Sıfırla",
+          j_title: "Günlük Yansıtma ve Şükran Günlüğü", j_sub: "Yalnızca bu cihazda gizlice saklanır.", j_save: "Yerel Kaydet", j_export: "JSON Dışa Aktar", j_clear: "Verileri Sil", hab_title: "Bugünün Nazik Alışkanlıkları",
+          jr_kicker: "05 / İsteğe Bağlı Öğrenme Yolları", jr_title: "Öğrenme Yolculukları", jr_sub: "Kendi hızınızda eğitsel keşifler — kesin tedavi takvimleri değildir.",
+          s_kicker: "06 / Güvenlik ve Kriz Destek Kaynakları", s_title: "Acil Desteğe İhtiyaç Duyduğunuzda", s_sub: "Bu site acil müdahale sağlayamaz. Siz veya bir başkası acil tehlikedeyse derhal 112 veya yerel acil servislere başvurun.",
+          all: "Tüm Gelenekler", practice_lbl: "Günlük Uygulama", science_lbl: "Modern Bağlam", limit_lbl: "Sınırlılık", source_lbl: "Doğrulanmış Kaynak ↗", lesson_lbl: "Günün Felsefi Dersi",
+          saved_ok: "Bu tarayıcıda gizlice kaydedildi.", cleared_ok: "Yerel günlük ve alışkanlıklar silindi.", search_ph: "Düşünür, felsefe veya kavram ara..."
+        },
+        da: {
+          nav_home: "Hjem", nav_minds: "Store Tænkere", nav_practice: "Øvelser", nav_daily: "Dagligt Rum", nav_journeys: "Forløb", nav_support: "Støtte",
+          kicker: "The Human Mind Project · Redaktionelt Vidensbibliotek",
+          hero_title: "Hvor tidløs visdom møder ansvarlig videnskab.",
+          hero_lead: "Praktiske måder at forstå dig selv, opbygge mental modstandskraft, samle opmærksomheden og skabe rolig disciplin — med klar skelnen mellem evidens og filosofi.",
+          cta_minds: "Udforsk Store Tænkere", cta_daily: "Åbn Dagligt Træningsrum",
+          safety: "Kun undervisningsmateriale — ikke lægebehandling, psykoterapi, diagnose eller krisehjælp.",
+          p_kicker: "01 / Kerneramme", p_title: "Seks Søjler & Evidensguide", p_sub: "Hvert opslag angiver både oprindelse og evidensniveau (A–E).",
+          m_kicker: "02 / Historisk & Videnskabeligt Bibliotek", m_title: "De Store Tænkere", m_sub: "Filtrér efter tradition eller søg efter tænkere og begreber.",
+          ex_kicker: "03 / Praktisk Mental Træning", ex_title: "Guidede Begynderøvelser", ex_sub: "Rolige, tilgængelige øvelser med klare sikkerhedsgrænser.",
+          d_kicker: "04 / Privat Lokalt Rum", d_title: "Dagligt Træningsdashboard", d_privacy: "Privatliv først: ingen konto. Din dagbog bliver udelukkende i din browsers localStorage.",
+          timer_title: "Meditation & Fokus Timer", t_start: "Start", t_pause: "Pause", t_reset: "Nulstil",
+          j_title: "Daglig Refleksion & Taknemmelighed", j_sub: "Gemmes kun lokalt på denne enhed.", j_save: "Gem Lokalt", j_export: "Eksportér JSON", j_clear: "Slet Data", hab_title: "Dagens Vaner",
+          jr_kicker: "05 / Selvstyrede Forløb", jr_title: "Læringsrejser", jr_sub: "Uddannelsesforløb i dit eget tempo — ikke garanti for behandling.",
+          s_kicker: "06 / Sikkerhed & Krisestøtte", s_title: "Når Du Har Brug for Akut Hjælp", s_sub: "Ved akut fare, kontakt altid 112 eller lokale nødtjenester.",
+          all: "Alle Traditioner", practice_lbl: "Daglig Praksis", science_lbl: "Moderne Kontekst", limit_lbl: "Begrænsning", source_lbl: "Verificeret Kilde ↗", lesson_lbl: "Dagens Filosofiske Lære",
+          saved_ok: "Gemt lokalt i denne browser.", cleared_ok: "Lokale data er slettet.", search_ph: "Søg tænker, filosofi eller begreb..."
+        }
+      };
+
+      const HABITS = [
+        { id: "breath", en: "3 min calm breathing", tr: "3 dk sakin nefes", da: "3 min rolig vejrtrækning" },
+        { id: "focus", en: "25 min single-task focus", tr: "25 dk tek görev odağı", da: "25 min fokusblok" },
+        { id: "walk", en: "Short screen-free walk", tr: "Kısa ekransız yürüyüş", da: "Kort gåtur uden skærm" },
+        { id: "reflect", en: "Evening gratitude note", tr: "Akşam şükran notu", da: "Aftentaknemmelighed" }
+      ];
+
+      const urlLang = new URLSearchParams(location.search).get("lang");
+      let lang = (["en", "tr", "da"].includes(urlLang) ? urlLang : (localStorage.getItem("sefkan_lang") || "en"));
+      if (!["en", "tr", "da"].includes(lang)) lang = "en";
+
+      let data = null;
+      let activeTrad = "all";
+      let query = "";
+      let timerTotal = 180;
+      let timerLeft = 180;
+      let timerId = null;
+
+      const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c]);
+      const pick = (obj, field) => (lang === "tr" && obj[field + "_tr"]) ? obj[field + "_tr"] : obj[field + "_en"];
+
+      function applyStatic() {
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+        document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+        document.getElementById("mindSearch").placeholder = t("search_ph");
+        document.getElementById("timerToggle").textContent = timerId ? t("t_pause") : t("t_start");
+      }
+
+      function renderPillars() {
+        if (!data) return;
+        document.getElementById("evLegend").innerHTML = data.evidence_levels.map(e => {
+          const lbl = lang === "tr" ? e.label_tr : (lang === "da" ? e.label_da : e.label_en);
+          return `<span class="ev-chip"><strong>${esc(e.code)}</strong>${esc(lbl)}</span>`;
+        }).join("");
+        document.getElementById("pillarsGrid").innerHTML = data.pillars.map((p, i) => {
+          const name = lang === "tr" ? p.tr : (lang === "da" ? p.da : p.en);
+          return `<div class="card"><span class="kicker" style="margin:0;">0${i + 1}</span><h3>${esc(name)}</h3></div>`;
+        }).join("");
+      }
+
+      function renderTabs() {
+        if (!data) return;
+        const bar = document.getElementById("traditionTabs");
+        const items = [{ id: "all", label: t("all") }, ...data.traditions.map(tr => ({
+          id: tr.id, label: lang === "tr" ? tr.tr : (lang === "da" ? tr.da : tr.en)
+        }))];
+        bar.innerHTML = items.map(it => `<button class="tab ${activeTrad === it.id ? "active" : ""}" type="button" data-trad="${esc(it.id)}">${esc(it.label)}</button>`).join("");
+        bar.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", () => {
+          activeTrad = btn.dataset.trad;
+          renderTabs();
+          renderMinds();
+        }));
+      }
+
+      function renderMinds() {
+        if (!data) return;
+        const q = query.trim().toLowerCase();
+        const filtered = data.minds.filter(m => {
+          if (activeTrad !== "all" && m.tradition !== activeTrad) return false;
+          if (!q) return true;
+          return [m.name, m.focus, m.summary_en, m.summary_tr, m.evidence].join(" ").toLowerCase().includes(q);
+        });
+        document.getElementById("mindsGrid").innerHTML = filtered.map(m => {
+          const isTrad = ["C", "D", "E"].includes(m.evidence);
+          return `
+            <article class="card">
+              <div>
+                <div class="meta-row" style="margin-bottom:8px;">
+                  <span>${esc(m.period)} · ${esc(m.reading_min)} min</span>
+                  <span class="ev-badge ${isTrad ? "trad" : ""}">Evidence ${esc(m.evidence)}</span>
+                </div>
+                <h3>${esc(m.name)}</h3>
+                <p style="color:var(--jade);font-size:0.84rem;margin:4px 0 10px;">${esc(m.focus)}</p>
+                <p>${esc(pick(m, "summary"))}</p>
+                <div class="detail-box" style="margin-top:12px;">
+                  <strong>${esc(t("practice_lbl"))}:</strong> ${esc(pick(m, "practice"))}
+                </div>
+                <p style="margin-top:10px;font-size:0.84rem;"><strong>${esc(t("science_lbl"))}:</strong> ${esc(pick(m, "science_note"))}</p>
+                <p class="limit-note" style="margin-top:6px;"><strong>${esc(t("limit_lbl"))}:</strong> ${esc(pick(m, "limitation"))}</p>
+              </div>
+              <a href="${esc(m.source_url)}" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;margin-top:8px;">${esc(t("source_lbl"))}</a>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function renderExercises() {
+        if (!data) return;
+        document.getElementById("exercisesGrid").innerHTML = data.exercises.map(ex => `
+          <article class="card">
+            <div>
+              <div class="meta-row" style="margin-bottom:8px;">
+                <span>${esc(ex.category)} · ${esc(ex.duration)} · ${esc(ex.difficulty)}</span>
+                <span class="ev-badge ${["C","D","E"].includes(ex.evidence) ? "trad" : ""}">Evidence ${esc(ex.evidence)}</span>
+              </div>
+              <h3>${esc(pick(ex, "title"))}</h3>
+              <p style="margin-top:8px;">${esc(pick(ex, "steps"))}</p>
+              <p class="limit-note" style="margin-top:10px;">${esc(pick(ex, "limit"))}</p>
+            </div>
+            <a href="${esc(ex.source_url)}" target="_blank" rel="noopener noreferrer" style="font-size:0.82rem;">${esc(t("source_lbl"))}</a>
+          </article>
+        `).join("");
+      }
+
+      function renderDailyLesson() {
+        if (!data || !data.minds.length) return;
+        const now = new Date();
+        const doy = Math.floor((Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) - Date.UTC(now.getUTCFullYear(), 0, 0)) / 86400000);
+        const m = data.minds[doy % data.minds.length];
+        document.getElementById("dailyLessonBox").innerHTML = `
+          <strong>${esc(t("lesson_lbl"))} — ${esc(m.name)}</strong><br/>
+          ${esc(pick(m, "practice"))}
+        `;
+      }
+
+      function renderJourneys() {
+        if (!data) return;
+        document.getElementById("journeysGrid").innerHTML = data.journeys.map(j => `
+          <div class="card">
+            <span class="kicker" style="margin:0;">${esc(j.days)} days</span>
+            <h3 style="font-size:1.32rem;">${esc(pick(j, "title"))}</h3>
+            <p style="font-size:0.86rem;">${esc(pick(j, "desc"))}</p>
+          </div>
+        `).join("");
+      }
+
+      function renderCrisis() {
+        if (!data) return;
+        document.getElementById("crisisBody").innerHTML = data.crisis_support.map(c => `
+          <tr>
+            <td><strong>${esc(c.country)}</strong></td>
+            <td>${esc(c.service)}</td>
+            <td><strong>${esc(c.number)}</strong></td>
+            <td>${esc(c.note)} — <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+          </tr>
+        `).join("");
+      }
+
+      function renderHabits() {
+        const key = "hm_habits_" + new Date().toISOString().slice(0, 10);
+        let state = {};
+        try { state = JSON.parse(localStorage.getItem(key) || "{}"); } catch (_) {}
+        document.getElementById("habitsList").innerHTML = HABITS.map(h => {
+          const lbl = lang === "tr" ? h.tr : (lang === "da" ? h.da : h.en);
+          return `<label class="habit-row"><input type="checkbox" data-hab="${h.id}" ${state[h.id] ? "checked" : ""} /> <span>${esc(lbl)}</span></label>`;
+        }).join("");
+        document.querySelectorAll("[data-hab]").forEach(cb => cb.addEventListener("change", () => {
+          state[cb.dataset.hab] = cb.checked;
+          try { localStorage.setItem(key, JSON.stringify(state)); } catch (_) {}
+        }));
+      }
+
+      function updateTimerView() {
+        const mm = String(Math.floor(timerLeft / 60)).padStart(2, "0");
+        const ss = String(timerLeft % 60).padStart(2, "0");
+        document.getElementById("timerDisplay").textContent = mm + ":" + ss;
+      }
+
+      document.querySelectorAll(".preset").forEach(btn => btn.addEventListener("click", () => {
+        if (timerId) { clearInterval(timerId); timerId = null; }
+        document.querySelectorAll(".preset").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        timerTotal = Number(btn.dataset.min) * 60;
+        timerLeft = timerTotal;
+        updateTimerView();
+        applyStatic();
+      }));
+
+      document.getElementById("timerToggle").addEventListener("click", () => {
+        if (timerId) {
+          clearInterval(timerId); timerId = null;
+        } else {
+          timerId = setInterval(() => {
+            if (timerLeft > 0) { timerLeft--; updateTimerView(); }
+            else { clearInterval(timerId); timerId = null; applyStatic(); }
+          }, 1000);
+        }
+        applyStatic();
+      });
+
+      document.getElementById("timerReset").addEventListener("click", () => {
+        if (timerId) { clearInterval(timerId); timerId = null; }
+        timerLeft = timerTotal;
+        updateTimerView();
+        applyStatic();
+      });
+
+      const jKey = "hm_journal_entries";
+      function loadJournal() {
+        try {
+          const entries = JSON.parse(localStorage.getItem(jKey) || "[]");
+          if (entries.length) document.getElementById("journalInput").value = entries[0].text || "";
+        } catch (_) {}
+      }
+
+      document.getElementById("saveJournalBtn").addEventListener("click", () => {
+        const text = document.getElementById("journalInput").value.trim();
+        try {
+          const entries = JSON.parse(localStorage.getItem(jKey) || "[]");
+          entries.unshift({ date: new Date().toISOString(), text });
+          localStorage.setItem(jKey, JSON.stringify(entries.slice(0, 100)));
+          document.getElementById("journalStatus").textContent = t("saved_ok");
+        } catch (_) {}
+      });
+
+      document.getElementById("exportJournalBtn").addEventListener("click", () => {
+        const raw = localStorage.getItem(jKey) || "[]";
+        const blob = new Blob([raw], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url; a.download = "human-mind-journal.json"; a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      document.getElementById("clearJournalBtn").addEventListener("click", () => {
+        if (!window.confirm("Delete all local journal entries from this browser?")) return;
+        try { localStorage.removeItem(jKey); } catch (_) {}
+        document.getElementById("journalInput").value = "";
+        document.getElementById("journalStatus").textContent = t("cleared_ok");
+      });
+
+      document.getElementById("mindSearch").addEventListener("input", e => { query = e.target.value; renderMinds(); });
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => {
+        lang = b.dataset.lang;
+        try { localStorage.setItem("sefkan_lang", lang); } catch (_) {}
+        renderAll();
+      }));
+
+      function renderAll() {
+        applyStatic();
+        renderPillars();
+        renderTabs();
+        renderMinds();
+        renderExercises();
+        renderDailyLesson();
+        renderJourneys();
+        renderCrisis();
+        renderHabits();
+      }
+
+      loadJournal();
+      applyStatic();
+      if (window.__HUMAN_MIND_DATA__) {
+        data = window.__HUMAN_MIND_DATA__;
+        renderAll();
+      } else {
+        fetch("./data/human_mind_library.json")
+          .then(r => r.json())
+          .then(d => { data = d; renderAll(); })
+          .catch(() => {});
+      }
+    })();
+  </script>
+</body>
+</html>
