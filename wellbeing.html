@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Human Well-being — Sefkan Arıkan</title>
+  <meta name="description" content="Accessible, evidence-classified public education for emotional well-being, human connection, sleep, digital health, finding professional support, and calm daily reflection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --paper: #FFFFFF;
+      --ink: #1E1D1B;
+      --muted: #5F5B54;
+      --line: #E6E0D6;
+      --jade: #2F5D50;
+      --jade-soft: #EEF4F1;
+      --seal: #A63429;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1160px;
+      --fs: 16px;
+    }
+    html { font-size: var(--fs); scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.68; -webkit-font-smoothing: antialiased; }
+    body.no-pressure .hide-calm { display: none !important; }
+    body.no-pressure .card { border-color: #EFEAE1; }
+    a { color: var(--jade); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+
+    .hdr { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 244, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .hdr-in { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 12px; flex-wrap: wrap; padding-block: 8px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--serif); font-size: 1.3rem; font-weight: 600; }
+    .seal-mark { width: 10px; height: 10px; background: var(--seal); display: inline-block; }
+    .nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-size: 0.85rem; }
+    .nav a:hover { color: var(--ink); text-decoration: none; }
+    .tool-group { display: inline-flex; border: 1px solid var(--line); background: var(--paper); padding: 2px; gap: 2px; }
+    .sm-btn { border: 0; background: transparent; padding: 4px 8px; font-size: 0.78rem; color: var(--muted); }
+    .sm-btn.active { background: var(--ink); color: #fff; font-weight: 500; }
+
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--seal); display: block; margin-bottom: 12px; font-weight: 500; }
+    h1 { font-family: var(--serif); font-size: clamp(2.6rem, 5vw, 4.4rem); line-height: 1.04; font-weight: 500; max-width: 19ch; }
+    .hero p { margin-top: 16px; max-width: 62ch; color: var(--muted); font-size: 1.02rem; }
+    .calm-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; min-height: 42px; padding: 0 18px; background: var(--jade); border: 1px solid var(--jade); color: #fff; font-size: 0.88rem; font-weight: 500; }
+    .btn.secondary { background: var(--paper); border-color: var(--line); color: var(--ink); }
+    .btn.secondary.active { border-color: var(--jade); background: var(--jade-soft); color: var(--jade); }
+    .banner { margin-top: 22px; padding: 14px 18px; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--seal); font-size: 0.86rem; color: var(--muted); max-width: 72ch; }
+
+    .band { padding: 60px 0; border-bottom: 1px solid var(--line); }
+    .band h2 { font-family: var(--serif); font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 500; margin-bottom: 10px; }
+    .sub { color: var(--muted); max-width: 58ch; margin-bottom: 24px; font-size: 0.94rem; }
+
+    .nav-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+    .chip { padding: 8px 14px; border: 1px solid var(--line); background: var(--paper); font-size: 0.88rem; color: var(--ink); }
+    .chip.active { background: var(--jade); border-color: var(--jade); color: #fff; }
+    .search { width: 100%; max-width: 420px; min-height: 42px; padding: 0 14px; border: 1px solid var(--line); background: var(--paper); margin-bottom: 20px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--paper); border: 1px solid var(--line); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+    .card h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 500; line-height: 1.15; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.78rem; color: var(--muted); }
+    .badge { padding: 2px 8px; background: var(--jade-soft); color: var(--jade); border: 1px solid #cce0d7; font-size: 0.74rem; font-weight: 600; }
+    .guide-box { padding: 12px 14px; background: var(--bg); border-left: 2px solid var(--jade); font-size: 0.88rem; color: var(--ink); }
+    .gov { font-size: 0.76rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+    .kindness-box { padding: 26px; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--jade); font-family: var(--serif); font-size: 1.45rem; line-height: 1.35; }
+    textarea { width: 100%; min-height: 96px; padding: 12px; border: 1px solid var(--line); background: var(--bg); resize: vertical; }
+    table { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); background: var(--bg); }
+    footer { padding: 36px 0; font-size: 0.84rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    @media (max-width: 760px) { .grid-2 { grid-template-columns: 1fr; } table { display: block; overflow-x: auto; } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="container hdr-in">
+      <a class="brand" href="./index.html"><span class="seal-mark" aria-hidden="true"></span><span>Sefkan Arıkan · Well-being</span></a>
+      <nav class="nav" aria-label="Well-being navigation">
+        <a href="./index.html" data-i18n="nav_home">Home</a>
+        <a href="./mind.html" data-i18n="nav_mind">Human Mind</a>
+        <a href="#sections" data-i18n="nav_guides">Guides</a>
+        <a href="#review" data-i18n="nav_review">Weekly Review</a>
+        <a href="#directory" data-i18n="nav_dir">Resources</a>
+        <div class="tool-group" role="group" aria-label="Text size">
+          <button class="sm-btn" type="button" data-fs="15px">A-</button>
+          <button class="sm-btn active" type="button" data-fs="16px">A</button>
+          <button class="sm-btn" type="button" data-fs="18px">A+</button>
+        </div>
+        <div class="tool-group" role="group" aria-label="Language switcher">
+          <button class="sm-btn active" type="button" data-lang="en">EN</button>
+          <button class="sm-btn" type="button" data-lang="tr">TR</button>
+          <button class="sm-btn" type="button" data-lang="da">DA</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="kicker" data-i18n="kicker">Human Well-being Expansion · Free &amp; Privacy-First</span>
+        <h1 data-i18n="title">Steady support for ordinary life.</h1>
+        <p data-i18n="lead">Ten governed, accessible educational guides covering difficult seasons, human connection, emotional intelligence, sleep, digital fatigue, and finding licensed professional help — with zero diagnosis, zero ads, and no pressure.</p>
+        <div class="calm-bar">
+          <button id="noPressureBtn" class="btn secondary" type="button" data-i18n="np_btn">No Pressure Mode: Off</button>
+          <a class="btn" href="#sections" data-i18n="cta_explore">Explore 10 Core Guides</a>
+        </div>
+        <div class="banner" data-i18n="safety">Educational material only — not medical care, psychotherapy, diagnosis, or crisis intervention. In immediate danger, contact 112 (Türkiye / Denmark / EU) or your local emergency service.</div>
+      </div>
+    </section>
+
+    <section class="band" id="navigator">
+      <div class="container">
+        <span class="kicker" data-i18n="nav_k">01 / Human Well-being Navigator</span>
+        <h2 data-i18n="nav_h">How are you arriving today?</h2>
+        <p class="sub" data-i18n="nav_p">Choose what fits best to surface relevant educational reading. This never diagnoses anything or sends data anywhere.</p>
+        <div class="nav-chips" id="moodChips"></div>
+      </div>
+    </section>
+
+    <section class="band hide-calm" id="kindness">
+      <div class="container">
+        <span class="kicker" data-i18n="knd_k">02 / Daily Kindness Challenge</span>
+        <h2 data-i18n="knd_h">One Small, Genuine Gesture</h2>
+        <div class="kindness-box" id="kindnessBox"></div>
+      </div>
+    </section>
+
+    <section class="band" id="sections">
+      <div class="container">
+        <span class="kicker" data-i18n="sec_k">03 / Governed Public Library</span>
+        <h2 data-i18n="sec_h">Ten Core Sections</h2>
+        <p class="sub" data-i18n="sec_p">Every guide carries attribution, evidence classification (A–E), review date, correction history, and an HTTPS institutional source.</p>
+        <input id="secSearch" class="search" type="search" placeholder="Search guides (e.g., sleep, loneliness, boundaries)..." aria-label="Search guides" />
+        <div id="sectionsGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <section class="band" id="review">
+      <div class="container">
+        <span class="kicker" data-i18n="rw_k">04 / Private On-Device Reflection</span>
+        <h2 data-i18n="rw_h">Weekly Learning Review</h2>
+        <p class="sub" data-i18n="rw_p">Optional reflection saved strictly in your browser's localStorage. Never uploaded or tracked.</p>
+        <div class="card">
+          <label for="revInput" style="font-size:0.88rem;font-weight:500;margin-bottom:6px;display:block;" data-i18n="rw_lbl">What helped my steadiness this week? What felt difficult? What one kind step can I take next week?</label>
+          <textarea id="revInput" placeholder="Write softly and privately..."></textarea>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+            <button class="btn" type="button" id="revSave" data-i18n="save">Save Locally</button>
+            <button class="btn secondary" type="button" id="revExport" data-i18n="export">Export JSON</button>
+            <button class="btn secondary" type="button" id="revClear" data-i18n="clear">Clear Data</button>
+          </div>
+          <div id="revStatus" style="font-size:0.82rem;color:var(--jade);margin-top:8px;" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="directory">
+      <div class="container">
+        <span class="kicker" data-i18n="dir_k">05 / Verified Resource Directory</span>
+        <h2 data-i18n="dir_h">Trusted Public Support &amp; Guides</h2>
+        <table>
+          <thead>
+            <tr><th>Resource</th><th>Details</th><th>Link</th></tr>
+          </thead>
+          <tbody id="dirBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>Sefkan Arıkan · Human Well-being Expansion (Free, Accessible, Zero Tracking)</span>
+    <span><a href="./mind.html">Human Mind Project</a> · <a href="./index.html">Home</a></span>
+  </footer>
+
+  <script>
+    (function () {
+      const MOODS = [
+        { id: "all", en: "Show All", tr: "Tümünü Göster", da: "Vis alle" },
+        { id: "overwhelmed", en: "Overwhelmed", tr: "Bunalmış", da: "Overvældet" },
+        { id: "lonely", en: "Lonely", tr: "Yalnız", da: "Ensom" },
+        { id: "tired", en: "Tired / Low Energy", tr: "Yorgun", da: "Træt" },
+        { id: "distracted", en: "Distracted", tr: "Dağınık", da: "Distraheret" },
+        { id: "support", en: "Seeking Support", tr: "Destek Arıyorum", da: "Søger støtte" },
+        { id: "curious", en: "Curious to Learn", tr: "Öğrenmek İstiyorum", da: "Nysgerrig" }
+      ];
+
+      const I18N = {
+        en: {
+          nav_home: "Home", nav_mind: "Human Mind", nav_guides: "Guides", nav_review: "Weekly Review", nav_dir: "Resources",
+          kicker: "Human Well-being Expansion · Free & Privacy-First", title: "Steady support for ordinary life.",
+          lead: "Ten governed, accessible educational guides covering difficult seasons, human connection, emotional intelligence, sleep, digital fatigue, and finding licensed professional help — with zero diagnosis, zero ads, and no pressure.",
+          np_on: "No Pressure Mode: On", np_off: "No Pressure Mode: Off", cta_explore: "Explore 10 Core Guides",
+          safety: "Educational material only — not medical care, psychotherapy, diagnosis, or crisis intervention. In immediate danger, contact 112 (Türkiye / Denmark / EU) or your local emergency service.",
+          nav_k: "01 / Human Well-being Navigator", nav_h: "How are you arriving today?", nav_p: "Choose what fits best to surface relevant educational reading. This never diagnoses anything or sends data anywhere.",
+          knd_k: "02 / Daily Kindness Challenge", knd_h: "One Small, Genuine Gesture",
+          sec_k: "03 / Governed Public Library", sec_h: "Ten Core Sections", sec_p: "Every guide carries attribution, evidence classification (A–E), review date, correction history, and an HTTPS institutional source.",
+          rw_k: "04 / Private On-Device Reflection", rw_h: "Weekly Learning Review", rw_p: "Optional reflection saved strictly in your browser's localStorage. Never uploaded or tracked.",
+          rw_lbl: "What helped my steadiness this week? What felt difficult? What one kind step can I take next week?",
+          save: "Save Locally", export: "Export JSON", clear: "Clear Data",
+          dir_k: "05 / Verified Resource Directory", dir_h: "Trusted Public Support & Guides",
+          ev: "Evidence", src: "Verified Source ↗", saved: "Saved privately on this device.", cleared: "Local review cleared."
+        },
+        tr: {
+          nav_home: "Ana Sayfa", nav_mind: "İnsan Zihni", nav_guides: "Rehberler", nav_review: "Haftalık Değerlendirme", nav_dir: "Kaynaklar",
+          kicker: "İnsan İyi Oluş Genişlemesi · Ücretsiz ve Gizlilik Odaklı", title: "Günlük yaşam için sakin destek.",
+          lead: "Zor dönemler, insan ilişkileri, duygusal zekâ, uyku, dijital yorgunluk ve profesyonel destek bulma üzerine denetimli 10 eğitsel rehber — teşhis yok, reklam yok, baskı yok.",
+          np_on: "Baskısız Mod: Açık", np_off: "Baskısız Mod: Kapalı", cta_explore: "10 Temel Rehberi Keşfet",
+          safety: "Yalnızca eğitsel içeriktir — tıbbi tedavi, psikoterapi, teşhis veya kriz müdahalesi değildir. Acil tehlike durumunda 112'yi arayın.",
+          nav_k: "01 / İyi Oluş Pusulası", nav_h: "Bugün nasıl hissediyorsunuz?", nav_p: "Size uygun eğitsel okumaları görmek için bir seçenek seçin. Teşhis koymaz, veri göndermez.",
+          knd_k: "02 / Günlük Nezaket Daveti", knd_h: "Küçük ve İçten Bir Adım",
+          sec_k: "03 / Denetimli Kamu Kütüphanesi", sec_h: "On Temel Bölüm", sec_p: "Her rehber; hazırlayan bilgisini, kanıt düzeyini (A–E), gözden geçirme tarihini, düzeltme kaydını ve HTTPS kaynağını taşır.",
+          rw_k: "04 / Gizli Cihaz-İçi Yansıtma", rw_h: "Haftalık Öğrenme Değerlendirmesi", rw_p: "Yalnızca tarayıcınızda saklanır; asla dışarı aktarılmaz.",
+          rw_lbl: "Bu hafta bana ne iyi geldi? Ne zorladı? Gelecek hafta kendim veya bir başkası için hangi nazik adımı atabilirim?",
+          save: "Yerel Kaydet", export: "JSON Dışa Aktar", clear: "Verileri Sil",
+          dir_k: "05 / Doğrulanmış Kaynak Dizini", dir_h: "Güvenilir Destek ve Rehberler",
+          ev: "Kanıt", src: "Doğrulanmış Kaynak ↗", saved: "Bu cihazda gizlice kaydedildi.", cleared: "Yerel kayıt silindi."
+        },
+        da: {
+          nav_home: "Hjem", nav_mind: "Menneskets sind", nav_guides: "Guider", nav_review: "Ugeoversigt", nav_dir: "Ressourcer",
+          kicker: "Human Well-being · Gratis & Privat", title: "Rolig støtte til hverdagen.",
+          lead: "Ti gennemgåede, tilgængelige undervisningsguider om svære perioder, relationer, søvn, digital trivsel og professionel hjælp.",
+          np_on: "Uden pres-tilstand: Til", np_off: "Uden pres-tilstand: Fra", cta_explore: "Udforsk 10 guider",
+          safety: "Kun undervisningsmateriale — ikke lægebehandling eller krisehjælp. Ring 112 ved akut fare.",
+          nav_k: "01 / Trivselsnavigator", nav_h: "Hvordan har du det i dag?", nav_p: "Vælg et emne for relevante guider. Ingen diagnose eller sporing.",
+          knd_k: "02 / Dagens Venlighed", knd_h: "Én lille, ægte handling",
+          sec_k: "03 / Redaktionelt Bibliotek", sec_h: "Ti Kerneområder", sec_p: "Alle guider har kildehenvisning, evidensniveau (A–E) og revisionsdato.",
+          rw_k: "04 / Privat Refleksion", rw_h: "Ugentlig Læringsrefleksion", rw_p: "Gemmes kun lokalt i din browser.",
+          rw_lbl: "Hvad hjalp mig denne uge? Hvad var svært? Hvilket lille skridt vil jeg tage næste uge?",
+          save: "Gem lokalt", export: "Eksportér JSON", clear: "Slet data",
+          dir_k: "05 / Ressourceoversigt", dir_h: "Pålidelig Offentlig Støtte",
+          ev: "Evidens", src: "Verificeret kilde ↗", saved: "Gemt lokalt.", cleared: "Slettet."
+        }
+      };
+
+      const urlLang = new URLSearchParams(location.search).get("lang");
+      let lang = (["en", "tr", "da"].includes(urlLang) ? urlLang : (localStorage.getItem("sefkan_lang") || "en"));
+      if (!["en", "tr", "da"].includes(lang)) lang = "en";
+      let noPressure = localStorage.getItem("hm_no_pressure") === "1";
+      let mood = "all";
+      let query = "";
+      let data = null;
+
+      const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c]);
+      const pick = (o, f) => (lang === "tr" && o[f + "_tr"]) ? o[f + "_tr"] : o[f + "_en"];
+
+      function applyStatic() {
+        document.documentElement.lang = lang;
+        document.body.classList.toggle("no-pressure", noPressure);
+        document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+        const np = document.getElementById("noPressureBtn");
+        np.textContent = noPressure ? t("np_on") : t("np_off");
+        np.classList.toggle("active", noPressure);
+        document.querySelectorAll("[data-lang]").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+      }
+
+      function renderMoods() {
+        document.getElementById("moodChips").innerHTML = MOODS.map(m => {
+          const lbl = lang === "tr" ? m.tr : (lang === "da" ? m.da : m.en);
+          return `<button class="chip ${mood === m.id ? "active" : ""}" type="button" data-mood="${m.id}">${esc(lbl)}</button>`;
+        }).join("");
+        document.querySelectorAll("[data-mood]").forEach(b => b.addEventListener("click", () => {
+          mood = b.dataset.mood;
+          renderMoods();
+          renderSections();
+        }));
+      }
+
+      function renderKindness() {
+        if (!data || !data.kindness_prompts.length) return;
+        const now = new Date();
+        const doy = Math.floor((Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) - Date.UTC(now.getUTCFullYear(), 0, 0)) / 86400000);
+        const item = data.kindness_prompts[doy % data.kindness_prompts.length];
+        document.getElementById("kindnessBox").textContent = lang === "tr" ? item.tr : item.en;
+      }
+
+      function renderSections() {
+        if (!data) return;
+        const q = query.trim().toLowerCase();
+        const list = data.sections.filter(s => {
+          if (mood !== "all" && s.navigator_tag !== mood) return false;
+          if (!q) return true;
+          return [s.title_en, s.title_tr, s.summary_en, s.summary_tr, s.guidance_en, s.guidance_tr].join(" ").toLowerCase().includes(q);
+        });
+        document.getElementById("sectionsGrid").innerHTML = list.map(s => `
+          <article class="card">
+            <div>
+              <div class="meta" style="margin-bottom:8px;">
+                <span>${esc(s.num)} · ${esc(s.last_reviewed)}</span>
+                <span class="badge">${esc(t("ev"))} ${esc(s.evidence)}</span>
+              </div>
+              <h3>${esc(pick(s, "title"))}</h3>
+              <p style="margin-top:6px;">${esc(pick(s, "summary"))}</p>
+              <div class="guide-box" style="margin-top:12px;">${esc(pick(s, "guidance"))}</div>
+              <p style="font-size:0.82rem;font-style:italic;margin-top:8px;">${esc(pick(s, "limitation"))}</p>
+            </div>
+            <div class="gov">
+              ${esc(s.author_attribution)} · ${esc(s.review_status)} ·
+              <a href="${esc(s.source_url)}" target="_blank" rel="noopener noreferrer">${esc(t("src"))}</a>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      function renderDirectory() {
+        if (!data) return;
+        document.getElementById("dirBody").innerHTML = data.resources.map(r => `
+          <tr>
+            <td><strong>${esc(r.name)}</strong></td>
+            <td>${esc(r.detail)}</td>
+            <td><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Official ↗</a></td>
+          </tr>
+        `).join("");
+      }
+
+      function renderAll() {
+        applyStatic();
+        renderMoods();
+        renderKindness();
+        renderSections();
+        renderDirectory();
+      }
+
+      document.getElementById("noPressureBtn").addEventListener("click", () => {
+        noPressure = !noPressure;
+        try { localStorage.setItem("hm_no_pressure", noPressure ? "1" : "0"); } catch (_) {}
+        applyStatic();
+      });
+
+      document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+        document.documentElement.style.setProperty("--fs", b.dataset.fs);
+        document.querySelectorAll("[data-fs]").forEach(x => x.classList.toggle("active", x === b));
+      }));
+
+      document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => {
+        lang = b.dataset.lang;
+        try { localStorage.setItem("sefkan_lang", lang); } catch (_) {}
+        renderAll();
+      }));
+
+      document.getElementById("secSearch").addEventListener("input", e => { query = e.target.value; renderSections(); });
+
+      const rKey = "hm_weekly_reviews";
+      document.getElementById("revSave").addEventListener("click", () => {
+        const text = document.getElementById("revInput").value.trim();
+        try {
+          const arr = JSON.parse(localStorage.getItem(rKey) || "[]");
+          arr.unshift({ date: new Date().toISOString(), text });
+          localStorage.setItem(rKey, JSON.stringify(arr.slice(0, 52)));
+          document.getElementById("revStatus").textContent = t("saved");
+        } catch (_) {}
+      });
+      document.getElementById("revExport").addEventListener("click", () => {
+        const blob = new Blob([localStorage.getItem(rKey) || "[]"], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url; a.download = "weekly-learning-review.json"; a.click();
+        URL.revokeObjectURL(url);
+      });
+      document.getElementById("revClear").addEventListener("click", () => {
+        if (!window.confirm("Delete local weekly review entries?")) return;
+        try { localStorage.removeItem(rKey); } catch (_) {}
+        document.getElementById("revInput").value = "";
+        document.getElementById("revStatus").textContent = t("cleared");
+      });
+
+      applyStatic();
+      if (window.__WELLBEING_DATA__) {
+        data = window.__WELLBEING_DATA__;
+        renderAll();
+      } else {
+        fetch("./data/wellbeing_library.json").then(r => r.json()).then(d => { data = d; renderAll(); }).catch(() => {});
+      }
+    })();
+  </script>
+</body>
+</html>
