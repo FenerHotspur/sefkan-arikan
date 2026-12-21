@@ -262,10 +262,10 @@
         <table>
           <thead>
             <tr>
-              <th>Country / Region</th>
-              <th>Service</th>
-              <th>Number</th>
-              <th>Details</th>
+              <th data-i18n="th_country">Country / Region</th>
+              <th data-i18n="th_service">Service</th>
+              <th data-i18n="th_number">Number</th>
+              <th data-i18n="th_details">Details</th>
             </tr>
           </thead>
           <tbody id="crisisBody"></tbody>
@@ -292,6 +292,7 @@
           p_kicker: "01 / Core Framework", p_title: "Six Pillars & Evidence Guide", p_sub: "Every entry in this library identifies both its origin and its evidence level (A–E).",
           m_kicker: "02 / Historical & Scientific Library", m_title: "The Great Minds", m_sub: "Filter by tradition or search thinkers, concepts, and evidence levels. Zero invented quotations.",
           ex_kicker: "03 / Practical Mental Training Center", ex_title: "Guided Beginner Exercises", ex_sub: "Gentle, accessible practices with clear steps, duration, and safety boundaries.",
+          ev_badge: "Evidence", days_unit: "days", th_country: "Country / Region", th_service: "Service", th_number: "Number", th_details: "Details",
           d_kicker: "04 / Private On-Device Space", d_title: "Daily Mental Training Dashboard", d_privacy: "Privacy first: no account required. Your journal and habits stay exclusively in your browser's localStorage and are never transmitted.",
           timer_title: "Meditation & Focus Timer", t_start: "Start", t_pause: "Pause", t_reset: "Reset",
           j_title: "Daily Reflection & Gratitude Journal", j_sub: "Saved privately on this device only.", j_save: "Save Locally", j_export: "Export JSON", j_clear: "Clear Data", hab_title: "Today's Gentle Habits",
@@ -310,6 +311,7 @@
           p_kicker: "01 / Temel Çerçeve", p_title: "Altı Sütun ve Kanıt Rehberi", p_sub: "Kütüphanedeki her içerik hem kökenini hem de kanıt düzeyini (A–E) açıkça belirtir.",
           m_kicker: "02 / Tarihsel ve Bilimsel Kütüphane", m_title: "Büyük Zihinler", m_sub: "Geleneğe göre filtreleyin veya düşünür, kavram ve kanıt düzeyine göre arayın. Uydurma alıntı yoktur.",
           ex_kicker: "03 / Pratik Zihinsel Antrenman Merkezi", ex_title: "Rehberli Başlangıç Egzersizleri", ex_sub: "Açık adımlar, süre ve güvenlik sınırlarıyla nazik ve erişilebilir uygulamalar.",
+          ev_badge: "Kanıt", days_unit: "gün", th_country: "Ülke / Bölge", th_service: "Hizmet", th_number: "Numara", th_details: "Ayrıntılar",
           d_kicker: "04 / Gizli Cihaz-İçi Alan", d_title: "Günlük Zihinsel Antrenman Panosu", d_privacy: "Önce gizlilik: hesap gerekmez. Günlüğünüz ve alışkanlıklarınız yalnızca tarayıcınızda (localStorage) tutulur ve asla dışarı gönderilmez.",
           timer_title: "Meditasyon ve Odaklanma Zamanlayıcısı", t_start: "Başlat", t_pause: "Duraklat", t_reset: "Sıfırla",
           j_title: "Günlük Yansıtma ve Şükran Günlüğü", j_sub: "Yalnızca bu cihazda gizlice saklanır.", j_save: "Yerel Kaydet", j_export: "JSON Dışa Aktar", j_clear: "Verileri Sil", hab_title: "Bugünün Nazik Alışkanlıkları",
@@ -328,6 +330,7 @@
           p_kicker: "01 / Kerneramme", p_title: "Seks Søjler & Evidensguide", p_sub: "Hvert opslag angiver både oprindelse og evidensniveau (A–E).",
           m_kicker: "02 / Historisk & Videnskabeligt Bibliotek", m_title: "De Store Tænkere", m_sub: "Filtrér efter tradition eller søg efter tænkere og begreber.",
           ex_kicker: "03 / Praktisk Mental Træning", ex_title: "Guidede Begynderøvelser", ex_sub: "Rolige, tilgængelige øvelser med klare sikkerhedsgrænser.",
+          ev_badge: "Evidens", days_unit: "dage", th_country: "Land / Region", th_service: "Tjeneste", th_number: "Nummer", th_details: "Detaljer",
           d_kicker: "04 / Privat Lokalt Rum", d_title: "Dagligt Træningsdashboard", d_privacy: "Privatliv først: ingen konto. Din dagbog bliver udelukkende i din browsers localStorage.",
           timer_title: "Meditation & Fokus Timer", t_start: "Start", t_pause: "Pause", t_reset: "Nulstil",
           j_title: "Daglig Refleksion & Taknemmelighed", j_sub: "Gemmes kun lokalt på denne enhed.", j_save: "Gem Lokalt", j_export: "Eksportér JSON", j_clear: "Slet Data", hab_title: "Dagens Vaner",
@@ -409,7 +412,7 @@
               <div>
                 <div class="meta-row" style="margin-bottom:8px;">
                   <span>${esc(m.period)} · ${esc(m.reading_min)} min</span>
-                  <span class="ev-badge ${isTrad ? "trad" : ""}">Evidence ${esc(m.evidence)}</span>
+                  <span class="ev-badge ${isTrad ? "trad" : ""}">${t("ev_badge")} ${esc(m.evidence)}</span>
                 </div>
                 <h3>${esc(m.name)}</h3>
                 <p style="color:var(--jade);font-size:0.84rem;margin:4px 0 10px;">${esc(m.focus)}</p>
@@ -433,7 +436,7 @@
             <div>
               <div class="meta-row" style="margin-bottom:8px;">
                 <span>${esc(ex.category)} · ${esc(ex.duration)} · ${esc(ex.difficulty)}</span>
-                <span class="ev-badge ${["C","D","E"].includes(ex.evidence) ? "trad" : ""}">Evidence ${esc(ex.evidence)}</span>
+                <span class="ev-badge ${["C","D","E"].includes(ex.evidence) ? "trad" : ""}">${t("ev_badge")} ${esc(ex.evidence)}</span>
               </div>
               <h3>${esc(pick(ex, "title"))}</h3>
               <p style="margin-top:8px;">${esc(pick(ex, "steps"))}</p>
@@ -459,7 +462,7 @@
         if (!data) return;
         document.getElementById("journeysGrid").innerHTML = data.journeys.map(j => `
           <div class="card">
-            <span class="kicker" style="margin:0;">${esc(j.days)} days</span>
+            <span class="kicker" style="margin:0;">${esc(j.days)} ${t("days_unit")}</span>
             <h3 style="font-size:1.32rem;">${esc(pick(j, "title"))}</h3>
             <p style="font-size:0.86rem;">${esc(pick(j, "desc"))}</p>
           </div>
