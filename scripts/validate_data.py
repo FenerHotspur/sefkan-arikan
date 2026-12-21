@@ -43,6 +43,7 @@ def check_sources(path: str):
     data = json.load(open(path, encoding="utf-8"))
     feeds = data.get("feeds", [])
     assert isinstance(feeds, list) and len(feeds) > 0, "sources.json must contain feeds"
+    assert len({f["id"] for f in feeds}) == len(feeds), "Duplicate source id"
     for f in feeds:
         assert valid_url(f.get("url")), f"Invalid feed URL: {f}"
     print(f"OK sources.json: {len(feeds)} authorized sources")

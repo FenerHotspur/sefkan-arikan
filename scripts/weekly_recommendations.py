@@ -4,6 +4,8 @@ import datetime as dt
 import json
 import os
 
+from livelib import upcoming
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EVENTS_PATH = os.path.join(ROOT, "data", "events.json")
 KUNGFU_PATH = os.path.join(ROOT, "data", "kungfu.json")
@@ -16,7 +18,8 @@ def main():
 
     picks = []
     seen_cats = set()
-    for ev in events:
+    # Dated events of the coming week first; the curated directories fill any gap.
+    for ev in [*upcoming(7), *events]:
         cat = ev.get("category")
         if cat not in seen_cats:
             picks.append(ev)

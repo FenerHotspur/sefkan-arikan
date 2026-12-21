@@ -25,7 +25,7 @@ TOPICS = {
     "community": r"fællesskab|spisning|caf[eé]|klub|snakke|sprog|brætspil|rollespil|bordrolle|mød |sammen|meetup|netværk|læsegruppe|fælleslæsning|gamelab|fællessang|morgensang|repair",
     "family": r"børn|familie|baby|barsel|legestue|\bleg\b|0-4 år|2-6 år|ramasjang|tweens|kids|children",
     "outdoor": r"byvandring|gåtur|vandretur|natur|\bhave\b|udendørs|outdoor|\bpark\b|cykeltur|badstue",
-    "sports": r"yoga|dans(?!k)|løb\b|boksning|gymnastik|motion|håndbold|badminton|skak|fodbold|træning|afspænding|kampsport|mma\b",
+    "sports": r"yoga|dans(?!k)|løb\b|boksning|gymnastik|motion|håndbold|badminton|skak|fodbold|træning|afspænding|kampsport|mma\b|darts",
 }
 SERVICE = r"it-caf|it-hjælp|lektie|advokatvagt|borgerservice|vejledning|retshjælp|computerhjælp|jobsøg"
 OUTSIDE = r"online|webinar|zoom"
@@ -44,7 +44,8 @@ def price_of(values):
 def record(source, source_name, title, url, start, *, end=None, venue="", address="", city="", summary="",
            price=None, kinds=(), status="scheduled", all_day=False, tz=True):
     """`start` is a timezone-aware datetime, or a date when the organiser gives no reliable time."""
-    has_time = isinstance(start, dt.datetime) and not all_day
+    # Several organisers write midnight when they mean "time not announced".
+    has_time = isinstance(start, dt.datetime) and not all_day and (start.hour, start.minute) != (0, 0)
     return {
         "title": text(title, 110), "url": url, "source": source, "source_name": source_name,
         "summary": text(summary, 170), "venue": text(venue, 60), "address": text(address, 80), "city": text(city, 40),
@@ -65,7 +66,7 @@ def libraries(source):
         if re.search(OUTSIDE, f"{e['title']} {a.get('locationType')}", re.I) or not e["title"].strip():
             continue
         kinds = topics(e["title"], *cats, *(["børn"] if set(aud) & {"Børn", "Familier"} and "Voksne" not in aud else []))
-        if re.search(SERVICE, f"{e['title']} {' '.join(cats) if 'Hjælp og rådgivning' in cats else ''}", re.I) or cats == ["Hjælp og rådgivning"]:
+        if re.search(SERVICE, e["title"], re.I) or (cats == ["Hjælp og rådgivning"] and not topics(e["title"])):
             kinds = ["service"]
         place = text((e.get("branches") or [""])[0].replace("\\", " · "))
         yield record(source, name, e["title"], e["url"], parse_iso(e["date_time"]["start"]),
@@ -92,7 +93,7 @@ def vega():
             state = ((d.get("state") or {}).get("name") or "").casefold()
             yield record("vega", "VEGA", e["title"], f"https://vega.dk/event/{e['slug']}", start,
                          venue=(e.get("venue") or {}).get("name") or "VEGA", address="Enghavevej 40, 1674", city="København V",
-                         summary=" · ".join(filter(None, [text(e.get("subtitle")), (e.get("genre") or {}).get("name")])),
+                         summary=" · ".join(filter(None, [text(e.get("subtitle")).replace("Ingen support", ""), (e.get("genre") or {}).get("name")])),
                          price=price_of([e.get("price")]) if e.get("price") else None, kinds=["music"],
                          status="cancelled" if "aflyst" in state else "sold_out" if re.search("udsolgt|venteliste", state) else "scheduled")
 
@@ -114,7 +115,7 @@ def kbhallen():
         offers = e.get("offers") or {}
         offers = offers if isinstance(offers, list) else [offers]
         name = html.unescape(e["name"])
-        kinds = topics(name, text(e.get("description"), 400))
+        kinds = [k for k in topics(name) if k in ("sports", "family", "music")]
         yield record("kbhallen", "K.B. Hallen", name, e["url"], parse_iso(e["startDate"]), venue="K.B. Hallen",
                      address="Peter Bangs Vej 147, 2000", city="Frederiksberg", summary=text(e.get("description")).removeprefix(name).strip(),
                      price=price_of([o.get("price") for o in offers if re.fullmatch(r"\d+(\.\d+)?", str(o.get("price") or ""))]),
@@ -150,7 +151,7 @@ def drkoncerthuset():
         x = stack.pop()
         if isinstance(x, list):
             stack += x
-        elif isinstance(x, dict) and x.get("orderDate"):
+        elif isinstance(x, dict) and x.get("orderDate") and x.get("title") and x.get("url"):
             items.append(x)
     for e in items:
         cats = e.get("allCategoriesNames") or []
@@ -188,6 +189,8 @@ def smk():
     page = fetch("https://www.smk.dk/kalender/").decode("utf-8", "replace")
     doc, _ = json.JSONDecoder(strict=False).raw_decode(page.split("smkPageData =", 1)[1].lstrip())
     for e in doc["list"]["items"]:
+        if e["url"].startswith("/en/"):
+            continue  # English copy of a Danish record
         for day, slots in (e.get("recurrences") or {}).items():
             clock = lambda k: dt.datetime.combine(dt.date.fromisoformat(day), dt.time.fromisoformat(slots[0][k]), CPH) if slots and slots[0].get(k) else None
             tags = [t["title"] for t in (e.get("tags") or []) + (e.get("categories") or [])]

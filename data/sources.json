@@ -1,39 +1,31 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "timezone": "Europe/Copenhagen",
+  "policy": "Only openly published programmes and feeds, allowed by robots.txt. Titles, dates, places and links are stored; no images or full articles. No private accounts, no logins, no paid services.",
   "feeds": [
-    {
-      "id": "visitcopenhagen-rss",
-      "name": "VisitCopenhagen Official Guide",
-      "category": "copenhagen",
-      "type": "directory",
-      "url": "https://www.visitcopenhagen.com/copenhagen/activities/events",
-      "enabled": true
-    },
-    {
-      "id": "dr-kultur",
-      "name": "DR Kultur RSS",
-      "category": "culture",
-      "type": "rss",
-      "url": "https://www.dr.dk/nyheder/service/feeds/kultur",
-      "enabled": false,
-      "disabled_reason": "Returns news articles, not events (disabled 2026-12-20)."
-    },
-    {
-      "id": "politiken-kultur",
-      "name": "Politiken Kultur (Directory Reference)",
-      "category": "culture",
-      "type": "directory",
-      "url": "https://politiken.dk/kultur/",
-      "enabled": true
-    },
-    {
-      "id": "meetup-cph",
-      "name": "Copenhagen Social & Interest Groups",
-      "category": "dating",
-      "type": "directory",
-      "url": "https://www.meetup.com/find/dk--copenhagen/",
-      "enabled": true
-    }
+    { "id": "kk-bibliotek", "name": "Københavns Biblioteker", "section": "city", "type": "official-api", "url": "https://bibliotek.kk.dk/api/v1/events", "enabled": true },
+    { "id": "frb-bibliotek", "name": "Frederiksberg Bibliotek", "section": "city", "type": "official-api", "url": "https://fkb.dk/api/v1/events", "enabled": true },
+    { "id": "hvidovre-bibliotek", "name": "Hvidovre Bibliotekerne", "section": "city", "type": "official-api", "url": "https://hvidovrebib.dk/api/v1/events", "enabled": true },
+    { "id": "vega", "name": "VEGA", "section": "city", "type": "structured-page", "url": "https://vega.dk/kalender", "enabled": true },
+    { "id": "kbhallen", "name": "K.B. Hallen", "section": "city", "type": "structured-page", "url": "https://kbhallen.dk/kalender/", "enabled": true },
+    { "id": "loppen", "name": "Loppen", "section": "city", "type": "structured-page", "url": "https://loppen.dk/", "enabled": true },
+    { "id": "drkoncerthuset", "name": "DR Koncerthuset", "section": "city", "type": "structured-page", "url": "https://drkoncerthuset.dk/kalender/", "enabled": true },
+    { "id": "amagerbio", "name": "Amager Bio & BETA", "section": "city", "type": "structured-page", "url": "https://ab-b.dk/", "enabled": true },
+    { "id": "smk", "name": "SMK – Statens Museum for Kunst", "section": "city", "type": "structured-page", "url": "https://www.smk.dk/kalender/", "enabled": true },
+    { "id": "gnn", "name": "Good News Network", "section": "news", "type": "rss", "url": "https://www.goodnewsnetwork.org/feed/", "enabled": true },
+    { "id": "cheerful", "name": "Reasons to be Cheerful", "section": "news", "type": "rss", "url": "https://reasonstobecheerful.world/feed/", "enabled": true },
+    { "id": "goodgoodgood", "name": "Good Good Good", "section": "news", "type": "rss", "url": "https://www.goodgoodgood.co/articles/rss.xml", "enabled": true },
+    { "id": "mongabay", "name": "Mongabay", "section": "news", "type": "rss", "url": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=happy-upbeat-environmental", "enabled": true },
+    { "id": "nasa", "name": "NASA", "section": "news", "type": "rss", "url": "https://www.nasa.gov/news-release/feed/", "enabled": true },
+    { "id": "mit", "name": "MIT News", "section": "news", "type": "rss", "url": "https://news.mit.edu/rss/feed", "enabled": true },
+    { "id": "magasinetkbh", "name": "Magasinet KBH", "section": "news", "type": "rss", "url": "https://www.magasinetkbh.dk/rss.xml", "enabled": true },
+    { "id": "videnskab", "name": "Videnskab.dk", "section": "news", "type": "rss", "url": "https://videnskab.dk/feed/", "enabled": true },
+    { "id": "stateofgreen", "name": "State of Green", "section": "news", "type": "rss", "url": "https://stateofgreen.com/en/feed/", "enabled": true },
+    { "id": "dr-viden", "name": "DR Viden", "section": "news", "type": "rss", "url": "https://www.dr.dk/nyheder/service/feeds/viden", "enabled": true },
+    { "id": "dr-kultur", "name": "DR Kultur", "section": "news", "type": "rss", "url": "https://www.dr.dk/nyheder/service/feeds/kultur", "enabled": true },
+    { "id": "open-meteo", "name": "Open-Meteo", "section": "weather", "type": "official-api", "url": "https://open-meteo.com/", "enabled": true },
+    { "id": "meetup-cph", "name": "Meetup Copenhagen", "section": "city", "type": "directory", "url": "https://www.meetup.com/find/dk--copenhagen/", "enabled": false, "disabled_reason": "Linked as a directory only. Automated collection is not permitted without an agreement." },
+    { "id": "louisiana", "name": "Louisiana", "section": "city", "type": "directory", "url": "https://louisiana.dk/", "enabled": false, "disabled_reason": "The site closes automated connections (checked 2026-12-21). Linked as a directory only." },
+    { "id": "visitcopenhagen", "name": "VisitCopenhagen", "section": "city", "type": "directory", "url": "https://www.visitcopenhagen.com/", "enabled": false, "disabled_reason": "No open feed; the event database needs an agreement and a key. Linked as a directory only." }
   ]
 }

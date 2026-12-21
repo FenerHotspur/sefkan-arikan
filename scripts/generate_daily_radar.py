@@ -8,7 +8,10 @@ Outputs:
 """
 from datetime import datetime, date, timedelta, timezone
 import json
+from itertools import islice
 from pathlib import Path
+
+from livelib import upcoming
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -38,7 +41,8 @@ def main():
     kungfu_doc = load_json(DATA / "kungfu.json", {"items": []})
     archive_doc = load_json(DATA / "radar_archive.json", {"reports": []})
 
-    events = events_doc.get("events", [])
+    # Curated directories plus the dated programme that the city collector verified.
+    events = events_doc.get("events", []) + list(islice(upcoming(14), 60))
     kungfu = kungfu_doc.get("items", [])
 
     # Previous report IDs for distinguishing "new" vs "previously known"
@@ -77,14 +81,14 @@ def main():
         return out
 
     sections = {
-        "copenhagen_highlights": by_tag_or_cat(cats=("copenhagen", "culture", "dating"))[:6],
-        "concerts_and_music": by_tag_or_cat(tags=("concerts", "alternative music", "underground")),
-        "exhibitions_and_art": by_tag_or_cat(tags=("museum", "exhibition", "video art", "installation art", "art")),
+        "copenhagen_highlights": (sorted((e for e in events if parse_date(e.get("date")) and "concerts" in e.get("tags", [])), key=lambda e: e["date"])[:4] + by_tag_or_cat(cats=("copenhagen", "culture", "dating")))[:6],
+        "concerts_and_music": by_tag_or_cat(tags=("concerts", "alternative music", "underground"))[:12],
+        "exhibitions_and_art": by_tag_or_cat(tags=("museum", "exhibition", "video art", "installation art", "art"))[:12],
         "cinema_and_video_art": by_tag_or_cat(tags=("video art", "film", "cinema")) or [e for e in events if "cinemateket" in e.get("id", "")],
         "kung_fu_and_mind": kungfu[:5],
-        "workshops_and_learning": by_tag_or_cat(tags=("workshops", "community")),
-        "social_and_meet_people": by_tag_or_cat(cats=("dating",), tags=("community", "social café", "board games")),
-        "dating_friendly": by_tag_or_cat(cats=("dating",), tags=("dating-friendly",)),
+        "workshops_and_learning": by_tag_or_cat(tags=("workshops", "community"))[:12],
+        "social_and_meet_people": by_tag_or_cat(cats=("dating",), tags=("community", "social café", "board games"))[:12],
+        "dating_friendly": by_tag_or_cat(tags=("dating-friendly",)),
         "free_or_affordable": [e for e in events if e.get("is_free") or "affordable" in str(e.get("price", "")).lower() or "free" in str(e.get("summary", "")).lower()],
         "plan_ahead": plan_ahead,
     }

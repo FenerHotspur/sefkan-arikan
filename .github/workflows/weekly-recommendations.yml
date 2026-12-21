@@ -8,6 +8,11 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: data-write
+  cancel-in-progress: false
 
 jobs:
   weekly-recs:
@@ -15,11 +20,13 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
       - name: Generate weekly recommendations
         run: python3 scripts/weekly_recommendations.py
@@ -27,14 +34,7 @@ jobs:
       - name: Validate datasets
         run: python3 scripts/validate_data.py
 
-      - name: Commit weekly recommendations
-        run: |
-          if [ -n "$(git status --porcelain data/recommendations.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/recommendations.json
-            git commit -m "chore(data): update weekly recommendations [skip ci]"
-            git push
-          else
-            echo "Weekly recommendations unchanged."
-          fi
+      - uses: ./.github/actions/publish-data
+        with:
+          message: "chore(data): update weekly recommendations"
+          token: ${{ github.token }}

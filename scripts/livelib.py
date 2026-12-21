@@ -126,3 +126,17 @@ def save_status(section, changed, sources, counts):
     for k in failed:
         print(f"::warning::{section}: {sources[k]['name']} unavailable ({sources[k]['error']}); last valid records kept")
     return doc
+
+
+def upcoming(days, skip=("service",)):
+    """City events that start within `days`, in the record shape of data/events.json (radar, weekly picks)."""
+    today = now().date()
+    last = (today + dt.timedelta(days=days)).isoformat()
+    shape = {"music": "culture", "culture": "culture", "community": "dating"}
+    for e in load("city_events.json", {"events": []})["events"]:
+        if e["status"] == "scheduled" and today.isoformat() <= e["start"][:10] <= last and not set(e["topics"]) & set(skip):
+            price = "Free" if e["free"] else f"{e['price']['min']:.0f} DKK" if e["price"] else None
+            yield {"id": e["id"], "title": e["title"], "category": next((shape[t] for t in e["topics"] if t in shape), "copenhagen"),
+                   "city": e["city"], "area": e["venue"], "date": e["start"], "evergreen": False, "summary": e["summary"] or e["venue"],
+                   "source_url": e["url"], "last_verified": e["last_verified"], "price": price, "is_free": e["free"],
+                   "tags": [{"music": "concerts", "culture": "art", "workshop": "workshops"}.get(t, t) for t in e["topics"]]}
