@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-21T18:02:14Z",
+ "updated_at": "2026-12-21T18:16:19Z",
  "timezone": "Europe/Copenhagen",
  "events": [
+  {
+   "title": "Motionstur fra Lergravsparken Metro St.",
+   "url": "https://www.dvl.dk/ture/27d3b0e2-7264-506d-b0c6-97af97eafff8/motionstur-fra-lergravsparken-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Vi starter mandage og torsdage kl. 10.00 fra et sted i Storkøbenhavn og går 4 - 5 km i timen med en pause på 15 min. Turen slutter ca. kl. 12.30…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-21T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-e0fbcfee11d9",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
   {
    "title": "Mandagshåndværk",
    "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/vaerksteder-og-workshops/mandagshandvaerk/2026-12-21",
@@ -73,6 +97,84 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Strikkesalon i Ordrup",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-49",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Charlottenlund strikkeklub mødes på biblioteket til snak, hygge og kreativitet.",
+   "venue": "Ordrup Bibliotek",
+   "address": "Ejgårdsvej 11, 2920",
+   "city": "Charlottenlund",
+   "start": "2026-12-21T19:00+01:00",
+   "end": "2026-12-21T21:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-21T19:00+01:00",
+     "end": "2026-12-21T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-49"
+    },
+    {
+     "start": "2027-01-04T19:00+01:00",
+     "end": "2027-01-04T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
+    },
+    {
+     "start": "2027-01-07T14:00+01:00",
+     "end": "2027-01-07T16:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-103"
+    },
+    {
+     "start": "2027-01-11T19:00+01:00",
+     "end": "2027-01-11T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-55"
+    },
+    {
+     "start": "2027-01-14T14:00+01:00",
+     "end": "2027-01-14T16:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-105"
+    },
+    {
+     "start": "2027-01-18T19:00+01:00",
+     "end": "2027-01-18T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-57"
+    },
+    {
+     "start": "2027-01-21T14:00+01:00",
+     "end": "2027-01-21T16:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-107"
+    },
+    {
+     "start": "2027-01-25T19:00+01:00",
+     "end": "2027-01-25T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-59"
+    },
+    {
+     "start": "2027-01-28T14:00+01:00",
+     "end": "2027-01-28T16:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-109"
+    },
+    {
+     "start": "2027-02-01T19:00+01:00",
+     "end": "2027-02-01T21:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-63"
+    },
+    {
+     "start": "2027-02-04T14:00+01:00",
+     "end": "2027-02-04T16:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-111"
+    }
+   ],
+   "id": "gentofte-bibliotek-03108466b34f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Vintersolhverv på Vesterbro Bibliotek",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/musik/vintersolhverv-pa-vesterbro-bibliotek-0",
    "source": "kk-bibliotek",
@@ -132,6 +234,88 @@
     }
    ],
    "id": "vega-864b64b37d4f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Marmorkirken Metro St.",
+   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Gå dig Glad · 7 km · Mere end bare en vandretur!",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-22T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-645954ef4cbb",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lange tirsdagsture Furesøen rundt. Holte - Farum - Holte",
+   "url": "https://www.dvl.dk/ture/943a7fb2-97ba-5402-b0a4-fa4360ed5213/lange-tirsdagsture-furesoeen-rundt-holte-farum-holte",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 22 km · Fast sidste tirsdag i måneden. Gennem grønne områder, søer, moser, små og store stier.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-22T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-aaff339d9d2f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Strikkecaféen er for alle uanset niveau.",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-22T10:00+01:00",
+   "end": "2026-12-22T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-22T10:00+01:00",
+     "end": "2026-12-22T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22"
+    },
+    {
+     "start": "2026-12-29T10:00+01:00",
+     "end": "2026-12-29T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29"
+    }
+   ],
+   "id": "roedovre-bibliotek-981fb01a78c4",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -299,6 +483,33 @@
     }
    ],
    "id": "kk-bibliotek-375d23a6fa25",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kærlighedsbogklubben",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/born-og-unge/kaerlighedsbogklubben-7",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Elsker du at læse bøger om kærlighed? Og er du mellem 12-15 år? Så er Kærlighedsbogklubben stedet for dig.",
+   "venue": "Ordrup Bibliotek",
+   "address": "Ejgårdsvej 11, 2920",
+   "city": "Charlottenlund",
+   "start": "2026-12-22T16:00+01:00",
+   "end": "2026-12-22T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-7dbc1e4fe2bb",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -504,6 +715,52 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
+   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Kort vandretur. For dig, der ikke går så langt og så hurtigt. Vi går i et roligt tempo.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-23T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-2f10a2c0ca1d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Pakkespil på Værebro bibliotek",
+   "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Vi slutter året af med en hyggelig pakkeleg på biblioteket",
+   "venue": "Værebro Bibliotek",
+   "address": "Værebrovej 72, 2880",
+   "city": "Bagsværd",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T15:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-49b8a1fd8196",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Vild vævning og garnkunst for børn og unge",
    "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
    "source": "kk-bibliotek",
@@ -524,6 +781,88 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-3a8389b60f7a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Lergravsparksen Metro St.",
+   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Vi starter mandage og torsdage kl. 10.00 fra et sted i Storkøbenhavn og går 4 - 5 km med en pause på 15 min. Turen slutter ca. kl. 12.30. Nogle…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-24T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-ba1a83e4071b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Netværkstedet - Hjælp til IT",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-24",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Har du brug for hjælp til IT? Så kig forbi Netværkstedet på Hovedbiblioteket.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2026-12-24T14:00+01:00",
+   "end": "2026-12-24T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-24T14:00+01:00",
+     "end": "2026-12-24T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-24"
+    },
+    {
+     "start": "2026-12-31T14:00+01:00",
+     "end": "2026-12-31T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-31"
+    },
+    {
+     "start": "2027-01-07T14:00+01:00",
+     "end": "2027-01-07T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-07"
+    },
+    {
+     "start": "2027-01-14T14:00+01:00",
+     "end": "2027-01-14T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-14"
+    },
+    {
+     "start": "2027-01-21T14:00+01:00",
+     "end": "2027-01-21T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-21"
+    },
+    {
+     "start": "2027-01-28T14:00+01:00",
+     "end": "2027-01-28T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-28"
+    },
+    {
+     "start": "2027-02-04T14:00+01:00",
+     "end": "2027-02-04T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-02-04"
+    }
+   ],
+   "id": "taarnby-bibliotek-25acacf7e735",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -583,6 +922,30 @@
     }
    ],
    "id": "kk-bibliotek-aebc442e3069",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
+   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 20 km · På denne tur går vi målrettet efter 7 markerede bjerge i Rude Skov. Bemærk at der indgår en del højdemeter.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-26T10:05+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-20fd15fa1659",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -749,6 +1112,69 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motionstur fra Gentofte St.",
+   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Vi starter mandage og torsdage kl. 10.00 fra et sted i Storkøbenhavn og går 4 - 5 km med en pause på 15 min. Turen slutter ca. kl. 12.30. Nogle…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-28T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-10bb412cc9bb",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Intet årsskifte uden en flot hat!",
+   "venue": "Jægersborg Bibliotek",
+   "address": "Smakkegårdsvej 112, 2820",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-28T11:00+01:00",
+     "end": "2026-12-28T13:00+01:00",
+     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2"
+    },
+    {
+     "start": "2026-12-29T11:00+01:00",
+     "end": "2026-12-29T13:00+01:00",
+     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
+    },
+    {
+     "start": "2026-12-30T11:00+01:00",
+     "end": "2026-12-30T13:00+01:00",
+     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4"
+    }
+   ],
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Nytårshatte og konfetti",
    "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
    "source": "hvidovre-bibliotek",
@@ -851,6 +1277,77 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
+   "url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Gå dig Glad · 7 km · Mere end bare en vandretur!",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-29T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-59d81f5b8c1a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Københavns passager - fra Østerport til Sydhavnen",
+   "url": "https://www.dvl.dk/ture/c6673203-564a-4654-b50b-e32d99f2fb8f/koebenhavns-passager-fra-oesterport-til-sydhavnen",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 14 km · Vi ser så mange passager, gamle som nye - som muligt på strækningen mellem Østerport og Sydhavnen.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-29T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-2a5436d44c3a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Familieworkshop – Pynt din egen Nytårshat",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For i børn i alderen 3-12 år",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:30+01:00",
+   "end": "2026-12-29T12:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-146b1a568db5",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Sjove nytårshatte for alle",
    "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
    "source": "hvidovre-bibliotek",
@@ -907,6 +1404,78 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-a908fb383684",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For i børn i alderen 3-12 år og deres voksne",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Syng nytåret ind",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Kom og syng året ud på Jægersborg Bibliotek.",
+   "venue": "Jægersborg Bibliotek",
+   "address": "Smakkegårdsvej 112, 2820",
+   "city": "Gentofte",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T14:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-e8e3465c00c4",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
+   "url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km · Vi går max. 4 km i roligt tempo med tid til at se på hvad vi kommer forbi, og få en snak om hvad vi ser. Fokus skifter fra tur til tur.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-30T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-fa3fdb52f68c",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1006,6 +1575,127 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Nytårsløbet 2026",
+   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2026-12-31",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "sparta-de24b0c57807",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Farum St.",
+   "url": "https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Vi starter mandage og torsdage kl. 10.00 fra et sted i Storkøbenhavn og går 10- 11km med en pause på 15 min. Turen slutter ca. kl. 12.30. Nogle…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-31T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-b80cb1584a5d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Årets sidste tur - Nordhavn - nyt og gammelt",
+   "url": "https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 6 km · Vi runder året af gennem Nordhavn med gamle, forandrede bygninger, nyere og nyt byggeri - og selvfølgelig en tur op på Konditaget.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-31T12:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-3cfa830d213f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Året er ved at være slut, og du er atter inviteret til det traditionsrige nytårsarrangement i Bibliografen med bobler, nytårstale, kransekage og en FORPREMIERE på en god…",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2026-12-31T18:00+01:00",
+   "end": "2026-12-31T20:30+01:00",
+   "price": {
+    "min": 180.0,
+    "max": 180.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Årets Første tur - Køge Bugt Strandpark",
+   "url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Kom ud og få frisk luft på Strandparkens stier. Vi går både langs indsøerne og langs kysten - eller i læ af klitrækken.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-01T11:30+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-d29634625aaa",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Nytårsforsæt-skattejagt",
    "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt",
    "source": "kk-bibliotek",
@@ -1024,6 +1714,30 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f3ad7f11c659",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
+   "url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Gå grønt gennem byen · 11 km · Gå grønt gennem byens dejlige åndehuller.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-02T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-5540393abeff",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1104,6 +1818,30 @@
     }
    ],
    "id": "smk-a9b9029411a7",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårstur til Charlottenlund",
+   "url": "https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Rundtur i Forstbotanisk Have, Charlottenlund Slotspark samt Fortet og Strandparken. Desuden traver vi forbi Travbanen og gennem skoven.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-03T10:55+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-f01754fcb97d",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1268,6 +2006,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motionstur fra Ballerup St.",
+   "url": "https://www.dvl.dk/ture/6a1526d5-eee0-5132-aac4-01e6f1b64ca6/motionstur-fra-ballerup-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Vi starter mandage og torsdage kl. 10.00 fra et sted i Storkøbenhavn og går 10 - 11 km i timen med en pause på 15 min. Turen slutter ca. kl. 12.30…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-04T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-9f5de4d4e970",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Fælleslæsning",
    "url": "https://bibliotek.kk.dk/valby-bibliotek/arrangementer/litteratur-og-lyrik/faelleslaesning/2027-01-04",
    "source": "kk-bibliotek",
@@ -1313,6 +2075,128 @@
     }
    ],
    "id": "kk-bibliotek-e07b85362c51",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Filmperler på Hovedbiblioteket",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Få en filmoplevelse ud over det sædvanlige i selskab med andre, når vi i foråret viser en ny række Filmperler på Hovedbiblioteket.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-04T16:00+01:00",
+     "end": "2027-01-04T18:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04"
+    },
+    {
+     "start": "2027-02-01T16:00+01:00",
+     "end": "2027-02-01T18:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-02-01"
+    }
+   ],
+   "id": "taarnby-bibliotek-d2559737c26e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Spansk salon",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-29",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "¡Hablemos español!",
+   "venue": "Ordrup Bibliotek",
+   "address": "Ejgårdsvej 11, 2920",
+   "city": "Charlottenlund",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T17:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-04T16:00+01:00",
+     "end": "2027-01-04T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-29"
+    },
+    {
+     "start": "2027-01-11T16:00+01:00",
+     "end": "2027-01-11T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-30"
+    },
+    {
+     "start": "2027-01-18T16:00+01:00",
+     "end": "2027-01-18T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-31"
+    },
+    {
+     "start": "2027-01-25T16:00+01:00",
+     "end": "2027-01-25T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-33"
+    },
+    {
+     "start": "2027-02-01T16:00+01:00",
+     "end": "2027-02-01T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-35"
+    }
+   ],
+   "id": "gentofte-bibliotek-808e5850a9c0",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Pusterummet - Højtlæsning for voksne",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/pusterummet-hojtlaesning-voksne-39",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Nyd en stille stund, mens du lytter til en god historie",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-04T16:30+01:00",
+   "end": "2027-01-04T17:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-04T16:30+01:00",
+     "end": "2027-01-04T17:30+01:00",
+     "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/pusterummet-hojtlaesning-voksne-39"
+    },
+    {
+     "start": "2027-02-01T16:30+01:00",
+     "end": "2027-02-01T17:30+01:00",
+     "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/pusterummet-hojtlaesning-voksne-41"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-a95b468272be",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1389,6 +2273,117 @@
     }
    ],
    "id": "kk-bibliotek-56b34d71184e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogmærkekonkurrence",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-e9e98dbaa569",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogmærkekonkurrence",
+   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
+   "venue": "Vestamager Bibliotek",
+   "address": "Ugandavej 111, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-a339ae017828",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dansk snakkeklub",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-05",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Har du lyst til at øve dit dansk i hyggelige og uformelle omgivelser? Så kom med i vores snakkeklub, hvor vi mødes og taler dansk sammen.",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Ilbjerg Alle 38A, 2860",
+   "city": "Søborg",
+   "start": "2027-01-05T10:00+01:00",
+   "end": "2027-01-05T11:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T10:00+01:00",
+     "end": "2027-01-05T11:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T10:00+01:00",
+     "end": "2027-01-12T11:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T10:00+01:00",
+     "end": "2027-01-19T11:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T10:00+01:00",
+     "end": "2027-01-26T11:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-26"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-71f1b5c71dfa",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Ordrup St.",
+   "url": "https://www.dvl.dk/ture/ec447986-1d39-4227-9c86-ee306bcc3ebe/gaa-dig-glad-fra-ordrup-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-05T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-5071af71ceb6",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1477,6 +2472,29 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Udstilling: Kaj er her!",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Kom og oplev de søde, sjove og poetiske illustrationer fra Mats Leténs pegebøger om den lille Kaj.",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-05T10:00+01:00",
+   "end": "2027-01-21T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-5583085080fe",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Vores verden - sammen om nyhederne",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/vores-verden-sammen-om-nyhederne/2027",
    "source": "kk-bibliotek",
@@ -1521,6 +2539,39 @@
     }
    ],
    "id": "kk-bibliotek-59c5a2566eef",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Åben rådgivning ved kommunens demensteam",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/aben-radgivning-ved-kommunens-demensteam/2027-01-05",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Lyngby-Taarbæk kommunes Demensteam tilbyder vejledning og rådgivning",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-05T10:00+01:00",
+   "end": "2027-01-05T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T10:00+01:00",
+     "end": "2027-01-05T12:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/aben-radgivning-ved-kommunens-demensteam/2027-01-05"
+    },
+    {
+     "start": "2027-02-02T10:00+01:00",
+     "end": "2027-02-02T12:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/aben-radgivning-ved-kommunens-demensteam/2027-02-02"
+    }
+   ],
+   "id": "lyngby-bibliotek-0da4cf8214ca",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1598,6 +2649,54 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "IT-café",
+   "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-01-05",
+   "source": "frb-bibliotek",
+   "source_name": "Frederiksberg Bibliotek",
+   "summary": "Har du fået ny telefon, brug for hjælp til at printe, bruge netbank eller har du problemer med at sende en e-mail, så book en tid hos Jan, der er frivillig i IT-caféen.",
+   "venue": "Medborgercentret Nordens Plads",
+   "address": "Nordens Plads 16A, 2000",
+   "city": "Frederiksberg",
+   "start": "2027-01-05T14:00+01:00",
+   "end": "2027-01-05T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T14:00+01:00",
+     "end": "2027-01-05T16:00+01:00",
+     "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T14:00+01:00",
+     "end": "2027-01-12T16:00+01:00",
+     "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T14:00+01:00",
+     "end": "2027-01-19T16:00+01:00",
+     "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T14:00+01:00",
+     "end": "2027-01-26T16:00+01:00",
+     "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-01-26"
+    },
+    {
+     "start": "2027-02-02T14:00+01:00",
+     "end": "2027-02-02T16:00+01:00",
+     "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/it-cafe/2027-02-02"
+    }
+   ],
+   "id": "frb-bibliotek-459bd0409ef9",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Lektiecafé",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lektiecafe/2027-01-05",
    "source": "kk-bibliotek",
@@ -1642,6 +2741,45 @@
     }
    ],
    "id": "kk-bibliotek-f589d7c7c7c6",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Repair Café",
+   "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-05",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Sammen giver vi ting nyt liv og hjælper hinanden på vej ♻️",
+   "venue": "Telefonfabrikken - Gladsaxe Kulturhus",
+   "address": "Telefonvej 12, 2860",
+   "city": "Søborg",
+   "start": "2027-01-05T16:00+01:00",
+   "end": "2027-01-05T19:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T16:00+01:00",
+     "end": "2027-01-05T19:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-05"
+    },
+    {
+     "start": "2027-01-19T16:00+01:00",
+     "end": "2027-01-19T19:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-19"
+    },
+    {
+     "start": "2027-02-02T16:00+01:00",
+     "end": "2027-02-02T19:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-02-02"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-6e58cccd33b3",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1755,6 +2893,68 @@
     }
    ],
    "id": "kk-bibliotek-0cc5a16c3a90",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dagdriverbanden: Rundt i Dyrehaven",
+   "url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 10 km · Dagdriverbanden Gentofte-Lyngby går onsdage. Kontaktperson Hanne Juul: 2347 7655.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-06T10:15+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-08f67656712d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fransk samtalegruppe",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-06",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Parlez-vous Francais? Så mød op og tal med i den franske samtalegruppe!",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-06T10:30+01:00",
+   "end": "2027-01-06T12:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T10:30+01:00",
+     "end": "2027-01-06T12:30+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-06"
+    },
+    {
+     "start": "2027-01-20T10:30+01:00",
+     "end": "2027-01-20T12:30+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-20"
+    },
+    {
+     "start": "2027-02-03T10:30+01:00",
+     "end": "2027-02-03T12:30+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-02-03"
+    }
+   ],
+   "id": "taarnby-bibliotek-3010892a6440",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -1922,6 +3122,84 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Åbent Keramikværksted",
+   "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-01-06",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Du er velkommen hver onsdag fra kl. 16 til 20 - husk at book billet",
+   "venue": "Telefonfabrikken - Gladsaxe Kulturhus",
+   "address": "Telefonvej 12, 2860",
+   "city": "Søborg",
+   "start": "2027-01-06T16:00+01:00",
+   "end": "2027-01-06T20:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T16:00+01:00",
+     "end": "2027-01-06T20:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-01-06"
+    },
+    {
+     "start": "2027-01-13T16:00+01:00",
+     "end": "2027-01-13T20:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-01-13"
+    },
+    {
+     "start": "2027-01-20T16:00+01:00",
+     "end": "2027-01-20T20:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-01-20"
+    },
+    {
+     "start": "2027-01-27T16:00+01:00",
+     "end": "2027-01-27T20:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-01-27"
+    },
+    {
+     "start": "2027-02-03T16:00+01:00",
+     "end": "2027-02-03T20:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/abent-keramikvaerksted/2027-02-03"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-3595159d423b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bibliografen Scenekunst: The Audience - National Theatre Live",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/bibliografen-scenekunst-audience-national-theatre-live",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Helen Mirren spiller dronning Elizabeth II i en fantastisk teaterforestilling med masser på hjertet. Oplev forestillingen på Bibliografens lærred.",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2027-01-06T18:30+01:00",
+   "end": "2027-01-06T21:00+01:00",
+   "price": {
+    "min": 155.0,
+    "max": 155.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-7ddddf46d436",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "David Bowie",
    "url": "https://drkoncerthuset.dk/kalender/2027/david-bowie/david-bowie-80-aars-hyldestkoncert-2-ekstrakoncert/",
    "source": "drkoncerthuset",
@@ -1971,6 +3249,93 @@
     }
    ],
    "id": "drkoncerthuset-b26db49d9eb6",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Udstilling: Hunden Ib",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/udstilling-hunden-ib-0",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom til leg og læsning om hunde, når udstillingen med Hunden Ib kan opleves på Tårnby Hovedbibliotek.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-07",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-62165d012585",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Historie½timen (1-3 år)",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-1-3-ar-10",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Højtlæsning og sange om drømme",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-07T09:30+01:00",
+   "end": "2027-01-07T10:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-07T09:30+01:00",
+     "end": "2027-01-07T10:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-1-3-ar-10"
+    },
+    {
+     "start": "2027-02-04T09:30+01:00",
+     "end": "2027-02-04T10:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-1-3-ar-11"
+    }
+   ],
+   "id": "lyngby-bibliotek-cf987b3842cf",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Sjov med ord: Sange og rim",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/born-og-unge/sjov-med-ord-sange-og-rim-21",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Vil du sammen med dit barn dele oplevelsen af sproglege, sange og små historier.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-07T09:30+01:00",
+   "end": "2027-01-07T10:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-9e6f7bdd1078",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2107,6 +3472,44 @@
     }
    ],
    "id": "hvidovre-bibliotek-ad5cf1e91251",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Historie½timen (3-6 år)",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Højtlæsning og sange drømme",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-07T10:15+01:00",
+   "end": "2027-01-07T10:45+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-07T10:15+01:00",
+     "end": "2027-01-07T10:45+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10"
+    },
+    {
+     "start": "2027-02-04T10:15+01:00",
+     "end": "2027-02-04T10:45+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-11"
+    }
+   ],
+   "id": "lyngby-bibliotek-2ff4c2529c50",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2312,6 +3715,39 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Juridisk førstehjælp",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/juridisk-forstehjaelp/2027-01-07",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Du kan få anonym og gratis juridisk rådgivning hos advokatvagten på Tårnby Hovedbibliotek fra kl. 17 den første torsdag i hver måned.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-07T17:00+01:00",
+   "end": "2027-01-07T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-07T17:00+01:00",
+     "end": "2027-01-07T18:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/juridisk-forstehjaelp/2027-01-07"
+    },
+    {
+     "start": "2027-02-04T17:00+01:00",
+     "end": "2027-02-04T18:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/juridisk-forstehjaelp/2027-02-04"
+    }
+   ],
+   "id": "taarnby-bibliotek-201f47014713",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Torsdags-Teaseren",
    "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/litteratur-og-lyrik/torsdags-teaseren/2027-01-07",
    "source": "kk-bibliotek",
@@ -2378,6 +3814,43 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-47031cdac628",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Verdens Folkekøkken",
+   "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/verdens-folkekokken-2",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Oplev mad og kultur fra hele verden!",
+   "venue": "Telefonfabrikken - Gladsaxe Kulturhus",
+   "address": "Telefonvej 12, 2860",
+   "city": "Søborg",
+   "start": "2027-01-07T18:00+01:00",
+   "end": "2027-01-07T21:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 95.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "sold_out",
+   "dates": [
+    {
+     "start": "2027-01-07T18:00+01:00",
+     "end": "2027-01-07T21:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/verdens-folkekokken-2"
+    },
+    {
+     "start": "2027-02-04T18:00+01:00",
+     "end": "2027-02-04T21:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/verdens-folkekokken-4"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-eb63c22f924f",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2457,6 +3930,29 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Repair Café Tårnby",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/repair-cafe-tarnby/2027-01-09",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Et reparationsværksted, hvor vi redder dine ting fra en skæbne i skraldespanden",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-09T10:00+01:00",
+   "end": "2027-01-09T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-d08c2192e559",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Bibliografen: Film om bøger (3-7 år)",
    "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/born-og-unge/bibliografen-film-om-boger-3-7-ar",
    "source": "kk-bibliotek",
@@ -2480,6 +3976,33 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ccbd93a65c6c",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Otto er et næsehorn - børneteater for børn fra 6 år",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/otto-er-et-naesehorn-borneteater-born-fra-6-ar",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "André Andersen SOLO og Teaterkompagni opfører en humoristisk forestilling frit efter Ole Lund Kirkegaards børneklassiker Otto er et næsehorn.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-09T11:00+01:00",
+   "end": "2027-01-09T11:50+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-b4ac14797f9c",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2513,6 +4036,54 @@
     }
    ],
    "id": "kk-bibliotek-ad1dc66a6832",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Bispebjerg St",
+   "url": "https://www.dvl.dk/ture/db6da607-91c6-44e0-84b1-6e1d3c724a16/kort-godt-fra-bispebjerg-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-09T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-d4de45611a96",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "LØRDAGSTRAVER i Jægersborg Hegn",
+   "url": "https://www.dvl.dk/ture/5e706c72-a8a6-44cc-81a8-327c69a8241c/loerdagstraver-i-jaegersborg-hegn",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 8 km · En tur rundt i Jægersborg Hegn og gennem tørvemosen (Bøllemosen) på plankebro.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-09T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-3d1916ae8a6c",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2668,6 +4239,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Sjov med ord: Vi læser eventyr og leger med rim og remser",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/born-og-unge/sjov-med-ord-vi-laeser-eventyr-og-leger-med-3",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Små børn elsker at rime og remse og leg med ord gør børn nysgerrige på ord og sprog.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-10T10:15+01:00",
+   "end": "2027-01-10T10:35+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-348ac9e58903",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Prøv en hobby: Dogmestrik",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/prov-en-hobby-dogmestrik",
    "source": "kk-bibliotek",
@@ -2690,6 +4287,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ef9abec2c9e1",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Sjov med ord: ABC-lege",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/born-og-unge/sjov-med-ord-abc-lege-15",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Sæt fokus på dit barns sprog.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-10T11:00+01:00",
+   "end": "2027-01-10T11:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-4b432e9e7557",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -2734,6 +4357,30 @@
     }
    ],
    "id": "kk-bibliotek-bb2b87572166",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Christianshavns Metro St.",
+   "url": "https://www.dvl.dk/ture/e875b74f-fb58-405a-b2f1-b38465cf0c0c/motionstur-fra-christianshavns-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-11T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-581667f57608",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3013,6 +4660,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Gå dig Glad fra Østerport St",
+   "url": "https://www.dvl.dk/ture/278bb806-ad9c-4ac9-bc45-424b2f6de6a0/gaa-dig-glad-fra-oesterport-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-12T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-dac5b663f2c8",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Teater: RUNDT og RUNDT (0-4 år)",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-born/teater-rundt-og-rundt-0-4-ar/2027-1",
    "source": "frb-bibliotek",
@@ -3052,6 +4723,134 @@
     }
    ],
    "id": "frb-bibliotek-0f5ec1cb90c8",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Gl. Strand Metro St.",
+   "url": "https://www.dvl.dk/ture/b8dd5706-348c-4bfc-876c-6023dfc34277/kort-godt-fra-gl-strand-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-12T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-12T14:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/b8dd5706-348c-4bfc-876c-6023dfc34277/kort-godt-fra-gl-strand-metro-st"
+    },
+    {
+     "start": "2027-02-16T17:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/35ec9f24-af0e-4712-9881-0033ff37a7d5/kort-godt-fra-gl-strand-metro-st"
+    }
+   ],
+   "id": "vandrelaug-3140dae273ff",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "LitteraTUR – En dejlig gåtur med højtlæsning",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/litteratur-en-dejlig-gatur-med-hojtlaesning-3",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Oplev en dejlig gåtur med højtlæsning, hvor god litteratur bliver forenet med det søborgske vinterlandskab",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-12T15:00+01:00",
+   "end": "2027-01-12T16:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "outdoor"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-8e5533cdbe26",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Syværkstedet på Telefonfabrikken",
+   "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/syvaerkstedet-pa-telefonfabrikken/2027-5",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Et rum for syning og fællesskab",
+   "venue": "Telefonfabrikken - Gladsaxe Kulturhus",
+   "address": "Telefonvej 12, 2860",
+   "city": "Søborg",
+   "start": "2027-01-12T15:30+01:00",
+   "end": "2027-01-12T18:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-12T15:30+01:00",
+     "end": "2027-01-12T18:30+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/syvaerkstedet-pa-telefonfabrikken/2027-5"
+    },
+    {
+     "start": "2027-01-26T15:30+01:00",
+     "end": "2027-01-26T18:30+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/syvaerkstedet-pa-telefonfabrikken/2027-01"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-01a6757ff300",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Cykelcafé",
+   "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/cykelcafe/2027-01-12",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Cykelproblemer? Vi har værktøjet og de gode råd!",
+   "venue": "Telefonfabrikken - Gladsaxe Kulturhus",
+   "address": "Telefonvej 12, 2860",
+   "city": "Søborg",
+   "start": "2027-01-12T16:00+01:00",
+   "end": "2027-01-12T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-12T16:00+01:00",
+     "end": "2027-01-12T18:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/cykelcafe/2027-01-12"
+    },
+    {
+     "start": "2027-01-26T16:00+01:00",
+     "end": "2027-01-26T18:00+01:00",
+     "url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/cykelcafe/2027-01-26"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-197929d3eaae",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3104,6 +4903,56 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Udstilling: Troldespor",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/udstillinger-born/udstilling-troldespor",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Thomas Dambos Lomme Ulrik og en masse andre trolde flytter ind",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-13",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-45598250606c",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Se og hør historier om Kaj",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/se-og-hor-historier-om-kaj",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Gå på opdagelse i udstillingen om Kaj",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-13T09:30+01:00",
+   "end": "2027-01-13T10:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-66758acb93ab",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Fælleslæsning på Sundhedscentret",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faelleslaesning-pa-sundhedscentret/2027-01-13",
    "source": "frb-bibliotek",
@@ -3126,6 +4975,39 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-0d40581c2c30",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Åbent tegne- og maleværksted",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/abent-tegne-og-malevaerksted/2027-01-13",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Tegner du eller maler du akvarel, olie eller akryl? Så har du mulighed for at trylle med din blyant eller pensel i selskab med andre.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-13T10:00+01:00",
+   "end": "2027-01-13T15:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-13T10:00+01:00",
+     "end": "2027-01-13T15:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/abent-tegne-og-malevaerksted/2027-01-13"
+    },
+    {
+     "start": "2027-01-27T10:00+01:00",
+     "end": "2027-01-27T13:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/abent-tegne-og-malevaerksted/2027-01-27"
+    }
+   ],
+   "id": "taarnby-bibliotek-d41b9f61765f",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3157,6 +5039,134 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Korte ture - Glostrup",
+   "url": "https://www.dvl.dk/ture/c7f0d283-4bdb-484a-9608-e043fc09e684/korte-ture-glostrup",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Korte vandreture - for dig, der ikke går så langt og så hurtigt. Vi går i et roligt tempo.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-13T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-592b928713ac",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Filmvisning: Hunden Ib",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/filmvisning-hunden-ib",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom til filmvisning med Hunden IB.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-13T15:00+01:00",
+   "end": "2027-01-13T15:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-13T15:00+01:00",
+     "end": "2027-01-13T15:30+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/filmvisning-hunden-ib"
+    },
+    {
+     "start": "2027-01-20T15:00+01:00",
+     "end": "2027-01-20T15:30+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/filmvisning-hunden-ib-2"
+    }
+   ],
+   "id": "taarnby-bibliotek-c0715b3df508",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogormene",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/bogormene/2027-01-13",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Læseklub for børn på 8-9 år",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-13T16:00+01:00",
+   "end": "2027-01-13T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-13T16:00+01:00",
+     "end": "2027-01-13T17:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/bogormene/2027-01-13"
+    },
+    {
+     "start": "2027-01-27T16:00+01:00",
+     "end": "2027-01-27T17:00+01:00",
+     "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/bogormene/2027-01-27"
+    }
+   ],
+   "id": "lyngby-bibliotek-cd06b5e000a0",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fransk salon",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/fransk-salon-15",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Aimez-vous le français?",
+   "venue": "Ordrup Bibliotek",
+   "address": "Ejgårdsvej 11, 2920",
+   "city": "Charlottenlund",
+   "start": "2027-01-13T16:00+01:00",
+   "end": "2027-01-13T17:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-13T16:00+01:00",
+     "end": "2027-01-13T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/fransk-salon-15"
+    },
+    {
+     "start": "2027-01-27T16:00+01:00",
+     "end": "2027-01-27T17:30+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/fransk-salon-17"
+    }
+   ],
+   "id": "gentofte-bibliotek-032e6f91add3",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Mrs. Dallowayklubben",
    "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/laesefaellesskaber/mrs-dallowayklubben/2027-01-13",
    "source": "hvidovre-bibliotek",
@@ -3175,6 +5185,46 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-cb4d61576f75",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Onsdagspuls i Søndermarken",
+   "url": "https://www.dvl.dk/ture/3654424d-207a-452a-b919-80d870edeba8/onsdagspuls-i-soendermarken",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 5 km · Pulsture er vandreture i bakket terræn i rask tempo, så pulsen kommer op. Primært ad oplyste stier. Medbring evt. lygte.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-13T17:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-13T17:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/3654424d-207a-452a-b919-80d870edeba8/onsdagspuls-i-soendermarken"
+    },
+    {
+     "start": "2027-01-27T17:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/11dc69ae-6537-4203-8a51-5008af5af123/onsdagspuls-i-soendermarken"
+    },
+    {
+     "start": "2027-02-10T17:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/7dfbb052-89f4-48a7-8029-999d78c6e4dc/onsdagspuls-i-soendermarken"
+    }
+   ],
+   "id": "vandrelaug-f008afcc91ad",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3227,6 +5277,59 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Myrernes forunderlige verden",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/myrernes-forunderlige-verden",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Kan myrer være nøglen til et landbrug med mindre sprøjtegift og udviklingen af fremtidens antibiotika? Kom med på opdagelse i myrernes fascinerende verden, når biolog…",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-13T19:00+01:00",
+   "end": "2027-01-13T20:45+01:00",
+   "price": {
+    "min": 60.0,
+    "max": 60.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-492574e84e0d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Operaforedrag: Falstaff",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/operaforedrag-falstaff",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Musikalsk foredrag om Verdis komiske opera",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-13T19:00+01:00",
+   "end": "2027-01-13T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 35.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-9f881c1f8395",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Kaffe og ORD",
    "url": "https://bibliotek.kk.dk/obro-jagtvej-bibliotek/arrangementer/litteratur-og-lyrik/kaffe-og-ord/2027-01-14",
    "source": "kk-bibliotek",
@@ -3249,6 +5352,138 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-cda6ab61b57e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Magic: The Gathering",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-17",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Hver torsdag samles en gruppe spilentusiaster i alderen 12 til 50 år på Hovedbiblioteket for at udfordre hinanden i kortspillet Magic: The Gathering.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-14T16:00+01:00",
+   "end": "2027-01-14T20:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-14T16:00+01:00",
+     "end": "2027-01-14T20:00+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-17"
+    },
+    {
+     "start": "2027-01-21T16:00+01:00",
+     "end": "2027-01-21T20:00+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-19"
+    },
+    {
+     "start": "2027-01-28T16:00+01:00",
+     "end": "2027-01-28T20:00+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-21"
+    },
+    {
+     "start": "2027-02-04T16:00+01:00",
+     "end": "2027-02-04T20:00+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-23"
+    }
+   ],
+   "id": "gentofte-bibliotek-20ee1ff762d0",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "YA læseklub",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-unge/ya-laeseklub/2027-01-14",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Læseklub for unge fra 16 år",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-14T16:00+01:00",
+   "end": "2027-01-14T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-6a20c5f936bb",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dagbogsværksted",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/dagbogsvaerksted",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Har du lyst til at komme tættere på dig selv gennem skrivning? I Dagbogsværkstedet inviterer journalist, forfatter og skrivecoach Gitte Jørgensen dig til tre…",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-14T17:00+01:00",
+   "end": "2027-01-14T18:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-14T17:00+01:00",
+     "end": "2027-01-14T18:30+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/dagbogsvaerksted"
+    },
+    {
+     "start": "2027-01-24T10:30+01:00",
+     "end": "2027-01-24T12:00+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/dagbogsvaerksted-1"
+    }
+   ],
+   "id": "gentofte-bibliotek-f30ea2d4f537",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kend din modstandskraft",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/kend-din-modstandskraft",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Hvordan bevarer vi roen, finder handlekraft og står stærkt, når verden omkring os bliver mere uforudsigelig?",
+   "venue": "Jægersborg Bibliotek",
+   "address": "Smakkegårdsvej 112, 2820",
+   "city": "Gentofte",
+   "start": "2027-01-14T18:00+01:00",
+   "end": "2027-01-14T19:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-6c12e868cd07",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3459,6 +5694,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Nytårsjazz i Mørkhøj Salen",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/nytarsjazz-i-morkhoj-salen",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Velkommen til Second Line Jazzband fra Gøteborg",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Mørkhøj Parkalle 7, 2860",
+   "city": "Søborg",
+   "start": "2027-01-15T19:30+01:00",
+   "end": "2027-01-15T22:00+01:00",
+   "price": {
+    "min": 150.0,
+    "max": 150.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-8e14ec10dced",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Reality awards 2027",
    "url": "https://kbhallen.dk/event/reality-awards-2027_2027-01-15/",
    "source": "kbhallen",
@@ -3529,6 +5790,39 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Italiensk salon",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/italiensk-salon-12",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Amate la lingua italiana?",
+   "venue": "Ordrup Bibliotek",
+   "address": "Ejgårdsvej 11, 2920",
+   "city": "Charlottenlund",
+   "start": "2027-01-16T10:30+01:00",
+   "end": "2027-01-16T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-16T10:30+01:00",
+     "end": "2027-01-16T12:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/italiensk-salon-12"
+    },
+    {
+     "start": "2027-01-30T10:30+01:00",
+     "end": "2027-01-30T12:00+01:00",
+     "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/italiensk-salon-15"
+    }
+   ],
+   "id": "gentofte-bibliotek-76cd51612875",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Ord der rejser",
    "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/ord-der-rejser/2027-01-16",
    "source": "kk-bibliotek",
@@ -3589,6 +5883,80 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Et liv i sus og gus",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/et-liv-i-sus-og-gus-0",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Tag med på en sanselig fortællerejse, når Vestbad og biblioteket slår håndklæderne sammen.",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-16T11:00+01:00",
+   "end": "2027-01-16T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-c73d48c94e64",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lørdagskaffe med Aleksandra Moltke",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/lordagskaffe-med-aleksandra-moltke",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Tag en pause fra lørdagens gøremål, og begynd weekenden med kaffe, nærvær og gode samtaler.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-16T11:00+01:00",
+   "end": "2027-01-16T11:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-f5e0150630ca",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Magi",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/magi",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Mød en ægte heks",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-16T11:00+01:00",
+   "end": "2027-01-16T13:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-0ad3f9e98735",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Sebastian & Lis – Tiderne Skifter",
    "url": "https://drkoncerthuset.dk/kalender/2027/sebastian-lis-tiderne-skifter/sebastian-lis-tiderne-skifter/",
    "source": "drkoncerthuset",
@@ -3637,6 +6005,59 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Bølgebilleder",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/born-og-unge/bolgebilleder",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Hyggeligt værksted hvor vi skaber smukke 3D bølgebilleder af papir. Sammen skal I udfolde jer kreativt og nyde samværet med hinanden.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-17T11:00+01:00",
+   "end": "2027-01-17T13:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-3af5ea99ed99",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårskoncert med Skrallebang",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/born/nytarskoncert-med-skrallebang",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Hop, dans, syng og grin det nye år i gang, når musikduoen Skrallebang inviterer til en festlig nytårskoncert for børn fra 3 til 7 år og deres voksne.",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-17T11:00+01:00",
+   "end": "2027-01-17T11:45+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-2faf74e1cef0",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Science & Cocktails: Inside Your Inner Voice",
    "url": "https://drkoncerthuset.dk/kalender/2027/science-cocktails-inside-your-inner-voice/science-cocktails-inside-your-inner-voice/",
    "source": "drkoncerthuset",
@@ -3655,6 +6076,39 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-5c0655f2284d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Magisk Mandag",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/born/magisk-mandag/2027-01-18",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Har du eventyr i blodet? Så kom til Magisk Mandag på Mørkhøj Bibliotek!",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Ilbjerg Alle 38A, 2860",
+   "city": "Søborg",
+   "start": "2027-01-18T14:00+01:00",
+   "end": "2027-01-18T15:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-18T14:00+01:00",
+     "end": "2027-01-18T15:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/born/magisk-mandag/2027-01-18"
+    },
+    {
+     "start": "2027-02-01T14:00+01:00",
+     "end": "2027-02-01T15:00+01:00",
+     "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/born/magisk-mandag/2027-02-01"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-dfabac3a11d1",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3733,6 +6187,54 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Gå dig Glad fra Østerport St.",
+   "url": "https://www.dvl.dk/ture/8a51824c-6fab-4494-9b8a-1a61d4022201/gaa-dig-glad-fra-oesterport-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-19T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-ceb1c5312a01",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Nørrebros Runddel Metro St.",
+   "url": "https://www.dvl.dk/ture/4482760f-fef3-42ef-8106-4a246cc90db9/kort-godt-fra-noerrebros-runddel-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-19T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-429faca2b2e0",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Boys Don’t Cry – oplæsninger om maskulinitet og mænds liv og følelser",
    "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/boys-dont-cry-oplaesninger-om-maskulinitet-og",
    "source": "kk-bibliotek",
@@ -3755,6 +6257,90 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-8828a1ae12ed",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dagdriverbanden: Øresundskysten fra Taarbæk til Strandmøllen",
+   "url": "https://www.dvl.dk/ture/5ce6fb0a-2be7-5b9c-a282-6f972f495a35/dagdriverbanden-oeresundskysten-fra-taarbaek-til-strandmoellen",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 10 km · Dagdriverbanden Gentofte-Lyngby går onsdage. Kontaktperson Hanne Juul: 2347 7655.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-20T10:12+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-74694705208b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fælleslæsning på Hovedbiblioteket",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/faelleslaesning-pa-hovedbiblioteket",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "I Fælleslæsning læser vi litteratur fra hele verden. Vi læser højt, vi lytter og taler om de tanker og følelser, teksterne vækker i os undervejs.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-20T13:00+01:00",
+   "end": "2027-01-20T14:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-20T13:00+01:00",
+     "end": "2027-01-20T14:30+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/faelleslaesning-pa-hovedbiblioteket"
+    },
+    {
+     "start": "2027-02-03T13:00+01:00",
+     "end": "2027-02-03T14:30+01:00",
+     "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/faelleslaesning-pa-hovedbiblioteket-1"
+    }
+   ],
+   "id": "gentofte-bibliotek-a5ba06a16895",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dyssen – bogklub for børn (8-9 år)",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/dyssen-bogklub-born-8-9-ar-12",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Gode bøger, hygge og fællesskab på Dyssegård Bibliotek.",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-20T15:00+01:00",
+   "end": "2027-01-20T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-55804915339d",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3803,6 +6389,33 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-60d712e76a97",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Sov godt – godnathistorie på biblioteket",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/sov-godt-godnathistorie-pa-biblioteket-4",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Hyggestund inden sengetid for børn på 3-6 år",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-20T17:30+01:00",
+   "end": "2027-01-20T18:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-e67b4ecdad3d",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -3943,7 +6556,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
@@ -4053,6 +6666,58 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Årets bøger",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/arets-boger-1",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "De bedste bøger fra 2026",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-21T17:00+01:00",
+   "end": "2027-01-21T18:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-236443c3ce3a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Foredrag: Maren Uthaug - er du klar til den sidste procent?",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/foredrag-maren-uthaug-er-du-klar-til-den-sidste-procent",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Superstar-forfatteren Maren Uthaug besøger Bibliografen, hvor hun folder sin netop afsluttede trilogi ud. Efter foredraget signerer Uthaug sine bøger i salen.",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 195.0,
+    "max": 195.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-4585a4f99611",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Højtlæsning og håndarbejde",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-og-handarbejde/2027",
    "source": "kk-bibliotek",
@@ -4075,6 +6740,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-2b78ec00872a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Litteraturinspiration: Nyere nordiske romaner",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/litteraturinspiration-nyere-nordiske-romaner",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Kom og bliv inspireret når litteraturanmelder Liselotte Wiemer anbefaler bøger til voksne læsere og læsekredse.",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Ilbjerg Alle 38A, 2860",
+   "city": "Søborg",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-d3b4aa9fa896",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4102,6 +6793,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-c7af7c733863",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer.",
+   "venue": "Brønshøj Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-eca52ca2ded7",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4191,6 +6908,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Gå grønt gennem København - fra Frederiksberg Metro St. til Åmarken St. - gratis for alle.",
+   "url": "https://www.dvl.dk/ture/da45343d-b506-462a-825f-0555237f2a8c/gaa-groent-gennem-koebenhavn-fra-frederiksberg-metro-st-til-aamarken-st-gratis-f",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Gå grønt gennem byen · 10 km · Kom med og oplev nogle af byen dejlige åndehuller. Med lidt held kan vi også møde elefanter, heste og får.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-22T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-4d73b1f5fc4e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "DR Big Band Sessions",
    "url": "https://drkoncerthuset.dk/kalender/2027/dr-big-band-sessions/dr-big-band-sessions-ny-dansk-jazz/",
    "source": "drkoncerthuset",
@@ -4257,6 +6998,44 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-6327706fffff",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Art Hotel: 1-2-3-nU...",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/born/art-hotel-1-2-3-nu",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "En skøn teaterforestilling med sang, musik og bevægelse for de mindste børn i alderen 0-4 år. Billetter frigives 1 uge før forestillingen lørdag den 16. januar kl. 10",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-23T10:00+01:00",
+   "end": "2027-01-23T10:35+01:00",
+   "price": {
+    "min": 20.0,
+    "max": 20.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-23T10:00+01:00",
+     "end": "2027-01-23T10:35+01:00",
+     "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/born/art-hotel-1-2-3-nu"
+    },
+    {
+     "start": "2027-01-23T11:00+01:00",
+     "end": "2027-01-23T11:35+01:00",
+     "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/born/art-hotel-1-2-3-nu-2"
+    }
+   ],
+   "id": "gladsaxe-bibliotek-bab94a34ab50",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4376,6 +7155,55 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Tekster i udspring",
+   "url": "https://genbib.dk/vangede-bibliotek/arrangementer/voksne/tekster-i-udspring",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Vil du gerne i gang med at skrive dine egne tekster, men bakser lidt med at komme i gang? Så er et skrivefællesskab måske noget for dig.",
+   "venue": "Vangede Bibliotek",
+   "address": "Vangede Bygade 45, 2820",
+   "city": "Gentofte",
+   "start": "2027-01-23T12:30+01:00",
+   "end": "2027-01-23T14:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-1703eb00693f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårskoncert med Gladsaxe Symfoniorkester",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/nytarskoncert-med-gladsaxe-symfoniorkester-1",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Kom til en festlig eftermiddag med Gladsaxe Symfoniorkester",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Mørkhøj Parkalle 7, 2860",
+   "city": "Søborg",
+   "start": "2027-01-23T16:00+01:00",
+   "end": "2027-01-23T17:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "music",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-9a5d550c73c1",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Marstein",
    "url": "https://vega.dk/event/marstein-2027-01-23",
    "source": "vega",
@@ -4446,6 +7274,213 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Teater: Den lunefulde måne",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/teater-den-lunefulde-mane",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Først er der kun mørke, men langsomt fyldes himmelrummet med smukke, farverige planeter.",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-24T15:00+01:00",
+   "end": "2027-01-24T15:30+01:00",
+   "price": {
+    "min": 35.0,
+    "max": 35.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-36f4d80e51ba",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Byt dit fastelavnstøj",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/byt-dit-fastelavnstoj",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Tag børnene og deres aflagte fastelavnskostumer med på biblioteket, og find et nyt kostume til fastelavn.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-25",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-130f0851c462",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lav din egen fastelavnsmaske",
+   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/lav-din-egen-fastelavnsmaske",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kan du gætte hvem jeg er, kan du gætte hvem jeg er...?",
+   "venue": "Vestamager Bibliotek",
+   "address": "Ugandavej 111, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-25",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-b8dc11da8835",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lav din egen fastelavnsmaske",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/lav-din-egen-fastelavnsmaske",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kan du gætte hvem jeg er, kan du gætte hvem jeg er...?",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-25",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-9d2187c6267a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Nørreport St.",
+   "url": "https://www.dvl.dk/ture/990cf845-e662-43e6-908f-87ddb593a4c3/motionstur-fra-noerreport-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-25T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-54f4c134590b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Romaner fra hele verden",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/romaner-fra-hele-verden-0",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Vi læser nye og ældre romaner fra hele verden",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-25T10:30+01:00",
+   "end": "2027-01-25T12:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-45ad76872266",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fælleslæsning: Thomas Mores \"Utopia\"",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/voksne/faelleslaesning-thomas-mores-utopia",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Har du brug for et rum til refleksion i din hverdag? Så kom med, når bibliotekar Helen inviterer til en fælleslæsningsrække om Thomas Mores klassiske værk \"Utopia\" – en…",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-25T16:00+01:00",
+   "end": "2027-01-25T17:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-25T16:00+01:00",
+     "end": "2027-01-25T17:30+01:00",
+     "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/voksne/faelleslaesning-thomas-mores-utopia"
+    },
+    {
+     "start": "2027-01-28T16:00+01:00",
+     "end": "2027-01-28T17:30+01:00",
+     "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/voksne/faelleslaesning-thomas-mores-utopia-1"
+    }
+   ],
+   "id": "gentofte-bibliotek-21555a44e91f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Syng dig glad - sangeftermiddag",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/musik/syng-dig-glad-sangeftermiddag/2027-01-25",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Bliver du også i godt humør af at synge? Og kan du lide at synge sammen med andre? Så kom til sangeftermiddag på biblioteket.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-25T16:00+01:00",
+   "end": "2027-01-25T17:30+01:00",
+   "price": {
+    "min": 40.0,
+    "max": 40.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "music",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-b6cf135da531",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Bag om bøgerne: Fra litterær klassiker til levende teater",
    "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/bag-om-bogerne-fra-litteraer-klassiker-til-0",
    "source": "kk-bibliotek",
@@ -4464,6 +7499,131 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-7c90d39590e8",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Live-streaming fra Den Sorte Diamant - Kim Leine",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/live-streaming-fra-den-sorte-diamant-kim-leine",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Oplev live-streaming med forfatteren Kim Leine på Lyngby Stadsbibliotek",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-25T18:30+01:00",
+   "end": "2027-01-25T20:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-c3951bd6a6d4",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Livestreaming: International Forfatterscene med Kim Leine",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/litteratur/livestreaming-international-forfatterscene-med-kim-0",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kim Leine er tilbage med den nye roman \"Olavs Hus\", der er første bind i den kommende familietrilogi \"Kors og kød\". Nu kan du opleve ham live fra International…",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-25T19:00+01:00",
+   "end": "2027-01-25T20:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-fbb05c4daf2d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Mandagsjazz i Vinkelstuen",
+   "url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/mandagsjazz-i-vinkelstuen",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Kom til intimkoncert med Sahra da Silva & Hans Knudsen Duo",
+   "venue": "Mørkhøj Bibliotek",
+   "address": "Mørkhøj Parkalle 7, 2860",
+   "city": "Søborg",
+   "start": "2027-01-25T20:00+01:00",
+   "end": "2027-01-25T22:00+01:00",
+   "price": {
+    "min": 170.0,
+    "max": 170.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-bb8ae96cce40",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Christianshavns Metro",
+   "url": "https://www.dvl.dk/ture/bf667544-47e3-46e2-b424-6c4be99eba2f/gaa-dig-glad-fra-christianshavns-metro",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-26T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-52e86af4f012",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Udstilling: Kaj er her!",
+   "url": "https://genbib.dk/gentoftegade-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her-0",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Kom og oplev de søde, sjove og poetiske illustrationer fra Mats Leténs pegebøger om den lille Kaj.",
+   "venue": "Gentoftegade Bibliotek",
+   "address": "Gentoftegade 45, 2820",
+   "city": "Gentofte",
+   "start": "2027-01-26T10:00+01:00",
+   "end": "2027-02-14T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-126b432d477a",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4490,6 +7650,57 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Kort & Godt fra Valby St.",
+   "url": "https://www.dvl.dk/ture/6a4ed1b7-cb1a-42fb-90ec-c3f7fa234d63/kort-godt-fra-valby-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-26T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-0a298fc83904",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dokumentarklubben: Brændende stemme",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/dokumentarklubben-braendende-stemme",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "I årets første dokumentarfilm følger vi Tamara, der kæmper mod social kontrol og kvindeundertrykkelse på tværs af grænser og kulturer. En stark fortælling om modstand…",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-26T14:00+01:00",
+   "end": "2027-01-26T16:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community",
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-f60b43843d1d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Ansigtsmaling i børnebiblioteket",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/ansigtsmaling-i-bornebiblioteket/2027-3",
    "source": "kk-bibliotek",
@@ -4509,6 +7720,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-2d556ea26b59",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Booklovers",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-unge/booklovers/2027-01-26",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Læseklub for unge på 12-15 år",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-26T16:00+01:00",
+   "end": "2027-01-26T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-722a105b572a",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4592,6 +7829,34 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Musikalsk foredrag: Jette Torp - og der må strikkes",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/musikalsk-foredrag-jette-torp-og-der-ma-strikkes",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Livemusik, personlige fortællinger og oplæsning til dit håndarbejde med sangerinden Jette Torp, der besøger Bibliografen til en helt særlig aften.",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2027-01-26T19:00+01:00",
+   "end": "2027-01-26T21:00+01:00",
+   "price": {
+    "min": 125.0,
+    "max": 125.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture",
+    "music",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-bedd98163298",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Små Synger (2-6 år)",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-born/sma-synger-2-6-ar/2027-01-27",
    "source": "frb-bibliotek",
@@ -4616,6 +7881,54 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-fda665b05a9a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dagdriverbanden: Byens parker",
+   "url": "https://www.dvl.dk/ture/ffd174e9-71e2-585c-889d-e067c56d6366/dagdriverbanden-byens-parker",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 12 km · Dagdriverbanden Gentofte-Lyngby går onsdage. Kontaktperson Hanne Juul: 2347 7655.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-27T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-691297a15159",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Korte ture - Forum - Frederiksberg",
+   "url": "https://www.dvl.dk/ture/99bca41d-49e5-4664-8ee0-8415b49e2205/korte-ture-forum-frederiksberg",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Korte vandreture for dig, der ikke går så langt og så hurtigt. Vi går i et roligt tempo.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-27T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-510572096455",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4703,6 +8016,33 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Strikkeklubben",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/strikkeklubben/2027-01-27",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom og strik med os. Uanset om du er nybegynder eller øvet strikker, er du velkommen i Strikkeklubben.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-27T17:00+01:00",
+   "end": "2027-01-27T18:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-b4b2361893c9",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Workshop: Lær at brodere",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/workshop-laer-brodere",
    "source": "frb-bibliotek",
@@ -4725,6 +8065,58 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-c730ad2063ea",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Quiz i Dyssegård",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/voksne/quiz-i-dyssegard-5",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Har du lyst til at blive testet på din paratviden i godt selskab? Quiz med om alt mellem himmel og jord, når Dyssegård Bibliotek traditionen tro slår dørene op til…",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-27T19:00+01:00",
+   "end": "2027-01-27T21:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-fd018480f34a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Verden lige nu: Indien – verdens største demokrati",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/verden-lige-nu-indien-verdens-storste-demokrati",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Indien er hjemsted for verdens største demokrati, men hvordan trives folkestyret under premierminister Narendra Modi og den voksende hindunationalisme? Kom tættere på…",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-27T19:00+01:00",
+   "end": "2027-01-27T21:00+01:00",
+   "price": {
+    "min": 60.0,
+    "max": 60.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-1e7349ed3038",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4847,6 +8239,58 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-76ea32cc1da2",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogmærket",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/bogmaerket/2027-01-28",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Læseklub for børn på 10-12 år",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-28T16:00+01:00",
+   "end": "2027-01-28T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-577c1c4c6305",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Majse Aymo-Boot og Lilian Munk Rösing - Det vidunderlige og det nære",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/majse-aymo-boot-og-lilian-munk-rosing-det-0",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Mød to forfattere i samtale. Hvordan skriver man sig ind i familiens historie? Og hvordan bliver minder, steder, stemninger og ikke mindst genstande til litteratur?",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-28T17:00+01:00",
+   "end": "2027-01-28T19:00+01:00",
+   "price": {
+    "min": 50.0,
+    "max": 65.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-a52ba90d5b3a",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -4974,6 +8418,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Late Night",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-unge/late-night",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Mini-læsemaraton for unge på 13-18 år - OBS ny dato",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-29T17:00+01:00",
+   "end": "2027-01-29T21:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-d424a978f40c",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Welcome to Denmark: Unlocking Danish Culture, Part 1 #216",
    "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/international/welcome-denmark-unlocking-danish-culture-part-1-216",
    "source": "kk-bibliotek",
@@ -5073,6 +8543,105 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-49c99d9f0b75",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Film: Dunderklumpen",
+   "url": "https://genbib.dk/gentoftegade-bibliotek/arrangementer/born-og-unge/film-dunderklumpen",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Et magisk eventyr med levende legetøj og sære venner.",
+   "venue": "Gentoftegade Bibliotek",
+   "address": "Gentoftegade 45, 2820",
+   "city": "Gentofte",
+   "start": "2027-01-30T10:00+01:00",
+   "end": "2027-01-30T11:40+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-9fdf6d5c07d5",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lær at trylle",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/laer-trylle",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Kom til eksklusiv workshop for børn og voksne. Lær vilde tricks med mønter, reb og perler!",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-30T10:00+01:00",
+   "end": "2027-01-30T11:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-9f560eb767e3",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Portrætter af enhver - Madeleinekagen",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/portraetter-af-enhver-madeleinekagen-0",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "En skriveworkshop for 12 deltagere med billedkunstner og forfatter Anna Stahn.",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-30T10:00+01:00",
+   "end": "2027-01-30T12:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 35.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-98cf4862ed0d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Skodsborg-Klampenborg",
+   "url": "https://www.dvl.dk/ture/699e68c7-1d5a-4070-a398-2ee7998d76da/skodsborg-klampenborg",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 8 km · En herlig vandretur fra Skodsborg til Peter Liebs Hus i Dyrehaven før Generalforsamling",
+   "venue": "Dansk Vandrelaug Nordsjælland",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-30T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-dbeb450ad617",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -5229,6 +8798,83 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Trylleshow",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/trylleshow",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Vi åbner dørene for et magisk trylleshow med tryllekunstneren Lars U",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-30T11:30+01:00",
+   "end": "2027-01-30T12:10+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-dbc982ff7242",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "DVL Nordsjælland indkaldelse til generalforsamling TILMELDING NØDVENDIG senest 15.1.2027",
+   "url": "https://www.dvl.dk/ture/6a7a97df-e815-4a36-b14a-0228e36c7bcf/dvl-nordsjaelland-indkaldelse-til-generalforsamling-tilmelding-noedvendig-senest",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Generalforsamling · 1 km · Generalforsamling 2027 med spisning og mulighed for vandreture inden. Tilmelding til Monica Ferringlund:ferringlund@gmail.com eller sms: 28 74…",
+   "venue": "Dansk Vandrelaug Nordsjælland",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-30T12:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-2da65f94e7a1",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Hvad venter kineserne i Gedens år?",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/hvad-venter-kineserne-i-gedens-ar",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Den 6. februar 2027 tager kineserne afsked med Hestens år og byder velkommen til Gedens år. I den kinesiske tradition forbindes geden med mildhed, harmoni og fredelige…",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-30T13:00+01:00",
+   "end": "2027-01-30T15:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-9ab7a5d8d0ef",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Bullet For My Valentine - Plus very Special Guests: Pendulum",
    "url": "https://kbhallen.dk/event/bullet-for-my-valentine_2027-01-30/",
    "source": "kbhallen",
@@ -5299,6 +8945,94 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Billedbogsyoga",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/born-og-unge/billedbogsyoga-5",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Tag med på en hyggelig og fantasifuld rejse, hvor historier og bevægelse mødes.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-01-31T13:00+01:00",
+   "end": "2027-01-31T14:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-a3e43a1faa6a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Søndagskoncert: Duo Mexico Lindo",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/sondagskoncert-duo-mexico-lindo",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Drøm dig væk til solrige Mexico på en kold januardag, når de dygtige musikere fra Duo Mexico Lindo fylder biblioteket med stemningsfuld, akustisk mariachimusik og…",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "address": "Søborg Hovedgade 220, 2860",
+   "city": "Søborg",
+   "start": "2027-01-31T13:00+01:00",
+   "end": "2027-01-31T14:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-6b5622eafc14",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Østerport St.",
+   "url": "https://www.dvl.dk/ture/6121695e-2b6f-47b8-be65-9ec9ed4f3ff2/motionstur-fra-oesterport-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-01T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-02-01T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/6121695e-2b6f-47b8-be65-9ec9ed4f3ff2/motionstur-fra-oesterport-st"
+    },
+    {
+     "start": "2027-02-04T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/9b1cb193-5900-4d68-9e47-e9c1f6ddb8ed/motionstur-fra-oesterport-st"
+    }
+   ],
+   "id": "vandrelaug-4f860bbb940b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "IT-café på Hovedbiblioteket",
    "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/hjaelp-og-vejledning/it-cafe-pa-hovedbiblioteket/2027-02-01",
    "source": "hvidovre-bibliotek",
@@ -5349,6 +9083,58 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Forfattermøde: Asta Olivia Nordenhof",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/forfattermode-asta-olivia-nordenhof",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Hvad gemmer der sig under havets overflade? Du kan nu opleve forfatter Asta Olivia Nordenhof i en samtale om \"Maria, Atlantis\", som er tredje bind i hendes vilde og…",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-02-01T17:00+01:00",
+   "end": "2027-02-01T18:00+01:00",
+   "price": {
+    "min": 35.0,
+    "max": 35.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-0f33bce37818",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Læseklub: Italiensk intermezzo",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/laeseklubber/laeseklub-italiensk-intermezzo",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Vi krydser alperne og læser om nære relationer i et italiensk samfund, der har været gennem store omvæltninger de sidste 100 år.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-01T17:00+01:00",
+   "end": "2027-04-05T18:30+02:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-ffa654ceedd9",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "RÆSON: Krig & Fred i 2027 med Ole Wæver",
    "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/samfund/raeson-krig-fred-i-2027-med-ole-waever",
    "source": "kk-bibliotek",
@@ -5371,6 +9157,30 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-d597391d7843",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Trianglen Metro St.",
+   "url": "https://www.dvl.dk/ture/d088b5ba-7e2c-4d22-acb6-02c517c700cb/gaa-dig-glad-fra-trianglen-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-02T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-6a2899c1c8ba",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -5415,6 +9225,56 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-7f97f6374b26",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Hvidovre St.",
+   "url": "https://www.dvl.dk/ture/5ab6569f-6ed9-4ed5-9396-ed9953424cc7/kort-godt-fra-hvidovre-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-02T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-95923eb1b1e5",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kunstig intelligens – for begyndere",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/voksne/kunstig-intelligens-begyndere/2027-02-02",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Har du hørt om ChatGPT, men endnu ikke selv haft fingrene i den nye teknologi? Er du nysgerrig på kunstig intelligens (AI) og vil du gerne forstå, hvad det kan bruges…",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-02T14:00+01:00",
+   "end": "2027-02-02T16:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-bc89d37dd133",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -5545,6 +9405,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Læseklub: Om udregning af rumfang - den 18. november tur/retur?",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/laeseklubber/laeseklub-om-udregning-af-rumfang-den-18-november",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Vi læser Om udregning af rumfang, serien der har taget den internationale litterære verden med storm. Den er både blevet kaldt en sensation og en litterær Groundhog Day.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-02T17:00+01:00",
+   "end": "2027-04-06T18:30+02:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-62fd1f742169",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Alle holdt så meget af Maria",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/foredrag-og-debat/alle-holdt-sa-meget-af-maria-0",
    "source": "kk-bibliotek",
@@ -5646,6 +9532,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Læseklub: Venskab i nye danske romaner - for unge 16-25 år",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/laeseklubber/laeseklub-venskab-i-nye-danske-romaner-unge-16-25",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Hvem er der, når livet forandrer sig? Hvad vil det sige at være en god ven? Og kan venskaber både samle os og gøre os fremmede for hinanden?",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-03T16:00+01:00",
+   "end": "2027-04-07T17:30+02:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-090ff5b2ab05",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Tegneserieværksted på Vigerslev Bibliotek",
    "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/born-og-unge/tegneserievaerksted-pa-vigerslev-bibliotek",
    "source": "kk-bibliotek",
@@ -5665,6 +9577,54 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-92ccf044f25e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kultkælderen",
+   "url": "https://genbib.dk/gentoftegade-bibliotek/arrangementer/voksne/kultkaelderen-7",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Vær hilset lidelsesfælde, når Kultkælderen nok engang slår de hvinende døre op for endnu en hårrejsende sæson.",
+   "venue": "Gentoftegade Bibliotek",
+   "address": "Gentoftegade 45, 2820",
+   "city": "Gentofte",
+   "start": "2027-02-03T17:00+01:00",
+   "end": "2027-02-03T19:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-508a62d7d94d",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Magisk læseaften",
+   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/magisk-laeseaften",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Kom til magisk læseaften, når vi omdanner biblioteket til en hyggelig læsehule.",
+   "venue": "Dyssegård Bibliotek",
+   "address": "Dyssegårdsvej 24, 2900",
+   "city": "Hellerup",
+   "start": "2027-02-03T17:00+01:00",
+   "end": "2027-02-03T19:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-eec1ee4c6787",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -5821,6 +9781,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Forlagsaften på Gentofte Hovedbibliotek",
+   "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/voksne/forlagsaften-pa-gentofte-hovedbibliotek",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Mød de anerkendte mikroforlag Sisyfos og Atlanten. De fortæller om deres udgivelser og giver indblik i arbejdet med litteratur fra både nutiden og fortiden.",
+   "venue": "Gentofte Hovedbibliotek",
+   "address": "Ahlmanns Alle 6, 2900",
+   "city": "Hellerup",
+   "start": "2027-02-04T17:30+01:00",
+   "end": "2027-02-04T19:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gentofte-bibliotek-1dfec3fb616a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Følsomt Broderi: Om at finde sin plads i verden",
    "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/folsomt-broderi-om-finde-sin",
    "source": "kk-bibliotek",
@@ -5876,6 +9862,32 @@
     }
    ],
    "id": "drkoncerthuset-b0bd3af75153",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "STÆRK – inderst inde og udenpå v. Bente Klarlund Pedersen",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/staerk-inderst-inde-og-udenpa-v-bente-klarlund-pedersen",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Med udgangspunkt i årtiers forskning og egne erfaringer viser sundhedsforsker Bente Klarlund, hvordan fysisk styrke, mental robusthed og livsglæde hænger uløseligt…",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-04T19:30+01:00",
+   "end": "2027-02-04T21:00+01:00",
+   "price": {
+    "min": 115.0,
+    "max": 115.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-c4c75a913d80",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -6156,6 +10168,89 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motionstur fra Birkerød St.",
+   "url": "https://www.dvl.dk/ture/2099a508-f5c0-4964-827c-3883f416f8ae/motionstur-fra-birkeroed-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-08T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-02-08T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/2099a508-f5c0-4964-827c-3883f416f8ae/motionstur-fra-birkeroed-st"
+    },
+    {
+     "start": "2027-02-11T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/1727d20d-820f-4cdc-8575-842b388f58d3/motionstur-fra-birkeroed-st"
+    }
+   ],
+   "id": "vandrelaug-c27392631b15",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Lergravsparken Metro St.",
+   "url": "https://www.dvl.dk/ture/e467198c-ee2f-43d4-a6ef-93c70d5e9e04/gaa-dig-glad-fra-lergravsparken-metro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-09T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-96e6c456b81a",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kort & Godt fra Nørrebro St.",
+   "url": "https://www.dvl.dk/ture/423b4c2d-0f2c-4ab8-8263-777957bb8ed9/kort-godt-fra-noerrebro-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-09T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-52aa6fa2014c",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Jesse Welles",
    "url": "https://drkoncerthuset.dk/kalender/2027/jesse-welles/jesse-welles-red-tour/",
    "source": "drkoncerthuset",
@@ -6174,6 +10269,54 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-7b457a4c5a1e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dagdriverbanden: Brøndbyskoven",
+   "url": "https://www.dvl.dk/ture/9175be73-aaec-565c-a640-ceed218703f7/dagdriverbanden-broendbyskoven",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 10 km · Dagdriverbanden Gentofte-Lyngby går onsdage. Kontaktperson Hanne Juul: 2347 7655.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-10T10:15+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-fb228f2417ae",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Korte ture - Frederiksberg",
+   "url": "https://www.dvl.dk/ture/151785fb-0fa1-4c6d-b985-9d23f871f1d9/korte-ture-frederiksberg",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Korte vandreture for dig, der ikke går så langt og så hurtigt. Vi går i et roligt tempo.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-10T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-cb2733fed5de",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -6417,6 +10560,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Gå grønt gennem København - fra Nordhavn St. til Sydhavn St. - gratis for alle.",
+   "url": "https://www.dvl.dk/ture/47ffb225-b0b9-4168-97b2-d84a2ce85125/gaa-groent-gennem-koebenhavn-fra-nordhavn-st-til-sydhavn-st-gratis-for-alle",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Gå grønt gennem byen · 10 km · Oplev byen fra Østerbro til Vesterbro.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-13T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-3159d75d31af",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Warhaus",
    "url": "https://ab-b.dk/k/warhaus/",
    "source": "amagerbio",
@@ -6570,6 +10737,54 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motitionstur fra Christianhavns Metro",
+   "url": "https://www.dvl.dk/ture/1da87a44-06d8-4349-bb65-d88ff31190ee/motitionstur-fra-christianhavns-metro",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-15T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-1bfb437b9625",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gå dig Glad fra Islands Brygge Metro",
+   "url": "https://www.dvl.dk/ture/b07df075-1ec3-4289-b56f-7a1a053447a1/gaa-dig-glad-fra-islands-brygge-metro",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-16T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-89b01b4932ef",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Kelly Moran",
    "url": "https://drkoncerthuset.dk/kalender/2027/kelly-moran/kelly-moran/",
    "source": "drkoncerthuset",
@@ -6691,6 +10906,30 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-bac2cea739bc",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Rødovre St.",
+   "url": "https://www.dvl.dk/ture/5c59e7b7-44ee-4d7f-b282-43d05e4ebc22/motionstur-fra-roedovre-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-18T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-6e913aa9f6ed",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -6917,6 +11156,28 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "F.C. København – Viborg FF",
+   "url": "https://fck.dk/kamp/21-02-27/fc-kobenhavn-viborg-ff",
+   "source": "fck",
+   "source_name": "F.C. København",
+   "summary": "3F Superliga · Hjemmekamp",
+   "venue": "Parken",
+   "address": "",
+   "city": "København",
+   "start": "2027-02-21T18:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "fck-ccd5659a10cd",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "WIKI",
    "url": "https://loppen.dk/kalender/wiki-0",
    "source": "loppen",
@@ -7130,6 +11391,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-b3d972d38476",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "F.C. København – Heart of Midlothian F.C. / Getafe CF",
+   "url": "https://fck.dk/kamp/25-02-27/fc-kobenhavn-heart-midlothian-fc-getafe-cf",
+   "source": "fck",
+   "source_name": "F.C. København",
+   "summary": "UEFA Conference League · Hjemmekamp",
+   "venue": "Parken",
+   "address": "",
+   "city": "København",
+   "start": "2027-02-25",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "fck-8d5743d379b9",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -7858,6 +12141,29 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Nike Spring Run 2027",
+   "url": "https://sparta.dk/events/nike-spring-run-2027/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2027-03-07",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "sparta-d79bdcdf6390",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Mozarts Requiem",
    "url": "https://drkoncerthuset.dk/kalender/2027/mozarts-requiem/mozarts-requiem/",
    "source": "drkoncerthuset",
@@ -7876,6 +12182,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-b7608615e080",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "F.C. København – Randers FC",
+   "url": "https://fck.dk/kamp/07-03-27/fc-kobenhavn-randers-fc",
+   "source": "fck",
+   "source_name": "F.C. København",
+   "summary": "3F Superliga · Hjemmekamp",
+   "venue": "Parken",
+   "address": "",
+   "city": "København",
+   "start": "2027-03-07T16:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "fck-26bf7ce84048",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -7942,6 +12270,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c27894c7092b",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "F.C. København Kvinder – Fortuna Hjørring Kvinder",
+   "url": "https://fck.dk/kamp/09-03-27/fc-kobenhavn-fortuna-hjorring",
+   "source": "fck",
+   "source_name": "F.C. København",
+   "summary": "Kvindepokalen · Hjemmekamp",
+   "venue": "Vanløse Idrætspark",
+   "address": "",
+   "city": "København",
+   "start": "2027-03-09T19:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "fck-c46740efe920",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -8307,6 +12657,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-4fd325c8183e",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "F.C. København – Silkeborg IF",
+   "url": "https://fck.dk/kamp/14-03-27/fc-kobenhavn-silkeborg-if",
+   "source": "fck",
+   "source_name": "F.C. København",
+   "summary": "3F Superliga · Hjemmekamp",
+   "venue": "Parken",
+   "address": "",
+   "city": "København",
+   "start": "2027-03-14T18:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "fck-21162f92c7fa",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -10176,6 +14548,29 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "CPH Mini Marathon",
+   "url": "https://copenhagenmarathon.dk/cph-mini-marathon/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb · tilmeldingen er åben",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2027-05-08",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "sparta-cefb5a064c6c",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Danser Med Drenge",
    "url": "https://ab-b.dk/k/danser-med-drenge/",
    "source": "amagerbio",
@@ -10216,6 +14611,29 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a80ebffc0104",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Copenhagen Marathon",
+   "url": "https://sparta.dk/event-oversigt/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb · udsolgt",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2027-05-09",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "sold_out",
+   "dates": null,
+   "id": "sparta-4fad91178388",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },
@@ -10463,6 +14881,29 @@
     }
    ],
    "id": "drkoncerthuset-bb5ee215427f",
+   "last_verified": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Royal Run Kbh/Frb",
+   "url": "https://sparta.dk/event-oversigt/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb · udsolgt",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2027-05-17",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "sold_out",
+   "dates": null,
+   "id": "sparta-3e264c976d82",
    "last_verified": "2026-12-21",
    "first_seen": "2026-12-21"
   },

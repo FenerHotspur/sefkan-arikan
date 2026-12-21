@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:42:26Z",
+ "updated_at": "2026-12-21T18:16:19Z",
  "items": [
   {
    "type": "news",
@@ -43,17 +43,18 @@
   },
   {
    "type": "event",
-   "id": "amagerbio-6045662a7c42",
-   "title": "Den Tid På Året vol: 1",
-   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
-   "source_name": "Amager Bio & BETA",
-   "venue": "Amager Bio",
-   "city": "København S",
-   "start": "2026-12-26T20:00+01:00",
-   "end": null,
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-22T10:00+01:00",
+   "end": "2026-12-22T12:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "community",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -99,18 +100,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-110d385edb26",
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
+   "id": "frb-bibliotek-49bde712eb98",
+   "title": "Højtlæsning for voksne",
+   "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22",
+   "source_name": "Frederiksberg Bibliotek",
+   "venue": "Frederiksberg Hovedbibliotek",
+   "city": "Frederiksberg",
+   "start": "2026-12-22T11:00+01:00",
+   "end": "2026-12-22T12:00+01:00",
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community"
    ],
    "lang": "da"
   },
@@ -157,17 +157,17 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "gladsaxe-bibliotek-49b8a1fd8196",
+   "title": "Pakkespil på Værebro bibliotek",
+   "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Værebro Bibliotek",
+   "city": "Bagsværd",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T15:00+01:00",
+   "free": null,
    "topics": [
-    "music"
+    "community"
    ],
    "lang": "da"
   },
@@ -185,17 +185,19 @@
   },
   {
    "type": "event",
-   "id": "frb-bibliotek-49bde712eb98",
-   "title": "Højtlæsning for voksne",
-   "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22",
-   "source_name": "Frederiksberg Bibliotek",
-   "venue": "Frederiksberg Hovedbibliotek",
-   "city": "Frederiksberg",
-   "start": "2026-12-22T11:00+01:00",
-   "end": "2026-12-22T12:00+01:00",
+   "id": "vandrelaug-e0fbcfee11d9",
+   "title": "Motionstur fra Lergravsparken Metro St.",
+   "url": "https://www.dvl.dk/ture/27d3b0e2-7264-506d-b0c6-97af97eafff8/motionstur-fra-lergravsparken-metro-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-21T10:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "community"
+    "community",
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -210,34 +212,6 @@
    "topic": "city",
    "kind": "city_news",
    "published": "2026-12-20T07:32+01:00"
-  },
-  {
-   "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00"
   },
   {
    "type": "event",
@@ -257,6 +231,36 @@
   },
   {
    "type": "news",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "source_name": "MIT News",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T11:00+01:00"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-645954ef4cbb",
+   "title": "Gå dig Glad fra Marmorkirken Metro St.",
+   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-22T10:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
    "id": "adc970432cf1",
    "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
    "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
@@ -269,18 +273,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
+   "id": "amagerbio-6045662a7c42",
+   "title": "Den Tid På Året vol: 1",
+   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
+   "source_name": "Amager Bio & BETA",
+   "venue": "Amager Bio",
+   "city": "København S",
+   "start": "2026-12-26T20:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "music"
    ],
    "lang": "da"
   },
@@ -297,6 +300,23 @@
    "published": "2026-12-21T11:00+01:00"
   },
   {
+   "type": "event",
+   "id": "gentofte-bibliotek-7dbc1e4fe2bb",
+   "title": "Kærlighedsbogklubben",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/born-og-unge/kaerlighedsbogklubben-7",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Ordrup Bibliotek",
+   "city": "Charlottenlund",
+   "start": "2026-12-22T16:00+01:00",
+   "end": "2026-12-22T17:00+01:00",
+   "free": true,
+   "topics": [
+    "community",
+    "family"
+   ],
+   "lang": "da"
+  },
+  {
    "type": "news",
    "id": "d93c6f24f3ad",
    "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
@@ -307,6 +327,23 @@
    "topic": "science",
    "kind": "good_news",
    "published": "2026-12-18T14:34+01:00"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-110d385edb26",
+   "title": "KreaLørdag",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-26T10:30+01:00",
+   "end": "2026-12-26T15:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
   },
   {
    "type": "news",
@@ -321,6 +358,22 @@
    "published": "2026-12-21T09:00+01:00"
   },
   {
+   "type": "event",
+   "id": "gentofte-bibliotek-03108466b34f",
+   "title": "Strikkesalon i Ordrup",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-49",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Ordrup Bibliotek",
+   "city": "Charlottenlund",
+   "start": "2026-12-21T19:00+01:00",
+   "end": "2026-12-21T21:00+01:00",
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
    "type": "news",
    "id": "a4a475ecdeb2",
    "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
@@ -331,6 +384,22 @@
    "topic": "science",
    "kind": "good_news",
    "published": "2026-12-16T16:11+01:00"
+  },
+  {
+   "type": "event",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
+   "end": null,
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
   },
   {
    "type": "news",
