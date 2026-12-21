@@ -48,7 +48,7 @@ def record(source, source_name, title, url, start, *, end=None, venue="", addres
     has_time = isinstance(start, dt.datetime) and not all_day and (start.hour, start.minute) != (0, 0)
     return {
         "title": text(title, 110), "url": url, "source": source, "source_name": source_name,
-        "summary": text(summary, 170), "venue": text(venue, 60), "address": text(address, 80), "city": text(city, 40),
+        "summary": text(summary, 170).lstrip("-–•· "), "venue": text(venue, 60), "address": text(address, 80), "city": text(city, 40),
         "start": start.astimezone(CPH).isoformat(timespec="minutes") if has_time else str(start)[:10],
         "end": end.astimezone(CPH).isoformat(timespec="minutes") if has_time and end else None,
         "price": price, "free": None if price is None else price["max"] == 0,
@@ -155,10 +155,15 @@ def drkoncerthuset():
             items.append(x)
     for e in items:
         cats = e.get("allCategoriesNames") or []
+        room = text(e.get("venue"))
+        # DR's choirs also tour: outside the concert house only the stated venue is known.
+        home = not room or re.search(r"koncertsal|studie|foyer|koncerthus", room, re.I)
+        spoken = re.search(r"comedy|show|viden|talk|foredrag|debat", " ".join(cats), re.I) and not re.search(r"pop|rock|jazz|klassisk", " ".join(cats), re.I)
         yield record("drkoncerthuset", "DR Koncerthuset", e["title"], "https://drkoncerthuset.dk" + e["url"], parse_iso(e["orderDate"]),
-                     venue=" · ".join(filter(None, ["DR Koncerthuset", e.get("venue")])), address="Ørestads Boulevard 13, 2300", city="København S",
+                     venue=" · ".join(filter(None, ["DR Koncerthuset", room])) if home else room,
+                     address="Ørestads Boulevard 13, 2300" if home else "", city="København S" if home else "",
                      summary=" · ".join(filter(None, [text(e.get("subTitle")), text((e.get("info") or {}).get("description"))])),
-                     kinds={"music", *topics(*[c for c in cats if "børn" in c.casefold()])} - {"community"},
+                     kinds={"culture" if spoken else "music", *topics(*[c for c in cats if "børn" in c.casefold()])} - {"community"},
                      status="sold_out" if "udsolgt" in f"{e.get('ctaLabel')} {json.dumps(e.get('badge'), ensure_ascii=False)}".casefold() else "scheduled")
 
 
@@ -232,16 +237,15 @@ def merge(records, today):
         g.update(start=dates[0]["start"], end=dates[0]["end"], url=dates[0]["url"], dates=dates if len(dates) > 1 else None)
         g["id"] = f"{g['source']}-{key(g['title'], g['venue'])}"
         out.append(g)
-    # The same concert can be listed by two organisers: keep the first.
-    seen, unique = set(), []
-    for g in sorted(out, key=lambda x: (x["start"], x["title"])):
+    # The same concert can be listed by two organisers: keep the record with most dates.
+    unique = {}
+    for g in out:
         k = (re.sub(r"\W", "", g["title"].casefold()), g["start"][:10])
-        if k in seen:
+        if k in unique:
             dupes += 1
-            continue
-        seen.add(k)
-        unique.append(g)
-    return unique, dupes
+        if k not in unique or len(g["dates"] or []) > len(unique[k]["dates"] or []):
+            unique[k] = g
+    return sorted(unique.values(), key=lambda g: (g["start"], g["title"])), dupes
 
 
 def main():

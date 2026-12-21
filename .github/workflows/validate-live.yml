@@ -1,0 +1,26 @@
+name: Validate Live System
+
+on:
+  push:
+    paths: ["scripts/**", "tests/**", "js/**", "css/**", "**.html", "data/sources.json", ".github/workflows/validate-live.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the collection rules
+        run: python3 -m unittest discover tests
+      - name: Validate datasets and pages
+        run: |
+          python3 scripts/validate_data.py
+          python3 scripts/validate_live.py
+      - name: Check the JavaScript syntax
+        run: for f in js/*.js; do node --check "$f"; done

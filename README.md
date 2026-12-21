@@ -26,6 +26,8 @@ Live URL (once deployed): `https://fenerhotspur.github.io/sefkan-arikan/`
 ├── helium.html                # Helium (Danish): voice companion, guided sessions, local conversations
 ├── prompts/                    # Helium system prompt
 ├── worker/                     # Private Cloudflare Worker for Gemini, ChatGPT & Claude (see worker/README.md)
+├── js/live.js, css/live.css   # World Live Bar, city & social programmes, weather, themes
+├── tests/                      # Offline tests of the collection rules
 ├── ai/index.html               # Dataset search & AI backend activation guide
 ├── scripts/                    # Discovery, validation, cleanup & link-check scripts
 ├── .github/workflows/          # 6 autonomous GitHub Actions workflows
@@ -43,3 +45,9 @@ Live URL (once deployed): `https://fenerhotspur.github.io/sefkan-arikan/`
 
 - Zero API keys, tokens, health records, or private personal memory in public files.
 - See [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for optional local Ollama or serverless AI backend setup.
+
+## Live system
+
+Every page carries the World Live Bar: verified good news, Copenhagen events and the weather. GitHub Actions collects the data from official event APIs, venue calendars, publisher feeds and Open-Meteo, commits it only when it changed, and audits twice a day that the website really shows it. Sources, schedules, rules, limits and maintenance: [docs/LIVE_SYSTEM.md](docs/LIVE_SYSTEM.md).
+
+Themes: Original white (default), Sand and Night.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the live datasets, and that every page loads the current live.js and live.css."""
+"""Validate the live datasets, and that every page loads the current scripts and stylesheets."""
 import hashlib
 import json
 import re
@@ -36,10 +36,11 @@ def main():
     if d := read("live_feed.json"):
         assert d["items"] and all(x["title"] and x["url"].startswith("https://") for x in d["items"]), "live_feed.json"
         print(f"OK live_feed.json: {len(d['items'])} items")
-    for name in ("css/live.css", "js/live.js"):
-        version = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8]
-        for page in PAGES:
-            assert f"{name}?v={version}" in page.read_text(encoding="utf-8"), f"{page.relative_to(ROOT)} must load {name}?v={version}"
+    for page in PAGES:
+        found = re.findall(r'["/]((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=(\w+))?"', page.read_text(encoding="utf-8"))
+        assert {"css/live.css", "js/live.js"} <= {f for f, _ in found}, f"{page.relative_to(ROOT)} lacks the live bar"
+        for name, version in found:
+            assert version == hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:8], f"{page.relative_to(ROOT)}: old version of {name}. Run scripts/link_live_assets.py"
     print(f"OK live assets on {len(PAGES)} pages")
     return 0
 
