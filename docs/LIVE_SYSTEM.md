@@ -45,6 +45,8 @@ GitHub starts scheduled runs when it has capacity. Delays of hours happen, and a
 
 `data/sources.json` lists every source and the reason why some are links only. Collected pages are allowed by the sites' robots.txt. No images or article texts are copied. Private accounts and pages behind a login are not read. Meetup, VisitCopenhagen and Louisiana are linked, not collected.
 
+Outdoor and sports: guided walks from Dansk Vandrelaug (only those whose coordinates lie in Greater Copenhagen, 60 days ahead), home matches from the calendar feed F.C. København publishes for subscription (no clock time until the club confirms kick-off), and running events from Sparta.
+
 **Before earning money with the website:** Open-Meteo's free service is for non-commercial use. Then change to a paid plan or another provider, and ask the news sources about their terms.
 
 ## Themes

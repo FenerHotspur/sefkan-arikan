@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Collect dated events in Copenhagen from official organisers into data/city_events.json.
 
-Sources publish their programme openly: the public library event API and structured data that
-venues embed in their own calendar pages. All are allowed by robots.txt. No accounts, no scraping
+Sources publish their programme openly: the public library event API, a club's calendar feed and
+structured data that venues embed in their own calendar pages. All are allowed by robots.txt. No accounts, no scraping
 behind logins, no images copied. Each record links to the organiser's own page.
 """
 import datetime as dt
@@ -16,10 +16,15 @@ LIBRARIES = {
     "kk-bibliotek": ("Københavns Biblioteker", "https://bibliotek.kk.dk"),
     "frb-bibliotek": ("Frederiksberg Bibliotek", "https://fkb.dk"),
     "hvidovre-bibliotek": ("Hvidovre Bibliotekerne", "https://hvidovrebib.dk"),
+    "roedovre-bibliotek": ("Rødovre Bibliotek", "https://rdb.dk"),
+    "taarnby-bibliotek": ("Tårnby Kommunebiblioteker", "https://taarnbybib.dk"),
+    "gentofte-bibliotek": ("Gentofte Bibliotekerne", "https://genbib.dk"),
+    "gladsaxe-bibliotek": ("Gladsaxe Bibliotekerne", "https://www.gladbib.dk"),
+    "lyngby-bibliotek": ("Lyngby-Taarbæk Bibliotekerne", "https://www.lyngbybib.dk"),
 }
-HORIZON = {"library": 45, "venue": 240}  # days ahead
+HORIZON = {"library": 45, "club": 60, "venue": 240}  # days ahead
 # Venue programmes change slowly, so their pages are read about twice a day. The library API is made for frequent use.
-REST = {"library": 0, "venue": 10}  # hours after a successful visit
+REST = {"library": 0, "club": 10, "venue": 10}  # hours after a successful visit
 MAX_UNVERIFIED = 14  # days: an event nobody has confirmed for this long is no longer shown
 TOPICS = {
     "music": r"musik|koncert|jazz|\bkor\b|fællessang|morgensang|synger|\bdj\b|opera|orkester|symfoni|concert|music",
@@ -30,7 +35,7 @@ TOPICS = {
     "outdoor": r"byvandring|gåtur|vandretur|natur|\bhave\b|udendørs|outdoor|\bpark\b|cykeltur|badstue",
     "sports": r"yoga|dans(?!k)|løb\b|boksning|gymnastik|motion|håndbold|badminton|skak|fodbold|træning|afspænding|kampsport|mma\b|darts",
 }
-SERVICE = r"it-caf|it-hjælp|lektie|advokatvagt|borgerservice|vejledning|retshjælp|computerhjælp|jobsøg"
+SERVICE = r"it-caf|it-hjælp|lektie|advokatvagt|borgerservice|vejledning|retshjælp|computerhjælp|jobsøg|hjælp til it|juridisk|rådgivning"
 OUTSIDE = r"online|webinar|zoom"
 
 
@@ -208,11 +213,75 @@ def smk():
                          kinds={"culture", *topics(e["title"], *tags)})
 
 
+GREATER_CPH = (55.55, 55.85, 12.25, 12.72)  # south, north, west, east
+
+
+def vandrelaug():
+    """Guided walks by local branches of the Danish hiking association, limited to Greater Copenhagen by coordinates."""
+    page = fetch("https://www.dvl.dk/ture/soeg", timeout=60).decode("utf-8", "replace")
+    south, north, west, east = GREATER_CPH
+    for e in json.loads(re.search(r'id="dvl-tour-search-embed"[^>]*>(.*?)</script>', page, re.S)[1]):
+        if not (e.get("lat") and e.get("lng") and south <= e["lat"] <= north and west <= e["lng"] <= east):
+            continue
+        day, clock = dt.date.fromisoformat(e["dateYmd"]), e.get("tidspunkt") or ""
+        start = dt.datetime.combine(day, dt.time.fromisoformat(clock), CPH) if re.fullmatch(r"\d\d:\d\d", clock) else day
+        yield record("vandrelaug", "Dansk Vandrelaug", e["title"], f"https://www.dvl.dk/ture/{e['id']}/{e['slug']}", start,
+                     venue=f"Dansk Vandrelaug {e.get('afdeling') or ''}".strip(), city="Storkøbenhavn",
+                     summary=" · ".join(filter(None, [e.get("typeLabel"), f"{e['km']:g} km" if e.get("km") else "", text(e.get("excerpt"))])),
+                     kinds=["outdoor", "sports", "community"], status="sold_out" if e.get("ledigePladser") == 0 else "scheduled")
+
+
+def fck():
+    """Home matches from the calendar feed F.C. København publishes for subscription. Away matches are skipped."""
+    feed = fetch("https://fck.dk/fck-kalender.ics?teams=men,women&types=match").decode("utf-8", "replace")
+    feed = re.sub(r"\r?\n[ \t]", "", feed)  # unfold long lines
+    for block in feed.split("BEGIN:VEVENT")[1:]:
+        f = {m[1]: m[2].strip() for m in re.finditer(r"^([A-Z-]+)(?:;[^:\n]*)?:(.*)$", block, re.M)}
+        title = re.sub(r"\\([,;\\])", r"\1", f.get("SUMMARY", ""))
+        if not re.match(r"F\.C\. København( Kvinder)? –", title) or not f.get("LOCATION"):
+            continue
+        # A bare date means the kick-off time is not confirmed yet.
+        clock = lambda v: dt.datetime.strptime(v, "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc) if "T" in v else dt.datetime.strptime(v, "%Y%m%d").date()
+        yield record("fck", "F.C. København", title, f["URL"], clock(f["DTSTART"]), venue=re.sub(r" - connected by 3$", "", f["LOCATION"]),
+                     city="København", summary=f"{f.get('CATEGORIES', '').split(',')[-1]} · Hjemmekamp", kinds=["sports"],
+                     status="cancelled" if f.get("STATUS") == "CANCELLED" else "scheduled")
+
+
+def sparta():
+    """Running events from the overview page: teasers that state a full date, and the list headed "Events i <year>"."""
+    overview = "https://sparta.dk/event-oversigt/"
+    page = fetch(overview).decode("utf-8", "replace")
+    months = {m: i for i, m in enumerate("jan feb mar apr maj jun jul aug sep okt nov dec".split(), 1)}
+    seen = set()
+
+    def run(title, link, day, note, state):
+        seen.add(day)
+        return record("sparta", "Sparta Atletik & Løb", title, html.unescape(link or overview).split("?")[0], day, venue="Sparta Atletik & Løb",
+                      city="København", summary=note, kinds=["sports", "outdoor"], status="sold_out" if "udsolgt" in state.casefold() else "scheduled")
+
+    blocks = [b.split("</h4>", 1) for b in re.split(r"<h4[^>]*>", page)[1:] if "</h4>" in b]
+    for title, body in blocks:
+        m = re.search(r"den (\d{1,2})\. (\w{3})\w* (20\d\d)", text(body, 400))
+        link = re.search(r'href="(https://[^"]+)"', body)
+        if m and m[2] in months and link:
+            yield run(title, link[1], dt.date(int(m[3]), months[m[2]], int(m[1])), "Løb", "")
+    for title, body in blocks:
+        year = re.search(r"Events i (20\d\d)", title)
+        if not year:
+            continue
+        for line in re.split(r"<br\s*/?>|</p>", body.split("multiple-buttons-row")[0]):
+            m = re.match(r"(\d{1,2})\. (\w{3})[^:]*: ([^(]{3,60})\((.*)\)", re.sub(r"<(?!a |/a)[^>]+>", "", line).strip(), re.S)
+            if m and m[2] in months and (day := dt.date(int(year[1]), months[m[2]], int(m[1]))) not in seen:
+                link = re.search(r'href="(https://[^"]+)"', m[4])
+                yield run(m[3], link and link[1], day, f"Løb · {text(m[4])}", m[4])
+
+
 SOURCES = {
     **{k: (v[0], "library", lambda k=k: libraries(k)) for k, v in LIBRARIES.items()},
     "vega": ("VEGA", "venue", vega), "kbhallen": ("K.B. Hallen", "venue", kbhallen), "loppen": ("Loppen", "venue", loppen),
     "drkoncerthuset": ("DR Koncerthuset", "venue", drkoncerthuset), "amagerbio": ("Amager Bio & BETA", "venue", amagerbio),
-    "smk": ("SMK", "venue", smk),
+    "smk": ("SMK", "venue", smk), "vandrelaug": ("Dansk Vandrelaug", "club", vandrelaug),
+    "fck": ("F.C. København", "venue", fck), "sparta": ("Sparta Atletik & Løb", "venue", sparta),
 }
 
 
@@ -241,9 +310,11 @@ def merge(records, today):
         g["id"] = f"{g['source']}-{key(g['title'], g['venue'])}"
         out.append(g)
     # The same concert can be listed by two organisers: keep the record with most dates.
+    # Libraries often use the same plain title ("Strikkecafé") for separate events, so there the place counts too.
     unique = {}
     for g in out:
-        k = (re.sub(r"\W", "", g["title"].casefold()), g["start"][:10])
+        local = SOURCES.get(g["source"], ("", "venue"))[1] == "library"
+        k = (re.sub(r"\W", "", g["title"].casefold()), g["start"][:10], g["source"] + g["venue"] if local else "")
         if k in unique:
             dupes += 1
         if k not in unique or len(g["dates"] or []) > len(unique[k]["dates"] or []):

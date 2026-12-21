@@ -20,6 +20,33 @@ def event(source="vega", title="Koncert", days=1, **kw):
     return city.record(source, source, title, f"https://x.dk/{title}-{days}", livelib.now().replace(hour=20, minute=0) + days * DAY, venue="Sal", kinds=["music"], **kw)
 
 
+class Sources(unittest.TestCase):
+    def read(self, fn, page):
+        with mock.patch.object(city, "fetch", return_value=page.encode()):
+            return list(fn())
+
+    def test_matches_only_at_home_and_no_invented_kickoff(self):
+        entry = lambda title, start: f"BEGIN:VEVENT\r\n{start}\r\nSUMMARY:{title}\r\nURL:https://fck.dk/kamp/x\r\n -y\r\nLOCATION:Parken - connected by 3\r\nCATEGORIES:Kamp,3F Superliga\r\nEND:VEVENT\r\n"
+        got = self.read(city.fck, entry("AGF – F.C. København", "DTSTART:20270228T170000Z") + entry("F.C. København – Viborg FF", "DTSTART:20270221T170000Z")
+                        + entry("F.C. København – Getafe CF", "DTSTART;VALUE=DATE:20270225"))
+        self.assertEqual([e["start"] for e in got], ["2027-02-21T18:00+01:00", "2027-02-25"])
+        self.assertEqual((got[0]["url"], got[0]["venue"], got[0]["topics"]), ("https://fck.dk/kamp/x-y", "Parken", ["sports"]))
+
+    def test_walks_only_in_greater_copenhagen(self):
+        walk = lambda title, lat, lng: {"id": "1", "slug": "s", "title": title, "dateYmd": "2027-01-05", "tidspunkt": "10:00", "lat": lat, "lng": lng, "km": 10, "afdeling": "København", "ledigePladser": None}
+        tours = json.dumps([walk("Amager", 55.66, 12.61), walk("Aarhus", 56.17, 10.12), walk("Ukendt", None, None)])
+        got = self.read(city.vandrelaug, f'<script type="application/json" id="dvl-tour-search-embed">{tours}</script>')
+        self.assertEqual([(e["title"], e["start"], e["status"]) for e in got], [("Amager", "2027-01-05T10:00+01:00", "scheduled")])
+
+    def test_runs_use_the_stated_year_and_are_not_doubled(self):
+        page = ('<h4 class="a">Nike Spring Run 2027</h4><p>den 7. marts 2027.</p><a href="https://sparta.dk/events/spring/?utm=1">x</a>'
+                '<h4>Events i 2027</h4><p>7. marts: Spring Run (<a href="https://sparta.dk/a">åben</a>)<br /> 9. maj: Copenhagen Marathon (udsolgt)<br /> 17. maj: Royal Run (udsolgt)*</p>')
+        got = self.read(city.sparta, page)
+        self.assertEqual([(e["title"], e["start"], e["status"]) for e in got],
+                         [("Nike Spring Run 2027", "2027-03-07", "scheduled"), ("Copenhagen Marathon", "2027-05-09", "sold_out"), ("Royal Run", "2027-05-17", "sold_out")])
+        self.assertEqual(got[0]["url"], "https://sparta.dk/events/spring/")
+
+
 class Sandbox(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
@@ -102,6 +129,15 @@ class City(Sandbox):
         livelib._write(self.data / "status/city.json", doc)
         self.run_city({"a": source})
         self.assertEqual(len(calls), 2)
+
+    def test_same_plain_title_in_two_libraries_is_two_events(self):
+        a = {**event("kk-bibliotek", "Strikkecafé"), "venue": "Valby"}
+        b = {**event("roedovre-bibliotek", "Strikkecafé"), "venue": "Rødovre"}
+        self.assertEqual(len(city.merge([a, b], livelib.now().date().isoformat())[0]), 2)
+
+    def test_walk_announced_by_two_branches_is_one_event(self):
+        a, b = ({**event("vandrelaug", "Rude Skov"), "venue": v} for v in ("København", "Gentofte"))
+        self.assertEqual(len(city.merge([a, b], livelib.now().date().isoformat())[0]), 1)
 
     def test_long_unverified_events_disappear(self):
         self.run_city({"a": lambda: [event("a", "A")], "b": lambda: [event("b", "B")]})
