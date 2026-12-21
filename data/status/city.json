@@ -1,12 +1,12 @@
 {
  "section": "city",
- "last_checked": "2026-12-21T17:58:16Z",
- "last_success": "2026-12-21T17:58:16Z",
- "last_change": "2026-12-21T17:52:25Z",
+ "last_checked": "2026-12-21T18:02:14Z",
+ "last_success": "2026-12-21T18:02:14Z",
+ "last_change": "2026-12-21T18:02:14Z",
  "counts": {
   "total": 403,
-  "new": 14,
-  "updated": 0,
+  "new": 0,
+  "updated": 1,
   "expired_removed": 0,
   "duplicates_merged": 3,
   "broken_links_hidden": 0
@@ -17,48 +17,51 @@
    "ok": true,
    "records": 167,
    "error": null,
-   "last_ok": "2026-12-21T17:58:16Z"
+   "last_ok": "2026-12-21T18:02:14Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
    "records": 61,
    "error": null,
-   "last_ok": "2026-12-21T17:58:16Z"
+   "last_ok": "2026-12-21T18:02:14Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
    "records": 48,
    "error": null,
-   "last_ok": "2026-12-21T17:58:16Z"
+   "last_ok": "2026-12-21T18:02:14Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 25,
+   "records": 19,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-21T17:58:16Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
-   "ok": false,
-   "records": 20,
-   "error": "RuntimeError: source answered without any upcoming events",
-   "last_ok": "2026-12-21T17:42:25Z"
+   "ok": true,
+   "records": 22,
+   "error": null,
+   "last_ok": "2026-12-21T18:02:14Z"
   },
   "loppen": {
    "name": "Loppen",
    "ok": true,
    "records": 32,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-21T17:58:16Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 216,
+   "records": 138,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-21T17:58:16Z"
   },
   "amagerbio": {
@@ -66,14 +69,15 @@
    "ok": true,
    "records": 66,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-21T17:58:16Z"
   },
   "smk": {
    "name": "SMK",
-   "ok": false,
-   "records": 8,
-   "error": "RuntimeError: URLError: <urlopen error timed out>",
-   "last_ok": "2026-12-21T17:52:25Z"
+   "ok": true,
+   "records": 76,
+   "error": null,
+   "last_ok": "2026-12-21T18:02:14Z"
   }
  }
 }
