@@ -1,0 +1,71 @@
+{
+ "checked_at": "2026-12-21T17:42:39Z",
+ "sections": {
+  "city": {
+   "state": "updated",
+   "last_checked": "2026-12-21T17:42:25Z",
+   "last_success": "2026-12-21T17:42:25Z",
+   "last_change": "2026-12-21T17:42:25Z",
+   "failed_sources": [],
+   "counts": {
+    "total": 404,
+    "new": 404,
+    "updated": 0,
+    "expired_removed": 0,
+    "duplicates_merged": 3,
+    "broken_links_hidden": 0,
+    "upcoming": 404,
+    "today": 6
+   },
+   "problems": [],
+   "missing_categories": []
+  },
+  "news": {
+   "state": "updated",
+   "last_checked": "2026-12-21T17:42:14Z",
+   "last_success": "2026-12-21T17:42:14Z",
+   "last_change": "2026-12-21T17:42:14Z",
+   "failed_sources": [],
+   "counts": {
+    "total": 47,
+    "world": 30,
+    "denmark": 17,
+    "new": 47,
+    "expired_removed": 0,
+    "duplicates_merged": 0
+   },
+   "problems": []
+  },
+  "weather": {
+   "state": "updated",
+   "last_checked": "2026-12-21T17:42:08Z",
+   "last_success": "2026-12-21T17:42:08Z",
+   "last_change": "2026-12-21T17:42:08Z",
+   "failed_sources": [],
+   "counts": {
+    "total": 72
+   },
+   "problems": []
+  },
+  "social": {
+   "last_checked": "2026-12-21T17:42:25Z",
+   "last_success": "2026-12-21T17:42:25Z",
+   "last_change": "2026-12-21T17:42:25Z",
+   "failed_sources": [],
+   "state": "updated",
+   "problems": [],
+   "counts": {
+    "upcoming": 78,
+    "new": 78
+   },
+   "newest_record": "2026-12-21"
+  }
+ },
+ "website": {},
+ "links": {
+  "last_checked": "2026-12-21T17:42:39Z",
+  "checked": 99,
+  "ok": 98,
+  "broken": 0
+ }
+}
