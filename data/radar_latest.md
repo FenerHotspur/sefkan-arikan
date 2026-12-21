@@ -1,8 +1,8 @@
-# SEFKAN DAILY RADAR — 2026-12-20
-Generated: 2026-12-20T14:29:48Z (UTC)
+# SEFKAN DAILY RADAR — 2026-12-21
+Generated: 2026-12-21T11:20:36Z (UTC)
 
-- Active verified records: 14
-- New discoveries: 14
+- Active verified records: 22
+- New discoveries: 8
 - Happening today: 0
 - Next 7 days: 0
 - Plan ahead: 2
@@ -16,7 +16,7 @@ Generated: 2026-12-20T14:29:48Z (UTC)
 - Global Journeys (@sjourneydk) — Street Videos & Copenhagen (Copenhagen) — https://www.youtube.com/watch?v=bXdbNbVrRQU
 
 ## Plan Ahead
-- 2026-12-31: On Belonging and Becoming in Kalaallit Nunaat (Greenland) — https://copenhagencontemporary.org/en
 - 2027-02-12: Inside Other Spaces — Women Pioneers of Installation Art — https://copenhagencontemporary.org/en
+- 2026-12-31: On Belonging and Becoming in Kalaallit Nunaat (Greenland) — https://copenhagencontemporary.org/en
 
 Notification delivery: No external channel connected yet. See docs/NOTIFICATION_SETUP.md.

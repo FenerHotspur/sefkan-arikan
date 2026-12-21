@@ -1,20 +1,62 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:29:48Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:20:36Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
-    "total_active": 14,
-    "new_discoveries": 14,
-    "previously_known": 0,
+    "total_active": 22,
+    "new_discoveries": 8,
+    "previously_known": 14,
     "happening_today": 0,
     "next_7_days": 0,
     "plan_ahead": 2,
-    "evergreen_directories": 12,
-    "kung_fu_entries": 5
+    "evergreen_directories": 20,
+    "kung_fu_entries": 11
   },
   "classification": {
     "new_discoveries": [
+      {
+        "id": "culture-2e606649e0",
+        "title": "Japansk julemand elsker Danmark",
+        "source_url": "https://www.dr.dk/nyheder/kultur/reels/japansk-julemand-elsker-danmark"
+      },
+      {
+        "id": "culture-f5bcf4c07d",
+        "title": "'Dune' undskylder for 'misforståelse' efter kinesisk aflysning af filmpremiere",
+        "source_url": "https://www.dr.dk/nyheder/kultur/dune-undskylder-misforstaaelse-efter-kinesisk-aflysning-af-filmpremiere"
+      },
+      {
+        "id": "culture-004eb73f41",
+        "title": "Kongelige forbilleder kan lokke unge i Forsvaret",
+        "source_url": "https://www.dr.dk/nyheder/indland/reels/kongelige-forbilleder-kan-lokke-unge-i-forsvaret"
+      },
+      {
+        "id": "culture-2e310df71d",
+        "title": "'Der gik tre minutter, så svingede vi. Sjovt nok. Vi er jo et mærkeligt par'",
+        "source_url": "https://www.dr.dk/nyheder/kultur/anbefalinger/der-gik-tre-minutter-saa-svingede-vi-sjovt-nok-vi-er-jo-et-maerkeligt-par"
+      },
+      {
+        "id": "culture-f0cfc33c8f",
+        "title": "'Her kan børnen virkelig få en forbindelse til julemanden'",
+        "source_url": "https://www.dr.dk/nyheder/kultur/reels/her-kan-boernen-virkelig-faa-en-forbindelse-til-julemanden"
+      },
+      {
+        "id": "culture-adc970432c",
+        "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
+        "source_url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer"
+      },
+      {
+        "id": "culture-b735fbe371",
+        "title": "Datingprogram endte i kæmpe kærlighedssucces: Sådan går det parrene i dag",
+        "source_url": "https://www.dr.dk/nyheder/kultur/datingprogram-endte-i-kaempe-kaerlighedssucces-saadan-gaar-det-parrene-i-dag"
+      },
+      {
+        "id": "culture-554bfa3cc1",
+        "title": "Justin Timberlake siger i dokumentar, at han blev misbrugt som barn",
+        "source_url": "https://www.dr.dk/nyheder/udland/justin-timberlake-siger-i-dokumentar-han-blev-misbrugt-som-barn"
+      }
+    ],
+    "previously_known": [
       {
         "id": "cph-visit-events",
         "title": "VisitCopenhagen — Official Event Calendar",
@@ -56,16 +98,6 @@
         "source_url": "https://www.youtube.com/@3405kmtilHolte"
       },
       {
-        "id": "cult-cc-refshaleoen",
-        "title": "Copenhagen Contemporary — Installation & Video Art",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
         "id": "cult-cc-women-pioneers-2027",
         "title": "Inside Other Spaces — Women Pioneers of Installation Art",
         "source_url": "https://copenhagencontemporary.org/en"
@@ -84,22 +116,31 @@
         "id": "cult-loppen-christiania",
         "title": "Loppen — Alternative & Underground Live Music",
         "source_url": "https://loppen.dk/"
+      },
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "source_url": "https://copenhagencontemporary.org/en"
       }
     ],
-    "previously_known": [],
     "happening_today": [],
     "next_7_days": [],
     "plan_ahead": [
       {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "date": "2026-12-31",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
         "id": "cult-cc-women-pioneers-2027",
         "title": "Inside Other Spaces — Women Pioneers of Installation Art",
         "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "date": "2026-12-31",
         "source_url": "https://copenhagencontemporary.org/en"
       }
     ]
@@ -174,6 +215,15 @@
     ],
     "exhibitions_and_art": [
       {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2027-02-12",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
         "id": "cult-cc-refshaleoen",
         "title": "Copenhagen Contemporary — Installation & Video Art",
         "category": "culture",
@@ -188,15 +238,6 @@
         "category": "culture",
         "area": "Refshaleøen",
         "date": "2026-12-31",
-        "price": "18+: 140 DKK / Student: 95 DKK",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "cult-cc-women-pioneers-2027",
-        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
-        "category": "culture",
-        "area": "Refshaleøen",
-        "date": "2027-02-12",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
       }
@@ -224,39 +265,39 @@
       },
       {
         "id": "kf-wing-chun-structure",
-        "title": "Wing Chun Grundprincipper: Centerlinje, Struktur & Økonomi",
+        "title": "Wing Chun Core Principles: Centerline, Structure & Economy",
         "category": "wing-chun",
         "area": "",
         "date": null,
         "price": null,
-        "source_url": "https://github.com/FenerHotspur/sefkan-arikan"
+        "source_url": "https://www.dif.dk/"
       },
       {
-        "id": "kf-reborn-2",
-        "title": "Kung-Fu Reborn 2 (Indie Game Development)",
-        "category": "creation",
+        "id": "kf-siu-nim-tau",
+        "title": "Siu Nim Tau (Little Idea Form)",
+        "category": "forms",
         "area": "",
         "date": null,
         "price": null,
-        "source_url": "https://github.com/FenerHotspur"
+        "source_url": "https://en.wikipedia.org/wiki/Wing_Chun"
       },
       {
-        "id": "kf-mindfulness-mbsr",
-        "title": "Mindfulness-Based Stress Reduction (MBSR)",
-        "category": "mindfulness",
+        "id": "kf-chum-kiu",
+        "title": "Chum Kiu (Seeking the Bridge)",
+        "category": "forms",
         "area": "",
         "date": null,
         "price": null,
-        "source_url": "https://www.ummhealth.org/services-treatments/center-mindfulness/mindfulness-programs/mbsr"
+        "source_url": "https://en.wikipedia.org/wiki/Wing_Chun"
       },
       {
-        "id": "kf-apa-resilience",
-        "title": "Psykologisk Robusthed (APA)",
-        "category": "wellbeing",
+        "id": "kf-biu-jee",
+        "title": "Biu Jee (Thrusting Fingers)",
+        "category": "forms",
         "area": "",
         "date": null,
         "price": null,
-        "source_url": "https://www.apa.org/topics/resilience"
+        "source_url": "https://en.wikipedia.org/wiki/Wing_Chun"
       }
     ],
     "workshops_and_learning": [
@@ -310,24 +351,6 @@
         "source_url": "https://www.meetup.com/find/dk--copenhagen/"
       },
       {
-        "id": "cult-cc-refshaleoen",
-        "title": "Copenhagen Contemporary — Installation & Video Art",
-        "category": "culture",
-        "area": "Refshaleøen",
-        "date": null,
-        "price": "18+: 140 DKK / Student: 95 DKK",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "category": "culture",
-        "area": "Refshaleøen",
-        "date": "2026-12-31",
-        "price": "18+: 140 DKK / Student: 95 DKK",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
         "id": "dating-bastard-cafe",
         "title": "Bastard Café — Board Game Social Evenings",
         "category": "dating",
@@ -344,6 +367,24 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+      },
+      {
+        "id": "cult-cc-refshaleoen",
+        "title": "Copenhagen Contemporary — Installation & Video Art",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": null,
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2026-12-31",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
       }
     ],
     "free_or_affordable": [
@@ -368,20 +409,20 @@
     ],
     "plan_ahead": [
       {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "category": "culture",
-        "area": "Refshaleøen",
-        "date": "2026-12-31",
-        "price": "18+: 140 DKK / Student: 95 DKK",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
         "id": "cult-cc-women-pioneers-2027",
         "title": "Inside Other Spaces — Women Pioneers of Installation Art",
         "category": "culture",
         "area": "Refshaleøen",
         "date": "2027-02-12",
+        "price": "18+: 140 DKK / Student: 95 DKK",
+        "source_url": "https://copenhagencontemporary.org/en"
+      },
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "category": "culture",
+        "area": "Refshaleøen",
+        "date": "2026-12-31",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
       }
@@ -397,11 +438,19 @@
     "kf-cph-dojo-search",
     "media-global-journeys",
     "media-ba-dagaen",
-    "cult-cc-refshaleoen",
-    "cult-cc-greenland-2026",
     "cult-cc-women-pioneers-2027",
     "dating-bastard-cafe",
     "dating-absalon-vesterbro",
-    "cult-loppen-christiania"
+    "cult-loppen-christiania",
+    "culture-2e606649e0",
+    "culture-f5bcf4c07d",
+    "culture-004eb73f41",
+    "culture-2e310df71d",
+    "culture-f0cfc33c8f",
+    "culture-adc970432c",
+    "culture-b735fbe371",
+    "culture-554bfa3cc1",
+    "cult-cc-refshaleoen",
+    "cult-cc-greenland-2026"
   ]
 }
