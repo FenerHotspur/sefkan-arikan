@@ -1,12 +1,12 @@
 {
  "section": "city",
- "last_checked": "2026-12-21T17:42:25Z",
- "last_success": "2026-12-21T17:42:25Z",
- "last_change": "2026-12-21T17:42:25Z",
+ "last_checked": "2026-12-21T17:52:25Z",
+ "last_success": "2026-12-21T17:52:25Z",
+ "last_change": "2026-12-21T17:52:25Z",
  "counts": {
-  "total": 404,
-  "new": 404,
-  "updated": 0,
+  "total": 403,
+  "new": 14,
+  "updated": 7,
   "expired_removed": 0,
   "duplicates_merged": 3,
   "broken_links_hidden": 0
@@ -15,36 +15,36 @@
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 168,
+   "records": 167,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
    "records": 61,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
    "records": 48,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
    "records": 25,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
-   "ok": true,
-   "records": 22,
-   "error": null,
+   "ok": false,
+   "records": 20,
+   "error": "RuntimeError: source answered without any upcoming events",
    "last_ok": "2026-12-21T17:42:25Z"
   },
   "loppen": {
@@ -52,28 +52,28 @@
    "ok": true,
    "records": 32,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
    "records": 216,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "amagerbio": {
    "name": "Amager Bio & BETA",
    "ok": true,
    "records": 66,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   },
   "smk": {
    "name": "SMK",
    "ok": true,
    "records": 76,
    "error": null,
-   "last_ok": "2026-12-21T17:42:25Z"
+   "last_ok": "2026-12-21T17:52:25Z"
   }
  }
 }
