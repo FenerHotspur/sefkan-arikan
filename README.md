@@ -2,7 +2,7 @@
 
 A unified, white/light-themed web application and automated data ecosystem for Copenhagen discovery, traditional Kung Fu research, concerts, cinema, video art, social activities, and transparent dataset search.
 
-Live URL (once deployed): `https://fenerhotspur.github.io/sefkan-arikan/`
+Live URL (once deployed): `https://sefkanarikan.dk/`
 
 ## Structure
 

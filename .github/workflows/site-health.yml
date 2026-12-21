@@ -35,7 +35,7 @@ jobs:
       - name: Verify that sections and website are really updated
         id: audit
         continue-on-error: true
-        run: python3 scripts/verify_city_updates.py --live https://fenerhotspur.github.io/sefkan-arikan
+        run: python3 scripts/verify_city_updates.py --live https://sefkanarikan.dk
 
       - uses: ./.github/actions/publish-data
         with:

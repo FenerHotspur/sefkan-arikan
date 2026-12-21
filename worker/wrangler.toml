@@ -6,7 +6,7 @@ preview_urls = false
 
 # Nøgler og adgangskode må ALDRIG stå her. De tilføjes som "Secrets" i Cloudflare (se README.md).
 [vars]
-ALLOWED_ORIGIN = "https://fenerhotspur.github.io"
+ALLOWED_ORIGIN = "https://sefkanarikan.dk"
 GEMINI_MODEL = "gemini-3.8-flash"
 GEMINI_TTS_MODEL = "gemini-3.8-flash-lite-tts"
 OPENAI_LIVE_MODEL = "gpt-realtime-2.1-mini"
