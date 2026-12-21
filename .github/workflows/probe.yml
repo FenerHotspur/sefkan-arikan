@@ -33,26 +33,30 @@ jobs:
           i=0; for u in https://www.goodnewsnetwork.org/feed/ https://reasonstobecheerful.world/feed/ https://www.nasa.gov/news-release/feed/ https://news.mit.edu/rss/feed https://www.goodgoodgood.co/articles/rss.xml "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=happy-upbeat-environmental" https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml https://videnskab.dk/feed/ https://stateofgreen.com/en/feed/ https://www.magasinetkbh.dk/rss.xml https://www.dr.dk/nyheder/service/feeds/viden https://www.dr.dk/nyheder/service/feeds/kultur https://www.theguardian.com/world/series/the-upside/rss; do i=$((i+1)); g "feed$i.xml" "$u"; done
       - name: Analyse
         run: |
-          cd o; cat > /tmp/a.py <<'P'
-          import json,re,html
-          J=lambda o,n=2500: print("##",json.dumps(o,ensure_ascii=False)[:n])
-          d=json.load(open("bibkk.json")); a=[e for e in d if e["state"]=="Active" and e["date_time"]["start"]>"2026-12-22"]
-          e=dict(a[5]); 
-          for k in("body","image","originalImage","organizer","description"): e.pop(k,None)
-          J(e)
-          import collections
-          for f in("bibkk","bibfrb","bibhv"):
-              d=json.load(open(f+".json"))
-              print("##",f,collections.Counter(json.dumps(x.get("ticket_categories"),ensure_ascii=False)[:120] for x in d).most_common(6)); print("##",collections.Counter(x for e in d for x in e["audiences"]).most_common(10)); print("##",collections.Counter(x["title"] for x in d if x["date_time"]["start"][:7] in("2026-12","2027-01")).most_common(45))
-          h=open("vega.html").read(); j=json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>',h,re.S)[1])["props"]["pageProps"]["initialEvents"]
-          print("## vega",{k:v for k,v in j.items() if k!="data"}); ev=j["data"][0]; print("##",list(ev)); J({k:v for k,v in ev.items() if k not in("venue","genre","secondaryGenre","content")},3500)
-          h=open("smk.html").read(); 
-          for m in list(re.finditer(r'"recurrences":\{"',h))[:1]: print("## SMK",re.sub(r"\s+"," ",h[max(0,m.start()-3000):m.start()+300]))
-          print("## smk scripts",[x[:200] for x in re.findall(r'<script[^>]*>(.{0,200})',h,re.S)][:25])
-          h=html.unescape(open("drkh.html").read()); m=re.search(r'"orderDate"',h); print("## DRKH",re.sub(r"\s+"," ",h[m.start()-3500:m.start()+300]))
-          h=open("amager.html").read(); i=h.index('id="concertcalendar_'); print("## AB",re.sub(r"\s+"," ",h[i:i+2600]))
-          h=open("loppen.html").read(); i=h.index('class="event teaser'); print("## LOP",re.sub(r"\s+"," ",h[i:i+1200]))
-          h=open("cc.html").read(); i=[m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]; print("## CC",len(i),h[i[0]-600:i[0]+600] if i else "")
-          h=open("glyp.html").read(); i=[m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]; print("## GL",len(i),h[i[0]-900:i[0]+500] if i else "")
+          cd o; UA="Mozilla/5.0 (compatible; SefkanEcosystemBot/1.0; +https://github.com/FenerHotspur/sefkan-arikan)"
+          curl -sSL -m 25 -A "$UA" -o vd.html https://vega.dk/event/anton-westerlin-2026-12-21 -w '## vegadetail %{http_code} %{url_effective}\n' || true
+          for u in https://www.smk.dk/kalender/ https://www.smk.dk/wp-json/ https://www.kunsten.nu/feed/ https://ab-b.dk/ https://kulturhusene.kk.dk/ https://www.vandhalla.dk/ https://denfriesudstilling.dk/feed/ https://designmuseum.dk/kalender/ https://www.nikolajkunsthal.kk.dk/ https://valbykulturhus.kk.dk/kalender https://kulturvalby.kk.dk/ https://huset-kbh.dk/kalender https://union.kk.dk/ https://kulturoen.kk.dk/ https://www.sparta.dk/ https://www.parkrun.dk/faelledparken/ https://www.dgi.dk/arrangementer https://naturvejlederforeningen.dk/ https://udinaturen.dk/ https://www.visitcopenhagen.com/ https://www.visitcopenhagen.com/copenhagen/activities/whats-on; do curl -sSL -m 25 -A "$UA" -o x -w "## $u %{http_code} %{size_download}\n" $u || echo "## $u ERR"; done
+          curl -sSL -m 40 -A "$UA" -o smk.html https://www.smk.dk/kalender/ || true
+          cat > /tmp/a.py <<'P'
+          import re,html
+          sq=lambda x:re.sub(r"\s+"," ",x)
+          def do(f,fn):
+              try: fn(open(f+".html",errors="ignore").read())
+              except Exception as e: print("##",f,"ERR",e)
+          def vega(h):
+              print("## VEGA hrefs",re.findall(r'href="([^"]*anton[^"]*)"',h)[:3], sq(re.sub(r"<[^>]+>","|",h[h.index("Anton Westerlin")-600:h.index("Anton Westerlin")+900])))
+          do("vega",vega)
+          do("vd",lambda h:print("## VD",re.findall(r'\b\d\d[:.]\d\d\b',re.sub(r"<[^>]+>"," ",h))[:10], sq(re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>"," ",h,flags=re.S))[:900]))
+          def smk(h):
+              m=re.search(r'"recurrences":\{"',h); print("## SMK",sq(h[max(0,m.start()-2600):m.start()+300])); k=h.find('"recurrences"'); 
+              for x in re.finditer(r'<script[^>]*>([^<]{0,160})',h): print("## smkscript",sq(x[0])[:220])
+          do("smk",smk)
+          def dr(h):
+              h=html.unescape(h); m=re.search(r'"orderDate"',h); print("## DRKH",sq(h[m.start()-3300:m.start()+260])); print("## n",h.count('"orderDate"')); m=re.search(r'[\w:-]+="\{?\[?\s*\{[^>]{0,200}',h); print("## attr",m and m[0][:300])
+          do("drkh",dr)
+          do("amager",lambda h:print("## AB",h.count('id="concertcalendar_'),sq(h[h.index('id="concertcalendar_'):][:2600])))
+          do("loppen",lambda h:print("## LOP",sq(h[h.index('class="event teaser'):][:900])))
+          do("cc",lambda h:(lambda i:print("## CC",len(i),h[i[0]-900:i[0]+700] if i else ""))([m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]))
+          do("glyp",lambda h:(lambda i:print("## GL",len(i),h[i[0]-900:i[0]+700] if i else ""))([m.start() for m in re.finditer(r'startDate|start_date|2027-0',h)]))
           P
           python3 /tmp/a.py
