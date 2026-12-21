@@ -148,10 +148,13 @@
 
   function busy(on) {
     $("stop").hidden = !on; $("start").hidden = on;
+    const offline = !server.providers;
+    $("geminiNow").hidden = $("geminiHint").hidden = on || !offline;
+    $("start").classList.toggle("secondary", offline);
     $("text").disabled = $("send").disabled = !on;
     const some = messages.some(m => m.role === "user" && m.text);
     $("save").hidden = $("fresh").hidden = on || !some;
-    $("start").textContent = some ? "Fortsæt samtale" : "Start samtale";
+    $("start").textContent = some ? "Fortsæt samtale" : offline ? "Forbind egen AI" : "Start samtale";
     document.querySelectorAll('input[name="profile"], input[name="provider"]').forEach(i => { i.disabled = on || (i.name === "provider" && !server.providers?.[i.value]); });
   }
 
@@ -248,7 +251,7 @@
   async function play(session) {
     unlockSound(); await begin();
     const id = run;
-    $("player").hidden = false; $("stop").hidden = false; $("start").hidden = $("save").hidden = $("fresh").hidden = true;
+    $("player").hidden = false; $("stop").hidden = false; $("geminiNow").hidden = $("geminiHint").hidden = $("start").hidden = $("save").hidden = $("fresh").hidden = true;
     $("playTitle").textContent = session.title;
     $("player").scrollIntoView({ block: "center" });
     exercise = true;
@@ -313,7 +316,7 @@
     const usable = k => Boolean(server.providers?.[k]);
     const current = usable(chosen) ? chosen : Object.keys(NAMES).find(usable) ?? chosen;
     $("providers").replaceChildren(...Object.entries(NAMES).map(([k, name]) => make("label", { className: "choice" }, make("input", { type: "radio", name: "provider", value: k, checked: k === current, disabled: !usable(k) }), name)));
-    $("providerNote").textContent = server.providers ? "ChatGPT taler live, og du kan afbryde. Gemini og Claude svarer på skift." : "AI-samtalen er ikke forbundet endnu. Øvelserne nedenfor virker allerede.";
+    $("providerNote").textContent = server.providers ? "ChatGPT taler live, og du kan afbryde. Gemini og Claude svarer på skift." : "Samtale direkte på siden kræver ejerens adgangskode. Gemini-knappen og øvelserne virker for alle.";
     busy(!$("stop").hidden);
   }
 
@@ -352,19 +355,23 @@
     if (server.url && server.code) connect();
   }
 
+  /* Teksten hentes på forhånd: mobilbrowsere tillader kun kopiering lige efter et tryk. */
+  let instruction = "";
+  fetch("./prompts/helium-system-prompt.da.md").then(r => r.ok ? r.text() : "").then(t => { instruction = t; }).catch(() => {});
+  async function openApp(name, url, statusId) {
+    if (!instruction || !data) return say(statusId, "Instruktionen er ikke hentet endnu. Prøv igen om et øjeblik.", true);
+    try { await navigator.clipboard.writeText(`${instruction}\n## Valgt profil\n\n${profile().instructions}\n\nBegynd med en kort, venlig hilsen.`); }
+    catch (_) { return say(statusId, "Kunne ikke kopiere. Giv browseren adgang til udklipsholderen.", true); }
+    const tab = window.open(url, "_blank");
+    if (tab) tab.opener = null;
+    say(statusId, tab ? `Kopieret. Sæt teksten ind i ${name}, og send den.` : `Kopieret, men browseren blokerede fanen. Åbn selv ${name}, og sæt teksten ind.`);
+  }
   $("apps").replaceChildren(...APPS.map(([name, url]) => {
     const b = make("button", { type: "button", className: "btn secondary", textContent: `Kopiér og åbn ${name}` });
-    b.onclick = async () => {
-      const tab = window.open("", "_blank");
-      try {
-        const text = await (await fetch("./prompts/helium-system-prompt.da.md")).text();
-        await navigator.clipboard.writeText(`${text}\n## Valgt profil\n\n${profile().instructions}\n\nBegynd med en kort, venlig hilsen.`);
-        say("appStatus", `Instruktionen er kopieret. Sæt den ind i ${name}.`);
-        if (tab) { tab.opener = null; tab.location = url; }
-      } catch (_) { tab?.close(); say("appStatus", "Kunne ikke kopiere. Giv browseren adgang til udklipsholderen.", true); }
-    };
+    b.onclick = () => openApp(name, url, "appStatus");
     return b;
   }));
+  $("geminiNow").onclick = () => openApp(...APPS[0], "status");
 
   const userForm = $("userForm").elements;
   for (const k of Object.keys(user)) if (userForm[k]) userForm[k].value = user[k];
