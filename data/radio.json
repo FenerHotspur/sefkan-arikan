@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-21",
+  "note": "The stations' own public streams, played directly from the station. Nothing is recorded or relayed.",
+  "stations": [
+    {"id": "dr-p1", "name": "DR P1", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "talk", "stream": "https://live-icy.dr.dk/A/A03H.mp3", "site": "https://www.dr.dk/lyd/p1"},
+    {"id": "dr-p2", "name": "DR P2", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "classical", "stream": "https://live-icy.dr.dk/A/A04H.mp3", "site": "https://www.dr.dk/lyd/p2"},
+    {"id": "dr-p3", "name": "DR P3", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "new", "stream": "https://live-icy.dr.dk/A/A05H.mp3", "site": "https://www.dr.dk/lyd/p3"},
+    {"id": "dr-p4", "name": "DR P4 København", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "local", "stream": "https://live-icy.dr.dk/A/A08H.mp3", "site": "https://www.dr.dk/lyd/p4"},
+    {"id": "dr-p6", "name": "DR P6 BEAT", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "indie", "stream": "https://live-icy.dr.dk/A/A29H.mp3", "site": "https://www.dr.dk/lyd/p6beat"},
+    {"id": "dr-p8", "name": "DR P8 JAZZ", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "jazz", "stream": "https://live-icy.dr.dk/A/A22H.mp3", "site": "https://www.dr.dk/lyd/p8jazz"},
+    {"id": "nova", "name": "NOVA", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "pop", "stream": "https://live-bauerdk.sharp-stream.com/nova_dk_mp3", "site": "https://radioplay.dk/nova/"},
+    {"id": "myrock", "name": "myROCK", "region": "dk", "city": "København", "tz": "Europe/Copenhagen", "style": "rock", "stream": "https://live-bauerdk.sharp-stream.com/myrock_dk_mp3", "site": "https://radioplay.dk/myrock/"},
+    {"id": "bbc-ws", "name": "BBC World Service", "region": "world", "city": "London", "tz": "Europe/London", "style": "news", "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service", "site": "https://www.bbc.co.uk/worldserviceradio"},
+    {"id": "nts", "name": "NTS 1", "region": "world", "city": "London", "tz": "Europe/London", "style": "discover", "stream": "https://stream-relay-geo.ntslive.net/stream", "site": "https://www.nts.live/"},
+    {"id": "worldwide", "name": "Worldwide FM", "region": "world", "city": "London", "tz": "Europe/London", "style": "soul", "stream": "https://worldwide-fm.radiocult.fm/stream", "site": "https://www.worldwidefm.net/"},
+    {"id": "fip", "name": "FIP", "region": "world", "city": "Paris", "tz": "Europe/Paris", "style": "eclectic", "stream": "https://icecast.radiofrance.fr/fip-midfi.mp3", "site": "https://www.radiofrance.fr/fip"},
+    {"id": "kiosk", "name": "Kiosk Radio", "region": "world", "city": "Bruxelles", "tz": "Europe/Brussels", "style": "discover", "stream": "https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b", "site": "https://kioskradio.com/"},
+    {"id": "refuge", "name": "Refuge Worldwide", "region": "world", "city": "Berlin", "tz": "Europe/Berlin", "style": "community", "stream": "https://streaming.radio.co/s3699c5e49/listen", "site": "https://refugeworldwide.com/"},
+    {"id": "joyturk", "name": "Joy Türk", "region": "world", "city": "İstanbul", "tz": "Europe/Istanbul", "style": "turkish", "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3", "site": "https://www.joyturk.com.tr/"},
+    {"id": "alhara", "name": "Radio alHara", "region": "world", "city": "Bethlehem", "tz": "Asia/Hebron", "style": "community", "stream": "https://stream.radioalhara.net/ra", "site": "https://radioalhara.net/"},
+    {"id": "kexp", "name": "KEXP", "region": "world", "city": "Seattle", "tz": "America/Los_Angeles", "style": "indie", "stream": "https://kexp.streamguys1.com/kexp160.aac", "site": "https://www.kexp.org/"},
+    {"id": "jazz24", "name": "Jazz24", "region": "world", "city": "Seattle", "tz": "America/Los_Angeles", "style": "jazz", "stream": "https://knkx-live-a.edge.audiocdn.com/6285_128k", "site": "https://www.jazz24.org/"},
+    {"id": "paradise", "name": "Radio Paradise", "region": "world", "city": "California", "tz": "America/Los_Angeles", "style": "eclectic", "stream": "https://stream.radioparadise.com/mp3-192", "site": "https://radioparadise.com/"},
+    {"id": "wwoz", "name": "WWOZ", "region": "world", "city": "New Orleans", "tz": "America/Chicago", "style": "neworleans", "stream": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3", "site": "https://www.wwoz.org/"}
+  ]
+}

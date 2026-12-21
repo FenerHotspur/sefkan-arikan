@@ -62,3 +62,7 @@ python3 scripts/validate_live.py        # datasets and pages
 ```
 
 To add a source: write a generator in `discover_city_events.py` that yields `record(...)`, add it to `SOURCES`, and list it in `data/sources.json`. If a venue changes its page, only that source fails and the status table names it.
+
+## Radio
+
+The front page has a small radio (`js/radio.js`, `css/radio.css`). `data/radio.json` lists 20 stations: 8 Danish and 12 from the rest of the world. The browser plays the station's own public stream; the website relays and records nothing, and no sound starts by itself. A station that does not answer within 15 seconds is shown as such, with a link to its website. SomaFM is left out because it refuses playback from other websites. To change a station, edit the file and run `scripts/validate_live.py`.

@@ -5,6 +5,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = sorted([*ROOT.glob("*.html"), *ROOT.glob("*/index.html")])
@@ -36,6 +37,14 @@ def main():
     if d := read("live_feed.json"):
         assert d["items"] and all(x["title"] and x["url"].startswith("https://") for x in d["items"]), "live_feed.json"
         print(f"OK live_feed.json: {len(d['items'])} items")
+    if d := read("radio.json"):
+        st = d["stations"]
+        assert len({x["id"] for x in st}) == len(st) == 20 and {x["region"] for x in st} == {"dk", "world"}, "radio.json: ids or regions"
+        styles = (ROOT / "js/radio.js").read_text(encoding="utf-8")
+        for x in st:
+            assert x["stream"].startswith("https://") and x["site"].startswith("https://") and ZoneInfo(x["tz"]), x["id"]
+            assert len(re.findall(rf"\b{x['style']}: \"", styles)) == 3, f"radio.json: {x['id']}: style lacks a translation"
+        print(f"OK radio.json: {len(st)} stations")
     for page in PAGES:
         found = re.findall(r'["/]((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=(\w+))?"', page.read_text(encoding="utf-8"))
         assert {"css/live.css", "js/live.js"} <= {f for f, _ in found}, f"{page.relative_to(ROOT)} lacks the live bar"
