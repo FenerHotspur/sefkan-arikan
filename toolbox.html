@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Værktøjskasse — Sefkan Arıkan</title>
+  <meta name="description" content="Dagbøger, tankeværktøjer, mentorer, motivation og qigong på dansk. Private skabeloner, der kun gemmes i din egen browser." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --paper: #FFFFFF;
+      --ink: #1E1D1B;
+      --muted: #5F5B54;
+      --line: #E6E0D6;
+      --jade: #2F5D50;
+      --jade-soft: #EEF4F1;
+      --seal: #A63429;
+      --seal-soft: #F9EFED;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: var(--jade); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+
+    /* Header */
+    .hdr { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 244, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .hdr-in { display: flex; justify-content: space-between; align-items: center; min-height: 68px; gap: 14px; flex-wrap: wrap; padding-block: 8px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+    .seal-mark { width: 10px; height: 10px; background: var(--seal); display: inline-block; }
+    .nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-size: 0.85rem; }
+    .nav a:hover { color: var(--ink); text-decoration: none; }
+    .langs { display: inline-flex; border: 1px solid var(--line); background: var(--paper); padding: 2px; gap: 2px; }
+    .lang-btn { border: 0; background: transparent; padding: 4px 10px; font-size: 0.78rem; color: var(--muted); }
+    .lang-btn.active { background: var(--ink); color: #fff; font-weight: 500; }
+
+    /* Hero */
+    .hero { padding: 82px 0 64px; border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 0.76rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--seal); margin-bottom: 14px; display: block; font-weight: 500; }
+    h1 { font-family: var(--serif); font-size: clamp(2.8rem, 5.6vw, 4.8rem); line-height: 1.02; font-weight: 500; max-width: 18ch; }
+    .hero p { margin-top: 20px; max-width: 60ch; color: var(--muted); font-size: 1.06rem; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 22px; background: var(--jade); border: 1px solid var(--jade); color: #fff; font-size: 0.9rem; font-weight: 500; }
+    .btn:hover { background: #244a3f; text-decoration: none; }
+    .btn.secondary { background: var(--paper); border-color: var(--line); color: var(--ink); }
+    .btn.secondary:hover { border-color: var(--ink); }
+    .btn.danger { background: var(--paper); border-color: #d6b6b2; color: var(--seal); }
+
+    .safety-banner { margin-top: 30px; padding: 14px 18px; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--seal); font-size: 0.88rem; color: var(--muted); max-width: 72ch; }
+
+    /* Sections */
+    .band { padding: 68px 0; border-bottom: 1px solid var(--line); }
+    .band-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+    .band h2 { font-family: var(--serif); font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 500; line-height: 1.08; }
+    .band-sub { max-width: 52ch; color: var(--muted); font-size: 0.94rem; }
+
+    /* Grids */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .card { background: var(--paper); border: 1px solid var(--line); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+    .card h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; line-height: 1.15; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.78rem; color: var(--muted); }
+    .ev-badge { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; font-size: 0.74rem; font-weight: 600; background: var(--jade-soft); color: var(--jade); border: 1px solid #cce0d7; }
+    .ev-badge.trad { background: var(--seal-soft); color: var(--seal); border-color: #ebd0cc; }
+    .detail-box { padding: 12px 14px; background: var(--bg); border-left: 2px solid var(--jade); font-size: 0.87rem; color: var(--ink); }
+    .limit-note { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+
+    /* Evidence legend */
+    .ev-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .ev-chip { background: var(--paper); border: 1px solid var(--line); padding: 6px 12px; font-size: 0.8rem; color: var(--muted); }
+    .ev-chip strong { color: var(--ink); margin-right: 4px; }
+
+    /* Filter bar */
+    .controls { display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+    .search { width: 100%; max-width: 420px; min-height: 44px; padding: 0 14px; background: var(--paper); border: 1px solid var(--line); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab { padding: 7px 14px; border: 1px solid var(--line); background: var(--paper); font-size: 0.84rem; color: var(--muted); }
+    .tab.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+    /* Daily Dashboard */
+    .timer-display { font-family: var(--serif); font-size: 3.4rem; font-weight: 500; line-height: 1; margin: 12px 0; font-variant-numeric: tabular-nums; }
+    .timer-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .preset { padding: 5px 12px; border: 1px solid var(--line); background: var(--bg); font-size: 0.82rem; }
+    .preset.active { border-color: var(--jade); background: var(--jade-soft); color: var(--jade); font-weight: 500; }
+    .journal-area { width: 100%; min-height: 108px; padding: 12px; border: 1px solid var(--line); background: var(--bg); resize: vertical; }
+    .habit-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+    .privacy-note { font-size: 0.78rem; color: var(--jade); }
+
+    /* Crisis table */
+    table { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); background: var(--bg); }
+
+    footer { padding: 40px 0; font-size: 0.84rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    @media (max-width: 960px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 660px) { .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; } table { display: block; overflow-x: auto; } }
+
+    /* Værktøjskasse */
+    h1 { hyphens: auto; }
+    section[id] { scroll-margin-top: 90px; }
+    .card { justify-content: flex-start; }
+    .steps { margin: 12px 0 0 1.2em; font-size: 0.92rem; }
+    .steps li { margin-bottom: 6px; padding-left: 4px; }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: auto; font-size: 0.82rem; }
+    .card h4 { font-size: 0.8rem; font-weight: 600; margin-top: 6px; }
+    .field { display: block; margin-top: 14px; font-size: 0.88rem; font-weight: 500; }
+    .field textarea, .field input, .field select { display: block; width: 100%; margin-top: 6px; padding: 10px 12px; min-height: 44px; font-weight: 400; background: var(--bg); border: 1px solid #8A8479; }
+    .field textarea { min-height: 76px; resize: vertical; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .status { min-height: 1.5em; margin-top: 8px; font-size: 0.85rem; color: var(--jade); }
+    .entries { list-style: none; margin-top: 10px; }
+    .entries li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 0.88rem; overflow-wrap: anywhere; }
+    .entries dt { color: var(--muted); font-size: 0.8rem; margin-top: 6px; }
+    .link-btn { min-height: 36px; border: 0; background: none; padding: 0; color: var(--seal); font-size: 0.82rem; text-decoration: underline; }
+    .wide { margin-top: 20px; }
+    .qi { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .qi-now { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+    .breath { width: 150px; height: 150px; border-radius: 50%; display: grid; place-items: center; background: var(--jade-soft); border: 2px solid var(--jade); color: var(--jade); font-weight: 600; transform: scale(0.8); transition: transform 4s ease-in-out; }
+    .breath.out { transition-duration: 6s; }
+    .breath.in { transform: scale(1); }
+    .qi-list { list-style: none; }
+    .qi-list button { width: 100%; min-height: 44px; text-align: left; padding: 8px 12px; border: 0; border-bottom: 1px solid var(--line); background: transparent; font-size: 0.92rem; }
+    .qi-list small { display: block; color: var(--muted); }
+    .qi-list button[aria-current="true"] { background: var(--jade-soft); }
+    @media (max-width: 760px) { .hdr { position: static; } section[id] { scroll-margin-top: 0; } .qi { grid-template-columns: 1fr; } .hero { padding: 48px 0 40px; } .band { padding: 48px 0; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .breath, .breath.in { transform: none; transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="container hdr-in">
+      <a class="brand" href="./index.html"><span class="seal-mark" aria-hidden="true"></span><span>Sefkan Arıkan · Værktøjskasse</span></a>
+      <nav class="nav" aria-label="Hovednavigation">
+        <a href="#dagboger">Dagbøger</a>
+        <a href="#tanker">Tanker</a>
+        <a href="#mentorer">Mentorer</a>
+        <a href="#motivation">Motivation</a>
+        <a href="#krop">Krop</a>
+        <a href="./mind.html?lang=da">Menneskets sind</a>
+        <a href="./wellbeing.html?lang=da">Trivsel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Mental Værktøjskasse</h1>
+        <p>Konkrete øvelser til de dage, hvor hovedet fylder. Skriv det ned, sortér tankerne, og brug kroppen. Vælg ét værktøj, og begynd småt.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#dagboger">Skriv i en dagbog</a>
+          <a class="btn secondary" href="#krop">Start qigong</a>
+        </div>
+        <div class="safety-banner"><span id="safety"></span> <a href="#stotte">Akut støtte</a></div>
+        <noscript><p>Siden kræver JavaScript for at vise værktøjerne.</p></noscript>
+        <p id="loadError" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="band" id="dagboger">
+      <div class="container">
+        <div class="band-head"><h2>Dagbøger</h2><p class="band-sub">Det, du skriver, gemmes kun i denne browser og sendes ingen steder hen. Andre, der bruger samme enhed, kan se det.</p></div>
+        <div class="tabs" id="diaryTabs" role="group" aria-label="Vælg dagbog"></div>
+        <div class="grid-2 wide">
+          <div class="card" id="diaryGuide"></div>
+          <div class="card">
+            <form id="diaryForm"></form>
+            <div class="status" id="diaryStatus" role="status"></div>
+            <ul class="entries" id="diaryEntries"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="tanker">
+      <div class="container">
+        <div class="band-head"><h2>Tankehåndtering</h2><p class="band-sub">Fire måder at forholde sig anderledes til tanker på.</p></div>
+        <div class="grid-2" id="thinkingGrid"></div>
+        <div class="card wide">
+          <h3>Tankeparkering</h3>
+          <p>Parkér en bekymring her, og se på den i din grubletid. Siden sender ingen påmindelser, så sæt en alarm på telefonen.</p>
+          <form id="parkForm">
+            <label class="field" style="max-width:220px">Min grubletid<input type="time" id="parkTime" /></label>
+            <label class="field">Tanken i få ord<input type="text" id="parkText" maxlength="200" required /></label>
+            <div class="row"><button class="btn" type="submit">Parkér tanken</button></div>
+          </form>
+          <div class="status" id="parkStatus" role="status"></div>
+          <ul class="entries" id="parkList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="mentorer">
+      <div class="container">
+        <div class="band-head"><h2>Mentorer og metoder</h2><p class="band-sub">Hvem de er, hvad de arbejder med, og hvordan du kan prøve tankerne af. Siden er uafhængig, og ingen af dem har godkendt eller sponsoreret indholdet.</p></div>
+        <div class="grid-2" id="mentorGrid"></div>
+      </div>
+    </section>
+
+    <section class="band" id="motivation">
+      <div class="container">
+        <div class="band-head"><h2>Motivation og selvdisciplin</h2><p class="band-sub">Hårde værktøjer til dage med modstand. Brug dem til at komme i gang, ikke til at ignorere kroppen.</p></div>
+        <div class="grid-2" id="driveGrid"></div>
+        <div class="card wide">
+          <div id="jarIntro"></div>
+          <form id="jarForm">
+            <label class="field">Noget hårdt, jeg er kommet igennem<input type="text" id="jarText" maxlength="300" required /></label>
+            <div class="row"><button class="btn" type="submit">Læg i krukken</button><button class="btn secondary" type="button" id="jarDraw">Træk en sejr</button></div>
+          </form>
+          <div class="status" id="jarStatus" role="status"></div>
+          <ul class="entries" id="jarList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="krop">
+      <div class="container">
+        <div class="band-head"><h2 id="qiTitle"></h2><p class="band-sub" id="qiText"></p></div>
+        <div class="card">
+          <div class="qi">
+            <div class="qi-now">
+              <div class="breath" id="breath">Klar</div>
+              <h3 id="qiName"></h3>
+              <p id="qiCue"></p>
+              <p id="qiCount" role="status"></p>
+              <div class="row"><button class="btn secondary" type="button" id="qiPrev">Forrige</button><button class="btn" type="button" id="qiToggle">Start</button><button class="btn secondary" type="button" id="qiNext">Næste</button></div>
+            </div>
+            <ol class="qi-list" id="qiList"></ol>
+          </div>
+          <p class="limit-note" id="qiLimit"></p>
+          <div class="links" id="qiLinks"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="stotte">
+      <div class="container">
+        <div class="band-head"><h2>Akut støtte</h2><p class="band-sub">Er du eller en anden i fare, så ring 112. Du behøver ikke at være sikker på, at det er slemt nok.</p></div>
+        <table><thead><tr><th>Tjeneste</th><th>Nummer</th><th>Link</th></tr></thead>
+        <tbody>
+          <tr><td>Alarmcentralen</td><td><strong><a href="tel:112">112</a></strong></td><td>Akut fare</td></tr>
+          <tr><td>Livslinien (selvmordstanker, også for pårørende)</td><td><strong><a href="tel:+4570201201">70 201 201</a></strong></td><td><a href="https://www.livslinien.dk/" target="_blank" rel="noopener noreferrer">Åbningstider og chat ↗</a></td></tr>
+        </tbody></table>
+        <p style="margin-top:16px;font-size:0.9rem;">Flere lande: <a href="./mind.html?lang=da#support">se hele listen</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>Evidens: A stærk · B lovende · C filosofisk praksis · D historisk · E personlig udvikling</span>
+    <span><a href="./index.html">Til forsiden</a></span>
+  </footer>
+  <script src="./js/toolbox.js"></script>
+</body>
+</html>

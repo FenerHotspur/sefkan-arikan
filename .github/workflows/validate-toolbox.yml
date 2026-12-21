@@ -1,0 +1,30 @@
+name: Validate Mental Toolbox
+
+on:
+  schedule:
+    # Weekly Wednesdays 07:20 UTC
+    - cron: "20 7 * * 3"
+  push:
+    paths:
+      - "data/mental_toolbox.json"
+      - "toolbox.html"
+      - "scripts/validate_toolbox.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate toolbox content & safety resources
+        run: python3 scripts/validate_toolbox.py

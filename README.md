@@ -20,6 +20,9 @@ Live URL (once deployed): `https://fenerhotspur.github.io/sefkan-arikan/`
 ├── dating/index.html           # Dating & social discovery
 ├── culture/index.html          # Concerts, cinema & video art
 ├── copenhagen/index.html       # Copenhagen activity directory
+├── mind.html                   # Human Mind library, exercises & private journal
+├── wellbeing.html              # Well-being guides & weekly review
+├── toolbox.html                # Mental Værktøjskasse (Danish): journals, thought tools, mentors, qigong
 ├── ai/index.html               # Dataset search & AI backend activation guide
 ├── scripts/                    # Discovery, validation, cleanup & link-check scripts
 ├── .github/workflows/          # 6 autonomous GitHub Actions workflows

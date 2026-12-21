@@ -1,0 +1,485 @@
+{
+  "schema_version": "1.0",
+  "language": "da",
+  "updated_at": "2026-12-21",
+  "safety_notice": "Undervisning og selvhjælp – ikke behandling, diagnose eller krisehjælp. Fylder bekymring, vrede eller tristhed det meste af dagen i to uger eller mere, så tal med din læge.",
+  "diaries": [
+    {
+      "id": "worry",
+      "title": "Bekymringsdagbog",
+      "evidence": "B",
+      "intro": "Få bekymringen ud af hovedet og ned på papiret, så den ikke kører i ring resten af dagen.",
+      "steps": [
+        "Skriv bekymringen i én sætning.",
+        "Afgør, om du kan gøre noget ved den.",
+        "Kan du handle? Skriv det første lille skridt, og hvornår du tager det.",
+        "Kan du ikke handle? Skriv, at du lader den ligge, og vend tilbage til det, du var i gang med."
+      ],
+      "fields": [
+        {
+          "id": "worry",
+          "label": "Hvad bekymrer mig?",
+          "type": "text"
+        },
+        {
+          "id": "kind",
+          "label": "Hvad er det?",
+          "type": "choice",
+          "options": [
+            "Et problem – jeg kan handle",
+            "Et vilkår – jeg kan ikke ændre det"
+          ]
+        },
+        {
+          "id": "next",
+          "label": "Mit næste skridt, eller det jeg vælger at lade ligge",
+          "type": "text"
+        }
+      ],
+      "limit": "10–15 minutter er nok. Bliver skrivningen til mere grubleri, så stop og brug Tankeparkering i stedet.",
+      "source_url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "anger",
+      "title": "Vredesdagbog",
+      "evidence": "B",
+      "intro": "Forstå din vrede: Hvad udløste den, hvad skete der i kroppen, og hvilket mønster går igen?",
+      "steps": [
+        "Vent, til du er faldet lidt ned.",
+        "Skriv, hvad der skete – kun det, et kamera ville have set.",
+        "Giv vreden et tal fra 1 til 10.",
+        "Skriv, hvad du havde brug for, og hvad du vil prøve næste gang."
+      ],
+      "fields": [
+        {
+          "id": "event",
+          "label": "Hvad skete der?",
+          "type": "text"
+        },
+        {
+          "id": "level",
+          "label": "Hvor vred var jeg? (1–10)",
+          "type": "scale"
+        },
+        {
+          "id": "trigger",
+          "label": "Hvad ramte mig, og hvad mærkede jeg i kroppen?",
+          "type": "text"
+        },
+        {
+          "id": "next",
+          "label": "Hvad havde jeg brug for? Hvad prøver jeg næste gang?",
+          "type": "text"
+        }
+      ],
+      "limit": "Formålet er overblik, ikke at rase ud. En stor forskningsgennemgang fra 2024 fandt, at det, der sænker kroppens alarm (fx rolig vejrtrækning), dæmper vrede. Det gør afløb, der hidser kroppen op, generelt ikke. Er du bange for at gøre skade på nogen, så søg hjælp med det samme.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38518585/",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "gratitude",
+      "title": "Taknemmelighedsdagbog",
+      "evidence": "B",
+      "intro": "Ret blikket mod det, der virker og giver værdi – også på en almindelig dag.",
+      "steps": [
+        "Find tre konkrete ting fra i dag. Små ting tæller.",
+        "Skriv, hvorfor hver af dem betød noget.",
+        "Vælg én, du vil sige tak for eller gentage i morgen."
+      ],
+      "fields": [
+        {
+          "id": "three",
+          "label": "Tre ting, der var gode i dag",
+          "type": "text"
+        },
+        {
+          "id": "why",
+          "label": "Hvorfor betød de noget?",
+          "type": "text"
+        },
+        {
+          "id": "next",
+          "label": "Hvad vil jeg sige tak for eller gentage?",
+          "type": "text"
+        }
+      ],
+      "limit": "Taknemmelighed skal ikke dække over det, der gør ondt. Studier viser små positive effekter, men kvaliteten af forskningen er ofte lav.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393216/",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    }
+  ],
+  "thinking": [
+    {
+      "id": "conditions-problems",
+      "title": "Vilkår eller problem?",
+      "evidence": "B",
+      "text": "Et problem kan du handle på. Et vilkår kan du ikke ændre – kun din måde at møde det på. Meget energi går tabt, når de to bliver blandet sammen.",
+      "steps": [
+        "Skriv det, der fylder, i én sætning.",
+        "Spørg: Kan jeg selv gøre noget ved det inden for den næste uge?",
+        "Ja: Det er et problem. Aftal ét skridt med dig selv, med dag og tidspunkt.",
+        "Nej: Det er et vilkår. Sig: ”Sådan er det lige nu,” og vælg, hvad du vil bruge din energi på i stedet.",
+        "Er det begge dele, så del det op, og tag den del, du kan handle på."
+      ],
+      "limit": "Accept betyder ikke, at du skal finde dig i vold, chikane eller uret. Her er handling og hjælp den rigtige vej.",
+      "source_url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "flexibility",
+      "title": "Kognitiv fleksibilitet",
+      "evidence": "B",
+      "text": "Evnen til at skifte perspektiv, når den første tanke har låst sig fast.",
+      "steps": [
+        "Skriv den låste tanke ned.",
+        "Find to andre mulige forklaringer.",
+        "Spørg: Hvad ville jeg sige til en ven i samme situation?",
+        "Vælg den forklaring, der passer bedst med det, du faktisk ved.",
+        "Træn det i det små: Tag en ny vej hjem, eller gør en vane i en anden rækkefølge."
+      ],
+      "limit": "Målet er en mere præcis tanke, ikke en kunstigt positiv tanke.",
+      "source_url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "making-room",
+      "title": "At rumme sine tanker",
+      "evidence": "B",
+      "text": "Du behøver ikke at vinde over en tanke. I metakognitiv terapi kaldes det løsrevet opmærksomhed: Du lægger mærke til tanken uden at gå ind i den.",
+      "steps": [
+        "Læg mærke til tanken: ”Der er tanken om, at …”",
+        "Lad være med at svare den, skubbe den væk eller undersøge den.",
+        "Lad den være der som baggrundsstøj, mens du fortsætter med det, du er i gang med.",
+        "Kommer den igen, så gør det samme. Det er ikke en fejl – det er selve øvelsen."
+      ],
+      "limit": "Tanker om at skade dig selv eller andre skal du ikke være alene med. Se Akut støtte nederst.",
+      "source_url": "https://lex.dk/metakognitiv_terapi",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "postponing",
+      "title": "Udskydelse af tanker",
+      "evidence": "B",
+      "text": "Giv grublerierne en fast tid, så de ikke får hele dagen.",
+      "steps": [
+        "Vælg en fast grubletid på 10–15 minutter, gerne samme tid hver dag.",
+        "Når en bekymring dukker op, så notér et stikord, og sig: ”Den tager jeg klokken 17.”",
+        "Vend tilbage til det, du var i gang med.",
+        "I grubletiden ser du på listen. Meget har mistet sin kraft. Resten sorterer du i vilkår og problemer.",
+        "Stop, når tiden er gået."
+      ],
+      "limit": "Udskyd ikke det, der haster: akut fare, frister eller symptomer, som en læge bør se på.",
+      "source_url": "https://lex.dk/metakognitiv_terapi",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    }
+  ],
+  "mentors": [
+    {
+      "id": "kim-boye",
+      "name": "Kim Boye",
+      "role": "Mentor, foredragsholder og forfatter · Den Mentale Kriger",
+      "evidence": "E",
+      "background": "Tidligere professionel fodboldspiller med tid i Brøndby og FC Barcelona. En skade stoppede karrieren i 1998. Siden har han uddannet sig til pædagog og taget en terapeutuddannelse. Hans stil er direkte og jordnær.",
+      "ideas": [
+        "Vaner og mønstre: Se på det, du gentager, frem for den enkelte dårlige dag. Forløbet Vanerevolutionen handler om vanesløjfen og om at vælge nye vaner.",
+        "Kaptajn på eget skib: Tag ansvar for dine valg, din retning og din energi.",
+        "Ordets magt: Den måde, du taler til dig selv på, former dit syn på dig selv.",
+        "12 Leveregler: Et forløb med tolv principper at stå stærkere på."
+      ],
+      "practice": [
+        "Vælg ét mønster, der driller, og skriv, hvad der udløser det.",
+        "Skriv, hvad du får ud af det lige nu.",
+        "Aftal én ny handling, der er så lille, at du kan gøre den i morgen.",
+        "Se dig selv i spejlet om morgenen, og sig dagens retning højt i én sætning."
+      ],
+      "limit": "Personlig udvikling, ikke behandling. Øvelsen her er vores egen, inspireret af temaerne.",
+      "source_url": "https://www.kimboye.dk/se-alle-online-forlb",
+      "source2_url": "https://www.plusbog.dk/den-mentale-kriger-kim-boye-9788771805741",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "ahmet-demir",
+      "name": "Ahmet Demir",
+      "role": "Cand.pæd., eksamineret eksistentiel psykoterapeut og socialkonsulent · Hvidovre",
+      "evidence": "C",
+      "background": "Arbejder med terapi og rådgivning for familier, par og enkeltpersoner – blandt andet ved livskriser, traumer og med unge.",
+      "ideas": [
+        "Fire grundvilkår, inspireret af Irvin D. Yalom: døden, friheden til at vælge, alenehed og meningsløshed.",
+        "Ressourcer: Alle familier har ressourcer, som kan komme i spil.",
+        "Eget ansvar: Se på din egen del af konflikten, og find nye måder at handle på.",
+        "Refleksion og direkte samtale frem for færdige teknikker."
+      ],
+      "practice": [
+        "Hvilket af de fire grundvilkår fylder mest i mit liv lige nu?",
+        "Hvilket valg skubber jeg foran mig?",
+        "Hvad er min egen del af en konflikt, jeg står i?",
+        "Hvad ville det betyde at handle på egne vilkår i denne uge?"
+      ],
+      "limit": "Spørgsmålene kan vække stærke følelser. Tag dem i ro, gerne sammen med en, du har tillid til. De erstatter ikke terapi.",
+      "source_url": "https://ahmetdemir.dk/eksistentiel-psykoterapi/",
+      "source2_url": "https://ahmetdemir.dk/ydelser/terapi-radgivning/",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "freja-clausen",
+      "name": "Freja Clausen",
+      "role": "Mentaltræner · Lyngemetoden",
+      "evidence": "B",
+      "background": "Profil på Lyngemetodens danske team. Den offentlige profil beskriver ikke hendes metoder, så værktøjerne her er almindelig mentaltræning og ikke hendes egen metode.",
+      "ideas": [
+        "Målsætning: Del et stort mål op i noget, du selv styrer.",
+        "Visualisering: Gennemgå situationen i hovedet, før du står i den.",
+        "Fokus: Brug et kort stikord, der henter opmærksomheden tilbage.",
+        "Ro under pres: Lad en lang udånding komme før handlingen."
+      ],
+      "practice": [
+        "Skriv ét mål, du selv kan styre i dag.",
+        "Luk øjnene i to minutter, og se dig selv udføre det – også det svære sted.",
+        "Vælg et stikord, fx ”rolig” eller ”næste”.",
+        "Ånd langsomt ud, sig stikordet, og gå i gang."
+      ],
+      "limit": "Forskning i mentaltræning handler mest om sport. Effekten varierer.",
+      "source_url": "https://team.lyngemetoden.dk/Profile/19669110-604f-4a12-ab7a-b7a652fea720",
+      "source2_url": "https://link.springer.com/article/10.1007/s40279-023-01931-z",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "empowermind",
+      "name": "EmpowerMind",
+      "role": "Dansk udbyder af coaching- og mentaltræneruddannelser",
+      "evidence": "E",
+      "background": "Bygger på systemisk tænkning, positiv psykologi, kognitiv teori og socialkonstruktionisme. Udbyder også uddannelser i neuropsykologisk coaching og stresscoaching.",
+      "ideas": [
+        "Begrænsende overbevisninger: Find den sætning om dig selv, der holder dig tilbage.",
+        "Kognitiv omstrukturering: Undersøg beviserne, og formulér en mere præcis tanke.",
+        "Målsætning: Gør målet konkret, og aftal første skridt.",
+        "NLP (neurolingvistisk programmering): Et udbredt coachingværktøj om sprog og indre billeder."
+      ],
+      "practice": [
+        "Skriv en sætning, der begynder med: ”Jeg kan ikke …”",
+        "Hvad taler for den? Hvad taler imod?",
+        "Skriv en ny sætning, der passer med begge dele.",
+        "Hvilken lille handling vil afprøve den nye sætning?"
+      ],
+      "limit": "Kognitiv omstrukturering er godt undersøgt. For NLP fandt en systematisk gennemgang kun få beviser for effekt på helbred.",
+      "source_url": "https://empowermind.dk/coaching",
+      "source2_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3481516",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    }
+  ],
+  "drive": [
+    {
+      "id": "accountability-mirror",
+      "title": "The Accountability Mirror",
+      "by": "David Goggins",
+      "evidence": "E",
+      "text": "Vær ærlig over for dig selv foran spejlet, og gør ærligheden til handling.",
+      "steps": [
+        "Skriv ét mål eller én svaghed på hver seddel.",
+        "Sæt sedlerne på spejlet.",
+        "Læs dem hver morgen, og vælg én handling.",
+        "Tag sedlen ned, når du har gjort arbejdet."
+      ],
+      "limit": "Vær ærlig om det, du gør, ikke hård mod den, du er. Drop øvelsen, hvis den bliver til selvhad.",
+      "source_url": "https://www.audible.com/blog/summary-cant-hurt-me-by-david-goggins",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "forty-percent",
+      "title": "The 40% Rule",
+      "by": "David Goggins",
+      "evidence": "E",
+      "text": "Når hovedet siger stop, er der ofte mere tilbage. Goggins siger, at de fleste stopper ved omkring 40 %.",
+      "steps": [
+        "Læg mærke til den første impuls til at stoppe.",
+        "Spørg: Er det ubehag eller et faresignal?",
+        "Er det ubehag, så tag ét lille stykke mere: to minutter eller én gentagelse."
+      ],
+      "limit": "40 % er et billede, ikke et målt tal. Stop altid ved smerter, svimmelhed, trykken for brystet, skade eller sygdom. Udmattelse og stress kræver hvile, ikke mere pres.",
+      "source_url": "https://bigthink.com/?p=42854",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "callusing",
+      "title": "Callusing the Mind",
+      "by": "David Goggins",
+      "evidence": "E",
+      "text": "Mental styrke vokser, når du jævnligt vælger noget, der er lidt ubehageligt.",
+      "steps": [
+        "Gør dagens sværeste opgave først.",
+        "Vælg ét lille, sikkert ubehag om dagen, fx at slutte brusebadet køligt.",
+        "Skru langsomt op, og hold hviledage."
+      ],
+      "limit": "Koldt vand giver kuldechok og belaster hjertet. Bad aldrig alene i koldt vand, og spørg lægen først ved hjerte-kar-sygdom, forhøjet blodtryk eller graviditet.",
+      "source_url": "https://www.audible.com/blog/summary-cant-hurt-me-by-david-goggins",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    },
+    {
+      "id": "coach-pain",
+      "title": "Coach Pain & Absolute Motivation",
+      "by": "Lyd og video",
+      "evidence": "E",
+      "text": "Højenergiske taler til de dage, hvor motivationen mangler. Brug dem som startskud, ikke som erstatning for handling.",
+      "steps": [
+        "Vælg opgaven, før du trykker play.",
+        "Lyt til ét klip på højst 10 minutter.",
+        "Gå i gang, før du finder det næste klip."
+      ],
+      "limit": "Tonen er hård. Vælg noget roligere, hvis du er udmattet eller har det svært.",
+      "source_url": "https://podcasts.apple.com/podcast/id1713209009",
+      "source2_url": "https://www.youtube.com/c/AbsoluteMotivation",
+      "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+      "last_reviewed": "2026-12-21",
+      "review_status": "Afventer menneskelig gennemgang",
+      "correction_history": [
+        "2026-12-21: Oprettet"
+      ]
+    }
+  ],
+  "cookie_jar": {
+    "id": "cookie-jar",
+    "title": "The Cookie Jar",
+    "by": "David Goggins",
+    "evidence": "E",
+    "text": "Saml de hårde ting, du allerede er kommet igennem. Træk én, når det brænder på.",
+    "limit": "Dine sejre gemmes kun i denne browser.",
+    "source_url": "https://bigthink.com/?p=42854",
+    "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+    "last_reviewed": "2026-12-21",
+    "review_status": "Afventer menneskelig gennemgang",
+    "correction_history": [
+      "2026-12-21: Oprettet"
+    ]
+  },
+  "qigong": {
+    "id": "ba-duan-jin",
+    "title": "Ba Duan Jin – De 8 Brokader",
+    "evidence": "B",
+    "breaths": 4,
+    "text": "En kort rutine med otte stillinger, som Shi Heng Yi fra Shaolin Temple Europe underviser i. Tag mindst fire rolige ind- og udåndinger i hver stilling.",
+    "history": "Rutinen er beskrevet i kinesiske kilder fra 1100-tallet. Shaolin-udgaven er en af flere traditioner.",
+    "limit": "Bevæg dig uden smerte, og hold vejret aldrig. Ved svimmelhed, graviditet, nylig operation eller problemer med ryg, balance eller blodtryk: gør bevægelserne mindre, og spørg lægen først. Små studier tyder på bedre balance og søvn, men kvaliteten er blandet.",
+    "source_url": "https://www.shihengyi.online/ba-duan-jin-8-brocade-exercise",
+    "source2_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5359459",
+    "positions": [
+      {
+        "en": "Pressing up to the Heavens",
+        "da": "Pres op mod himlen",
+        "cue": "Lodret stræk. Flet fingrene, vend håndfladerne op, og pres roligt opad."
+      },
+      {
+        "en": "Drawing the Bow",
+        "da": "Spænd buen",
+        "cue": "Vandret stræk. Sænk skuldrene, og åbn brystet. Skift side."
+      },
+      {
+        "en": "Separating Heaven and Earth",
+        "da": "Skil himmel og jord",
+        "cue": "Diagonalt stræk. Den ene håndflade presser op, den anden ned. Skift side."
+      },
+      {
+        "en": "Wise Owl Gazes Backwards",
+        "da": "Den vise ugle ser bagud",
+        "cue": "Vrid i overkrop og nakke. Kroppen følger blikket, og fødderne bliver stående."
+      },
+      {
+        "en": "Big Bear Turns from Side to Side",
+        "da": "Den store bjørn vender sig",
+        "cue": "Dybt, roterende stræk fra side til side. Hvil ikke vægten på armene."
+      },
+      {
+        "en": "Touching the Toes and Bending Backwards",
+        "da": "Rør tæerne, og bøj bagover",
+        "cue": "Fold roligt frem. Støt derefter lænden med hænderne, og åbn forsiden af kroppen."
+      },
+      {
+        "en": "Clenching Fists with an Angry Gaze",
+        "da": "Knyt næverne med fast blik",
+        "cue": "Målrettet styrke. Knyt næven, mens armen strækkes, og hold blikket fast."
+      },
+      {
+        "en": "Clicking Heels",
+        "da": "Slip hælene",
+        "cue": "Løft dig op på tæerne, og slip spændingen, når hælene rammer gulvet."
+      }
+    ],
+    "closing": "Stå stille et øjeblik. Hvad er du taknemmelig for, og hvad vil du tage med ind i din dag?",
+    "author_attribution": "Sefkan Arıkan – redaktionel sammenfatning, udarbejdet med AI-hjælp",
+    "last_reviewed": "2026-12-21",
+    "review_status": "Afventer menneskelig gennemgang",
+    "correction_history": [
+      "2026-12-21: Oprettet"
+    ]
+  }
+}
