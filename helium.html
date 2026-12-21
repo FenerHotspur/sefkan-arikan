@@ -34,14 +34,14 @@
         <h1 id="talkTitle">Tal med Helium</h1>
         <div class="orb" id="orb" data-state="idle"><span id="orbText">Klar</span></div>
         <p class="status" id="status" role="status"></p>
+        <div class="now" id="appsNow" role="group" aria-label="Tal med en AI-app nu"></div>
+        <p class="fine" id="appsHint">Kopierer Heliums instruktion og åbner appen. Sæt den ind, send den, og start så appens egen stemmesamtale.</p>
         <div class="row center">
-          <button class="btn" type="button" id="geminiNow">Tal med Gemini nu</button>
           <button class="btn" type="button" id="start">Start samtale</button>
           <button class="btn secondary" type="button" id="stop" hidden>Stop</button>
           <button class="btn secondary" type="button" id="save" hidden>Gem samtale</button>
           <button class="btn secondary" type="button" id="fresh" hidden>Ny samtale</button>
         </div>
-        <p class="fine" id="geminiHint">Kopierer Heliums instruktion og åbner Gemini. Sæt den ind, send den, og start så Geminis egen stemmesamtale.</p>
         <p class="fine">Helium er en AI og ikke en psykolog. Den kan tage fejl.</p>
       </div>
 
@@ -84,7 +84,7 @@
 
     <section class="band" id="andre">
       <div class="container">
-        <h2>Brug Helium i din egen AI-app</h2>
+        <h2>Flere AI-apps</h2>
         <p class="band-sub">Knappen kopierer Heliums instruktion og åbner appen. Sæt den ind som første besked, og slå så appens egen stemmefunktion til.</p>
         <div class="row" id="apps"></div>
         <p class="status" id="appStatus" role="status"></p>

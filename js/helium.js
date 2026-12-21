@@ -149,7 +149,8 @@
   function busy(on) {
     $("stop").hidden = !on; $("start").hidden = on;
     const offline = !server.providers;
-    $("geminiNow").hidden = $("geminiHint").hidden = on || !offline;
+    $("providers").closest("fieldset").hidden = $("write").hidden = offline; // Virker kun med forbindelse.
+    $("appsNow").hidden = $("appsHint").hidden = on || !offline;
     $("start").classList.toggle("secondary", offline);
     $("text").disabled = $("send").disabled = !on;
     const some = messages.some(m => m.role === "user" && m.text);
@@ -251,7 +252,7 @@
   async function play(session) {
     unlockSound(); await begin();
     const id = run;
-    $("player").hidden = false; $("stop").hidden = false; $("geminiNow").hidden = $("geminiHint").hidden = $("start").hidden = $("save").hidden = $("fresh").hidden = true;
+    $("player").hidden = false; $("stop").hidden = false; $("appsNow").hidden = $("appsHint").hidden = $("start").hidden = $("save").hidden = $("fresh").hidden = true;
     $("playTitle").textContent = session.title;
     $("player").scrollIntoView({ block: "center" });
     exercise = true;
@@ -316,7 +317,7 @@
     const usable = k => Boolean(server.providers?.[k]);
     const current = usable(chosen) ? chosen : Object.keys(NAMES).find(usable) ?? chosen;
     $("providers").replaceChildren(...Object.entries(NAMES).map(([k, name]) => make("label", { className: "choice" }, make("input", { type: "radio", name: "provider", value: k, checked: k === current, disabled: !usable(k) }), name)));
-    $("providerNote").textContent = server.providers ? "ChatGPT taler live, og du kan afbryde. Gemini og Claude svarer på skift." : "Samtale direkte på siden kræver ejerens adgangskode. Gemini-knappen og øvelserne virker for alle.";
+    $("providerNote").textContent = "ChatGPT taler live, og du kan afbryde. Gemini og Claude svarer på skift.";
     busy(!$("stop").hidden);
   }
 
@@ -371,7 +372,11 @@
     b.onclick = () => openApp(name, url, "appStatus");
     return b;
   }));
-  $("geminiNow").onclick = () => openApp(...APPS[0], "status");
+  $("appsNow").replaceChildren(...APPS.slice(0, 3).map(([name, url]) => {
+    const b = make("button", { type: "button", className: "btn", textContent: name, ariaLabel: `Tal med ${name}` });
+    b.onclick = () => openApp(name, url, "status");
+    return b;
+  }));
 
   const userForm = $("userForm").elements;
   for (const k of Object.keys(user)) if (userForm[k]) userForm[k].value = user[k];

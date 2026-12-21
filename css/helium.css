@@ -25,6 +25,9 @@ h3 { font-size: 1.5rem; }
 .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .row.center { justify-content: center; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; background: var(--jade); border: 1px solid var(--jade); color: #fff; font-size: 0.93rem; font-weight: 500; text-decoration: none; }
+.now { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 440px; }
+.now .btn { padding: 0 8px; }
+.stage .row { margin-top: 0; }
 .btn:hover { background: #244A3F; }
 .btn.secondary { background: var(--paper); border-color: var(--field); color: var(--ink); }
 .btn.secondary:hover { border-color: var(--ink); }
