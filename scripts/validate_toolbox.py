@@ -28,6 +28,10 @@ def main() -> int:
         for field in GOVERNANCE:
             assert x.get(field), f"Missing governance field {field} on {eid}"
 
+    for x in [*d["diaries"], *d["mentors"]]:
+        ids = [f["id"] for f in x.get("fields", [])]
+        assert ids and len(ids) == len(set(ids)) and "date" not in ids, f"Missing/duplicate note fields on {x['id']}"
+
     page = (ROOT / "toolbox.html").read_text(encoding="utf-8")
     assert "tel:112" in page and "70 201 201" in page, "Missing Danish crisis numbers in toolbox.html"
     print(f"OK mental_toolbox.json: {len(entries)} governed entries")

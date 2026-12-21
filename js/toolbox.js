@@ -23,12 +23,14 @@
     return `<article class="card"><div class="meta-row"><span>${esc(m.role)}</span>${badge(m.evidence)}</div>
       <h3>${esc(m.name)}</h3><p>${esc(m.background)}</p>
       <h4>Kernetanker</h4><ul class="steps">${m.ideas.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-      <div class="detail-box"><strong>Prøv det selv</strong>${steps(m.practice)}</div>${foot(m)}</article>`;
+      <div class="detail-box"><strong>Prøv det selv</strong>${steps(m.practice)}</div>
+      <section class="task" data-task="${esc(m.id)}" aria-label="Min opgave: ${esc(m.name)}"><h4>Min opgave</h4>
+        <form></form><div class="status" role="status"></div><ul class="entries"></ul></section>${foot(m)}</article>`;
   }
 
-  function diaries(list) {
-    let current = list[0];
-    const entries = () => read("diary_" + current.id, []);
+  /* Skemaer med gemte notater, brugt til dagbøgerne og til opgaven hos hver mentor. */
+  function notes({ name, title, fields, form, status, list }) {
+    const entries = () => read(name, []);
     const field = f => {
       if (f.type === "choice") return `<label class="field">${esc(f.label)}<select name="${esc(f.id)}">${f.options.map(o => `<option>${esc(o)}</option>`).join("")}</select></label>`;
       if (f.type === "scale") return `<label class="field">${esc(f.label)}<input name="${esc(f.id)}" type="number" min="1" max="10" inputmode="numeric" /></label>`;
@@ -36,17 +38,47 @@
     };
     const drawEntries = () => {
       const all = entries();
-      $("diaryEntries").innerHTML = all.map((e, i) => `<li><strong>${esc(when(e.date))}</strong><dl>${current.fields.filter(f => e[f.id])
+      list.innerHTML = all.map((e, i) => `<li><strong>${esc(when(e.date))}</strong><dl>${fields.filter(f => e[f.id])
         .map(f => `<dt>${esc(f.label)}</dt><dd>${esc(e[f.id])}</dd>`).join("")}</dl>
         <button class="link-btn" type="button" data-del="${i}">Slet<span style="position:absolute;left:-9999px"> notat fra ${esc(when(e.date))}</span></button></li>`).join("");
-      $("diaryExport").hidden = !all.length;
+      form.querySelector("[data-export]").hidden = !all.length;
     };
+    form.innerHTML = fields.map(field).join("") + `<div class="row"><button class="btn" type="submit">Gem notat</button><button class="btn secondary" type="button" data-export>Hent som tekst</button></div>`;
+    status.textContent = "";
+    form.onsubmit = ev => {
+      ev.preventDefault();
+      const values = Object.fromEntries(new FormData(form));
+      if (!fields.some(f => f.type !== "choice" && values[f.id].trim())) { status.textContent = "Skriv noget i mindst ét felt først."; return; }
+      if (!write(name, [{ date: new Date().toISOString(), ...values }, ...entries()])) { status.textContent = FAILED; return; }
+      form.reset();
+      status.textContent = "Gemt i denne browser.";
+      drawEntries();
+    };
+    form.onclick = ev => {
+      if (!ev.target.closest("[data-export]")) return;
+      const text = entries().map(e => [when(e.date), ...fields.filter(f => e[f.id]).map(f => `${f.label}\n${e[f.id]}`)].join("\n\n")).join("\n\n----------\n\n");
+      const url = URL.createObjectURL(new Blob([`${title}\n\n${text}\n`], { type: "text/plain;charset=utf-8" }));
+      const a = document.createElement("a");
+      a.href = url; a.download = `${title.toLowerCase().replace(/[^\p{L}\d]+/gu, "-")}.txt`; a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+    list.onclick = ev => {
+      const btn = ev.target.closest("[data-del]");
+      if (!btn || !confirm("Slet dette notat? Det kan ikke fortrydes.")) return;
+      const all = entries();
+      all.splice(Number(btn.dataset.del), 1);
+      status.textContent = write(name, all) ? "Notatet er slettet." : FAILED;
+      drawEntries();
+    };
+    drawEntries();
+  }
+
+  function diaries(list) {
+    let current = list[0];
     const draw = () => {
       $("diaryTabs").innerHTML = list.map(d => `<button class="tab ${d === current ? "active" : ""}" type="button" aria-pressed="${d === current}" data-id="${esc(d.id)}">${esc(d.title)}</button>`).join("");
       $("diaryGuide").innerHTML = `<div class="meta-row"><span>Sådan gør du</span>${badge(current.evidence)}</div><h3>${esc(current.title)}</h3><p>${esc(current.intro)}</p>${steps(current.steps)}${foot(current)}`;
-      $("diaryForm").innerHTML = current.fields.map(field).join("") + `<div class="row"><button class="btn" type="submit">Gem notat</button><button class="btn secondary" type="button" id="diaryExport">Hent som tekst</button></div>`;
-      $("diaryStatus").textContent = "";
-      drawEntries();
+      notes({ name: "diary_" + current.id, title: current.title, fields: current.fields, form: $("diaryForm"), status: $("diaryStatus"), list: $("diaryEntries") });
     };
     $("diaryTabs").addEventListener("click", ev => {
       const id = ev.target.dataset.id;
@@ -56,32 +88,6 @@
       current = list.find(d => d.id === id);
       draw();
       $("diaryTabs").querySelector(".active").focus();
-    });
-    $("diaryForm").addEventListener("submit", ev => {
-      ev.preventDefault();
-      const values = Object.fromEntries(new FormData(ev.target));
-      if (!current.fields.some(f => f.type !== "choice" && values[f.id].trim())) { $("diaryStatus").textContent = "Skriv noget i mindst ét felt først."; return; }
-      if (!write("diary_" + current.id, [{ date: new Date().toISOString(), ...values }, ...entries()])) { $("diaryStatus").textContent = FAILED; return; }
-      ev.target.reset();
-      $("diaryStatus").textContent = "Gemt i denne browser.";
-      drawEntries();
-    });
-    $("diaryForm").addEventListener("click", ev => {
-      if (ev.target.id !== "diaryExport") return;
-      const text = entries().map(e => [when(e.date), ...current.fields.filter(f => e[f.id]).map(f => `${f.label}\n${e[f.id]}`)].join("\n\n")).join("\n\n----------\n\n");
-      const url = URL.createObjectURL(new Blob([`${current.title}\n\n${text}\n`], { type: "text/plain;charset=utf-8" }));
-      const a = document.createElement("a");
-      a.href = url; a.download = `${current.title.toLowerCase()}.txt`; a.click();
-      URL.revokeObjectURL(url);
-    });
-    $("diaryEntries").addEventListener("click", ev => {
-      const btn = ev.target.closest("[data-del]");
-      if (!btn || !confirm("Slet dette notat? Det kan ikke fortrydes.")) return;
-      const all = entries();
-      all.splice(Number(btn.dataset.del), 1);
-      write("diary_" + current.id, all);
-      $("diaryStatus").textContent = "Notatet er slettet.";
-      drawEntries();
     });
     draw();
   }
@@ -155,6 +161,10 @@
     diaries(d.diaries);
     $("thinkingGrid").innerHTML = d.thinking.map(toolCard).join("");
     $("mentorGrid").innerHTML = d.mentors.map(mentorCard).join("");
+    d.mentors.forEach(m => {
+      const box = document.querySelector(`[data-task="${m.id}"]`);
+      notes({ name: "mentor_" + m.id, title: `Min opgave – ${m.name}`, fields: m.fields, form: box.querySelector("form"), status: box.querySelector(".status"), list: box.querySelector(".entries") });
+    });
     $("driveGrid").innerHTML = d.drive.map(toolCard).join("");
     const jar = d.cookie_jar;
     $("jarIntro").innerHTML = `<div class="meta-row"><span>${esc(jar.by)}</span>${badge(jar.evidence)}</div><h3>${esc(jar.title)}</h3><p>${esc(jar.text)} ${esc(jar.limit)}</p><div class="links">${links(jar)}</div>`;

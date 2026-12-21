@@ -127,6 +127,9 @@
     .entries li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 0.88rem; overflow-wrap: anywhere; }
     .entries dt { color: var(--muted); font-size: 0.8rem; margin-top: 6px; }
     .link-btn { min-height: 36px; border: 0; background: none; padding: 0; color: var(--seal); font-size: 0.82rem; text-decoration: underline; }
+    .task { margin-top: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .task h4 { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; margin: 0; }
+    .btn[hidden] { display: none; }
     .wide { margin-top: 20px; }
     .qi { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
     .qi-now { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
@@ -220,7 +223,7 @@
 
     <section class="band" id="mentorer">
       <div class="container">
-        <div class="band-head"><h2>Mentorer og metoder</h2><p class="band-sub">Hvem de er, hvad de arbejder med, og hvordan du kan prøve tankerne af. Siden er uafhængig, og ingen af dem har godkendt eller sponsoreret indholdet.</p></div>
+        <div class="band-head"><h2>Mentorer og metoder</h2><p class="band-sub">Hvem de er, hvad de arbejder med, og hvordan du kan prøve tankerne af. Siden er uafhængig, og ingen af dem har godkendt eller sponsoreret indholdet. Under hver af dem kan du løse opgaven og skrive noter. De gemmes kun i denne browser.</p></div>
         <div class="grid-2" id="mentorGrid"></div>
       </div>
     </section>
@@ -278,7 +281,7 @@
     <span>Evidens: A stærk · B lovende · C filosofisk praksis · D historisk · E personlig udvikling</span>
     <span><a href="./index.html">Til forsiden</a></span>
   </footer>
-  <script src="./js/toolbox.js?v=37efc8b0"></script>
+  <script src="./js/toolbox.js?v=20be9473"></script>
   <!-- live:script --><script src="./js/live.js?v=862b9179"></script><!-- /live:script -->
 </body>
 </html>

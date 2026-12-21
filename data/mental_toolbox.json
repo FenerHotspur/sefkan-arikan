@@ -228,6 +228,33 @@
         "Aftal én ny handling, der er så lille, at du kan gøre den i morgen.",
         "Se dig selv i spejlet om morgenen, og sig dagens retning højt i én sætning."
       ],
+      "fields": [
+        {
+          "id": "pattern",
+          "label": "Hvilket mønster driller, og hvad udløser det?",
+          "type": "text"
+        },
+        {
+          "id": "gain",
+          "label": "Hvad får jeg ud af det lige nu?",
+          "type": "text"
+        },
+        {
+          "id": "action",
+          "label": "Min lille nye handling i morgen",
+          "type": "text"
+        },
+        {
+          "id": "direction",
+          "label": "Dagens retning i én sætning",
+          "type": "text"
+        },
+        {
+          "id": "notes",
+          "label": "Egne noter",
+          "type": "text"
+        }
+      ],
       "limit": "Personlig udvikling, ikke behandling. Øvelsen her er vores egen, inspireret af temaerne.",
       "source_url": "https://www.kimboye.dk/se-alle-online-forlb",
       "source2_url": "https://www.plusbog.dk/den-mentale-kriger-kim-boye-9788771805741",
@@ -235,7 +262,8 @@
       "last_reviewed": "2026-12-21",
       "review_status": "Afventer menneskelig gennemgang",
       "correction_history": [
-        "2026-12-21: Oprettet"
+        "2026-12-21: Oprettet",
+        "2026-12-21: Opgave med notefelter tilføjet"
       ]
     },
     {
@@ -256,6 +284,33 @@
         "Hvad er min egen del af en konflikt, jeg står i?",
         "Hvad ville det betyde at handle på egne vilkår i denne uge?"
       ],
+      "fields": [
+        {
+          "id": "condition",
+          "label": "Hvilket grundvilkår fylder mest lige nu, og hvordan?",
+          "type": "text"
+        },
+        {
+          "id": "choice",
+          "label": "Hvilket valg skubber jeg foran mig?",
+          "type": "text"
+        },
+        {
+          "id": "part",
+          "label": "Hvad er min egen del af konflikten?",
+          "type": "text"
+        },
+        {
+          "id": "act",
+          "label": "Sådan vil jeg handle på egne vilkår i denne uge",
+          "type": "text"
+        },
+        {
+          "id": "notes",
+          "label": "Egne noter",
+          "type": "text"
+        }
+      ],
       "limit": "Spørgsmålene kan vække stærke følelser. Tag dem i ro, gerne sammen med en, du har tillid til. De erstatter ikke terapi.",
       "source_url": "https://ahmetdemir.dk/eksistentiel-psykoterapi/",
       "source2_url": "https://ahmetdemir.dk/ydelser/terapi-radgivning/",
@@ -263,7 +318,8 @@
       "last_reviewed": "2026-12-21",
       "review_status": "Afventer menneskelig gennemgang",
       "correction_history": [
-        "2026-12-21: Oprettet"
+        "2026-12-21: Oprettet",
+        "2026-12-21: Opgave med notefelter tilføjet"
       ]
     },
     {
@@ -284,6 +340,33 @@
         "Vælg et stikord, fx ”rolig” eller ”næste”.",
         "Ånd langsomt ud, sig stikordet, og gå i gang."
       ],
+      "fields": [
+        {
+          "id": "goal",
+          "label": "Mit mål i dag, som jeg selv styrer",
+          "type": "text"
+        },
+        {
+          "id": "hard",
+          "label": "Det svære sted, og hvordan jeg klarer det",
+          "type": "text"
+        },
+        {
+          "id": "cue",
+          "label": "Mit stikord",
+          "type": "text"
+        },
+        {
+          "id": "result",
+          "label": "Hvordan gik det?",
+          "type": "text"
+        },
+        {
+          "id": "notes",
+          "label": "Egne noter",
+          "type": "text"
+        }
+      ],
       "limit": "Forskning i mentaltræning handler mest om sport. Effekten varierer.",
       "source_url": "https://team.lyngemetoden.dk/Profile/19669110-604f-4a12-ab7a-b7a652fea720",
       "source2_url": "https://link.springer.com/article/10.1007/s40279-023-01931-z",
@@ -291,7 +374,8 @@
       "last_reviewed": "2026-12-21",
       "review_status": "Afventer menneskelig gennemgang",
       "correction_history": [
-        "2026-12-21: Oprettet"
+        "2026-12-21: Oprettet",
+        "2026-12-21: Opgave med notefelter tilføjet"
       ]
     },
     {
@@ -312,6 +396,33 @@
         "Skriv en ny sætning, der passer med begge dele.",
         "Hvilken lille handling vil afprøve den nye sætning?"
       ],
+      "fields": [
+        {
+          "id": "belief",
+          "label": "Jeg kan ikke …",
+          "type": "text"
+        },
+        {
+          "id": "evidence",
+          "label": "Hvad taler for den, og hvad taler imod?",
+          "type": "text"
+        },
+        {
+          "id": "new",
+          "label": "Min nye sætning, der passer med begge dele",
+          "type": "text"
+        },
+        {
+          "id": "action",
+          "label": "Den lille handling, der afprøver den",
+          "type": "text"
+        },
+        {
+          "id": "notes",
+          "label": "Egne noter",
+          "type": "text"
+        }
+      ],
       "limit": "Kognitiv omstrukturering er godt undersøgt. For NLP fandt en systematisk gennemgang kun få beviser for effekt på helbred.",
       "source_url": "https://empowermind.dk/coaching",
       "source2_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3481516",
@@ -319,7 +430,8 @@
       "last_reviewed": "2026-12-21",
       "review_status": "Afventer menneskelig gennemgang",
       "correction_history": [
-        "2026-12-21: Oprettet"
+        "2026-12-21: Oprettet",
+        "2026-12-21: Opgave med notefelter tilføjet"
       ]
     }
   ],
