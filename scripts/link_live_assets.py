@@ -15,6 +15,22 @@ import site_nav  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sefkanarikan.dk/"
 THEME = '<script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>'
+# Content Security Policy as a <meta> tag (GitHub Pages cannot send headers).
+# Inline scripts/styles stay allowed (the pages use them); everything else is limited:
+# scripts, styles, fonts and images only from this site; connections and audio over https
+# (Helium talks to the visitor's own https server, radio streams are https); blob:/data: audio for Helium voice;
+# no plugins, no <base> hijacking, forms only to this site, http upgraded to https.
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+       "font-src 'self'; connect-src 'self' https:; media-src 'self' https: blob: data:; manifest-src 'self'; worker-src 'self'; "
+       "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
+CSP_TAG = f'<meta http-equiv="Content-Security-Policy" content="{CSP}" />'
+
+
+def with_csp(s):
+    s = re.sub(r'\n?  <meta http-equiv="Content-Security-Policy"[^>]*/>', "", s)
+    return re.sub(r'(<meta charset="[^"]*" ?/?>)', lambda m: m[1] + "\n  " + CSP_TAG, s, count=1)
+
+
 pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html" and not p.name.startswith("google"))
 version = lambda f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
 
@@ -98,7 +114,7 @@ for page in pages:
     s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/nav.js?v={version("js/nav.js")}" defer></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
     # A content hash on every stylesheet and script: cached files never run with a newer page.
     s = re.sub(r'(["/])((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={version(m[2])}"', s)
-    page.write_text(s, encoding="utf-8")
+    page.write_text(with_csp(s), encoding="utf-8")
 
 index = [p.relative_to(ROOT).as_posix() for p in pages if 'content="noindex"' not in p.read_text(encoding="utf-8")]
 entries = []
