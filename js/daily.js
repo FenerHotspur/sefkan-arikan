@@ -177,6 +177,12 @@
     a.download = (e.title || "event").replace(/[^\w\- ]+/g, "").slice(0, 40).trim() + ".ics";
     document.body.appendChild(a); a.click(); a.remove();
   }
+  function price(p) {
+    if (!p) return "";
+    if (typeof p === "string") return p;
+    if (typeof p === "object" && p.min != null) { var c = p.currency || ""; return (p.max != null && p.max !== p.min ? Math.round(p.min) + "–" + Math.round(p.max) : Math.round(p.min)) + " " + c; }
+    return "";
+  }
   var shown = {};
   function renderEvents() {
     var box = $("ev"), c = curCity();
@@ -203,7 +209,7 @@
       var day = e.start.slice(0, 10), multi = e.end && e.end.slice(0, 10) > day;
       var when = state.when === "today" ? (multi && day < today ? t("ongoing") : fmtTime(e.start) || t("today_t")) : fmtDay(e.start);
       return '<li><span class="when">' + esc(when) + '</span><div class="body"><a class="t" href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener">' + esc(e.title) + "</a>" +
-        "<small>" + esc([e.venue, e.free === true ? t("free") : (e.price || "")].filter(Boolean).join(" · ")) + "</small>" +
+        "<small>" + esc([e.venue, e.free === true ? t("free") : price(e.price)].filter(Boolean).join(" · ")) + "</small>" +
         "<small>" + esc(t("source")) + ": " + esc(e.source_name || e.source) + (e.last_verified ? " · ✓ " + esc(e.last_verified) : "") + "</small>" +
         '<button class="ics" data-ics="' + esc(k) + '">' + esc(t("cal")) + "</button></div>" +
         '<button class="fav" data-fav="' + esc(k) + '" aria-pressed="' + (favs[k] ? "true" : "false") + '" aria-label="' + esc(t("save")) + '">' + (favs[k] ? "★" : "☆") + "</button></li>";
