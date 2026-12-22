@@ -66,7 +66,7 @@
   var CITY = { copenhagen: "copenhagen", kobenhavn: "copenhagen", kbh: "copenhagen", kopenhag: "copenhagen", cph: "copenhagen", aarhus: "aarhus", arhus: "aarhus",
     malmo: "malmo", malmoe: "malmo", stockholm: "stockholm", oslo: "oslo", helsinki: "helsinki", helsingfors: "helsinki" };
   var CITYCC = { copenhagen: "DK", aarhus: "DK", malmo: "SE", stockholm: "SE", oslo: "NO", helsinki: "FI" };
-  var WHEN = { today: "today", idag: "today", bugun: "today", tonight: "today", "i aften": "today", "bu aksam": "today", aften: "today",
+  var WHEN = { today: "today", idag: "today", "i dag": "today", "i weekenden": "weekend", "i naeste uge": "week", bugun: "today", tonight: "today", "i aften": "today", "bu aksam": "today", aften: "today",
     weekend: "weekend", weekenden: "weekend", "hafta sonu": "weekend", haftasonu: "weekend", tomorrow: "tomorrow", imorgen: "tomorrow", "i morgen": "tomorrow", yarin: "tomorrow",
     "this week": "week", "denne uge": "week", "bu hafta": "week" };
   var FREE = ["free", "gratis", "ucretsiz", "bedava", "freeentry", "fri"];
