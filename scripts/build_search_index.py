@@ -68,9 +68,12 @@ def pages():
             if not h:
                 continue
             ht = clean(h[1], 90)
-            para = re.search(r"<p[^>]*>(.*?)</p>", m[2], re.S)
+            # First real paragraph: skip loading/empty placeholders such as "Henter…".
+            para = next((x for x in re.finditer(r"<p([^>]*)>(.*?)</p>", m[2], re.S)
+                         if not re.search(r'class="[^"]*\b(empty|notice|sr)\b', x[1]) and 'data-t="loading"' not in x[1]), None)
+            para = para and [None, para[2]]
             if ht and ht.lower() != title.lower():
-                out.append({"t": ht, "d": f"{title} · " + clean(para[1] if para else "", 120), "u": f"{url}#{m[1]}", "k": "section"})
+                out.append({"t": ht, "d": " · ".join(x for x in (title, clean(para[1] if para else "", 120)) if x), "u": f"{url}#{m[1]}", "k": "section"})
     return out
 
 
@@ -121,6 +124,17 @@ def main():
         recs.append({"t": x["title_en"], "ttr": x.get("title_tr"), "d": f"{x.get('category', '')} · {x.get('duration', '')}", "u": "./mind.html#exercises", "k": "mind"})
     for s in load("wellbeing_library.json").get("sections", []):
         recs.append({"t": s["title_en"], "ttr": s.get("title_tr"), "d": clean(s.get("summary_en"), 160), "dtr": clean(s.get("summary_tr"), 160), "u": f"./wellbeing.html#{s['id']}", "k": "wellbeing"})
+
+    # Mental Værktøjskasse (Danish): every diary, thought tool, mentor, motivation tool and the qigong routine.
+    box = load("mental_toolbox.json")
+    for group, anchor in (("diaries", "dagboger"), ("thinking", "tanker"), ("mentors", "mentorer"), ("drive", "motivation")):
+        for x in box.get(group, []):
+            recs.append({"t": x.get("title") or x.get("name"), "d": clean(x.get("intro") or x.get("text") or x.get("background"), 160),
+                         "u": f"./toolbox.html#{anchor}", "k": "wellbeing", "l": "da", "tp": [x.get("role") or x.get("by") or "", "værktøjskasse"]})
+    for key, anchor in (("cookie_jar", "motivation"), ("qigong", "krop")):
+        x = box.get(key)
+        if x:
+            recs.append({"t": x["title"], "d": clean(x.get("text"), 160), "u": f"./toolbox.html#{anchor}", "k": "wellbeing", "l": "da", "tp": ["værktøjskasse", "qigong" if key == "qigong" else ""]})
 
     for r in load("radio.json").get("stations", []):
         if https(r.get("site")):

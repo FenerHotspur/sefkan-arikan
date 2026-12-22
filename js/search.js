@@ -119,6 +119,7 @@
         var dl = d.dl ? Object.keys(d.dl).map(function (k) { return d.dl[k]; }).join(" ") : "";
         d._t = norm([d.t, d.ttr].join(" ")); d._b = norm([d.d, d.dtr, dl, d.s, (d.tp || []).join(" ")].join(" "));
         d._w = (d._t + " " + d._b).split(" ").filter(function (w) { return w.length > 1; });
+        d._c = d._t.replace(/ /g, ""); d._cb = d._b.replace(/ /g, "");  // "wingtsun" finds "Wing Tsun"
         d._groups = {}; d._w.forEach(function (w) { if (SYNMAP[w] != null) d._groups[SYNMAP[w]] = 1; });
       });
       IDX = j; return j;
@@ -146,6 +147,8 @@
   function termScore(term, d) {
     var best = 0;
     if (d._t.indexOf(term) >= 0) best = 6; else if (d._b.indexOf(term) >= 0) best = 3;
+    else if (term.length >= 6 && d._c.indexOf(term) >= 0) best = 5;
+    else if (term.length >= 6 && d._cb.indexOf(term) >= 0) best = 3;
     if (best < 3 && term.length >= 4) {
       var max = term.length >= 7 ? 2 : 1;
       for (var i = 0; i < d._w.length; i++) {
