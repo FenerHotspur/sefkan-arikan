@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T09:30:31Z",
+ "updated_at": "2026-12-22T17:40:01Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -51,135 +51,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
-   "source": "roedovre-bibliotek",
-   "source_name": "Rødovre Bibliotek",
-   "summary": "Strikkecaféen er for alle uanset niveau.",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "address": "Rødovrevej 405, 2610",
-   "city": "Rødovre",
-   "start": "2026-12-22T10:00+01:00",
-   "end": "2026-12-22T12:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-22T10:00+01:00",
-     "end": "2026-12-22T12:00+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22"
-    },
-    {
-     "start": "2026-12-29T10:00+01:00",
-     "end": "2026-12-29T12:00+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29"
-    }
-   ],
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Højtlæsning for voksne",
-   "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22",
-   "source": "frb-bibliotek",
-   "source_name": "Frederiksberg Bibliotek",
-   "summary": "Vi inviterer indenfor til højtlæsning og giver dig inspiration til nye læseoplevelser.",
-   "venue": "Frederiksberg Hovedbibliotek",
-   "address": "Falkoner Plads 3, 2000",
-   "city": "Frederiksberg",
-   "start": "2026-12-22T11:00+01:00",
-   "end": "2026-12-22T12:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-22T11:00+01:00",
-     "end": "2026-12-22T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22"
-    },
-    {
-     "start": "2027-01-05T11:00+01:00",
-     "end": "2027-01-05T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-05"
-    },
-    {
-     "start": "2027-01-12T11:00+01:00",
-     "end": "2027-01-12T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-12"
-    },
-    {
-     "start": "2027-01-19T11:00+01:00",
-     "end": "2027-01-19T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-19"
-    },
-    {
-     "start": "2027-01-26T11:00+01:00",
-     "end": "2027-01-26T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-26"
-    },
-    {
-     "start": "2027-02-02T11:00+01:00",
-     "end": "2027-02-02T12:00+01:00",
-     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-02-02"
-    }
-   ],
-   "id": "frb-bibliotek-49bde712eb98",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Højtlæsning om formiddagen",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen-8",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Har du lyst til at høre en god historie til en kop kaffe?",
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "address": "Lyrskovgade 4, 1758",
-   "city": "København V",
-   "start": "2026-12-22T11:00+01:00",
-   "end": "2026-12-22T12:15+01:00",
-   "price": {
-    "min": 0.0,
-    "max": 0.0,
-    "currency": "DKK"
-   },
-   "free": true,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-22T11:00+01:00",
-     "end": "2026-12-22T12:15+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen-8"
-    },
-    {
-     "start": "2027-01-12T11:00+01:00",
-     "end": "2027-01-12T12:15+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen/2027"
-    },
-    {
-     "start": "2027-01-26T11:00+01:00",
-     "end": "2027-01-26T12:15+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen-9"
-    }
-   ],
-   "id": "kk-bibliotek-203f46b853ce",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
    "title": "Jul i Ramasjang",
    "url": "https://drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
    "source": "drkoncerthuset",
@@ -210,71 +81,6 @@
     }
    ],
    "id": "drkoncerthuset-d5204edf92b5",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-8",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Reparer, genskab, skab og sy sammen i et fællesskab af kreative sjæle. Alle er velkomne, uanset erfaring, alder eller baggrund.",
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "address": "Lyrskovgade 4, 1758",
-   "city": "København V",
-   "start": "2026-12-22T15:00+01:00",
-   "end": "2026-12-22T18:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-22T15:00+01:00",
-     "end": "2026-12-22T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-8"
-    },
-    {
-     "start": "2026-12-29T15:00+01:00",
-     "end": "2026-12-29T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9"
-    },
-    {
-     "start": "2027-01-05T15:00+01:00",
-     "end": "2027-01-05T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-10"
-    }
-   ],
-   "id": "kk-bibliotek-375d23a6fa25",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Kærlighedsbogklubben",
-   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/born-og-unge/kaerlighedsbogklubben-7",
-   "source": "gentofte-bibliotek",
-   "source_name": "Gentofte Bibliotekerne",
-   "summary": "Elsker du at læse bøger om kærlighed? Og er du mellem 12-15 år? Så er Kærlighedsbogklubben stedet for dig.",
-   "venue": "Ordrup Bibliotek",
-   "address": "Ejgårdsvej 11, 2920",
-   "city": "Charlottenlund",
-   "start": "2026-12-22T16:00+01:00",
-   "end": "2026-12-22T17:00+01:00",
-   "price": {
-    "min": 0.0,
-    "max": 0.0,
-    "currency": "DKK"
-   },
-   "free": true,
-   "topics": [
-    "community",
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "gentofte-bibliotek-7dbc1e4fe2bb",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
   },
@@ -334,33 +140,6 @@
     }
    ],
    "id": "kk-bibliotek-f8bd90341f03",
-   "last_verified": "2026-12-22",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Bibliotekarernes badstue II - Litteratur i blodet",
-   "url": "https://bibliotek.kk.dk/sundby-bibliotek/arrangementer/litteratur-og-lyrik/bibliotekarernes-badstue-ii-litteratur-i-blodet",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Saunakulturen har greb om københavnerne - men har du mon fået den litterært før? Vi inviterer til en brandvarm læseoplevelse i Matriklens sauna.",
-   "venue": "Sundby Bibliotek",
-   "address": "Frankrigsgade 10, 2300",
-   "city": "København S",
-   "start": "2026-12-22T17:00+01:00",
-   "end": "2026-12-22T18:00+01:00",
-   "price": {
-    "min": 50.0,
-    "max": 50.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture",
-    "outdoor"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-1935c64be362",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
   },
@@ -446,6 +225,29 @@
    "id": "vega-864b64b37d4f",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Morgensang #497: Nu er det jul igen",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Start din dag ud med morgensang på Hovedbibliotekets 4. sal.",
+   "venue": "Hovedbiblioteket",
+   "address": "Krystalgade 15, 1172",
+   "city": "København K",
+   "start": "2026-12-23T08:30+01:00",
+   "end": "2026-12-23T09:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-491c697e60bd",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
   },
   {
    "title": "IT-café",
@@ -1116,6 +918,29 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Strikkecaféen er for alle uanset niveau.",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:00+01:00",
+   "end": "2026-12-29T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Familieworkshop – Pynt din egen Nytårshat",
    "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat",
    "source": "roedovre-bibliotek",
@@ -1173,6 +998,39 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Reparer, genskab, skab og sy sammen i et fællesskab af kreative sjæle. Alle er velkomne, uanset erfaring, alder eller baggrund.",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2026-12-29T15:00+01:00",
+   "end": "2026-12-29T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-29T15:00+01:00",
+     "end": "2026-12-29T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9"
+    },
+    {
+     "start": "2027-01-05T15:00+01:00",
+     "end": "2027-01-05T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-10"
+    }
+   ],
+   "id": "kk-bibliotek-375d23a6fa25",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Outlandish",
    "url": "https://vega.dk/event/outlandish-2026-12-29",
    "source": "vega",
@@ -1197,6 +1055,29 @@
    "id": "vega-a908fb383684",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Morgensang #498: Nytår",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Start din dag ud med morgensang på Hovedbibliotekets 4. sal.",
+   "venue": "Hovedbiblioteket",
+   "address": "Krystalgade 15, 1172",
+   "city": "København K",
+   "start": "2026-12-30T08:30+01:00",
+   "end": "2026-12-30T09:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-3d8fc9dc13ac",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
   },
   {
    "title": "Faster Cools Familiediskotek holder Nytårsfest",
@@ -2440,6 +2321,54 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Højtlæsning for voksne",
+   "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-05",
+   "source": "frb-bibliotek",
+   "source_name": "Frederiksberg Bibliotek",
+   "summary": "Vi inviterer indenfor til højtlæsning og giver dig inspiration til nye læseoplevelser.",
+   "venue": "Frederiksberg Hovedbibliotek",
+   "address": "Falkoner Plads 3, 2000",
+   "city": "Frederiksberg",
+   "start": "2027-01-05T11:00+01:00",
+   "end": "2027-01-05T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T11:00+01:00",
+     "end": "2027-01-05T12:00+01:00",
+     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T11:00+01:00",
+     "end": "2027-01-12T12:00+01:00",
+     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T11:00+01:00",
+     "end": "2027-01-19T12:00+01:00",
+     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T11:00+01:00",
+     "end": "2027-01-26T12:00+01:00",
+     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-26"
+    },
+    {
+     "start": "2027-02-02T11:00+01:00",
+     "end": "2027-02-02T12:00+01:00",
+     "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-02-02"
+    }
+   ],
+   "id": "frb-bibliotek-49bde712eb98",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "IT-Café",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/laering-og-vejledning/it-cafe/2027-01-05",
    "source": "frb-bibliotek",
@@ -2710,6 +2639,55 @@
    "id": "drkoncerthuset-e28e788bf60c",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Morgensang",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Start din dag ud med morgensang på Hovedbibliotekets 4. sal.",
+   "venue": "Hovedbiblioteket",
+   "address": "Krystalgade 15, 1172",
+   "city": "København K",
+   "start": "2027-01-06T08:30+01:00",
+   "end": "2027-01-06T09:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T08:30+01:00",
+     "end": "2027-01-06T09:00+01:00",
+     "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
+    },
+    {
+     "start": "2027-01-13T08:30+01:00",
+     "end": "2027-01-13T09:00+01:00",
+     "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-13"
+    },
+    {
+     "start": "2027-01-20T08:30+01:00",
+     "end": "2027-01-20T09:00+01:00",
+     "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-20"
+    },
+    {
+     "start": "2027-01-27T08:30+01:00",
+     "end": "2027-01-27T09:00+01:00",
+     "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-27"
+    },
+    {
+     "start": "2027-02-03T08:30+01:00",
+     "end": "2027-02-03T09:00+01:00",
+     "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-02-03"
+    }
+   ],
+   "id": "kk-bibliotek-a0c2f855a7cc",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
   },
   {
    "title": "Morgensang",
@@ -2984,6 +2962,32 @@
    "id": "kk-bibliotek-b7f0592720d8",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Workshop: Mandalas",
+   "url": "https://bibliotek.kk.dk/obro-jagtvej-bibliotek/arrangementer/vaerksteder-og-workshops/workshop-mandalas",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Create your own colourful yarn mandala and add a touch of creativity to your home.",
+   "venue": "Øbro Jagtvej Bibliotek",
+   "address": "Jagtvej 227, 2100",
+   "city": "København Ø",
+   "start": "2027-01-06T16:00+01:00",
+   "end": "2027-01-06T18:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-79a7b2d40bd3",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
   },
   {
    "title": "Åbent Keramikværksted",
@@ -3344,7 +3348,7 @@
    "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10",
    "source": "lyngby-bibliotek",
    "source_name": "Lyngby-Taarbæk Bibliotekerne",
-   "summary": "Højtlæsning og sange drømme",
+   "summary": "Højtlæsning og sange om drømme",
    "venue": "Stadsbiblioteket",
    "address": "Lyngby Hovedgade 28, 2800",
    "city": "Kongens Lyngby",
@@ -4284,6 +4288,44 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Litteraturcafé - Guidet fælleslæsning",
+   "url": "https://bibliotek.kk.dk/osterbro-bibliotek/arrangementer/litteratur-og-lyrik/litteraturcafe-guidet-faelleslaesning/2027-3",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Lyt og hyg til guidet fælleslæsning.",
+   "venue": "Østerbro Bibliotek",
+   "address": "Dag Hammarskjölds Allé 19, 2100",
+   "city": "København Ø",
+   "start": "2027-01-11T10:30+01:00",
+   "end": "2027-01-11T12:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community",
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-11T10:30+01:00",
+     "end": "2027-01-11T12:00+01:00",
+     "url": "https://bibliotek.kk.dk/osterbro-bibliotek/arrangementer/litteratur-og-lyrik/litteraturcafe-guidet-faelleslaesning/2027-3"
+    },
+    {
+     "start": "2027-01-25T10:30+01:00",
+     "end": "2027-01-25T12:00+01:00",
+     "url": "https://bibliotek.kk.dk/osterbro-bibliotek/arrangementer/litteratur-og-lyrik/litteraturcafe-guidet-faelleslaesning/2027-01"
+    }
+   ],
+   "id": "kk-bibliotek-fbb14d046295",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
    "title": "Lektiecafé på Medborgercenteret",
    "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/laering-og-vejledning/lektiecafe-pa-17",
    "source": "frb-bibliotek",
@@ -4622,6 +4664,43 @@
     }
    ],
    "id": "frb-bibliotek-0f5ec1cb90c8",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Højtlæsning om formiddagen",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen/2027",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Har du lyst til at høre en god historie til en kop kaffe?",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2027-01-12T11:00+01:00",
+   "end": "2027-01-12T12:15+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-12T11:00+01:00",
+     "end": "2027-01-12T12:15+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen/2027"
+    },
+    {
+     "start": "2027-01-26T11:00+01:00",
+     "end": "2027-01-26T12:15+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen-9"
+    }
+   ],
+   "id": "kk-bibliotek-203f46b853ce",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-21"
   },
@@ -5585,6 +5664,28 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Brætspilscafé",
+   "url": "https://fkb.dk/medborgercentret-nordens-plads/arrangementer/arrangementer-alle/braetspilscafe-2",
+   "source": "frb-bibliotek",
+   "source_name": "Frederiksberg Bibliotek",
+   "summary": "Kom og vær med, når dygtige frivillige en gang om måneden byder velkommen til brætspilscafé på Medborgercentret Nordens Plads. Her vil der være mulighed for at afprøve…",
+   "venue": "Medborgercentret Nordens Plads",
+   "address": "Nordens Plads 16A, 2000",
+   "city": "Frederiksberg",
+   "start": "2027-01-15T17:00+01:00",
+   "end": "2027-01-15T21:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "frb-bibliotek-140afd29eebc",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
    "title": "Folkets Festival 2027",
    "url": "https://vega.dk/event/folkets-festival-2027-2027-01-15",
    "source": "vega",
@@ -6532,7 +6633,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
@@ -9091,6 +9192,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "FortælleLab",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-tilbud/fortaellelab/2027-01-31",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Hvidovre FortælleLab er en åben fortællegruppe, hvor vi fortæller hinanden selvoplevede eller opdigtede historier.",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2027-01-31T18:45+01:00",
+   "end": "2027-01-31T21:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-1d756e3a1a3a",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
    "title": "Motionstur fra Østerport St.",
    "url": "https://www.dvl.dk/ture/6121695e-2b6f-47b8-be65-9ec9ed4f3ff2/motionstur-fra-oesterport-st",
    "source": "vandrelaug",
@@ -9544,6 +9671,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-dbea977844a2",
+   "last_verified": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Tegn & lyt, del 1",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/oplaesning/tegn-lyt-del-1",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Billetsalget starter den 13. januar 2027",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2027-02-02T18:30+01:00",
+   "end": "2027-02-02T20:00+01:00",
+   "price": {
+    "min": 20.0,
+    "max": 20.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-5f6589499f18",
    "last_verified": "2026-12-22",
    "first_seen": "2026-12-22"
   },

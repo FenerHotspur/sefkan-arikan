@@ -1,459 +1,461 @@
 {
-  "updated_at": "2026-12-22T00:42:13Z",
-  "items": [
-    {
-      "type": "news",
-      "id": "bad74d8359e6",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "source_name": "NASA",
-      "lang": "en",
-      "region": "world",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-21T23:06+01:00",
-      "stype": "press_release"
-    },
-    {
-      "type": "event",
-      "id": "kk-bibliotek-203f46b853ce",
-      "title": "Højtlæsning om formiddagen",
-      "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/litteratur-og-lyrik/hojtlaesning-om-formiddagen-8",
-      "source_name": "Københavns Biblioteker",
-      "venue": "Vesterbro Bibliotek og Kulturhus",
-      "city": "København V",
-      "start": "2026-12-22T11:00+01:00",
-      "end": "2026-12-22T12:15+01:00",
-      "free": true,
-      "topics": [
-        "culture"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "90d9bbaf8b53",
-      "title": "København vil mere end fordoble byens trækronedække",
-      "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
-      "source_name": "Magasinet KBH",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "city",
-      "kind": "city_news",
-      "published": "2026-12-21T16:26+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "frb-bibliotek-49bde712eb98",
-      "title": "Højtlæsning for voksne",
-      "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22",
-      "source_name": "Frederiksberg Bibliotek",
-      "venue": "Frederiksberg Hovedbibliotek",
-      "city": "Frederiksberg",
-      "start": "2026-12-22T11:00+01:00",
-      "end": "2026-12-22T12:00+01:00",
-      "free": null,
-      "topics": [
-        "community"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "ffc0746352c3",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "source_name": "NASA",
-      "lang": "en",
-      "region": "world",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-21T22:27+01:00",
-      "stype": "press_release"
-    },
-    {
-      "type": "event",
-      "id": "drkoncerthuset-d5204edf92b5",
-      "title": "Jul i Ramasjang",
-      "url": "https://drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-      "source_name": "DR Koncerthuset",
-      "venue": "DR Koncerthuset · Koncertsalen",
-      "city": "København S",
-      "start": "2026-12-22T12:00+01:00",
-      "end": null,
-      "free": null,
-      "topics": [
-        "family",
-        "music"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "e20686bb05b5",
-      "title": "Ny Avengers-film slår rekord for billetsalg",
-      "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
-      "source_name": "DR Kultur",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "culture",
-      "kind": "good_news",
-      "published": "2026-12-21T06:00+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "gladsaxe-bibliotek-49b8a1fd8196",
-      "title": "Pakkespil på Værebro bibliotek",
-      "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
-      "source_name": "Gladsaxe Bibliotekerne",
-      "venue": "Værebro Bibliotek",
-      "city": "Bagsværd",
-      "start": "2026-12-23T14:00+01:00",
-      "end": "2026-12-23T15:00+01:00",
-      "free": null,
-      "topics": [
-        "community"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "13382261161f",
-      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-      "source_name": "Good Good Good",
-      "lang": "en",
-      "region": "world",
-      "topic": "people",
-      "kind": "good_news",
-      "published": "2026-12-21T21:32+01:00",
-      "stype": "curated"
-    },
-    {
-      "type": "event",
-      "id": "kk-bibliotek-1935c64be362",
-      "title": "Bibliotekarernes badstue II - Litteratur i blodet",
-      "url": "https://bibliotek.kk.dk/sundby-bibliotek/arrangementer/litteratur-og-lyrik/bibliotekarernes-badstue-ii-litteratur-i-blodet",
-      "source_name": "Københavns Biblioteker",
-      "venue": "Sundby Bibliotek",
-      "city": "København S",
-      "start": "2026-12-22T17:00+01:00",
-      "end": "2026-12-22T18:00+01:00",
-      "free": false,
-      "topics": [
-        "culture",
-        "outdoor"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "4d435120d5f9",
-      "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
-      "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
-      "source_name": "Magasinet KBH",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "city",
-      "kind": "city_news",
-      "published": "2026-12-20T14:26+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "drkoncerthuset-2b4349bdaf7c",
-      "title": "Pil",
-      "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
-      "source_name": "DR Koncerthuset",
-      "venue": "DR Koncerthuset · Koncertsalen",
-      "city": "København S",
-      "start": "2026-12-26T16:00+01:00",
-      "end": null,
-      "free": null,
-      "topics": [
-        "music"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "36cd25cff6f8",
-      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-      "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-      "source_name": "Good News Network",
-      "lang": "en",
-      "region": "world",
-      "topic": "people",
-      "kind": "good_news",
-      "published": "2026-12-21T20:30+01:00",
-      "stype": "curated"
-    },
-    {
-      "type": "event",
-      "id": "vandrelaug-645954ef4cbb",
-      "title": "Gå dig Glad fra Marmorkirken Metro St.",
-      "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
-      "source_name": "Dansk Vandrelaug",
-      "venue": "Dansk Vandrelaug København",
-      "city": "Storkøbenhavn",
-      "start": "2026-12-22T10:00+01:00",
-      "end": null,
-      "free": null,
-      "topics": [
-        "community",
-        "outdoor",
-        "sports"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "f188630b02a8",
-      "title": "Ny plads foran Kastellet kan blive større",
-      "url": "https://www.magasinetkbh.dk/indhold/kastellet-gefion-byrum-stoerre",
-      "source_name": "Magasinet KBH",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "city",
-      "kind": "city_news",
-      "published": "2026-12-20T07:32+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "amagerbio-6045662a7c42",
-      "title": "Den Tid På Året vol: 1",
-      "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
-      "source_name": "Amager Bio & BETA",
-      "venue": "Amager Bio",
-      "city": "København S",
-      "start": "2026-12-26T20:00+01:00",
-      "end": null,
-      "free": null,
-      "topics": [
-        "music"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "b136fad5cf58",
-      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-      "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-      "source_name": "Good News Network",
-      "lang": "en",
-      "region": "world",
-      "topic": "people",
-      "kind": "good_news",
-      "published": "2026-12-21T17:40+01:00",
-      "stype": "curated"
-    },
-    {
-      "type": "event",
-      "id": "vandrelaug-aaff339d9d2f",
-      "title": "Lange tirsdagsture Furesøen rundt. Holte - Farum - Holte",
-      "url": "https://www.dvl.dk/ture/943a7fb2-97ba-5402-b0a4-fa4360ed5213/lange-tirsdagsture-furesoeen-rundt-holte-farum-holte",
-      "source_name": "Dansk Vandrelaug",
-      "venue": "Dansk Vandrelaug København",
-      "city": "Storkøbenhavn",
-      "start": "2026-12-22T10:00+01:00",
-      "end": null,
-      "free": null,
-      "topics": [
-        "community",
-        "outdoor",
-        "sports"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "adc970432cf1",
-      "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
-      "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
-      "source_name": "DR Kultur",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "culture",
-      "kind": "good_news",
-      "published": "2026-12-18T21:58+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "hvidovre-bibliotek-110d385edb26",
-      "title": "KreaLørdag",
-      "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-      "source_name": "Hvidovre Bibliotekerne",
-      "venue": "Hvidovre Hovedbibliotek",
-      "city": "Hvidovre",
-      "start": "2026-12-26T10:30+01:00",
-      "end": "2026-12-26T15:00+01:00",
-      "free": null,
-      "topics": [
-        "family",
-        "workshop"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "4201902a9a0d",
-      "title": "Study opens a route toward more sustainable ammonia production",
-      "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-      "source_name": "MIT News",
-      "lang": "en",
-      "region": "world",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-21T11:00+01:00",
-      "stype": "press_release"
-    },
-    {
-      "type": "event",
-      "id": "gentofte-bibliotek-7dbc1e4fe2bb",
-      "title": "Kærlighedsbogklubben",
-      "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/born-og-unge/kaerlighedsbogklubben-7",
-      "source_name": "Gentofte Bibliotekerne",
-      "venue": "Ordrup Bibliotek",
-      "city": "Charlottenlund",
-      "start": "2026-12-22T16:00+01:00",
-      "end": "2026-12-22T17:00+01:00",
-      "free": true,
-      "topics": [
-        "community",
-        "family"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "d93c6f24f3ad",
-      "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
-      "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
-      "source_name": "Videnskab.dk",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-18T14:34+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "vega-383d9b9ff442",
-      "title": "Sort Sol - Ekstrakoncert",
-      "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
-      "source_name": "VEGA",
-      "venue": "Store VEGA",
-      "city": "København V",
-      "start": "2026-12-28T20:00+01:00",
-      "end": null,
-      "free": false,
-      "topics": [
-        "music"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "add57e10b954",
-      "title": "Study finds the brain knows when its sensory perceptions may be off",
-      "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
-      "source_name": "MIT News",
-      "lang": "en",
-      "region": "world",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-21T11:00+01:00",
-      "stype": "press_release"
-    },
-    {
-      "type": "event",
-      "id": "roedovre-bibliotek-981fb01a78c4",
-      "title": "Strikkecafé",
-      "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
-      "source_name": "Rødovre Bibliotek",
-      "venue": "Islev Bibliotek og Medborgerhus",
-      "city": "Rødovre",
-      "start": "2026-12-22T10:00+01:00",
-      "end": "2026-12-22T12:00+01:00",
-      "free": null,
-      "topics": [
-        "community",
-        "workshop"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "a4a475ecdeb2",
-      "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
-      "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
-      "source_name": "DR Viden",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-16T16:11+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "event",
-      "id": "vega-a908fb383684",
-      "title": "Outlandish",
-      "url": "https://vega.dk/event/outlandish-2026-12-29",
-      "source_name": "VEGA",
-      "venue": "Store VEGA",
-      "city": "København V",
-      "start": "2026-12-29T20:00+01:00",
-      "end": null,
-      "free": false,
-      "topics": [
-        "music"
-      ],
-      "lang": "da"
-    },
-    {
-      "type": "news",
-      "id": "231503f1f971",
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "source_name": "Reasons to be Cheerful",
-      "lang": "en",
-      "region": "world",
-      "topic": "society",
-      "kind": "good_news",
-      "published": "2026-12-21T09:00+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "news",
-      "id": "f0d0780bff9d",
-      "title": "Forskere i Danmark gør gådefuldt fund i en af universets tidligste galakser",
-      "url": "https://videnskab.dk/rummet/forskere-i-danmark-goer-gaadefuldt-fund-i-en-af-universets-tidligste-galakser/",
-      "source_name": "Videnskab.dk",
-      "lang": "da",
-      "region": "denmark",
-      "topic": "science",
-      "kind": "good_news",
-      "published": "2026-12-15T10:18+01:00",
-      "stype": "journalism"
-    },
-    {
-      "type": "news",
-      "id": "5da291cb70d6",
-      "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-      "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-      "source_name": "Good Good Good",
-      "lang": "en",
-      "region": "world",
-      "topic": "people",
-      "kind": "good_news",
-      "published": "2026-12-19T14:00+01:00",
-      "stype": "curated"
-    }
-  ]
+ "updated_at": "2026-12-22T17:40:01Z",
+ "items": [
+  {
+   "type": "news",
+   "id": "bad74d8359e6",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T23:06+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "drkoncerthuset-d5204edf92b5",
+   "title": "Jul i Ramasjang",
+   "url": "https://drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-22T12:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "family",
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "90d9bbaf8b53",
+   "title": "København vil mere end fordoble byens trækronedække",
+   "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-21T16:26+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "amagerbio-6045662a7c42",
+   "title": "Den Tid På Året vol: 1",
+   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
+   "source_name": "Amager Bio & BETA",
+   "venue": "Amager Bio",
+   "city": "København S",
+   "start": "2026-12-26T20:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "ffc0746352c3",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T22:27+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-491c697e60bd",
+   "title": "Morgensang #497: Nu er det jul igen",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Hovedbiblioteket",
+   "city": "København K",
+   "start": "2026-12-23T08:30+01:00",
+   "end": "2026-12-23T09:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "e20686bb05b5",
+   "title": "Ny Avengers-film slår rekord for billetsalg",
+   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
+   "source_name": "DR Kultur",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-21T06:00+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-110d385edb26",
+   "title": "KreaLørdag",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-26T10:30+01:00",
+   "end": "2026-12-26T15:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T21:32+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-3a8389b60f7a",
+   "title": "Vild vævning og garnkunst for børn og unge",
+   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Tingbjerg Bibliotek · Kulturhus",
+   "city": "Brønshøj",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T17:00+01:00",
+   "free": null,
+   "topics": [
+    "culture",
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "4d435120d5f9",
+   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
+   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-20T14:26+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
+   "end": null,
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "36cd25cff6f8",
+   "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T20:30+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-645954ef4cbb",
+   "title": "Gå dig Glad fra Marmorkirken Metro St.",
+   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-22T10:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "f188630b02a8",
+   "title": "Ny plads foran Kastellet kan blive større",
+   "url": "https://www.magasinetkbh.dk/indhold/kastellet-gefion-byrum-stoerre",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-20T07:32+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-29T20:00+01:00",
+   "end": null,
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "b136fad5cf58",
+   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T17:40+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-aaff339d9d2f",
+   "title": "Lange tirsdagsture Furesøen rundt. Holte - Farum - Holte",
+   "url": "https://www.dvl.dk/ture/943a7fb2-97ba-5402-b0a4-fa4360ed5213/lange-tirsdagsture-furesoeen-rundt-holte-farum-holte",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-22T10:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "adc970432cf1",
+   "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
+   "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
+   "source_name": "DR Kultur",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-18T21:58+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "source_name": "MIT News",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T11:00+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "gladsaxe-bibliotek-49b8a1fd8196",
+   "title": "Pakkespil på Værebro bibliotek",
+   "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Værebro Bibliotek",
+   "city": "Bagsværd",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T15:00+01:00",
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "d93c6f24f3ad",
+   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
+   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-18T14:34+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "add57e10b954",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "source_name": "MIT News",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T11:00+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "drkoncerthuset-2b4349bdaf7c",
+   "title": "Pil",
+   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-26T16:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "a4a475ecdeb2",
+   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
+   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
+   "source_name": "DR Viden",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-16T16:11+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "231503f1f971",
+   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "source_name": "Reasons to be Cheerful",
+   "lang": "en",
+   "region": "world",
+   "topic": "society",
+   "kind": "good_news",
+   "published": "2026-12-21T09:00+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "news",
+   "id": "f0d0780bff9d",
+   "title": "Forskere i Danmark gør gådefuldt fund i en af universets tidligste galakser",
+   "url": "https://videnskab.dk/rummet/forskere-i-danmark-goer-gaadefuldt-fund-i-en-af-universets-tidligste-galakser/",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-15T10:18+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "news",
+   "id": "5da291cb70d6",
+   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-19T14:00+01:00",
+   "stype": "curated"
+  }
+ ]
 }
