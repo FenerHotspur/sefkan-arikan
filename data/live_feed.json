@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-22T17:40:01Z",
+ "updated_at": "2026-12-22T19:23:59Z",
  "items": [
   {
    "type": "news",
-   "id": "bad74d8359e6",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "source_name": "NASA",
+   "id": "e460b5541774",
+   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T23:06+01:00",
-   "stype": "press_release"
+   "published": "2026-12-22T17:30+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -33,15 +33,15 @@
   },
   {
    "type": "news",
-   "id": "90d9bbaf8b53",
-   "title": "København vil mere end fordoble byens trækronedække",
-   "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
+   "id": "8b283777543c",
+   "title": "Grønt lys til at vokse i højden ved Østerport",
+   "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-21T16:26+01:00",
+   "published": "2026-12-22T13:59+01:00",
    "stype": "journalism"
   },
   {
@@ -62,15 +62,15 @@
   },
   {
    "type": "news",
-   "id": "ffc0746352c3",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "id": "6d2aa140b855",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
    "source_name": "NASA",
    "lang": "en",
    "region": "world",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T22:27+01:00",
+   "published": "2026-12-22T16:57+01:00",
    "stype": "press_release"
   },
   {
@@ -92,15 +92,15 @@
   },
   {
    "type": "news",
-   "id": "e20686bb05b5",
-   "title": "Ny Avengers-film slår rekord for billetsalg",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
-   "source_name": "DR Kultur",
+   "id": "90d9bbaf8b53",
+   "title": "København vil mere end fordoble byens trækronedække",
+   "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
+   "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "published": "2026-12-21T06:00+01:00",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-21T16:26+01:00",
    "stype": "journalism"
   },
   {
@@ -122,15 +122,15 @@
   },
   {
    "type": "news",
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source_name": "Good Good Good",
+   "id": "dc5783197df4",
+   "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T21:32+01:00",
+   "published": "2026-12-22T15:00+01:00",
    "stype": "curated"
   },
   {
@@ -153,15 +153,15 @@
   },
   {
    "type": "news",
-   "id": "4d435120d5f9",
-   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
-   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
-   "source_name": "Magasinet KBH",
+   "id": "e20686bb05b5",
+   "title": "Ny Avengers-film slår rekord for billetsalg",
+   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
+   "source_name": "DR Kultur",
    "lang": "da",
    "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-20T14:26+01:00",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-21T06:00+01:00",
    "stype": "journalism"
   },
   {
@@ -182,16 +182,16 @@
   },
   {
    "type": "news",
-   "id": "36cd25cff6f8",
-   "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-   "source_name": "Good News Network",
+   "id": "bad74d8359e6",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T20:30+01:00",
-   "stype": "curated"
+   "published": "2026-12-21T23:06+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -213,15 +213,15 @@
   },
   {
    "type": "news",
-   "id": "f188630b02a8",
-   "title": "Ny plads foran Kastellet kan blive større",
-   "url": "https://www.magasinetkbh.dk/indhold/kastellet-gefion-byrum-stoerre",
+   "id": "4d435120d5f9",
+   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
+   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-20T07:32+01:00",
+   "published": "2026-12-20T14:26+01:00",
    "stype": "journalism"
   },
   {
@@ -242,15 +242,15 @@
   },
   {
    "type": "news",
-   "id": "b136fad5cf58",
-   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-   "source_name": "Good News Network",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T17:40+01:00",
+   "published": "2026-12-21T21:32+01:00",
    "stype": "curated"
   },
   {
@@ -433,15 +433,15 @@
   },
   {
    "type": "news",
-   "id": "f0d0780bff9d",
-   "title": "Forskere i Danmark gør gådefuldt fund i en af universets tidligste galakser",
-   "url": "https://videnskab.dk/rummet/forskere-i-danmark-goer-gaadefuldt-fund-i-en-af-universets-tidligste-galakser/",
-   "source_name": "Videnskab.dk",
+   "id": "17b733fdf111",
+   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
+   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
+   "source_name": "DR Viden",
    "lang": "da",
    "region": "denmark",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-15T10:18+01:00",
+   "published": "2026-12-14T16:29+01:00",
    "stype": "journalism"
   },
   {
