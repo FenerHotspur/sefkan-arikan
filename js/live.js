@@ -235,7 +235,7 @@
       const n = k === "weather" ? "–" : k === "social" ? h?.sections?.social?.counts?.new ?? "–" : st.counts.new;
       return `<tr><th scope="row">${esc(t("h_" + k))}</th><td><span class="lv-status" data-state="${j.state}"><strong>${esc(t("s_" + j.state))}</strong></span></td><td>${esc(moment(st.last_checked))}</td><td>${esc(st.last_change ? moment(st.last_change) : "–")}</td><td>${esc(n)}</td><td>${esc(bad.join(", ") || t("nofail"))}</td></tr>`;
     }));
-    el.innerHTML = `<h3 class="lv-title" style="margin-bottom:16px">${esc(t("health"))}</h3><div class="lv-scroll"><table class="lv-health"><thead><tr>${["section", "state", "last", "change", "fresh", "failed"].map(k => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    el.innerHTML = `<h2 class="lv-title" style="margin-bottom:16px">${esc(t("health"))}</h2><div class="lv-scroll"><table class="lv-health"><thead><tr>${["section", "state", "last", "change", "fresh", "failed"].map(k => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
   }
 
   const DRAW = { city: events, social: events, world, health };

@@ -151,4 +151,8 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 @media (max-width: 640px) { .lv-cols { grid-template-columns: minmax(0, 1fr); } .lv-event { padding: 16px 14px; gap: 12px; } .lv-band { padding: 40px 0; } }
 
 /* WCAG 1.4.1: links inside running text must not rely on colour alone. */
-:is(p, td, li, .gov, .foot, .notice, #radar-meta) a:not(.btn):not(.tab):not(.lux-cta) { text-decoration: underline; text-underline-offset: 2px; }
+:is(p, td, li, .gov, .foot, .notice, .safety-banner, #radar-meta) a:not(.btn):not(.tab):not(.lux-cta) { text-decoration: underline; text-underline-offset: 2px; }
+
+/* WCAG 2.4.1: "skip to content" link for pages without their own (first Tab stop, visible on focus). */
+.lv-skip { position: absolute; left: -9999px; top: 8px; z-index: 300; background: #1C1B19; color: #fff; padding: 10px 16px; font-size: .9rem; }
+.lv-skip:focus { left: 16px; color: #fff; outline: 2px solid #fff; outline-offset: 2px; }
