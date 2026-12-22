@@ -72,3 +72,12 @@
 .mobile-drawer nav.sn-drawer a.sn-i{display:block;min-height:0;padding:10px 4px;border-bottom:0;font-family:Inter,-apple-system,sans-serif;font-size:inherit;line-height:1.35}
 .mobile-drawer .sn-drawer .sn-s-h{margin:10px 4px 2px}
 .mobile-drawer .sn-drawer .sn-i span{margin-top:2px}
+
+/* Language row on the pages translated by js/l10n.js */
+.lang-row{display:inline-flex;gap:2px;border:1px solid var(--sn-line,#E6E0D6);padding:2px;background:var(--bg,#FAF8F4)}
+.lang-row .lang-btn{border:0;background:transparent;min-width:36px;min-height:36px;padding:0 8px;font:600 .72rem/1 Inter,-apple-system,sans-serif;letter-spacing:.04em;color:#5F5B54;cursor:pointer}
+.lang-row .lang-btn.active{background:#1C1B19;color:#fff}
+[data-theme=night] .lang-row .lang-btn{color:#B5AFA5}[data-theme=night] .lang-row .lang-btn.active{background:#EDE9E2;color:#1C1B19}
+@media (pointer:coarse){button[data-lang]{min-height:40px;min-width:40px}}
+/* #section links land below the sticky header */
+main [id]{scroll-margin-top:84px}

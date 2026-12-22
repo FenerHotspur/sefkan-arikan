@@ -630,19 +630,8 @@
     }
   };
 
-  function detectLang() {
-    try {
-      const urlParam = new URLSearchParams(window.location.search).get("lang");
-      if (urlParam && SUPPORTED.includes(urlParam.toLowerCase())) {
-        const l = urlParam.toLowerCase();
-        localStorage.setItem(STORAGE_KEY, l);
-        return l;
-      }
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved && SUPPORTED.includes(saved)) return saved;
-    } catch (_) {}
-    return "en";
-  }
+  // The page head has already settled the language (address, saved choice, browser) in <html lang>.
+  function detectLang() { const l = document.documentElement.lang; return SUPPORTED.includes(l) ? l : "en"; }
 
   let currentLang = detectLang();
 

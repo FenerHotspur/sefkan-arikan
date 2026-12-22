@@ -19,8 +19,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.who.int/publications/i/item/9789240003927"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.who.int/publications/i/item/9789240003927",
+      "title_da": "Når livet bliver svært",
+      "summary_da": "Praktiske og omsorgsfulde guider til ensomhed, sorg, skuffelse, usikkerhed og store livsovergange.",
+      "guidance_da": "Begynd småt: Sæt ord på den tid, du står i, uden at dømme dig selv. Pas på søvn og måltider, og ræk ud til ét menneske eller en fagperson, du har tillid til, når det bliver tungt.",
+      "limitation_da": "Læsning på egen hånd giver perspektiv, men erstatter ikke professionel hjælp til sorg eller krise."
     },
     {
       "id": "human-connection-academy",
@@ -38,8 +44,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness",
+      "title_da": "Kunsten at være sammen",
+      "summary_da": "Empati, opmærksom lytning, sunde grænser, respektfuld kommunikation og rolig konflikthåndtering.",
+      "guidance_da": "Tal ud fra dig selv, og sig, hvad du har brug for, i stedet for at bebrejde. Sæt én tydelig grænse på en venlig måde, og lyt for at forstå, før du svarer.",
+      "limitation_da": "God kommunikation virker bedst, når begge parter er trygge. Søg hjælp, hvis en relation ikke er sikker."
     },
     {
       "id": "emotional-intelligence",
@@ -57,8 +69,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.apa.org/topics/emotions"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.apa.org/topics/emotions",
+      "title_da": "Følelsesmæssig intelligens",
+      "summary_da": "Sæt præcise ord på følelser, kend dine vredesudløsere, øv selvmedfølelse, og find roen igen.",
+      "guidance_da": "Skift brede ord som ”jeg har det dårligt” ud med præcise ord som ”frustreret”, ”træt” eller ”bekymret”. At navngive en følelse dæmper den og gør valgene tydeligere.",
+      "limitation_da": "At forstå sine følelser kan læres, men det kurerer ikke en affektiv lidelse."
     },
     {
       "id": "sleep-and-recovery",
@@ -76,8 +94,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.cdc.gov/sleep/about/index.html"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.cdc.gov/sleep/about/index.html",
+      "title_da": "Søvn og restitution",
+      "summary_da": "Evidensbaserede søvnråd, faste rytmer, ægte hvile og en rolig aften.",
+      "guidance_da": "Stå op på samme tid, dæmp skærmene før sengetid, undgå koffein sent på dagen, og sov i et mørkt, køligt og stille rum.",
+      "limitation_da": "Langvarig søvnløshed eller mistanke om søvnapnø skal undersøges af en læge."
     },
     {
       "id": "mind-body-connection",
@@ -95,8 +119,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "title_da": "Krop og sind hænger sammen",
+      "summary_da": "Regelmæssig bevægelse, dagslys og natur, blid udstrækning og pauser, der giver ny energi.",
+      "guidance_da": "Selv en kort gåtur på 15 minutter i det fri gavner over tid humør, opmærksomhed og søvn.",
+      "limitation_da": "Tal med din læge, før du begynder på hård træning, hvis du har en sygdom."
     },
     {
       "id": "understanding-mental-health",
@@ -114,8 +144,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "human-review-required-for-updates",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.nimh.nih.gov/health/topics"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.nimh.nih.gov/health/topics",
+      "title_da": "Forstå mental sundhed",
+      "summary_da": "Tilgængelig viden uden stigma om angst, depression, stress og udbrændthed – uden selvdiagnoser.",
+      "guidance_da": "Mental sundhed er en glidende skala. Det er menneskeligt at have det svært, og det kan behandles. At søge hjælp tidligt er klogt, ikke svagt.",
+      "limitation_da": "Beskrivelserne er til læring og kan aldrig stille en diagnose."
     },
     {
       "id": "digital-wellbeing",
@@ -133,8 +169,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.apa.org/topics/social-media-internet"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.apa.org/topics/social-media-internet",
+      "title_da": "Digital trivsel",
+      "summary_da": "Pas på din opmærksomhed, få færre notifikationer, og brug sociale medier med vilje.",
+      "guidance_da": "Slå notifikationer fra, der ikke kommer fra mennesker, hold telefonen ude af soveværelset om natten, og planlæg skærmfri pauser.",
+      "limitation_da": "Forskningen peger ikke på én præcis grænse for skærmtid. Kvaliteten, og om skærmen fortrænger søvn og relationer, betyder mest."
     },
     {
       "id": "purpose-and-contribution",
@@ -152,8 +194,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "reviewed-educational",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+      "title_da": "Mening og bidrag",
+      "summary_da": "Frivilligt arbejde, venlighed i hverdagen, mentorskab og deltagelse i fællesskaber.",
+      "guidance_da": "Vælg én beskeden og oprigtig måde at hjælpe på hver uge: Spørg til en nabo, del noget, du kan, eller vær frivillig i nærheden.",
+      "limitation_da": "At hjælpe andre må aldrig betyde, at du overser din egen udmattelse eller dine grænser."
     },
     {
       "id": "finding-professional-help",
@@ -171,8 +219,14 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Educational Synthesis)",
       "last_reviewed": "2026-12-21",
       "review_status": "human-review-required-for-updates",
-      "correction_history": ["2026-12-21: Initial verified publication"],
-      "source_url": "https://findahelpline.com/"
+      "correction_history": [
+        "2026-12-21: Initial verified publication"
+      ],
+      "source_url": "https://findahelpline.com/",
+      "title_da": "Find professionel hjælp",
+      "summary_da": "Sådan finder du autoriserede psykologer, psykiatere og offentlige tilbud uden at fare vild.",
+      "guidance_da": "Begynd hos din egen læge. I Danmark kan du ringe 112 ved akut fare. Brug offentlige bookingsystemer og anerkendte nationale oversigter, og tjek autorisationen, før du begynder et forløb.",
+      "limitation_da": "Adgang og pris varierer fra land til land. Siden anbefaler aldrig private behandlere og indsamler ingen patientoplysninger."
     },
     {
       "id": "human-stories",
@@ -190,24 +244,78 @@
       "author_attribution": "Sefkan Arıkan Editorial Team (Moderation Policy)",
       "last_reviewed": "2026-12-21",
       "review_status": "human-review-required-for-updates",
-      "correction_history": ["2026-12-21: Moderation policy published; awaiting verified submissions"],
-      "source_url": "https://github.com/FenerHotspur/sefkan-arikan/issues"
+      "correction_history": [
+        "2026-12-21: Moderation policy published; awaiting verified submissions"
+      ],
+      "source_url": "https://github.com/FenerHotspur/sefkan-arikan/issues",
+      "title_da": "Menneskers historier (modereret arkiv)",
+      "summary_da": "Et respektfuldt sted til anonyme fortællinger fra levet liv – bevidst uden opdigtede AI-historier.",
+      "guidance_da": "Her udgives ingen falske beretninger. Ægte, anonyme bidrag kommer først på siden, når et menneske har fjernet genkendelige detaljer og tjekket retningslinjerne.",
+      "limitation_da": "Personlige historier er enkeltpersoners vej, ikke klinisk evidens eller råd til alle."
     }
   ],
   "kindness_prompts": [
-    { "en": "Send a brief, sincere thank-you message to someone who helped you recently.", "tr": "Yakın zamanda size yardım eden birine kısa ve içten bir teşekkür mesajı gönderin." },
-    { "en": "Listen for five full minutes today without checking your phone or interrupting.", "tr": "Bugün telefonunuza bakmadan ve söz kesmeden beş dakika boyunca dikkatle dinleyin." },
-    { "en": "Leave a quiet shared space cleaner than you found it.", "tr": "Ortak bir alanı bulduğunuzdan daha temiz ve düzenli bırakın." },
-    { "en": "Speak to yourself today with the same patience you would offer a good friend.", "tr": "Bugün kendinize iyi bir arkadaşınıza göstereceğiniz sabırla yaklaşın." },
-    { "en": "Check in on a friend, elder, or neighbor you haven't spoken to in a while.", "tr": "Bir süredir konuşmadığınız bir arkadaşınızın, büyüğünüzün veya komşunuzun hatırını sorun." },
-    { "en": "Share one useful free learning resource with someone who might appreciate it.", "tr": "Faydalı ve ücretsiz bir öğrenme kaynağını işine yarayabilecek biriyle paylaşın." },
-    { "en": "Offer patience in traffic or a queue — let someone else go first.", "tr": "Trafikte veya sırada biraz sabır gösterin; bir başkasına öncelik verin." }
+    {
+      "en": "Send a brief, sincere thank-you message to someone who helped you recently.",
+      "tr": "Yakın zamanda size yardım eden birine kısa ve içten bir teşekkür mesajı gönderin.",
+      "da": "Send en kort og oprigtig tak til en, der har hjulpet dig for nylig."
+    },
+    {
+      "en": "Listen for five full minutes today without checking your phone or interrupting.",
+      "tr": "Bugün telefonunuza bakmadan ve söz kesmeden beş dakika boyunca dikkatle dinleyin.",
+      "da": "Lyt i fem hele minutter i dag uden at se på telefonen eller afbryde."
+    },
+    {
+      "en": "Leave a quiet shared space cleaner than you found it.",
+      "tr": "Ortak bir alanı bulduğunuzdan daha temiz ve düzenli bırakın.",
+      "da": "Efterlad et fælles rum pænere, end du fandt det."
+    },
+    {
+      "en": "Speak to yourself today with the same patience you would offer a good friend.",
+      "tr": "Bugün kendinize iyi bir arkadaşınıza göstereceğiniz sabırla yaklaşın.",
+      "da": "Tal til dig selv i dag med samme tålmodighed, som du ville vise en god ven."
+    },
+    {
+      "en": "Check in on a friend, elder, or neighbor you haven't spoken to in a while.",
+      "tr": "Bir süredir konuşmadığınız bir arkadaşınızın, büyüğünüzün veya komşunuzun hatırını sorun.",
+      "da": "Spørg til en ven, en ældre eller en nabo, du ikke har talt med længe."
+    },
+    {
+      "en": "Share one useful free learning resource with someone who might appreciate it.",
+      "tr": "Faydalı ve ücretsiz bir öğrenme kaynağını işine yarayabilecek biriyle paylaşın.",
+      "da": "Del én nyttig, gratis læringskilde med en, der kan have glæde af den."
+    },
+    {
+      "en": "Offer patience in traffic or a queue — let someone else go first.",
+      "tr": "Trafikte veya sırada biraz sabır gösterin; bir başkasına öncelik verin.",
+      "da": "Vis tålmodighed i trafikken eller i køen – lad en anden komme først."
+    }
   ],
   "resources": [
-    { "name": "Türkiye Emergency / Health Booking", "detail": "112 (Emergency, 24/7) · MHRS 182 (Public Hospital Appointments)", "url": "https://www.saglik.gov.tr/" },
-    { "name": "Denmark Emergency / Livslinien", "detail": "112 (Emergency) · 70 201 201 (Confidential support)", "url": "https://www.livslinien.dk/" },
-    { "name": "Find A Helpline (Global)", "detail": "Free, confidential crisis support verified by country", "url": "https://findahelpline.com/" },
-    { "name": "WHO — Doing What Matters in Times of Stress", "detail": "Free illustrated evidence-based stress guide (multiple languages)", "url": "https://www.who.int/publications/i/item/9789240003927" },
-    { "name": "NHS — 5 Steps to Mental Wellbeing", "detail": "Plain-language public mental well-being guidance", "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/" }
+    {
+      "name": "Türkiye Emergency / Health Booking",
+      "detail": "112 (Emergency, 24/7) · MHRS 182 (Public Hospital Appointments)",
+      "url": "https://www.saglik.gov.tr/"
+    },
+    {
+      "name": "Denmark Emergency / Livslinien",
+      "detail": "112 (Emergency) · 70 201 201 (Confidential support)",
+      "url": "https://www.livslinien.dk/"
+    },
+    {
+      "name": "Find A Helpline (Global)",
+      "detail": "Free, confidential crisis support verified by country",
+      "url": "https://findahelpline.com/"
+    },
+    {
+      "name": "WHO — Doing What Matters in Times of Stress",
+      "detail": "Free illustrated evidence-based stress guide (multiple languages)",
+      "url": "https://www.who.int/publications/i/item/9789240003927"
+    },
+    {
+      "name": "NHS — 5 Steps to Mental Wellbeing",
+      "detail": "Plain-language public mental well-being guidance",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/"
+    }
   ]
 }

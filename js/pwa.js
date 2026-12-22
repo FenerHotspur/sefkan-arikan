@@ -7,7 +7,7 @@
   var T = { en: ["A new version is available.", "Update", "You're offline — showing saved pages. Events need a connection."],
             da: ["En ny version er klar.", "Opdatér", "Du er offline — viser gemte sider. Begivenheder kræver forbindelse."],
             tr: ["Yeni bir sürüm hazır.", "Güncelle", "Çevrimdışısınız — kayıtlı sayfalar gösteriliyor. Etkinlikler bağlantı gerektirir."] };
-  function t(i) { var l; try { l = localStorage.getItem("sefkan_lang"); } catch (e) {} return (T[l] || T[document.documentElement.lang] || T.en)[i]; }
+  function t(i) { return (T[document.documentElement.lang] || T.en)[i]; }
   function toast(msg, action) {
     var el = document.getElementById("pwa-toast") || document.createElement("div");
     el.id = "pwa-toast"; el.setAttribute("role", "status");

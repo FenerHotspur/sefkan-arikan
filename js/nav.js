@@ -9,9 +9,7 @@
   document.documentElement.classList.add("has-sn");
 
   function lang() {
-    var l = null;
-    try { l = localStorage.getItem("sefkan_lang"); } catch (e) {}
-    if (LANGS.indexOf(l) < 0) l = document.documentElement.lang;
+    var l = document.documentElement.lang; // settled in the page head, changed by js/l10n.js
     return LANGS.indexOf(l) >= 0 ? l : "en";
   }
   function setMeta(desc) {

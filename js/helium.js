@@ -3,6 +3,9 @@
 (function () {
   "use strict";
   const $ = id => document.getElementById(id);
+  const T = (s, v) => (window.L10N ? window.L10N.t(s, v) : s); // tale, filer og confirm(); selve siden oversættes af js/l10n.js
+  const pageLang = () => (/^(da|en|tr)$/.test(document.documentElement.lang) ? document.documentElement.lang : "da");
+  const LANGUAGE = { da: "dansk", en: "engelsk", tr: "tyrkisk" };
   const KEY = "helium_";
   const read = (name, empty) => { try { return JSON.parse(localStorage.getItem(KEY + name)) ?? empty; } catch (_) { return empty; } };
   const write = (name, value) => { try { localStorage.setItem(KEY + name, JSON.stringify(value)); return true; } catch (_) { return false; } };
@@ -16,9 +19,9 @@
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
   let data, run = 0, messages = [], savedId = null, answer = null, connection = null;
-  let exercise = false; // Øvelserne findes kun på dansk.
+  let exercise = false; // Øvelserne læses op på sidens sprog.
   let cancelSound = () => {}, cancelWait = () => {}, wakeLock = null;
-  let user = { name: "", language: "da", energy: "", about: "", voice: "device", ...read("user", {}) };
+  let user = { name: "", language: pageLang(), energy: "", about: "", voice: "device", ...read("user", {}) };
   const server = { url: read("server", "") || document.querySelector('meta[name="helium-server"]').content, code: read("code", ""), providers: null };
 
   const picked = name => document.querySelector(`input[name="${name}"]:checked`)?.value;
@@ -51,7 +54,7 @@
   function deviceSpeak(text) {
     if (!("speechSynthesis" in window)) return Promise.resolve();
     speechSynthesis.cancel();
-    const code = exercise ? "da" : user.language, lang = LOCALE[code];
+    const code = exercise ? pageLang() : user.language, lang = LOCALE[code];
     const voices = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(code));
     const voice = voices.find(v => /natural|premium|enhanced|google|siri/i.test(v.name)) ?? voices[0];
     // Korte bidder: nogle browsere afbryder lange oplæsninger.
@@ -142,7 +145,7 @@
   const spoken = () => messages.filter(m => m.text.trim()).map(({ role, text }) => ({ role, text: text.trim() }));
 
   function drawLog() {
-    $("log").replaceChildren(...messages.filter(m => m.text).map(m => make("li", { className: m.role === "user" ? "user" : "" }, make("span", { className: "sr", textContent: m.role === "user" ? "Dig: " : "Helium: " }), m.text)));
+    $("log").replaceChildren(...messages.filter(m => m.text).map(m => make("li", { className: m.role === "user" ? "user" : "" }, make("span", { className: "sr", textContent: m.role === "user" ? "Dig: " : "Helium: " }), make("span", { translate: false, textContent: m.text }))));
     $("log").scrollTop = $("log").scrollHeight;
   }
 
@@ -259,25 +262,25 @@
     try {
       for (const [i, [text, seconds]] of session.steps.entries()) {
         $("playLine").textContent = text; $("playInfo").textContent = `Trin ${i + 1} af ${session.steps.length}`;
-        orb("speak", "Taler"); await speak(text, id);
+        orb("speak", "Taler"); await speak(T(text), id);
         if (id !== run) return;
         orb("listen", "Pause"); await pauseFor(seconds, id);
         if (id !== run) return;
       }
       $("playLine").textContent = session.after; $("playInfo").textContent = "Øvelsen er slut.";
-      orb("speak", "Taler"); await speak(session.after, id);
+      orb("speak", "Taler"); await speak(T(session.after), id);
       if (id === run) { orb("idle", "Klar"); busy(false); }
     } finally { if (id === run) exercise = false; }
   }
 
   /* ---------- Filer ---------- */
-  const when = iso => new Date(iso).toLocaleString("da-DK", { dateStyle: "medium", timeStyle: "short" });
+  const when = iso => new Date(iso).toLocaleString("sv-SE", { dateStyle: "short", timeStyle: "short" });
   function download(name, text, type) {
     const url = URL.createObjectURL(new Blob([text], { type }));
     make("a", { href: url, download: name }).click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
-  const asText = c => `Helium · ${c.profile} · ${c.ai}\n${when(c.date)}\n\n${c.messages.map(m => `${m.role === "user" ? "Mig" : "Helium"}: ${m.text}`).join("\n\n")}\n`;
+  const asText = c => `Helium · ${c.profile} · ${c.ai}\n${when(c.date)}\n\n${c.messages.map(m => `${m.role === "user" ? T("Mig:") : "Helium:"} ${m.text}`).join("\n\n")}\n`;
   function drawSaved() {
     const all = read("saved", []);
     $("savedEmpty").hidden = all.length > 0;
@@ -286,9 +289,9 @@
       const del = make("button", { type: "button", className: "link danger", textContent: "Slet" });
       const get = make("button", { type: "button", className: "link", textContent: "Hent som tekst" });
       get.onclick = () => download(`helium-${c.date.slice(0, 10)}.txt`, asText(c), "text/plain;charset=utf-8");
-      del.onclick = () => { if (!confirm("Slet denne samtale? Det kan ikke fortrydes.")) return; write("saved", read("saved", []).filter(x => x.id !== c.id)); if (savedId === c.id) savedId = null; drawSaved(); say("savedStatus", "Samtalen er slettet."); };
+      del.onclick = () => { if (!confirm(T("Slet denne samtale? Det kan ikke fortrydes."))) return; write("saved", read("saved", []).filter(x => x.id !== c.id)); if (savedId === c.id) savedId = null; drawSaved(); say("savedStatus", "Samtalen er slettet."); };
       return make("li", {}, make("details", {}, make("summary", { textContent: `${when(c.date)} · ${c.profile} · ${c.ai}` }),
-        ...c.messages.map(m => make("p", {}, make("strong", { textContent: m.role === "user" ? "Mig: " : "Helium: " }), m.text)), get, del));
+        ...c.messages.map(m => make("p", {}, make("strong", { textContent: m.role === "user" ? "Mig: " : "Helium: " }), make("span", { translate: false, textContent: m.text }))), get, del));
     }));
   }
   function saveTalk() {
@@ -342,7 +345,7 @@
     $("stop").onclick = $("playStop").onclick = () => { halt(); say("status", "Stoppet."); };
     $("playNext").onclick = () => { cancelSound(); cancelWait(); };
     $("save").onclick = saveTalk;
-    $("fresh").onclick = () => { if (!savedId && !confirm("Samtalen er ikke gemt. Vil du starte en ny?")) return; messages = []; savedId = null; $("crisis").hidden = true; drawLog(); busy(false); say("status", ""); };
+    $("fresh").onclick = () => { if (!savedId && !confirm(T("Samtalen er ikke gemt. Vil du starte en ny?"))) return; messages = []; savedId = null; $("crisis").hidden = true; drawLog(); busy(false); say("status", ""); };
     $("write").onsubmit = e => {
       e.preventDefault();
       const text = $("text").value.trim();
@@ -361,7 +364,7 @@
   fetch("./prompts/helium-system-prompt.da.md").then(r => r.ok ? r.text() : "").then(t => { instruction = t; }).catch(() => {});
   async function openApp(name, url, statusId) {
     if (!instruction || !data) return say(statusId, "Instruktionen er ikke hentet endnu. Prøv igen om et øjeblik.", true);
-    try { await navigator.clipboard.writeText(`${instruction}\n## Valgt profil\n\n${profile().instructions}\n\nBegynd med en kort, venlig hilsen.`); }
+    try { await navigator.clipboard.writeText(`${instruction}\n## Valgt profil\n\n${profile().instructions}\n\nTal ${LANGUAGE[pageLang()]} med mig. Begynd med en kort, venlig hilsen.`); }
     catch (_) { return say(statusId, "Kunne ikke kopiere. Giv browseren adgang til udklipsholderen.", true); }
     const tab = window.open(url, "_blank");
     if (tab) tab.opener = null;
@@ -393,7 +396,7 @@
     connect();
   };
   $("forget").onclick = () => {
-    if (!confirm("Slet profil, adgangskode og alle gemte samtaler på denne enhed? Det kan ikke fortrydes.")) return;
+    if (!confirm(T("Slet profil, adgangskode og alle gemte samtaler på denne enhed? Det kan ikke fortrydes."))) return;
     Object.keys(localStorage).filter(k => k.startsWith(KEY)).forEach(k => localStorage.removeItem(k));
     location.reload();
   };

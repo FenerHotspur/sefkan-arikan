@@ -34,29 +34,30 @@ def with_csp(s):
 pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html" and not p.name.startswith("google"))
 version = lambda f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
 
-# Pages that switch between Danish, English and Turkish with ?lang= (the others are Danish only).
-SINGLE_LANG = {"helium.html", "toolbox.html"}
+# Pages written in Danish whose texts are translated from their own set in data/l10n/ (see js/l10n.js).
+TEXT_SETS = {"helium.html": "helium", "toolbox.html": "toolbox"}
 LANGS = ("da", "en", "tr")
+L10N_V = hashlib.sha256(b"".join(f.read_bytes() for f in sorted((ROOT / "data/l10n").glob("*.json")))).hexdigest()[:8]
 OG_LOCALE = {"da": "da_DK", "en": "en_GB", "tr": "tr_TR"}
 
-
-def multilingual(rel):
-    return rel not in SINGLE_LANG
 
 
 def alternates(rel, url, plang):
     """hreflang alternates (?lang=da|en|tr, x-default = plain URL) and a tiny early script that
     1) makes ?lang= the visitor's language for every script on the page and
     2) points the canonical at the language version actually shown."""
-    if not multilingual(rel):
-        return f'\n  <meta property="og:locale" content="{OG_LOCALE.get(plang, "da_DK")}" />'
     links = "".join(f'\n  <link rel="alternate" hreflang="{l}" href="{url}?lang={l}" />' for l in LANGS)
     links += f'\n  <link rel="alternate" hreflang="x-default" href="{url}" />'
     links += f'\n  <meta property="og:locale" content="{OG_LOCALE.get(plang, "en_GB")}" />'
     links += "".join(f'\n  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != plang)
-    script = ('<script>try{var l=new URLSearchParams(location.search).get("lang");if(/^(da|en|tr)$/.test(l)){'
-              'localStorage.setItem("sefkan_lang",l);document.documentElement.lang=l;'
-              'var c=document.querySelector(\'link[rel="canonical"]\');if(c)c.href=c.href.split("?")[0]+"?lang="+l}}catch(e){}</script>')
+    # Order: ?lang= in the address, the visitor's saved choice, the browser's languages, English.
+    script = ('<script>(function(d){var R=/^(da|en|tr)$/,q=null,s=null,l,i;try{q=new URLSearchParams(location.search).get("lang")}catch(e){}'
+              'q=q&&q.toLowerCase();try{s=localStorage.getItem("sefkan_lang")}catch(e){}'
+              'l=R.test(q)?q:R.test(s)?s:null;var n=navigator.languages||[navigator.language||""];'
+              'for(i=0;!l&&i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(R.test(c))l=c}l=l||"en";d.lang=l;'
+              'try{localStorage.setItem("sefkan_lang",l)}catch(e){}'
+              'if(R.test(q)){var k=document.querySelector(\'link[rel="canonical"]\');if(k)k.href=k.href.split("?")[0]+"?lang="+l}'
+              '})(document.documentElement)</script>')
     return links + "\n  " + script
 
 
@@ -78,6 +79,7 @@ for page in pages:
     s = page.read_text(encoding="utf-8")
     rel = page.relative_to(ROOT).as_posix()
     up = "../" if "/" in rel else "./"
+    sets = f' data-set="{TEXT_SETS[rel]}"' if rel in TEXT_SETS else ""
     s = re.sub(r"\n  <!-- live:head -->.*?<!-- /live:head -->", "", s, flags=re.S)
     s = re.sub(r"\n  <!-- live:bar -->.*?<!-- /live:bar -->", "", s, flags=re.S)
     s = re.sub(r"\n?  <!-- live:script -->.*?<!-- /live:script -->", "", s, flags=re.S)
@@ -111,7 +113,7 @@ for page in pages:
     bar = '\n  <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->'
     anchor = re.search(r'<a class="skip-link[^"]*".*?</a>', s) or re.search(r"<body[^>]*>", s)
     s = s[:anchor.end()] + bar + s[anchor.end():]
-    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/nav.js?v={version("js/nav.js")}" defer></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
+    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/l10n.js?v={version("js/l10n.js")}" data-v="{L10N_V}"{sets}></script><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/nav.js?v={version("js/nav.js")}" defer></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
     # A content hash on every stylesheet and script: cached files never run with a newer page.
     s = re.sub(r'(["/])((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={version(m[2])}"', s)
     page.write_text(with_csp(s), encoding="utf-8")
@@ -120,9 +122,6 @@ index = [p.relative_to(ROOT).as_posix() for p in pages if 'content="noindex"' no
 entries = []
 for rel in index:
     loc = SITE + rel.removesuffix("index.html")
-    if not multilingual(rel):
-        entries.append(f"  <url><loc>{loc}</loc></url>\n")
-        continue
     alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{loc}?lang={l}"/>\n' for l in LANGS) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{loc}"/>\n'
     for variant in [loc] + [f"{loc}?lang={l}" for l in LANGS]:
         entries.append(f"  <url><loc>{html.escape(variant)}</loc>\n{alts.replace('&', '&amp;')}  </url>\n")

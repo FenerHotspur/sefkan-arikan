@@ -3,11 +3,12 @@
   "use strict";
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[c]);
+  const T = (s, v) => (window.L10N ? window.L10N.t(s, v) : s); // for confirm() and files; the page itself is translated by js/l10n.js
   const KEY = "sefkan_toolbox_";
   const read = (name, empty) => { try { return JSON.parse(localStorage.getItem(KEY + name)) ?? empty; } catch (_) { return empty; } };
   const write = (name, value) => { try { localStorage.setItem(KEY + name, JSON.stringify(value)); return true; } catch (_) { return false; } };
   const FAILED = "Kunne ikke gemme. Browseren blokerer lokal lagring.";
-  const when = iso => new Date(iso).toLocaleString("da-DK", { dateStyle: "medium", timeStyle: "short" });
+  const when = iso => new Date(iso).toLocaleString("sv-SE", { dateStyle: "short", timeStyle: "short" });
   const badge = e => `<span class="ev-badge ${"CDE".includes(e) ? "trad" : ""}">Evidens ${esc(e)}</span>`;
   const steps = list => `<ol class="steps">${list.map(s => `<li>${esc(s)}</li>`).join("")}</ol>`;
   const links = x => [x.source_url, x.source2_url].filter(Boolean)
@@ -32,14 +33,14 @@
   function notes({ name, title, fields, form, status, list }) {
     const entries = () => read(name, []);
     const field = f => {
-      if (f.type === "choice") return `<label class="field">${esc(f.label)}<select name="${esc(f.id)}">${f.options.map(o => `<option>${esc(o)}</option>`).join("")}</select></label>`;
+      if (f.type === "choice") return `<label class="field">${esc(f.label)}<select name="${esc(f.id)}">${f.options.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("")}</select></label>`;
       if (f.type === "scale") return `<label class="field">${esc(f.label)}<input name="${esc(f.id)}" type="number" min="1" max="10" inputmode="numeric" /></label>`;
       return `<label class="field">${esc(f.label)}<textarea name="${esc(f.id)}"></textarea></label>`;
     };
     const drawEntries = () => {
       const all = entries();
       list.innerHTML = all.map((e, i) => `<li><strong>${esc(when(e.date))}</strong><dl>${fields.filter(f => e[f.id])
-        .map(f => `<dt>${esc(f.label)}</dt><dd>${esc(e[f.id])}</dd>`).join("")}</dl>
+        .map(f => `<dt>${esc(f.label)}</dt><dd${f.type === "choice" ? "" : ' translate="no"'}>${esc(e[f.id])}</dd>`).join("")}</dl>
         <button class="link-btn" type="button" data-del="${i}">Slet<span style="position:absolute;left:-9999px"> notat fra ${esc(when(e.date))}</span></button></li>`).join("");
       form.querySelector("[data-export]").hidden = !all.length;
     };
@@ -56,15 +57,15 @@
     };
     form.onclick = ev => {
       if (!ev.target.closest("[data-export]")) return;
-      const text = entries().map(e => [when(e.date), ...fields.filter(f => e[f.id]).map(f => `${f.label}\n${e[f.id]}`)].join("\n\n")).join("\n\n----------\n\n");
-      const url = URL.createObjectURL(new Blob([`${title}\n\n${text}\n`], { type: "text/plain;charset=utf-8" }));
+      const text = entries().map(e => [when(e.date), ...fields.filter(f => e[f.id]).map(f => `${T(f.label)}\n${T(e[f.id])}`)].join("\n\n")).join("\n\n----------\n\n");
+      const url = URL.createObjectURL(new Blob([`${T(title)}\n\n${text}\n`], { type: "text/plain;charset=utf-8" }));
       const a = document.createElement("a");
-      a.href = url; a.download = `${title.toLowerCase().replace(/[^\p{L}\d]+/gu, "-")}.txt`; a.click();
+      a.href = url; a.download = `${T(title).toLowerCase().replace(/[^\p{L}\d]+/gu, "-")}.txt`; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
     };
     list.onclick = ev => {
       const btn = ev.target.closest("[data-del]");
-      if (!btn || !confirm("Slet dette notat? Det kan ikke fortrydes.")) return;
+      if (!btn || !confirm(T("Slet dette notat? Det kan ikke fortrydes."))) return;
       const all = entries();
       all.splice(Number(btn.dataset.del), 1);
       status.textContent = write(name, all) ? "Notatet er slettet." : FAILED;
@@ -84,7 +85,7 @@
       const id = ev.target.dataset.id;
       if (!id || id === current.id) return;
       const dirty = current.fields.some(f => f.type !== "choice" && $("diaryForm").elements[f.id].value.trim());
-      if (dirty && !confirm("Du har et notat, der ikke er gemt. Vil du skifte alligevel?")) return;
+      if (dirty && !confirm(T("Du har et notat, der ikke er gemt. Vil du skifte alligevel?"))) return;
       current = list.find(d => d.id === id);
       draw();
       $("diaryTabs").querySelector(".active").focus();
@@ -95,7 +96,7 @@
   /* Kort liste med "tilføj" og "fjern", brugt til Tankeparkering og Cookie Jar. */
   function shortList({ name, form, input, list, status, saved, remove }) {
     const draw = () => {
-      $(list).innerHTML = read(name, []).map((x, i) => `<li>${esc(x)}<br><button class="link-btn" type="button" data-del="${i}">${esc(remove)}</button></li>`).join("");
+      $(list).innerHTML = read(name, []).map((x, i) => `<li><span translate="no">${esc(x)}</span><br><button class="link-btn" type="button" data-del="${i}">${esc(remove)}</button></li>`).join("");
     };
     $(form).addEventListener("submit", ev => {
       ev.preventDefault();
@@ -122,7 +123,7 @@
     const TICKS = 10; // 4 sekunder ind, 6 sekunder ud
     let pos = 0, tick = 0, timer = null, done = false;
     $("qiTitle").textContent = q.title;
-    $("qiText").textContent = `${q.text} ${q.history}`;
+    $("qiText").innerHTML = `<span>${esc(q.text)}</span> <span>${esc(q.history)}</span>`;
     $("qiLimit").textContent = q.limit;
     $("qiLinks").innerHTML = badge(q.evidence) + links(q);
     const draw = () => {
@@ -163,11 +164,11 @@
     $("mentorGrid").innerHTML = d.mentors.map(mentorCard).join("");
     d.mentors.forEach(m => {
       const box = document.querySelector(`[data-task="${m.id}"]`);
-      notes({ name: "mentor_" + m.id, title: `Min opgave – ${m.name}`, fields: m.fields, form: box.querySelector("form"), status: box.querySelector(".status"), list: box.querySelector(".entries") });
+      notes({ name: "mentor_" + m.id, title: `Min opgave: ${m.name}`, fields: m.fields, form: box.querySelector("form"), status: box.querySelector(".status"), list: box.querySelector(".entries") });
     });
     $("driveGrid").innerHTML = d.drive.map(toolCard).join("");
     const jar = d.cookie_jar;
-    $("jarIntro").innerHTML = `<div class="meta-row"><span>${esc(jar.by)}</span>${badge(jar.evidence)}</div><h3>${esc(jar.title)}</h3><p>${esc(jar.text)} ${esc(jar.limit)}</p><div class="links">${links(jar)}</div>`;
+    $("jarIntro").innerHTML = `<div class="meta-row"><span>${esc(jar.by)}</span>${badge(jar.evidence)}</div><h3>${esc(jar.title)}</h3><p><span>${esc(jar.text)}</span> <span>${esc(jar.limit)}</span></p><div class="links">${links(jar)}</div>`;
     $("parkTime").value = read("park_time", "17:00");
     $("parkTime").addEventListener("change", ev => write("park_time", ev.target.value));
     shortList({ name: "parked", form: "parkForm", input: "parkText", list: "parkList", status: "parkStatus", remove: "Færdig med den",

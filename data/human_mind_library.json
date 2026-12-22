@@ -3,25 +3,100 @@
   "updated_at": "2026-12-21T00:18:00Z",
   "safety_notice": "Educational material only. Not medical care, psychotherapy, diagnosis, or crisis intervention. Never stop prescribed medication without consulting a qualified clinician.",
   "evidence_levels": [
-    { "code": "A", "label_en": "Strong scientific evidence", "label_tr": "Güçlü bilimsel kanıt", "label_da": "Stærk videnskabelig evidens" },
-    { "code": "B", "label_en": "Promising / developing evidence", "label_tr": "Gelişmekte olan umut verici kanıt", "label_da": "Lovende / udviklende evidens" },
-    { "code": "C", "label_en": "Traditional philosophical practice", "label_tr": "Geleneksel felsefi uygulama", "label_da": "Traditionel filosofisk praksis" },
-    { "code": "D", "label_en": "Historical or spiritual teaching", "label_tr": "Tarihsel veya manevi öğreti", "label_da": "Historisk eller spirituel lære" },
-    { "code": "E", "label_en": "Personal development exercise", "label_tr": "Kişisel gelişim egzersizi", "label_da": "Personlig udviklingsøvelse" }
+    {
+      "code": "A",
+      "label_en": "Strong scientific evidence",
+      "label_tr": "Güçlü bilimsel kanıt",
+      "label_da": "Stærk videnskabelig evidens"
+    },
+    {
+      "code": "B",
+      "label_en": "Promising / developing evidence",
+      "label_tr": "Gelişmekte olan umut verici kanıt",
+      "label_da": "Lovende / udviklende evidens"
+    },
+    {
+      "code": "C",
+      "label_en": "Traditional philosophical practice",
+      "label_tr": "Geleneksel felsefi uygulama",
+      "label_da": "Traditionel filosofisk praksis"
+    },
+    {
+      "code": "D",
+      "label_en": "Historical or spiritual teaching",
+      "label_tr": "Tarihsel veya manevi öğreti",
+      "label_da": "Historisk eller spirituel lære"
+    },
+    {
+      "code": "E",
+      "label_en": "Personal development exercise",
+      "label_tr": "Kişisel gelişim egzersizi",
+      "label_da": "Personlig udviklingsøvelse"
+    }
   ],
   "pillars": [
-    { "id": "mental-training", "en": "Mental Training", "tr": "Zihinsel Antrenman", "da": "Mental træning" },
-    { "id": "psychological-wellbeing", "en": "Psychological Well-being", "tr": "Psikolojik İyi Oluş", "da": "Psykologisk trivsel" },
-    { "id": "mindfulness", "en": "Mindfulness & Meditation", "tr": "Farkındalık ve Meditasyon", "da": "Mindfulness og meditation" },
-    { "id": "philosophy", "en": "Philosophy & Wisdom", "tr": "Felsefe ve Bilgelik", "da": "Filosofi og visdom" },
-    { "id": "discipline", "en": "Discipline & Self-Mastery", "tr": "Disiplin ve Öz-Hakimiyet", "da": "Disciplin og selvmestring" },
-    { "id": "human-potential", "en": "Human Potential & Growth", "tr": "İnsan Potansiyeli ve Gelişim", "da": "Menneskeligt potentiale og udvikling" }
+    {
+      "id": "mental-training",
+      "en": "Mental Training",
+      "tr": "Zihinsel Antrenman",
+      "da": "Mental træning"
+    },
+    {
+      "id": "psychological-wellbeing",
+      "en": "Psychological Well-being",
+      "tr": "Psikolojik İyi Oluş",
+      "da": "Psykologisk trivsel"
+    },
+    {
+      "id": "mindfulness",
+      "en": "Mindfulness & Meditation",
+      "tr": "Farkındalık ve Meditasyon",
+      "da": "Mindfulness og meditation"
+    },
+    {
+      "id": "philosophy",
+      "en": "Philosophy & Wisdom",
+      "tr": "Felsefe ve Bilgelik",
+      "da": "Filosofi og visdom"
+    },
+    {
+      "id": "discipline",
+      "en": "Discipline & Self-Mastery",
+      "tr": "Disiplin ve Öz-Hakimiyet",
+      "da": "Disciplin og selvmestring"
+    },
+    {
+      "id": "human-potential",
+      "en": "Human Potential & Growth",
+      "tr": "İnsan Potansiyeli ve Gelişim",
+      "da": "Menneskeligt potentiale og udvikling"
+    }
   ],
   "traditions": [
-    { "id": "ancient-philosophy", "en": "Ancient Philosophy", "tr": "Antik Felsefe", "da": "Antik filosofi" },
-    { "id": "eastern-wisdom", "en": "Eastern Wisdom & Meditation", "tr": "Doğu Bilgeliği ve Meditasyon", "da": "Østlig visdom og meditation" },
-    { "id": "modern-psychology", "en": "Psychology & Mental Science", "tr": "Psikoloji ve Zihin Bilimi", "da": "Psykologi og mental videnskab" },
-    { "id": "martial-arts", "en": "Martial Arts & Mental Discipline", "tr": "Dövüş Sanatları ve Zihinsel Disiplin", "da": "Kampsport og mental disciplin" }
+    {
+      "id": "ancient-philosophy",
+      "en": "Ancient Philosophy",
+      "tr": "Antik Felsefe",
+      "da": "Antik filosofi"
+    },
+    {
+      "id": "eastern-wisdom",
+      "en": "Eastern Wisdom & Meditation",
+      "tr": "Doğu Bilgeliği ve Meditasyon",
+      "da": "Østlig visdom og meditation"
+    },
+    {
+      "id": "modern-psychology",
+      "en": "Psychology & Mental Science",
+      "tr": "Psikoloji ve Zihin Bilimi",
+      "da": "Psykologi og mental videnskab"
+    },
+    {
+      "id": "martial-arts",
+      "en": "Martial Arts & Mental Discipline",
+      "tr": "Dövüş Sanatları ve Zihinsel Disiplin",
+      "da": "Kampsport og mental disciplin"
+    }
   ],
   "minds": [
     {
@@ -40,7 +115,11 @@
       "science_note_tr": "Modern bilişsel terapiler, olaylara otomatik tepki vermek yerine yorumları inceleme fikrinde Stoacılıkla benzerlik taşır.",
       "limitation_en": "Philosophical reflection is not a substitute for clinical treatment of severe depression or trauma.",
       "limitation_tr": "Felsefi öz-yansıtma, ağır depresyon veya travma için klinik tedavinin yerine geçmez.",
-      "source_url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+      "source_url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "summary_da": "Romersk kejser, hvis private optegnelser (Meditationer) er øvelser i stoisk selvransagelse, pligt og roligt overblik under pres.",
+      "practice_da": "Slut dagen med at skrive én ting, du håndterede godt, og én reaktion, du kan gøre blødere i morgen.",
+      "science_note_da": "Moderne kognitive terapier deler et stoisk tema: at undersøge sin fortolkning i stedet for at reagere automatisk på begivenheder.",
+      "limitation_da": "Filosofisk refleksion kan ikke erstatte behandling af svær depression eller traumer."
     },
     {
       "id": "epictetus",
@@ -58,7 +137,11 @@
       "science_note_tr": "Psikolojideki kontrol odağı ve problem odaklı başa çıkma araştırmalarıyla kavramsal olarak örtüşür.",
       "limitation_en": "Should never be used to blame individuals for systemic hardship or trauma outside their control.",
       "limitation_tr": "İnsanların kontrolü dışındaki zorluklar için kendilerini suçlamasına yol açmamalıdır.",
-      "source_url": "https://plato.stanford.edu/entries/epictetus/"
+      "source_url": "https://plato.stanford.edu/entries/epictetus/",
+      "summary_da": "Tidligere slave og filosof, der lærte sine elever at skelne mellem det, vi selv styrer (vurderinger og valg), og det, vi ikke styrer.",
+      "practice_da": "Tegn to kolonner, når du er stresset: ”Det styrer jeg” og ”Det styrer jeg ikke”. Brug kun din energi på den første.",
+      "science_note_da": "Ligger tæt på psykologisk forskning i kontrolopfattelse og problemfokuseret mestring.",
+      "limitation_da": "Må aldrig bruges til at give mennesker skylden for vilkår eller traumer, de ikke har haft kontrol over."
     },
     {
       "id": "seneca",
@@ -76,7 +159,11 @@
       "science_note_tr": "Dürtüsel tepkileri geciktirmek duygu düzenlemeyi destekler ve çatışmaları azaltır.",
       "limitation_en": "Historical context matters; Seneca's letters reflect elite Roman life and should be read critically.",
       "limitation_tr": "Tarihsel bağlam önemlidir; mektuplar dönemin seçkin Roma koşullarını yansıtır.",
-      "source_url": "https://plato.stanford.edu/entries/seneca/"
+      "source_url": "https://plato.stanford.edu/entries/seneca/",
+      "summary_da": "Romersk stoiker og essayist, der skrev meget om sorg, vrede, livets korthed og fatning.",
+      "practice_da": "Hold en pause, før du svarer i vrede. Sæt ord på det, der udløste den, og vent med svaret, til kroppen er faldet til ro.",
+      "science_note_da": "At udsætte impulsive svar støtter følelsesregulering og dæmper optrapning i konflikter.",
+      "limitation_da": "Læs ham i sin historiske sammenhæng: Brevene afspejler den romerske overklasses liv."
     },
     {
       "id": "socrates",
@@ -94,7 +181,11 @@
       "science_note_tr": "Sokratik sorgulama, kanıta dayalı Bilişsel Davranışçı Terapi'de (BDT) yapılandırılmış bir teknik olarak kullanılır.",
       "limitation_en": "Over-analyzing can worsen rumination if not paired with action or grounding.",
       "limitation_tr": "Aşırı analiz, eylem veya şimdiki ana dönüşle dengelenmezse ruminasyonu artırabilir.",
-      "source_url": "https://plato.stanford.edu/entries/socrates/"
+      "source_url": "https://plato.stanford.edu/entries/socrates/",
+      "summary_da": "Filosof fra det klassiske Athen, kendt for vedholdende spørgsmål, der afdækker skjulte antagelser og giver selvindsigt.",
+      "practice_da": "Spørg dig selv: ”Hvad taler for den tanke, og hvilken anden forklaring findes der?”",
+      "science_note_da": "Sokratisk udspørgning bruges bredt som struktureret teknik i evidensbaseret kognitiv adfærdsterapi.",
+      "limitation_da": "For meget analyse kan forværre grubleri, hvis den ikke følges af handling eller jordforbindelse."
     },
     {
       "id": "aristotle",
@@ -112,7 +203,11 @@
       "science_note_tr": "Tekrarlanan bağlam ipuçlarının zamanla kalıcı alışkanlıklar oluşturduğunu gösteren davranış bilimiyle uyumludur.",
       "limitation_en": "Aristotle's ancient social views on hierarchy are rejected by modern ethics; focus on his virtue framework.",
       "limitation_tr": "Antik dönemdeki toplumsal hiyerarşi görüşleri günümüzde geçersizdir; erdem ve alışkanlık çerçevesi esas alınır.",
-      "source_url": "https://plato.stanford.edu/entries/aristotle/"
+      "source_url": "https://plato.stanford.edu/entries/aristotle/",
+      "summary_da": "Beskrev eudaimonia – det gode, blomstrende liv – som resultatet af opøvede vaner, god dømmekraft (fronesis) og fællesskab.",
+      "practice_da": "Byg én beskeden daglig vane omkring en klar værdi, fx tålmodighed, ærlighed eller nysgerrighed, frem for at jagte det perfekte.",
+      "science_note_da": "Går igen i adfærdsforskning, der viser, at gentagelse i samme sammenhæng gør vaner automatiske over tid.",
+      "limitation_da": "Aristoteles' syn på samfundets hierarkier afvises af moderne etik. Hold dig til hans tanker om dyd."
     },
     {
       "id": "laozi",
@@ -130,7 +225,11 @@
       "science_note_tr": "Ampirik bir klinik yöntemden ziyade felsefi ve manevi bir gelenektir.",
       "limitation_en": "Avoid misreading wu wei as passive neglect of real responsibilities.",
       "limitation_tr": "Wu wei kavramı, gerçek sorumluluklardan kaçınma veya pasiflik olarak yorumlanmamalıdır.",
-      "source_url": "https://plato.stanford.edu/entries/laozi/"
+      "source_url": "https://plato.stanford.edu/entries/laozi/",
+      "summary_da": "Regnes traditionelt for forfatter til Daodejing, der handler om ydmyghed, enkelhed og at handle uden at tvinge (wu wei).",
+      "practice_da": "Læg mærke til, hvor du skaber unødig spænding ved at presse et resultat igennem, og forenkl én aftale i denne uge.",
+      "science_note_da": "En filosofisk og åndelig tradition, ikke en empirisk klinisk metode.",
+      "limitation_da": "Wu wei betyder ikke, at man skal forsømme sit ansvar."
     },
     {
       "id": "zhuangzi",
@@ -148,7 +247,11 @@
       "science_note_tr": "Bilişsel esneklik, psikolojide stres adaptasyonunu destekleyen koruyucu bir etken olarak ayrıca incelenir.",
       "limitation_en": "A philosophical lens rather than a psychological intervention.",
       "limitation_tr": "Psikolojik bir müdahale değil, felsefi bir bakış açısıdır.",
-      "source_url": "https://plato.stanford.edu/entries/zhuangzi/"
+      "source_url": "https://plato.stanford.edu/entries/zhuangzi/",
+      "summary_da": "Klassisk daoistisk tænker, der brugte humor og paradokser til at løsne fastlåste synsvinkler.",
+      "practice_da": "Sidder du fast i en uenighed, så prøv at beskrive situationen fra den andens side.",
+      "science_note_da": "Kognitiv fleksibilitet undersøges i psykologien som en beskyttende faktor ved stress.",
+      "limitation_da": "Et filosofisk blik, ikke en psykologisk behandling."
     },
     {
       "id": "confucius",
@@ -166,7 +269,11 @@
       "science_note_tr": "Modern iyi oluş araştırmaları destekleyici sosyal ilişkileri ruh sağlığıyla tutarlı biçimde ilişkilendirir.",
       "limitation_en": "Historical hierarchy norms must be distinguished from universal ethical respect.",
       "limitation_tr": "Tarihsel hiyerarşi normları evrensel etik saygıdan ayırt edilmelidir.",
-      "source_url": "https://plato.stanford.edu/entries/confucius/"
+      "source_url": "https://plato.stanford.edu/entries/confucius/",
+      "summary_da": "Lagde vægt på livslang dannelse, respekt, etisk adfærd og ansvar i relationer og samfund.",
+      "practice_da": "Vælg én relation i dag, og øv dig i at lytte opmærksomt og respektfuldt uden at afbryde.",
+      "science_note_da": "Nyere trivselsforskning finder igen og igen en sammenhæng mellem støttende relationer og mental sundhed.",
+      "limitation_da": "Datidens hierarkiske normer skal holdes adskilt fra almen etisk respekt."
     },
     {
       "id": "gautama-buddha",
@@ -184,7 +291,11 @@
       "science_note_tr": "Farkındalığın seküler uyarlamaları (MBSR, MBCT), dini Budizmden ayrı olarak güçlü klinik araştırma desteğine sahiptir.",
       "limitation_en": "Meditation can occasionally intensify distress in trauma survivors; gentle guidance and clinical care matter.",
       "limitation_tr": "Meditasyon bazı travma öyküsü olan kişilerde rahatsızlığı artırabilir; nazik yaklaşım ve klinik destek önemlidir.",
-      "source_url": "https://plato.stanford.edu/entries/buddha/"
+      "source_url": "https://plato.stanford.edu/entries/buddha/",
+      "summary_da": "Historisk lærer, hvis tidlige taler udforsker opmærksomhed, medfølelse, forgængelighed og lidelsens årsager.",
+      "practice_da": "Iagttag en behagelig eller ubehagelig følelse i 30 sekunder uden at holde fast i den eller skubbe den væk.",
+      "science_note_da": "Verdslige former for mindfulness (fx MBSR og MBCT) har betydelig klinisk forskning bag sig, adskilt fra buddhismen som religion.",
+      "limitation_da": "Meditation kan i nogle tilfælde forstærke ubehag hos mennesker med traumer. Nænsom vejledning og behandling er vigtig."
     },
     {
       "id": "thich-nhat-hanh",
@@ -202,7 +313,11 @@
       "science_note_tr": "Yavaş ve zorlamasız nefes, psikofizyolojide incelenen parasempatik sakinleşme mekanizmasını destekler.",
       "limitation_en": "Spiritual practice rather than clinical therapy.",
       "limitation_tr": "Klinik terapi değil, manevi ve gündelik farkındalık uygulamasıdır.",
-      "source_url": "https://www.britannica.com/biography/Thich-Nhat-Hanh"
+      "source_url": "https://www.britannica.com/biography/Thich-Nhat-Hanh",
+      "summary_da": "Vietnamesisk zenmester, der gjorde bevidst vejrtrækning, gående meditation og medfølende lytning tilgængelig i hele verden.",
+      "practice_da": "Tag tre langsomme, naturlige åndedrag, og mærk luften komme ind og gå ud igen.",
+      "science_note_da": "Langsom, uanstrengt vejrtrækning aktiverer beroligende parasympatiske mekanismer, som undersøges i psykofysiologien.",
+      "limitation_da": "Åndelig praksis, ikke klinisk terapi."
     },
     {
       "id": "viktor-frankl",
@@ -220,7 +335,11 @@
       "science_note_tr": "Yaşamda anlam araştırmaları dayanıklılıkla olumlu ilişkiler gösterir; logoterapi için kanıtlar gelişmektedir.",
       "limitation_en": "Never suggest meaning alone removes clinical mental illness or biological vulnerability.",
       "limitation_tr": "Anlam duygusunun klinik ruhsal hastalıkları tek başına ortadan kaldıracağı iddia edilemez.",
-      "source_url": "https://www.britannica.com/biography/Viktor-Frankl"
+      "source_url": "https://www.britannica.com/biography/Viktor-Frankl",
+      "summary_da": "Østrigsk psykiater og Holocaust-overlever, der udviklede logoterapien med vægt på mening og personligt ansvar.",
+      "practice_da": "Skriv ét meningsfuldt ansvar eller én skabende handling ned, som betyder noget for dig i denne uge.",
+      "science_note_da": "Oplevelsen af mening hænger i forskningen positivt sammen med robusthed. Evidensen for selve logoterapien er stadig under udvikling.",
+      "limitation_da": "Mening alene fjerner ikke psykisk sygdom eller biologisk sårbarhed."
     },
     {
       "id": "aaron-beck",
@@ -238,7 +357,11 @@
       "science_note_tr": "BDT; depresyon, anksiyete ve uykusuzlukta yüzlerce randomize kontrollü çalışmayla güçlü bilimsel kanıta sahiptir.",
       "limitation_en": "Self-help worksheets support learning but do not replace individualized therapy when needed.",
       "limitation_tr": "Kendi kendine egzersizler öğrenmeyi destekler ancak gerektiğinde profesyonel terapinin yerini almaz.",
-      "source_url": "https://www.apa.org/ptsd-guideline/patients-and-families/cognitive-behavioral"
+      "source_url": "https://www.apa.org/ptsd-guideline/patients-and-families/cognitive-behavioral",
+      "summary_da": "Psykiater og grundlægger af kognitiv adfærdsterapi (KAT), som viste, hvordan automatiske tanker påvirker humør og adfærd.",
+      "practice_da": "Fang en automatisk tanke, undersøg, hvad der taler for og imod den, og formulér et mere balanceret alternativ.",
+      "science_note_da": "KAT har stærk videnskabelig evidens fra hundredvis af lodtrækningsforsøg ved depression, angst og søvnløshed.",
+      "limitation_da": "Selvhjælpsark støtter læring, men erstatter ikke individuel terapi, når der er brug for den."
     },
     {
       "id": "jon-kabat-zinn",
@@ -256,7 +379,11 @@
       "science_note_tr": "Sistematik derlemeler, MBSR'nin birçok katılımcıda stres, kaygı ve ruminasyonu azaltmada orta düzeyde güçlü kanıt sunduğunu gösterir.",
       "limitation_en": "Not a standalone cure for severe psychiatric conditions.",
       "limitation_tr": "Ağır psikiyatrik durumlar için tek başına bir tedavi değildir.",
-      "source_url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety"
+      "source_url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "summary_da": "Molekylærbiolog, der skabte MBSR i 1979 og bragte verdslig mindfulness ind i sundhedsvæsenet og stresshåndtering.",
+      "practice_da": "Prøv fem minutters siddende opmærksomhed, og vend blidt tilbage til vejrtrækningen, hver gang tankerne vandrer.",
+      "science_note_da": "Systematiske oversigter viser moderat evidens for, at MBSR mindsker stress, angst og grubleri hos mange deltagere.",
+      "limitation_da": "Ikke en selvstændig kur mod svære psykiatriske lidelser."
     },
     {
       "id": "daniel-kahneman",
@@ -274,7 +401,11 @@
       "science_note_tr": "Davranışsal ekonomi ve karar verme biliminin temel araştırmaları arasında yer alır.",
       "limitation_en": "Some individual priming studies cited in popular summaries later faced replication debate.",
       "limitation_tr": "Popüler özetlerde geçen bazı tekil hazırlama (priming) çalışmaları daha sonra tekrarlama tartışmalarına konu olmuştur.",
-      "source_url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
+      "source_url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+      "summary_da": "Psykolog og nobelpristager, der kortlagde hurtig, intuitiv vurdering (system 1) og langsommere, analytisk tænkning (system 2).",
+      "practice_da": "Hold en pause før et vigtigt valg, tjek for bekræftelsesbias, og bed om ét synspunkt, der taler imod.",
+      "science_note_da": "Grundlæggende forskning i adfærdsøkonomi, vurdering og beslutningstagning.",
+      "limitation_da": "Nogle af de priming-studier, der nævnes i populære gengivelser, har siden vist sig svære at gentage."
     },
     {
       "id": "mihaly-csikszentmihalyi",
@@ -292,7 +423,11 @@
       "science_note_tr": "Motivasyon ve performans psikolojisinde geniş destek görür; ölçüm yöntemleri değişkenlik gösterebilir.",
       "limitation_en": "Flow is a state of engagement, not a substitute for rest or recovery.",
       "limitation_tr": "Akış bir odaklanma halidir; dinlenme ve toparlanmanın yerine geçmez.",
-      "source_url": "https://www.britannica.com/biography/Mihaly-Csikszentmihalyi"
+      "source_url": "https://www.britannica.com/biography/Mihaly-Csikszentmihalyi",
+      "summary_da": "Psykolog, der studerede ”flow” – den dybe koncentration, der opstår, når en opgaves sværhedsgrad passer til ens evner.",
+      "practice_da": "Slå notifikationer fra i 25 minutter, og vælg én opgave, der ligger lidt over dit komfortniveau.",
+      "science_note_da": "Bredt understøttet i motivations- og præstationspsykologi, selv om målemetoderne varierer.",
+      "limitation_da": "Flow er en tilstand af engagement, ikke en erstatning for hvile og restitution."
     },
     {
       "id": "jigoro-kano",
@@ -310,7 +445,11 @@
       "science_note_tr": "Geleneksel dövüş sanatları felsefesidir; düzenli fiziksel aktivite genel ruh sağlığını destekler.",
       "limitation_en": "Martial arts training is not clinical psychotherapy.",
       "limitation_tr": "Dövüş sanatları eğitimi klinik psikoterapinin yerine geçmez.",
-      "source_url": "https://www.britannica.com/biography/Kano-Jigoro"
+      "source_url": "https://www.britannica.com/biography/Kano-Jigoro",
+      "summary_da": "Grundlægger af judo, der byggede træningen på størst mulig effekt med mindst mulig kraft og på fælles gavn.",
+      "practice_da": "Spørg dig selv, hvor du i dag spilder nervøs energi på modstand, og vælg en roligere og mere direkte handling.",
+      "science_note_da": "Traditionel kampsportsfilosofi. Fysisk aktivitet støtter generelt den mentale sundhed.",
+      "limitation_da": "Kampsportstræning er ikke psykoterapi."
     },
     {
       "id": "gichin-funakoshi",
@@ -328,7 +467,11 @@
       "science_note_tr": "Süreklilik, alışkanlık edinimini ve zihinsel öz-düzenlemeyi destekler.",
       "limitation_en": "Philosophical ethic rather than medical care.",
       "limitation_tr": "Tıbbi bir tedavi değil, felsefi bir yaşam etiğidir.",
-      "source_url": "https://www.britannica.com/biography/Funakoshi-Gichin"
+      "source_url": "https://www.britannica.com/biography/Funakoshi-Gichin",
+      "summary_da": "Grundlægger af shotokan-karate, der satte karakter, høflighed, selvkontrol og vedholdenhed over aggression.",
+      "practice_da": "Giv det 10 rolige minutters fast øvelse om dagen frem for sjældne, voldsomme udbrud.",
+      "science_note_da": "Regelmæssighed støtter vanedannelse og selvregulering, både fysisk og mentalt.",
+      "limitation_da": "En filosofisk etik, ikke sundhedsbehandling."
     },
     {
       "id": "bruce-lee",
@@ -346,7 +489,11 @@
       "science_note_tr": "Beceri kazanımında uyum sağlama ve bilinçli pratik ilkelerini yansıtır.",
       "limitation_en": "Do not romanticize combat; focus on self-discipline and curiosity.",
       "limitation_tr": "Çatışmayı romantize etmeyin; öz-disiplin ve meraka odaklanın.",
-      "source_url": "https://www.britannica.com/biography/Bruce-Lee"
+      "source_url": "https://www.britannica.com/biography/Bruce-Lee",
+      "summary_da": "Kampsportsudøver og tænker, der talte for selvudfoldelse, opgør med stive dogmer og løbende tilpasning.",
+      "practice_da": "Behold én nyttig vane, slip én unyttig, og form din egen måde at lære på.",
+      "science_note_da": "Afspejler principper om tilpasning og bevidst øvelse i tilegnelsen af færdigheder.",
+      "limitation_da": "Romantisér ikke kamp. Hold fokus på selvdisciplin og nysgerrighed."
     }
   ],
   "exercises": [
@@ -362,7 +509,10 @@
       "steps_tr": "Rahatça oturun. Derinliği zorlamadan doğal nefes alın. Havanın burun deliklerinde veya göğsünüzde yarattığı hissi fark edin. Bir düşünce belirdiğinde nazikçe fark edip nefese dönün.",
       "limit_en": "Stop if focusing on breath increases dizziness or anxiety; switch to noticing sounds or feet on the floor.",
       "limit_tr": "Nefese odaklanmak baş dönmesi veya kaygıyı artırırsa durun; ayaklarınızın yere temasını veya sesleri fark etmeye geçin.",
-      "source_url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety"
+      "source_url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "title_da": "3 minutters blid opmærksomhed på vejrtrækningen",
+      "steps_da": "Sæt dig godt til rette. Træk vejret naturligt uden at gøre det dybere. Mærk luften ved næseborene eller i brystet. Hver gang en tanke dukker op, så sig stille ”tænker”, og vend tilbage til vejrtrækningen.",
+      "limit_da": "Stop, hvis fokus på vejrtrækningen giver svimmelhed eller uro. Lyt i stedet til lydene omkring dig, eller mærk fødderne mod gulvet."
     },
     {
       "id": "thought-check",
@@ -376,7 +526,10 @@
       "steps_tr": "Stresli olayı, otomatik düşünceyi, onu destekleyen ve çürüten gerçekleri ve tek bir dengeli alternatif cümleyi yazın.",
       "limit_en": "Educational self-reflection only; seek a licensed therapist for persistent severe distress.",
       "limit_tr": "Yalnızca eğitsel öz-yansıtmadır; süren ağır sıkıntılarda uzman desteği alın.",
-      "source_url": "https://www.apa.org/ptsd-guideline/patients-and-families/cognitive-behavioral"
+      "source_url": "https://www.apa.org/ptsd-guideline/patients-and-families/cognitive-behavioral",
+      "title_da": "Tjek en automatisk tanke",
+      "steps_da": "Skriv den stressende situation, den automatiske tanke, fakta der taler for den, fakta der taler imod den, og én mere balanceret sætning.",
+      "limit_da": "Kun til læring og selvrefleksion. Søg en autoriseret behandler ved vedvarende, alvorlig mistrivsel."
     },
     {
       "id": "single-task-focus",
@@ -390,7 +543,10 @@
       "steps_tr": "Somut tek bir görev seçin. Acil olmayan bildirimleri kapatın. Aşağıdaki zamanlayıcıyı başlatın. Süre bitince ekrandan uzak 5 dakika ara verin.",
       "limit_en": "Adjust duration shorter if fatigued; focus training is not an endurance contest.",
       "limit_tr": "Yorgunsanız süreyi kısaltın; odaklanma bir dayanıklılık yarışı değildir.",
-      "source_url": "https://www.britannica.com/biography/Mihaly-Csikszentmihalyi"
+      "source_url": "https://www.britannica.com/biography/Mihaly-Csikszentmihalyi",
+      "title_da": "25 minutter med én opgave",
+      "steps_da": "Vælg én konkret opgave. Slå notifikationer fra, der ikke haster. Start timeren herunder. Hold bagefter fem minutters pause væk fra skærmen.",
+      "limit_da": "Gør det kortere, hvis du er træt. Koncentrationstræning er ikke en udholdenhedskonkurrence."
     },
     {
       "id": "evening-pmr",
@@ -404,24 +560,129 @@
       "steps_tr": "Omuzlardan eller ve ayaklara ilerleyin. Gerginliği nazikçe fark edin, yumuşakça nefes verin ve kasları zorlamadan gevşemeye bırakın.",
       "limit_en": "Skip any area with injury or pain; keep tension gentle.",
       "limit_tr": "Ağrı veya sakatlık olan bölgeleri atlayın; gerginliği daima hafif tutun.",
-      "source_url": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know"
+      "source_url": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know",
+      "title_da": "Progressiv muskelafspænding (blid)",
+      "steps_da": "Gå fra skuldrene ned til hænder og fødder. Læg blidt mærke til spændinger, ånd blødt ud, og lad hver muskelgruppe hvile uden at anstrenge dig eller gøre ondt.",
+      "limit_da": "Spring områder med skader eller smerter over, og hold spændingen let."
     }
   ],
   "journeys": [
-    { "id": "7-days-mindfulness", "days": 7, "title_en": "7 Days of Mindfulness", "title_tr": "7 Günlük Farkındalık", "desc_en": "Gentle daily awareness habits for beginners (breath, walking, listening).", "desc_tr": "Yeni başlayanlar için nefes, yürüyüş ve dinleme odaklı nazik farkındalık adımları." },
-    { "id": "14-days-focus", "days": 14, "title_en": "14 Days of Better Concentration", "title_tr": "14 Günlük Odaklanma", "desc_en": "Practical attention hygiene, distraction limits, and single-task blocks.", "desc_tr": "Pratik dikkat hijyeni, bildirim sınırlandırması ve tek görev blokları." },
-    { "id": "21-days-reflection", "days": 21, "title_en": "21 Days of Self-Reflection", "title_tr": "21 Günlük Öz-Yansıtma", "desc_en": "Evening prompts exploring values, gratitude, and calm perspective.", "desc_tr": "Değerler, şükran ve sakin bakış açısını keşfeden akşam soruları." },
-    { "id": "intro-stoicism", "days": 7, "title_en": "Introduction to Stoicism", "title_tr": "Stoacılığa Giriş", "desc_en": "Control, acceptance, and steady character inspired by Epictetus, Seneca & Marcus Aurelius.", "desc_tr": "Epiktetos, Seneca ve Marcus Aurelius'tan kontrol, kabullenme ve karakter dersleri." },
-    { "id": "intro-meditation", "days": 10, "title_en": "Introduction to Meditation", "title_tr": "Meditasyona Giriş", "desc_en": "Accessible secular sitting and body-awareness basics with safety boundaries.", "desc_tr": "Güvenli sınırlarıyla erişilebilir seküler oturma ve beden farkındalığı temelleri." },
-    { "id": "martial-discipline", "days": 7, "title_en": "Mental Discipline Through Martial Arts", "title_tr": "Dövüş Sanatlarıyla Zihinsel Disiplin", "desc_en": "Patience, humility, efficiency, and consistency drawn from Kano, Funakoshi & Lee.", "desc_tr": "Kano, Funakoshi ve Lee'den sabır, tevazu, verimlilik ve süreklilik ilkeleri." },
-    { "id": "understanding-thoughts", "days": 7, "title_en": "Understanding Your Thoughts", "title_tr": "Düşüncelerini Anlamak", "desc_en": "Educational introduction to cognitive biases and CBT thought observation.", "desc_tr": "Bilişsel yanlılıklar ve BDT düşünce gözlemine eğitsel giriş." },
-    { "id": "healthy-habits", "days": 14, "title_en": "Building Healthy Habits", "title_tr": "Sağlıklı Alışkanlıklar Kurmak", "desc_en": "Small, sustainable routines grounded in Aristotle and modern behavioral science.", "desc_tr": "Aristoteles ve modern davranış bilimine dayalı küçük, sürdürülebilir rutinler." }
+    {
+      "id": "7-days-mindfulness",
+      "days": 7,
+      "title_en": "7 Days of Mindfulness",
+      "title_tr": "7 Günlük Farkındalık",
+      "desc_en": "Gentle daily awareness habits for beginners (breath, walking, listening).",
+      "desc_tr": "Yeni başlayanlar için nefes, yürüyüş ve dinleme odaklı nazik farkındalık adımları.",
+      "title_da": "7 dage med mindfulness",
+      "desc_da": "Blide daglige vaner for begyndere: vejrtrækning, gang og lytning."
+    },
+    {
+      "id": "14-days-focus",
+      "days": 14,
+      "title_en": "14 Days of Better Concentration",
+      "title_tr": "14 Günlük Odaklanma",
+      "desc_en": "Practical attention hygiene, distraction limits, and single-task blocks.",
+      "desc_tr": "Pratik dikkat hijyeni, bildirim sınırlandırması ve tek görev blokları.",
+      "title_da": "14 dage med bedre koncentration",
+      "desc_da": "Praktisk opmærksomhedshygiejne, færre afbrydelser og blokke med én opgave ad gangen."
+    },
+    {
+      "id": "21-days-reflection",
+      "days": 21,
+      "title_en": "21 Days of Self-Reflection",
+      "title_tr": "21 Günlük Öz-Yansıtma",
+      "desc_en": "Evening prompts exploring values, gratitude, and calm perspective.",
+      "desc_tr": "Değerler, şükran ve sakin bakış açısını keşfeden akşam soruları.",
+      "title_da": "21 dage med selvrefleksion",
+      "desc_da": "Aftenspørgsmål om værdier, taknemmelighed og ro i perspektivet."
+    },
+    {
+      "id": "intro-stoicism",
+      "days": 7,
+      "title_en": "Introduction to Stoicism",
+      "title_tr": "Stoacılığa Giriş",
+      "desc_en": "Control, acceptance, and steady character inspired by Epictetus, Seneca & Marcus Aurelius.",
+      "desc_tr": "Epiktetos, Seneca ve Marcus Aurelius'tan kontrol, kabullenme ve karakter dersleri.",
+      "title_da": "Introduktion til stoicismen",
+      "desc_da": "Kontrol, accept og fast karakter med inspiration fra Epiktet, Seneca og Marcus Aurelius."
+    },
+    {
+      "id": "intro-meditation",
+      "days": 10,
+      "title_en": "Introduction to Meditation",
+      "title_tr": "Meditasyona Giriş",
+      "desc_en": "Accessible secular sitting and body-awareness basics with safety boundaries.",
+      "desc_tr": "Güvenli sınırlarıyla erişilebilir seküler oturma ve beden farkındalığı temelleri.",
+      "title_da": "Introduktion til meditation",
+      "desc_da": "Verdslig begyndertræning i at sidde stille og mærke kroppen – med tydelige sikkerhedsgrænser."
+    },
+    {
+      "id": "martial-discipline",
+      "days": 7,
+      "title_en": "Mental Discipline Through Martial Arts",
+      "title_tr": "Dövüş Sanatlarıyla Zihinsel Disiplin",
+      "desc_en": "Patience, humility, efficiency, and consistency drawn from Kano, Funakoshi & Lee.",
+      "desc_tr": "Kano, Funakoshi ve Lee'den sabır, tevazu, verimlilik ve süreklilik ilkeleri.",
+      "title_da": "Mental disciplin gennem kampsport",
+      "desc_da": "Tålmodighed, ydmyghed, effektivitet og vedholdenhed efter Kano, Funakoshi og Lee."
+    },
+    {
+      "id": "understanding-thoughts",
+      "days": 7,
+      "title_en": "Understanding Your Thoughts",
+      "title_tr": "Düşüncelerini Anlamak",
+      "desc_en": "Educational introduction to cognitive biases and CBT thought observation.",
+      "desc_tr": "Bilişsel yanlılıklar ve BDT düşünce gözlemine eğitsel giriş.",
+      "title_da": "Forstå dine tanker",
+      "desc_da": "En introduktion til kognitive bias og til at iagttage tanker, som man gør i kognitiv terapi."
+    },
+    {
+      "id": "healthy-habits",
+      "days": 14,
+      "title_en": "Building Healthy Habits",
+      "title_tr": "Sağlıklı Alışkanlıklar Kurmak",
+      "desc_en": "Small, sustainable routines grounded in Aristotle and modern behavioral science.",
+      "desc_tr": "Aristoteles ve modern davranış bilimine dayalı küçük, sürdürülebilir rutinler.",
+      "title_da": "Byg sunde vaner",
+      "desc_da": "Små, holdbare rutiner med afsæt i Aristoteles og moderne adfærdsforskning."
+    }
   ],
   "crisis_support": [
-    { "country": "Türkiye", "service": "Emergency Medical & Crisis", "number": "112", "note": "Immediate emergency assistance nationwide (24/7).", "url": "https://www.saglik.gov.tr/" },
-    { "country": "Denmark", "service": "Emergency / Livslinien", "number": "112 / 70 201 201", "note": "112 for emergencies; Livslinien offers confidential support in Danish.", "url": "https://www.livslinien.dk/" },
-    { "country": "European Union", "service": "Pan-European Emergency", "number": "112", "note": "Works free across all EU member states.", "url": "https://digital-strategy.ec.europa.eu/en/policies/112" },
-    { "country": "United States & Canada", "service": "988 Suicide & Crisis Lifeline", "number": "988", "note": "Free, confidential 24/7 support by call or text.", "url": "https://988lifeline.org/" },
-    { "country": "International", "service": "Find A Helpline Directory", "number": "Country-specific", "note": "Verified free, confidential crisis helplines worldwide.", "url": "https://findahelpline.com/" }
+    {
+      "country": "Türkiye",
+      "service": "Emergency Medical & Crisis",
+      "number": "112",
+      "note": "Immediate emergency assistance nationwide (24/7).",
+      "url": "https://www.saglik.gov.tr/"
+    },
+    {
+      "country": "Denmark",
+      "service": "Emergency / Livslinien",
+      "number": "112 / 70 201 201",
+      "note": "112 for emergencies; Livslinien offers confidential support in Danish.",
+      "url": "https://www.livslinien.dk/"
+    },
+    {
+      "country": "European Union",
+      "service": "Pan-European Emergency",
+      "number": "112",
+      "note": "Works free across all EU member states.",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+    },
+    {
+      "country": "United States & Canada",
+      "service": "988 Suicide & Crisis Lifeline",
+      "number": "988",
+      "note": "Free, confidential 24/7 support by call or text.",
+      "url": "https://988lifeline.org/"
+    },
+    {
+      "country": "International",
+      "service": "Find A Helpline Directory",
+      "number": "Country-specific",
+      "note": "Verified free, confidential crisis helplines worldwide.",
+      "url": "https://findahelpline.com/"
+    }
   ]
 }
