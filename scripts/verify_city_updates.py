@@ -42,7 +42,7 @@ def main():
     last_day = lambda e: (e["dates"] or [e])[-1]["start"][:10]
     upcoming = [e for e in events if last_day(e) >= today]
     social = [e for e in upcoming if set(e["topics"]) & SOCIAL]
-    titles = [(e["title"].casefold(), e["start"]) for e in upcoming]
+    titles = [(e["title"].casefold(), e["start"], e.get("venue")) for e in upcoming]  # two libraries may hold the same event
     city_status = load("status/city.json", {})
 
     sections = {}
