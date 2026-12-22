@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-21T18:16:19Z",
+ "updated_at": "2026-12-22T00:42:13Z",
  "items": [
   {
    "type": "news",
-   "id": "b136fad5cf58",
-   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-   "source_name": "Good News Network",
+   "id": "bad74d8359e6",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T17:40+01:00"
+   "published": "2026-12-21T23:06+01:00"
   },
   {
    "type": "event",
@@ -43,63 +43,6 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-22T10:00+01:00",
-   "end": "2026-12-22T12:00+01:00",
-   "free": null,
-   "topics": [
-    "community",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "5028b7446f97",
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-21T17:36+01:00"
-  },
-  {
-   "type": "event",
-   "id": "kk-bibliotek-c27ac81f1fe7",
-   "title": "Vintersolhverv på Vesterbro Bibliotek",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/musik/vintersolhverv-pa-vesterbro-bibliotek-0",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "city": "København V",
-   "start": "2026-12-21T19:00+01:00",
-   "end": "2026-12-21T21:00+01:00",
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "e20686bb05b5",
-   "title": "Ny Avengers-film slår rekord for billetsalg",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
-   "source_name": "DR Kultur",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "published": "2026-12-21T06:00+01:00"
-  },
-  {
-   "type": "event",
    "id": "frb-bibliotek-49bde712eb98",
    "title": "Højtlæsning for voksne",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2026-12-22",
@@ -116,15 +59,15 @@
   },
   {
    "type": "news",
-   "id": "e9617e2a724b",
-   "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
-   "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-   "source_name": "Good News Network",
+   "id": "ffc0746352c3",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T17:30+01:00"
+   "published": "2026-12-21T22:27+01:00"
   },
   {
    "type": "event",
@@ -145,15 +88,15 @@
   },
   {
    "type": "news",
-   "id": "4d435120d5f9",
-   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
-   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
-   "source_name": "Magasinet KBH",
+   "id": "e20686bb05b5",
+   "title": "Ny Avengers-film slår rekord for billetsalg",
+   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
+   "source_name": "DR Kultur",
    "lang": "da",
    "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-20T14:26+01:00"
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-21T06:00+01:00"
   },
   {
    "type": "event",
@@ -173,25 +116,82 @@
   },
   {
    "type": "news",
-   "id": "9913a1954fe4",
-   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "source_name": "NASA",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T16:00+01:00"
+   "published": "2026-12-21T21:32+01:00"
   },
   {
    "type": "event",
-   "id": "vandrelaug-e0fbcfee11d9",
-   "title": "Motionstur fra Lergravsparken Metro St.",
-   "url": "https://www.dvl.dk/ture/27d3b0e2-7264-506d-b0c6-97af97eafff8/motionstur-fra-lergravsparken-metro-st",
+   "id": "kk-bibliotek-1935c64be362",
+   "title": "Bibliotekarernes badstue II - Litteratur i blodet",
+   "url": "https://bibliotek.kk.dk/sundby-bibliotek/arrangementer/litteratur-og-lyrik/bibliotekarernes-badstue-ii-litteratur-i-blodet",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Sundby Bibliotek",
+   "city": "København S",
+   "start": "2026-12-22T17:00+01:00",
+   "end": "2026-12-22T18:00+01:00",
+   "free": false,
+   "topics": [
+    "culture",
+    "outdoor"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "4d435120d5f9",
+   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
+   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-20T14:26+01:00"
+  },
+  {
+   "type": "event",
+   "id": "drkoncerthuset-2b4349bdaf7c",
+   "title": "Pil",
+   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-26T16:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "36cd25cff6f8",
+   "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T20:30+01:00"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-645954ef4cbb",
+   "title": "Gå dig Glad fra Marmorkirken Metro St.",
+   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-21T10:00+01:00",
+   "start": "2026-12-22T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -215,13 +215,13 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-2b4349bdaf7c",
-   "title": "Pil",
-   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
+   "id": "amagerbio-6045662a7c42",
+   "title": "Den Tid På Året vol: 1",
+   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
+   "source_name": "Amager Bio & BETA",
+   "venue": "Amager Bio",
    "city": "København S",
-   "start": "2026-12-26T16:00+01:00",
+   "start": "2026-12-26T20:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -231,21 +231,21 @@
   },
   {
    "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
+   "id": "b136fad5cf58",
+   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00"
+   "published": "2026-12-21T17:40+01:00"
   },
   {
    "type": "event",
-   "id": "vandrelaug-645954ef4cbb",
-   "title": "Gå dig Glad fra Marmorkirken Metro St.",
-   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
+   "id": "vandrelaug-aaff339d9d2f",
+   "title": "Lange tirsdagsture Furesøen rundt. Holte - Farum - Holte",
+   "url": "https://www.dvl.dk/ture/943a7fb2-97ba-5402-b0a4-fa4360ed5213/lange-tirsdagsture-furesoeen-rundt-holte-farum-holte",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
@@ -273,25 +273,26 @@
   },
   {
    "type": "event",
-   "id": "amagerbio-6045662a7c42",
-   "title": "Den Tid På Året vol: 1",
-   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
-   "source_name": "Amager Bio & BETA",
-   "venue": "Amager Bio",
-   "city": "København S",
-   "start": "2026-12-26T20:00+01:00",
-   "end": null,
+   "id": "hvidovre-bibliotek-110d385edb26",
+   "title": "KreaLørdag",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-26T10:30+01:00",
+   "end": "2026-12-26T15:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
   {
    "type": "news",
-   "id": "add57e10b954",
-   "title": "Study finds the brain knows when its sensory perceptions may be off",
-   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
    "source_name": "MIT News",
    "lang": "en",
    "region": "world",
@@ -330,45 +331,45 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-110d385edb26",
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
-   "free": null,
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
+   "end": null,
+   "free": false,
    "topics": [
-    "family",
-    "workshop"
+    "music"
    ],
    "lang": "da"
   },
   {
    "type": "news",
-   "id": "231503f1f971",
-   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "add57e10b954",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "source_name": "MIT News",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T09:00+01:00"
+   "published": "2026-12-21T11:00+01:00"
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-03108466b34f",
-   "title": "Strikkesalon i Ordrup",
-   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-49",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Ordrup Bibliotek",
-   "city": "Charlottenlund",
-   "start": "2026-12-21T19:00+01:00",
-   "end": "2026-12-21T21:00+01:00",
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-22",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-22T10:00+01:00",
+   "end": "2026-12-22T12:00+01:00",
    "free": null,
    "topics": [
+    "community",
     "workshop"
    ],
    "lang": "da"
@@ -387,13 +388,13 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
    "source_name": "VEGA",
    "venue": "Store VEGA",
    "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
+   "start": "2026-12-29T20:00+01:00",
    "end": null,
    "free": false,
    "topics": [
@@ -403,15 +404,15 @@
   },
   {
    "type": "news",
-   "id": "5da291cb70d6",
-   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-   "source_name": "Good Good Good",
+   "id": "231503f1f971",
+   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-19T14:00+01:00"
+   "published": "2026-12-21T09:00+01:00"
   },
   {
    "type": "news",
@@ -427,15 +428,15 @@
   },
   {
    "type": "news",
-   "id": "40acd16c6383",
-   "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
-   "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
+   "id": "5da291cb70d6",
+   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
    "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-17T21:28+01:00"
+   "published": "2026-12-19T14:00+01:00"
   }
  ]
 }

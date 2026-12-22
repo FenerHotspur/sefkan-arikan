@@ -1,6 +1,90 @@
 {
- "updated_at": "2026-12-21T17:42:14Z",
+ "updated_at": "2026-12-22T00:42:13Z",
  "items": [
+  {
+   "id": "bad74d8359e6",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T23:06+01:00"
+  },
+  {
+   "id": "ffc0746352c3",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T22:27+01:00"
+  },
+  {
+   "id": "23ded68d04fc",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T22:05+01:00"
+  },
+  {
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source": "goodgoodgood",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T21:32+01:00"
+  },
+  {
+   "id": "823db97135de",
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T21:28+01:00"
+  },
+  {
+   "id": "aeb6f128bde2",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T20:56+01:00"
+  },
+  {
+   "id": "36cd25cff6f8",
+   "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-21T20:30+01:00"
+  },
   {
    "id": "b136fad5cf58",
    "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
@@ -48,18 +132,6 @@
    "topic": "city",
    "kind": "city_news",
    "published": "2026-12-21T16:26+01:00"
-  },
-  {
-   "id": "9913a1954fe4",
-   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-21T16:00+01:00"
   },
   {
    "id": "27e8dd8c2398",
@@ -146,18 +218,6 @@
    "published": "2026-12-20T23:08+01:00"
   },
   {
-   "id": "717baa93d3cd",
-   "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
-   "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-20T20:26+01:00"
-  },
-  {
    "id": "4d435120d5f9",
    "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
    "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
@@ -206,30 +266,6 @@
    "published": "2026-12-18T21:58+01:00"
   },
   {
-   "id": "6f4687eb9966",
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-18T21:21+01:00"
-  },
-  {
-   "id": "52ebae2a3a56",
-   "title": "NASA Takes Quantum Communications to Skies",
-   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-18T20:22+01:00"
-  },
-  {
    "id": "62f3be1cf131",
    "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
    "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
@@ -240,18 +276,6 @@
    "topic": "science",
    "kind": "good_news",
    "published": "2026-12-18T19:55+01:00"
-  },
-  {
-   "id": "280f9e69dd10",
-   "title": "Space Station Festivities",
-   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-18T18:10+01:00"
   },
   {
    "id": "d93c6f24f3ad",
@@ -432,18 +456,6 @@
    "topic": "people",
    "kind": "good_news",
    "published": "2026-12-12T09:00+01:00"
-  },
-  {
-   "id": "64d95e17ef74",
-   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
-   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
-   "source": "goodgoodgood",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-11T23:04+01:00"
   },
   {
    "id": "7068cafddba8",
