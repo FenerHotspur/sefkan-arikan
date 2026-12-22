@@ -1,144 +1,135 @@
 {
  "section": "city",
- "last_checked": "2026-12-22T17:40:01Z",
- "last_success": "2026-12-22T17:40:01Z",
- "last_change": "2026-12-22T17:40:01Z",
+ "last_checked": "2026-12-22T23:30:52Z",
+ "last_success": "2026-12-22T23:30:52Z",
+ "last_change": "2026-12-22T23:30:52Z",
  "counts": {
-  "total": 580,
-  "new": 8,
+  "total": 586,
+  "new": 14,
   "updated": 6,
-  "expired_removed": 0,
-  "duplicates_merged": 1,
+  "expired_removed": 4,
+  "duplicates_merged": 2,
   "broken_links_hidden": 0
  },
  "sources": {
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 172,
+   "records": 175,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
-   "records": 61,
+   "records": 70,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
    "records": 54,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
    "records": 5,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
    "records": 36,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
-   "records": 55,
+   "records": 56,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
    "records": 39,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
-   "records": 19,
+   "records": 20,
    "error": null,
-   "last_ok": "2026-12-22T17:40:01Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 20,
+   "records": 24,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
    "ok": true,
-   "records": 20,
+   "records": 22,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "loppen": {
    "name": "Loppen",
    "ok": true,
    "records": 32,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 138,
+   "records": 215,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "amagerbio": {
    "name": "Amager Bio & BETA",
    "ok": true,
    "records": 66,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "smk": {
    "name": "SMK",
    "ok": true,
-   "records": 8,
+   "records": 74,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "vandrelaug": {
    "name": "Dansk Vandrelaug",
    "ok": true,
-   "records": 56,
+   "records": 60,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "fck": {
    "name": "F.C. København",
    "ok": true,
    "records": 5,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   },
   "sparta": {
    "name": "Sparta Atletik & Løb",
    "ok": true,
    "records": 6,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-22T09:30:31Z"
+   "last_ok": "2026-12-22T23:30:52Z"
   }
  }
 }

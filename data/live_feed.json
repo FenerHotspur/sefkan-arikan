@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:23:59Z",
+ "updated_at": "2026-12-22T23:30:52Z",
  "items": [
   {
    "type": "news",
@@ -16,17 +16,17 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-d5204edf92b5",
-   "title": "Jul i Ramasjang",
-   "url": "https://drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-22T12:00+01:00",
-   "end": null,
+   "id": "kk-bibliotek-491c697e60bd",
+   "title": "Morgensang #497: Nu er det jul igen",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Hovedbiblioteket",
+   "city": "København K",
+   "start": "2026-12-23T08:30+01:00",
+   "end": "2026-12-23T09:00+01:00",
    "free": null,
    "topics": [
-    "family",
+    "community",
     "music"
    ],
    "lang": "da"
@@ -46,15 +46,15 @@
   },
   {
    "type": "event",
-   "id": "amagerbio-6045662a7c42",
-   "title": "Den Tid På Året vol: 1",
-   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
-   "source_name": "Amager Bio & BETA",
-   "venue": "Amager Bio",
-   "city": "København S",
-   "start": "2026-12-26T20:00+01:00",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
    "end": null,
-   "free": null,
+   "free": false,
    "topics": [
     "music"
    ],
@@ -75,18 +75,19 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-491c697e60bd",
-   "title": "Morgensang #497: Nu er det jul igen",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
+   "id": "kk-bibliotek-3a8389b60f7a",
+   "title": "Vild vævning og garnkunst for børn og unge",
+   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
    "source_name": "Københavns Biblioteker",
-   "venue": "Hovedbiblioteket",
-   "city": "København K",
-   "start": "2026-12-23T08:30+01:00",
-   "end": "2026-12-23T09:00+01:00",
+   "venue": "Tingbjerg Bibliotek · Kulturhus",
+   "city": "Brønshøj",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T17:00+01:00",
    "free": null,
    "topics": [
-    "community",
-    "music"
+    "culture",
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -135,19 +136,19 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-3a8389b60f7a",
-   "title": "Vild vævning og garnkunst for børn og unge",
-   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Tingbjerg Bibliotek · Kulturhus",
-   "city": "Brønshøj",
-   "start": "2026-12-23T14:00+01:00",
-   "end": "2026-12-23T17:00+01:00",
+   "id": "vandrelaug-2f10a2c0ca1d",
+   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
+   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-23T13:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "culture",
-    "family",
-    "workshop"
+    "community",
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -166,17 +167,18 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
+   "free": null,
    "topics": [
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -195,13 +197,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-645954ef4cbb",
-   "title": "Gå dig Glad fra Marmorkirken Metro St.",
-   "url": "https://www.dvl.dk/ture/6537cb5d-2d8e-5d32-94b6-2c4900b9d4cf/gaa-dig-glad-fra-marmorkirken-metro-st",
+   "id": "vandrelaug-ba1a83e4071b",
+   "title": "Motionstur fra Lergravsparksen Metro St.",
+   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-22T10:00+01:00",
+   "start": "2026-12-24T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -226,17 +228,18 @@
   },
   {
    "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
+   "free": null,
    "topics": [
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -252,66 +255,6 @@
    "kind": "good_news",
    "published": "2026-12-21T21:32+01:00",
    "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "vandrelaug-aaff339d9d2f",
-   "title": "Lange tirsdagsture Furesøen rundt. Holte - Farum - Holte",
-   "url": "https://www.dvl.dk/ture/943a7fb2-97ba-5402-b0a4-fa4360ed5213/lange-tirsdagsture-furesoeen-rundt-holte-farum-holte",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-22T10:00+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "adc970432cf1",
-   "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
-   "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
-   "source_name": "DR Kultur",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "published": "2026-12-18T21:58+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "roedovre-bibliotek-14ef71b842d9",
-   "title": "Faster Cools Familiediskotek holder Nytårsfest",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-30T10:30+01:00",
-   "end": "2026-12-30T11:20+01:00",
-   "free": true,
-   "topics": [
-    "family"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00",
-   "stype": "press_release"
   },
   {
    "type": "event",
@@ -331,39 +274,38 @@
   },
   {
    "type": "news",
-   "id": "d93c6f24f3ad",
-   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
-   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
-   "source_name": "Videnskab.dk",
+   "id": "adc970432cf1",
+   "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
+   "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
+   "source_name": "DR Kultur",
    "lang": "da",
    "region": "denmark",
-   "topic": "science",
+   "topic": "culture",
    "kind": "good_news",
-   "published": "2026-12-18T14:34+01:00",
+   "published": "2026-12-18T21:58+01:00",
    "stype": "journalism"
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
-   "free": null,
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-29T20:00+01:00",
+   "end": null,
+   "free": false,
    "topics": [
-    "family",
-    "workshop"
+    "music"
    ],
    "lang": "da"
   },
   {
    "type": "news",
-   "id": "add57e10b954",
-   "title": "Study finds the brain knows when its sensory perceptions may be off",
-   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
    "source_name": "MIT News",
    "lang": "en",
    "region": "world",
@@ -390,6 +332,64 @@
   },
   {
    "type": "news",
+   "id": "d93c6f24f3ad",
+   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
+   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-18T14:34+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "drkoncerthuset-aa23d93edf97",
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-30T15:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "add57e10b954",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "source_name": "MIT News",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-21T11:00+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "amagerbio-6045662a7c42",
+   "title": "Den Tid På Året vol: 1",
+   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
+   "source_name": "Amager Bio & BETA",
+   "venue": "Amager Bio",
+   "city": "København S",
+   "start": "2026-12-26T20:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
    "id": "a4a475ecdeb2",
    "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
    "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
@@ -403,18 +403,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "free": null,
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "free": true,
    "topics": [
-    "family",
-    "workshop"
+    "family"
    ],
    "lang": "da"
   },
