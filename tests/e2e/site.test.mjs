@@ -223,3 +223,35 @@ test("keyboard: skip link, menu opens and closes, focus is visible", async () =>
   await page.keyboard.press("Escape"); assert.ok(!(await page.isVisible("#mobile-drawer")));
   await close();
 });
+
+test("the menu is inside the window at every width and holds every page", async () => {
+  for (const [path, width] of [["mind.html", 360], ["copenhagen/", 390], ["daily.html", 768], ["mind.html", 1100], ["index.html", 1440]]) {
+    const { page, close } = await open(`${path}?lang=da`, { width });
+    await page.click(".sn-m > summary");
+    const r = await page.evaluate(() => { const e = [...document.querySelectorAll(".sn-sheet")].find((x) => x.offsetParent), b = e.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, w: innerWidth, links: e.querySelectorAll("a").length }; });
+    assert.ok(r.left >= 0 && r.right <= r.w && r.top > 0 && r.top < 260 && r.links >= 15, path + " " + JSON.stringify(r));
+    await close();
+  }
+});
+
+test("text is readable in all three colour themes", async () => {
+  for (const theme of ["", "sand", "night"]) for (const path of ["index.html", "daily.html", "copenhagen/", "wellbeing.html", "toolbox.html", "helium.html"]) {
+    const { page, close } = await open(`${path}?lang=da`, { width: 1280 });
+    await page.evaluate((t) => { if (t) document.documentElement.dataset.theme = t; }, theme); await page.waitForTimeout(400);
+    const bad = await page.evaluate(() => {
+      const ctx = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+      const rgba = (c) => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = c; ctx.fillRect(0, 0, 1, 1); const d = ctx.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
+      const lum = (c) => c.slice(0, 3).map((v) => (v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4).reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
+      const out = [];
+      for (const e of document.querySelectorAll("body *")) {
+        if (![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) || !e.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || e.closest("svg,option,[aria-hidden=true],:disabled,.skip-link,.lv-skip,.sr-only,.sr,.lv-sr")) continue;
+        let bg = null; for (let p = e; p && !bg; p = p.parentElement) { const c = rgba(getComputedStyle(p).backgroundColor); if (c[3] > 0.9) bg = c; }
+        const a = lum(rgba(getComputedStyle(e).color)), b = lum(bg || [255, 255, 255]), r = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+        if (r < 4.5) out.push(`${e.className || e.tagName} "${e.textContent.trim().slice(0, 24)}" ${r.toFixed(1)}`);
+      }
+      return [...new Set(out)].slice(0, 12);
+    });
+    assert.deepEqual(bad, [], `${path} ${theme || "white"}`);
+    await close();
+  }
+});

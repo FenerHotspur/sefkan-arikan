@@ -422,14 +422,7 @@ picture { display: contents; }
 #journal-form { grid-template-columns: minmax(0, 1fr) 110px auto; }
 @media (max-width: 780px) { #journal-form { grid-template-columns: 1fr; } }
 
-/* Motto of the day and exercises */
-.mt { background: var(--jade); color: #fff; padding: 72px 0 64px; }
-.mt-k { font-size: .95rem; color: #D5E5DD; }
-.mt-q { font-family: var(--serif); font-size: clamp(2.3rem, 6vw, 4.6rem); line-height: 1.06; letter-spacing: -.015em; max-width: 18ch; min-height: 2.12em; margin: 10px 0 22px; text-wrap: balance; }
-.mt-try { font-size: 1.08rem; line-height: 1.6; max-width: 52ch; min-height: 3.2em; color: #EAF2EE; }
-.mt .btn { margin-top: 18px; background: #fff; border-color: #fff; color: #1C1B19; }
-.mt .btn:hover { background: #EAF2EE; border-color: #EAF2EE; color: #1C1B19; }
-.mt :focus-visible { outline-color: #fff; }
+/* Exercises (the motto itself: css/quiet.css) */
 .mx { border-bottom: 1px solid var(--line-strong); min-height: 260px; }
 .mx-i { border-top: 1px solid var(--line-strong); }
 .mx-i summary { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; }
@@ -446,6 +439,5 @@ picture { display: contents; }
 .mx-more { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 36px 0 24px; }
 .mx-more a { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .mx-more p { color: var(--ink-soft); font-size: .95rem; margin-top: 4px; }
-@media (max-width: 780px) { .mt { padding: 48px 0 44px; } .mx-more { grid-template-columns: 1fr; gap: 20px; } }
-[data-theme=night] .mt { background: #1B2A23; } [data-theme=night] .mt .btn { color: #1C1B19; background: #EDE9E2; border-color: #EDE9E2; }
+@media (max-width: 780px) { .mx-more { grid-template-columns: 1fr; gap: 20px; } }
 .mt-try[hidden] { display: none; }

@@ -31,7 +31,7 @@ html[data-theme] .pill:not(.active) { background: var(--surface); }
 html[data-theme="night"] .search-input { background: var(--surface); }
 html[data-theme] .hero { background: var(--bg); }
 html[data-theme] .hero-caption { background: var(--bg-pure); }
-html[data-theme="night"] :is(.btn:not(.outline):not(.secondary):not(.danger), .tab.active, .lang-btn.active, .sm-btn.active, .chip.active, .pill.active, .brand-mark, .skip-link, .badge.solid) { color: #151411; }
+html[data-theme="night"] :is(.btn:not(.outline):not(.secondary):not(.mt-next):not(.danger), .skip-link, .badge.solid) { color: #151411; }
 html[data-theme="night"] .btn:not(.outline):not(.secondary):not(.danger):hover { background: var(--ink); border-color: var(--ink); color: #151411; }
 html[data-theme="night"] .orb[data-state="speak"] { color: #151411; }
 html[data-theme="night"] :is(img):not([src$=".svg"]) { filter: brightness(0.86); }
@@ -169,5 +169,4 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 .lv-sthelp { margin-top: 12px; font-size: .8rem; }
 
 /* Night theme: pressed buttons and gold badges keep readable contrast */
-[data-theme=night] .chip[aria-pressed=true]{color:#151411}
 [data-theme=night] .badge.gold{color:#E3C98B}

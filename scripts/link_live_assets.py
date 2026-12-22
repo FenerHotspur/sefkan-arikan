@@ -105,8 +105,9 @@ for page in pages:
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="{up}css/search.css?v={version("css/search.css")}" />
   <link rel="stylesheet" href="{up}css/nav.css?v={version("css/nav.css")}" />
+  <link rel="stylesheet" href="{up}css/quiet.css?v={version("css/quiet.css")}" />
   <link rel="manifest" href="{up}manifest.webmanifest" />
-  <meta name="theme-color" content="#FAF8F4" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="apple-touch-icon" href="{up}assets/icon-192.png" />{ldjson(rel, title, about, url)}
   <!-- /live:head -->'''
     s = s.replace("\n</head>", head + "\n</head>", 1)
