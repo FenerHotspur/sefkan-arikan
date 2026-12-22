@@ -1,55 +1,79 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-23",
   "ethics": "All dating and social guidance prioritizes mutual interest, explicit consent, honesty, calm confidence, and respect. No scraping of private profiles, no personal data collection, and no manipulative tactics.",
   "principles": [
     {
-      "title": "Calm Presence Over Performance",
-      "summary": "Show up grounded rather than trying to impress. Curated listening, eye contact, and genuine curiosity build far stronger connection than rehearsed lines."
+      "title": "Be there, don't perform",
+      "summary": "Listen, look up and ask about what you actually heard. A prepared line is rarely better than a real question."
     },
     {
-      "title": "Mutual Interest & Clear Consent",
-      "summary": "Look for enthusiastic, reciprocal effort. Respect hesitation or a polite no immediately, without pressure or persuasion."
+      "title": "A yes should be easy to hear",
+      "summary": "Look for interest that comes from both sides. Hesitation or a polite no is an answer; take it the first time."
     },
     {
-      "title": "Shared Attention Dates",
-      "summary": "Early dates flow more naturally around something you both observe or do together — an art exhibition, harbor walk, board game, or film — rather than a stiff face-to-face interview."
+      "title": "Do something together",
+      "summary": "The first meeting is easier when you share something to look at: a painting, the harbour, a board game. Silence stops being a problem."
     },
     {
-      "title": "Honest Profile & Clear Boundaries",
-      "summary": "Use recent, natural photos and describe what you genuinely enjoy (Kung Fu, culture, Copenhagen walks, cinema). Consistency between profile and real life builds instant trust."
+      "title": "Be the same person online",
+      "summary": "Recent photos and things you really do. Meet in public the first time, tell a friend where you are, and leave when you want to."
     }
   ],
   "conversation_starters": [
-    "What's a small corner of Copenhagen you keep returning to when you want to reset?",
-    "Have you seen any film, concert, or exhibition recently that actually stayed with you afterward?",
-    "Do you prefer low-key mornings with coffee and a walk, or late nights with live music?",
-    "What's something you learned or practiced recently just because it interested you?",
-    "If we had two free hours on a Sunday in Indre By or Nørrebro, what would you pick?"
+    "Which corner of Copenhagen do you go back to when you need quiet?",
+    "What have you watched or heard lately that stayed with you?",
+    "Morning coffee and a walk, or late night and live music?",
+    "What did you learn recently, just because you felt like it?",
+    "Two free hours on a Sunday in Nørrebro. What do we do?",
+    "What do people usually get wrong about your job?",
+    "Which dish would you cook to impress someone?",
+    "What were you completely absorbed by when you were ten?",
+    "Which place outside Copenhagen should more people know about?",
+    "What is the best thing a stranger has done for you?"
   ],
   "first_date_ideas": [
     {
-      "title": "Refshaleøen Art & Harbor Walk",
+      "title": "Art first, harbour after",
       "area": "Refshaleøen",
-      "description": "Visit Copenhagen Contemporary (Thursday evenings stay open until 21:00) followed by a calm walk along the waterfront.",
+      "description": "Copenhagen Contemporary stays open until 21 on Thursdays. Afterwards you are already standing by the water.",
       "source_url": "https://copenhagencontemporary.org/en/visit"
     },
     {
-      "title": "Casual Board Games & Tea",
-      "area": "Nørrebro / Valby",
-      "description": "Pick a light, cooperative 2-player game at Bastard Café — playful, low-pressure, and easy to talk over.",
+      "title": "A board game at Bastard Café",
+      "area": "Nørrebro · Valby",
+      "description": "Pick a short game for two. The rules do the talking for the first ten minutes.",
       "source_url": "https://bastardcafe.dk/"
     },
     {
-      "title": "Cinemateket Screening & Post-Film Coffee",
+      "title": "A film you would not have chosen alone",
       "area": "Indre By",
-      "description": "Catch an indie or classic screening at Cinemateket, then talk about the film for an hour afterward.",
+      "description": "Cinemateket shows classics and curiosities. Leave time for coffee; the film is only half of it.",
       "source_url": "https://www.dfi.dk/cinemateket"
     },
     {
-      "title": "Communal Dinner or Workshop",
+      "title": "Communal dinner at Absalon",
       "area": "Vesterbro",
-      "description": "Join a relaxed community evening, table tennis match, or creative workshop at Folkehuset Absalon.",
+      "description": "Long tables and strangers on both sides. Good if you would rather not sit face to face.",
       "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
+    },
+    {
+      "title": "A walk through Assistens",
+      "area": "Nørrebro",
+      "description": "Andersen and Kierkegaard are buried here, and locals use it as a park. It costs nothing. Keep your voices down near the newer graves.",
+      "source_url": "https://www.kk.dk/brug-byen/natur-og-groenne-omraader/koebenhavns-kirkegaarde/assistens-kirkegaard",
+      "free": true
+    },
+    {
+      "title": "The Winter Garden at Glyptoteket",
+      "area": "Indre By",
+      "description": "Palms under a glass roof in the middle of the museum. The place to go when it rains.",
+      "source_url": "https://glyptoteket.dk/"
+    },
+    {
+      "title": "Sail the city on a bus ticket",
+      "area": "Orientkaj – Teglholmen",
+      "description": "Harbour buses 991 and 992 run the length of the harbour as ordinary public transport. Get off where it looks nice.",
+      "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/how-get-around/public-transport-copenhagen"
     }
   ],
   "confidence_exercises": [
@@ -80,45 +104,62 @@
     "tr": {
       "principles": [
         {
-          "title": "Gösteriş Yerine Sakin Bir Duruş",
-          "summary": "Etkilemeye çalışmak yerine ayakları yere basan biri olarak gel. Dikkatli dinlemek, göz teması ve içten merak, ezberlenmiş cümlelerden çok daha güçlü bir bağ kurar."
+          "title": "Rol yapma, orada ol",
+          "summary": "Dinle, başını kaldır ve az önce duyduğun şeyi sor. Hazırlanmış bir cümle, gerçek bir sorudan nadiren iyidir."
         },
         {
-          "title": "Karşılıklı İlgi ve Açık Rıza",
-          "summary": "Hevesli ve karşılıklı bir çaba ara. Tereddüdü ya da kibar bir hayırı baskı yapmadan, ikna etmeye çalışmadan hemen kabul et."
+          "title": "Evet, duyulur bir evet olmalı",
+          "summary": "İlginin iki taraftan da gelmesine bak. Tereddüt ya da kibar bir hayır da bir cevaptır; ilk seferinde kabul et."
         },
         {
-          "title": "Ortak Bir Şeye Odaklanan Buluşmalar",
-          "summary": "İlk buluşmalar, karşılıklı oturup sorgu gibi geçen bir sohbetten çok, birlikte izlenen ya da yapılan bir şeyin etrafında daha doğal akar: bir sanat sergisi, liman yürüyüşü, kutu oyunu ya da film."
+          "title": "Birlikte bir şey yapın",
+          "summary": "Bakacak ortak bir şey olunca ilk buluşma kolaylaşır: bir tablo, liman, bir kutu oyunu. O zaman sessizlik de sorun olmaz."
         },
         {
-          "title": "Dürüst Profil ve Net Sınırlar",
-          "summary": "Güncel ve doğal fotoğraflar kullan, gerçekten sevdiğin şeyleri anlat (Kung Fu, kültür, Kopenhag yürüyüşleri, sinema). Profil ile gerçek hayat arasındaki tutarlılık hemen güven oluşturur."
+          "title": "İnternette de aynı kişi ol",
+          "summary": "Yeni fotoğraflar ve gerçekten yaptığın şeyler. İlk kez herkese açık bir yerde buluş, bir arkadaşına nerede olduğunu söyle, istediğin an kalk."
         }
       ],
       "conversation_starters": [
-        "Kafanı dinlemek istediğinde tekrar tekrar döndüğün küçük bir Kopenhag köşesi var mı?",
-        "Son zamanlarda izlediğin ve aklından çıkmayan bir film, konser ya da sergi oldu mu?",
-        "Kahve ve yürüyüşle sakin sabahları mı, canlı müzikle geç geceleri mi tercih edersin?",
-        "Son zamanlarda sırf ilgini çektiği için öğrendiğin ya da çalıştığın bir şey var mı?",
-        "Bir pazar günü Indre By'da ya da Nørrebro'da iki boş saatimiz olsa ne yapmayı seçerdin?"
+        "Sessizliğe ihtiyacın olduğunda Kopenhag'ın hangi köşesine dönersin?",
+        "Son zamanlarda izleyip ya da dinleyip aklından çıkaramadığın ne var?",
+        "Sabah kahvesi ve yürüyüş mü, geç saat ve canlı müzik mi?",
+        "Son zamanlarda sırf canın istediği için ne öğrendin?",
+        "Nørrebro'da bir pazar günü iki saatimiz boş. Ne yapıyoruz?",
+        "İnsanlar işin hakkında genelde neyi yanlış bilir?",
+        "Birini etkilemek istesen hangi yemeği yaparsın?",
+        "On yaşındayken neye kendini tamamen kaptırmıştın?",
+        "Kopenhag dışında daha çok kişinin bilmesi gereken yer neresi?",
+        "Tanımadığın birinin senin için yaptığı en güzel şey neydi?"
       ],
       "first_date_ideas": [
         {
-          "title": "Refshaleøen'de Sanat ve Liman Yürüyüşü",
-          "description": "Copenhagen Contemporary'yi ziyaret edin (perşembe akşamları 21.00'e kadar açık), ardından su kenarında sakin bir yürüyüş yapın."
+          "title": "Önce sanat, sonra liman",
+          "description": "Copenhagen Contemporary perşembe günleri 21.00'e kadar açık. Çıkınca zaten su kenarındasınız."
         },
         {
-          "title": "Rahat Kutu Oyunları ve Çay",
-          "description": "Bastard Café'de hafif, iki kişilik ortak bir oyun seçin — eğlenceli, baskısız ve oynarken sohbet etmesi kolay."
+          "title": "Bastard Café'de bir kutu oyunu",
+          "description": "İki kişilik kısa bir oyun seçin. İlk on dakika konuşmayı kurallar halleder."
         },
         {
-          "title": "Cinemateket Gösterimi ve Film Sonrası Kahve",
-          "description": "Cinemateket'te bağımsız ya da klasik bir film izleyin, sonra bir saat kadar film hakkında konuşun."
+          "title": "Tek başına seçmeyeceğin bir film",
+          "description": "Cinemateket klasikleri ve tuhaf filmleri gösterir. Sonrasında kahveye vakit ayırın; film işin yarısı."
         },
         {
-          "title": "Ortak Akşam Yemeği veya Atölye",
-          "description": "Folkehuset Absalon'da rahat bir topluluk akşamına, masa tenisi maçına ya da yaratıcı bir atölyeye katılın."
+          "title": "Absalon'da ortak akşam yemeği",
+          "description": "Uzun masalar, iki yanında tanımadığın insanlar. Karşı karşıya oturmak istemeyenler için iyi."
+        },
+        {
+          "title": "Assistens'te bir yürüyüş",
+          "description": "Andersen ve Kierkegaard burada yatıyor; mahalleli burayı park gibi kullanıyor. Ücretsiz. Yeni mezarların yanında sesinizi alçaltın."
+        },
+        {
+          "title": "Glyptoteket'in Kış Bahçesi",
+          "description": "Müzenin ortasında, cam çatının altında palmiyeler. Yağmurlu günlerin yeri."
+        },
+        {
+          "title": "Otobüs biletiyle şehri denizden gez",
+          "description": "991 ve 992 numaralı liman otobüsleri normal toplu taşıma olarak bütün limanı geçer. Hoşunuza giden yerde inin."
         }
       ],
       "confidence_exercises": [
@@ -144,50 +185,84 @@
         "Klişeleri ve sevmediklerin listesini atla. Karşındakinin gerçekten sorabileceği 2–3 somut şey paylaş.",
         "Sonu gelmeyen mesajlaşma yerine, iyi bir sohbetten birkaç gün sonra somut ve kolay bir ilk buluşma öner.",
         "Mesajlarını sıcak, kısa ve dengeli tut — karşındakinin enerjisine ve hızına uy."
+      ],
+      "resources": [
+        {
+          "text": "Yürüyüş, dil, yazılım ve kutu oyunu grupları."
+        },
+        {
+          "text": "Danimarka'nın en büyük gönüllü iş portalı. Bir topluluğa girmenin kolay yolu."
+        },
+        {
+          "text": "Örgü kafeleri, şarkı sabahları, okuma grupları ve buluşmalar. Çoğu ücretsiz."
+        },
+        {
+          "text": "Belediyenin, başkalarıyla Danca pratiği yapılacak yerler listesi."
+        },
+        {
+          "text": "Ülke genelinde rehberli yürüyüşler; tek başına gelenler için de."
+        }
       ]
     },
     "da": {
       "principles": [
         {
-          "title": "Rolig nærvær frem for at præstere",
-          "summary": "Mød op afklaret i stedet for at prøve at imponere. Opmærksom lytning, øjenkontakt og ægte nysgerrighed skaber langt stærkere forbindelse end indøvede replikker."
+          "title": "Vær til stede i stedet for at optræde",
+          "summary": "Lyt, kig op, og spørg til det, du lige har hørt. En indøvet replik er sjældent bedre end et ægte spørgsmål."
         },
         {
-          "title": "Gensidig interesse & klart samtykke",
-          "summary": "Kig efter begejstret, gensidig indsats. Respektér tøven eller et høfligt nej med det samme, uden pres eller overtalelse."
+          "title": "Et ja skal være til at høre",
+          "summary": "Gå efter interesse, der kommer fra begge sider. Tøven eller et høfligt nej er også et svar. Tag det første gang."
         },
         {
-          "title": "Dates med fælles fokus",
-          "summary": "De første dates flyder mere naturligt omkring noget, I ser på eller laver sammen — en kunstudstilling, en tur langs havnen, et brætspil eller en film — frem for et stift interview ansigt til ansigt."
+          "title": "Lav noget sammen",
+          "summary": "Første møde er lettere, når I har noget at se på: et maleri, havnen, et brætspil. Så gør en pause i samtalen ingenting."
         },
         {
-          "title": "Ærlig profil & klare grænser",
-          "summary": "Brug nye, naturlige billeder, og beskriv det, du virkelig holder af (Kung Fu, kultur, gåture i København, film). Sammenhæng mellem profil og virkelighed skaber hurtigt tillid."
+          "title": "Vær den samme på nettet",
+          "summary": "Nye billeder og ting, du faktisk laver. Mødes et offentligt sted første gang, fortæl en ven, hvor du er, og gå, når du har lyst."
         }
       ],
       "conversation_starters": [
-        "Er der et lille hjørne af København, du bliver ved med at vende tilbage til, når du skal lade op?",
-        "Har du for nylig set en film, koncert eller udstilling, der virkelig blev hængende bagefter?",
-        "Foretrækker du stille morgener med kaffe og en gåtur eller sene aftener med livemusik?",
-        "Er der noget, du har lært eller øvet dig på for nylig, bare fordi det interesserede dig?",
-        "Hvis vi havde to frie timer en søndag i Indre By eller på Nørrebro, hvad ville du så vælge?"
+        "Hvilket hjørne af København vender du tilbage til, når du trænger til ro?",
+        "Hvad har du set eller hørt for nylig, som blev hængende?",
+        "Morgenkaffe og en gåtur eller sen aften og livemusik?",
+        "Hvad har du lært for nylig, bare fordi du havde lyst?",
+        "To timers fri en søndag på Nørrebro. Hvad laver vi?",
+        "Hvad misforstår folk som regel ved dit arbejde?",
+        "Hvilken ret laver du, når du gerne vil imponere?",
+        "Hvad gik du helt op i, da du var ti?",
+        "Hvilket sted uden for København burde flere kende?",
+        "Hvad er det bedste, en fremmed har gjort for dig?"
       ],
       "first_date_ideas": [
         {
-          "title": "Kunst og havnetur på Refshaleøen",
-          "description": "Besøg Copenhagen Contemporary (åbent til kl. 21 torsdag aften), og tag derefter en rolig gåtur langs vandet."
+          "title": "Kunst først, havn bagefter",
+          "description": "Copenhagen Contemporary har åbent til kl. 21 om torsdagen. Bagefter står I allerede ved vandet."
         },
         {
-          "title": "Hyggelige brætspil & te",
-          "description": "Vælg et let samarbejdsspil for to på Bastard Café — legende, uden pres og nemt at snakke henover."
+          "title": "Et brætspil på Bastard Café",
+          "description": "Vælg et kort spil for to. De første ti minutter klarer reglerne snakken."
         },
         {
-          "title": "Film i Cinemateket & kaffe bagefter",
-          "description": "Se en indie- eller klassikerforestilling i Cinemateket, og snak om filmen en times tid bagefter."
+          "title": "En film, du ikke selv havde valgt",
+          "description": "Cinemateket viser klassikere og kuriositeter. Sæt tid af til kaffe bagefter, for filmen er kun det halve."
         },
         {
-          "title": "Fællesspisning eller workshop",
-          "description": "Deltag i en afslappet fællesaften, en omgang bordtennis eller en kreativ workshop i Folkehuset Absalon."
+          "title": "Fællesspisning i Absalon",
+          "description": "Lange borde og fremmede på begge sider. Godt, hvis I helst ikke vil sidde over for hinanden."
+        },
+        {
+          "title": "En tur over Assistens",
+          "description": "H.C. Andersen og Kierkegaard ligger her, og kvarteret bruger stedet som park. Det er gratis. Dæmp stemmen ved de nyere grave."
+        },
+        {
+          "title": "Vinterhaven på Glyptoteket",
+          "description": "Palmer under glastag midt i museet. Stedet, når det regner."
+        },
+        {
+          "title": "Sejl gennem byen på en busbillet",
+          "description": "Havnebusserne 991 og 992 sejler hele havnen igennem som almindelig kollektiv trafik. Stå af, hvor der ser rart ud."
         }
       ],
       "confidence_exercises": [
@@ -213,7 +288,51 @@
         "Drop klichéer og lister over, hvad du ikke kan lide. Del 2–3 konkrete ting, som en match faktisk kan spørge ind til.",
         "Foreslå et konkret, let første møde inden for få dage efter en god samtale i stedet for endeløs skrivning.",
         "Hold beskederne varme, korte og afbalancerede — tilpas dig den andens energi og tempo."
+      ],
+      "resources": [
+        {
+          "text": "Grupper for gåture, sprog, kode og brætspil."
+        },
+        {
+          "text": "Danmarks største portal for frivilligt arbejde. En let vej ind i et fællesskab."
+        },
+        {
+          "text": "Strikkecaféer, morgensang, læsegrupper og meetups. Det meste er gratis."
+        },
+        {
+          "text": "Kommunens liste over steder, hvor man kan øve dansk med andre."
+        },
+        {
+          "text": "Guidede vandreture i hele landet, også for dem, der kommer alene."
+        }
       ]
     }
-  }
+  },
+  "resources": [
+    {
+      "name": "Meetup København",
+      "url": "https://www.meetup.com/find/dk--copenhagen/",
+      "text": "Groups for walks, languages, code and board games."
+    },
+    {
+      "name": "Frivilligjob.dk",
+      "url": "https://frivilligjob.dk/",
+      "text": "Denmark's largest portal for volunteer work. An easy way into a community."
+    },
+    {
+      "name": "Københavns Biblioteker",
+      "url": "https://bibliotek.kk.dk/",
+      "text": "Knitting cafés, singing, reading groups and meetups. Most of it is free."
+    },
+    {
+      "name": "Language cafés · International Copenhagen",
+      "url": "https://international.kk.dk/live/learn-danish/other-ways-to-learn-danish/language-exchange-clubs-and-language-cafes",
+      "text": "The city's own list of places to practise Danish with others."
+    },
+    {
+      "name": "Dansk Vandrelaug",
+      "url": "https://www.dvl.dk/",
+      "text": "Guided walks all over the country, also for people who come alone."
+    }
+  ]
 }
