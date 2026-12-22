@@ -32,6 +32,10 @@ jobs:
       - name: Fetch the Copenhagen forecast
         run: python3 scripts/update_weather.py
 
+      - name: Fetch the Nordic city forecasts
+        continue-on-error: true
+        run: python3 scripts/update_europe_weather.py
+
       - uses: ./.github/actions/publish-data
         with:
           message: "chore(data): weather forecast"

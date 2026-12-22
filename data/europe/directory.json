@@ -1,0 +1,769 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-22T00:00:00Z",
+ "policy": "Only official, institutional or established non-profit sources. Every link is re-checked twice daily by scripts/check_links.py; broken links are reported in data/status/links.json. Descriptions are editorial summaries, not official text — follow the link for authoritative information.",
+ "sections": {
+  "everyday": "Everyday Europe",
+  "learn": "Libraries & learning",
+  "repair": "Repair & Reuse",
+  "meet": "Meet your city"
+ },
+ "entries": [
+  {
+   "id": "eu-youreurope",
+   "section": "everyday",
+   "scope": "EU",
+   "kind": "official",
+   "name": "Your Europe (European Union)",
+   "url": "https://europa.eu/youreurope/",
+   "desc": {
+    "en": "Official EU guide to living, working and travelling in another EU country.",
+    "da": "EU's officielle guide til at bo, arbejde og rejse i et andet EU-land.",
+    "tr": "AB'nin başka bir AB ülkesinde yaşama, çalışma ve seyahat rehberi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "eu-eures",
+   "section": "everyday",
+   "scope": "EU",
+   "kind": "official",
+   "name": "EURES — European job mobility",
+   "url": "https://eures.europa.eu/",
+   "desc": {
+    "en": "Official EU portal for jobs and working abroad in Europe.",
+    "da": "EU's officielle portal for job og arbejde i udlandet.",
+    "tr": "Avrupa'da iş ve yurt dışında çalışma için resmi AB portalı."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-lifeindenmark",
+   "section": "everyday",
+   "scope": "DK",
+   "kind": "official",
+   "name": "Life in Denmark",
+   "url": "https://lifeindenmark.borger.dk/",
+   "desc": {
+    "en": "Official guide for newcomers to Denmark (CPR, health card, tax, work).",
+    "da": "Officiel guide for nye i Danmark (CPR, sundhedskort, skat, arbejde).",
+    "tr": "Danimarka'ya yeni gelenler için resmi rehber (CPR, sağlık kartı, vergi, iş)."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-borger",
+   "section": "everyday",
+   "scope": "DK",
+   "kind": "official",
+   "name": "borger.dk",
+   "url": "https://www.borger.dk/",
+   "desc": {
+    "en": "Denmark's official citizen portal for public self-service.",
+    "da": "Danmarks officielle borgerportal med offentlig selvbetjening.",
+    "tr": "Danimarka'nın resmi vatandaş portalı."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-nyidanmark",
+   "section": "everyday",
+   "scope": "DK",
+   "kind": "official",
+   "name": "New to Denmark (SIRI/US)",
+   "url": "https://www.nyidanmark.dk/",
+   "desc": {
+    "en": "Official Danish immigration authorities' information site.",
+    "da": "De danske udlændingemyndigheders officielle informationsside.",
+    "tr": "Danimarka göç makamlarının resmi bilgi sitesi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-ihcph",
+   "section": "everyday",
+   "scope": "copenhagen",
+   "kind": "official",
+   "name": "International House Copenhagen",
+   "url": "https://ihcph.kk.dk/",
+   "desc": {
+    "en": "City of Copenhagen's one-stop service for internationals.",
+    "da": "Københavns Kommunes samlede service for internationale.",
+    "tr": "Kopenhag Belediyesi'nin uluslararası sakinler için tek durak hizmeti."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-intaarhus",
+   "section": "everyday",
+   "scope": "aarhus",
+   "kind": "official",
+   "name": "International Community Aarhus",
+   "url": "https://internationalcommunity.dk/",
+   "desc": {
+    "en": "Network and newcomer service for internationals in the Aarhus region.",
+    "da": "Netværk og service for internationale i Aarhus-området.",
+    "tr": "Aarhus bölgesindeki uluslararası sakinler için ağ ve hizmet."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-dot",
+   "section": "everyday",
+   "scope": "copenhagen",
+   "kind": "transport",
+   "name": "DOT — Din Offentlige Transport",
+   "url": "https://dinoffentligetransport.dk/",
+   "desc": {
+    "en": "Tickets and travel info for buses, metro and trains in eastern Denmark.",
+    "da": "Billetter og rejseinfo for bus, metro og tog i Østdanmark.",
+    "tr": "Doğu Danimarka'da otobüs, metro ve tren bilet ve seyahat bilgisi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-rejseplanen",
+   "section": "everyday",
+   "scope": "DK",
+   "kind": "transport",
+   "name": "Rejseplanen",
+   "url": "https://www.rejseplanen.dk/",
+   "desc": {
+    "en": "Journey planner for all public transport in Denmark.",
+    "da": "Rejseplanlægger for al offentlig transport i Danmark.",
+    "tr": "Danimarka'daki tüm toplu taşıma için yolculuk planlayıcı."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-midttrafik",
+   "section": "everyday",
+   "scope": "aarhus",
+   "kind": "transport",
+   "name": "Midttrafik",
+   "url": "https://www.midttrafik.dk/",
+   "desc": {
+    "en": "Buses and light rail in Aarhus and Central Jutland.",
+    "da": "Bus og letbane i Aarhus og Midtjylland.",
+    "tr": "Aarhus ve Orta Jutland'da otobüs ve hafif raylı sistem."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-infosverige",
+   "section": "everyday",
+   "scope": "SE",
+   "kind": "official",
+   "name": "Information om Sverige",
+   "url": "https://www.informationsverige.se/",
+   "desc": {
+    "en": "Official newcomer information from Sweden's county administrative boards, in many languages.",
+    "da": "Officiel nyankomst-information fra de svenske länsstyrelser på mange sprog.",
+    "tr": "İsveç il yönetimlerinden birçok dilde resmi yeni gelen bilgisi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-skatteverket",
+   "section": "everyday",
+   "scope": "SE",
+   "kind": "official",
+   "name": "Skatteverket",
+   "url": "https://www.skatteverket.se/",
+   "desc": {
+    "en": "Swedish Tax Agency: population registration, ID and tax.",
+    "da": "Den svenske skattemyndighed: folkebogføring, ID og skat.",
+    "tr": "İsveç Vergi Dairesi: nüfus kaydı, kimlik ve vergi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-sl",
+   "section": "everyday",
+   "scope": "stockholm",
+   "kind": "transport",
+   "name": "SL",
+   "url": "https://sl.se/",
+   "desc": {
+    "en": "Public transport in Stockholm.",
+    "da": "Offentlig transport i Stockholm.",
+    "tr": "Stockholm toplu taşıması."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-skanetrafiken",
+   "section": "everyday",
+   "scope": "malmo",
+   "kind": "transport",
+   "name": "Skånetrafiken",
+   "url": "https://www.skanetrafiken.se/",
+   "desc": {
+    "en": "Public transport in Skåne, including Malmö and Øresund trains.",
+    "da": "Offentlig transport i Skåne, inkl. Malmö og Øresundstog.",
+    "tr": "Malmö ve Öresund trenleri dahil Skåne toplu taşıması."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-nyinorge",
+   "section": "everyday",
+   "scope": "NO",
+   "kind": "official",
+   "name": "New in Norway",
+   "url": "https://www.nyinorge.no/",
+   "desc": {
+    "en": "Official information for people moving to Norway.",
+    "da": "Officiel information til folk, der flytter til Norge.",
+    "tr": "Norveç'e taşınanlar için resmi bilgi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-skatteetaten",
+   "section": "everyday",
+   "scope": "NO",
+   "kind": "official",
+   "name": "Skatteetaten",
+   "url": "https://www.skatteetaten.no/",
+   "desc": {
+    "en": "Norwegian Tax Administration: ID number, registration and tax.",
+    "da": "Den norske skattemyndighed: ID-nummer, registrering og skat.",
+    "tr": "Norveç Vergi İdaresi: kimlik numarası, kayıt ve vergi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-ruter",
+   "section": "everyday",
+   "scope": "oslo",
+   "kind": "transport",
+   "name": "Ruter",
+   "url": "https://ruter.no/",
+   "desc": {
+    "en": "Public transport in Oslo and Akershus.",
+    "da": "Offentlig transport i Oslo og Akershus.",
+    "tr": "Oslo ve Akershus toplu taşıması."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-infofinland",
+   "section": "everyday",
+   "scope": "FI",
+   "kind": "official",
+   "name": "InfoFinland",
+   "url": "https://www.infofinland.fi/",
+   "desc": {
+    "en": "Official multilingual information about living in Finland.",
+    "da": "Officiel flersproget information om at bo i Finland.",
+    "tr": "Finlandiya'da yaşam hakkında çok dilli resmi bilgi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-vero",
+   "section": "everyday",
+   "scope": "FI",
+   "kind": "official",
+   "name": "Vero Skatt",
+   "url": "https://www.vero.fi/",
+   "desc": {
+    "en": "Finnish Tax Administration.",
+    "da": "Den finske skattemyndighed.",
+    "tr": "Finlandiya Vergi İdaresi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-hsl",
+   "section": "everyday",
+   "scope": "helsinki",
+   "kind": "transport",
+   "name": "HSL",
+   "url": "https://www.hsl.fi/",
+   "desc": {
+    "en": "Public transport in the Helsinki region.",
+    "da": "Offentlig transport i Helsinki-regionen.",
+    "tr": "Helsinki bölgesi toplu taşıması."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-bibliotek",
+   "section": "learn",
+   "scope": "DK",
+   "kind": "library",
+   "name": "bibliotek.dk",
+   "url": "https://bibliotek.dk/",
+   "desc": {
+    "en": "Search and borrow from all Danish public libraries.",
+    "da": "Søg og lån fra alle danske folkebiblioteker.",
+    "tr": "Tüm Danimarka halk kütüphanelerinde ara ve ödünç al."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-ereolen",
+   "section": "learn",
+   "scope": "DK",
+   "kind": "library",
+   "name": "eReolen",
+   "url": "https://ereolen.dk/",
+   "desc": {
+    "en": "Free e-books and audiobooks with a Danish library card.",
+    "da": "Gratis e-bøger og lydbøger med dansk lånerkort.",
+    "tr": "Danimarka kütüphane kartıyla ücretsiz e-kitap ve sesli kitap."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-bibkk",
+   "section": "learn",
+   "scope": "copenhagen",
+   "kind": "library",
+   "name": "Københavns Biblioteker",
+   "url": "https://bib.kk.dk/",
+   "desc": {
+    "en": "Copenhagen's public libraries — events, language cafés and study spaces.",
+    "da": "Københavns folkebiblioteker — arrangementer, sprogcaféer og studiepladser.",
+    "tr": "Kopenhag halk kütüphaneleri — etkinlikler, dil kafeleri, çalışma alanları."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-aakb",
+   "section": "learn",
+   "scope": "aarhus",
+   "kind": "library",
+   "name": "Aarhus Kommunes Biblioteker (Dokk1)",
+   "url": "https://www.aakb.dk/",
+   "desc": {
+    "en": "Aarhus public libraries, including Dokk1.",
+    "da": "Aarhus' folkebiblioteker, inkl. Dokk1.",
+    "tr": "Dokk1 dahil Aarhus halk kütüphaneleri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-malmolib",
+   "section": "learn",
+   "scope": "malmo",
+   "kind": "library",
+   "name": "Malmö stadsbibliotek",
+   "url": "https://malmo.se/stadsbiblioteket",
+   "desc": {
+    "en": "Malmö City Library and the city's 13 libraries.",
+    "da": "Malmö Stadsbibliotek og byens 13 biblioteker.",
+    "tr": "Malmö Şehir Kütüphanesi ve şehrin 13 kütüphanesi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-stholmlib",
+   "section": "learn",
+   "scope": "stockholm",
+   "kind": "library",
+   "name": "Stockholms stadsbibliotek",
+   "url": "https://biblioteket.stockholm.se/",
+   "desc": {
+    "en": "Stockholm Public Library — branches, events and language cafés.",
+    "da": "Stockholms bibliotek — filialer, arrangementer og sprogcaféer.",
+    "tr": "Stockholm Halk Kütüphanesi — şubeler, etkinlikler ve dil kafeleri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-deichman",
+   "section": "learn",
+   "scope": "oslo",
+   "kind": "library",
+   "name": "Deichman",
+   "url": "https://deichman.no/",
+   "desc": {
+    "en": "Oslo public library; some branches lend tools.",
+    "da": "Oslos folkebibliotek; nogle filialer udlåner værktøj.",
+    "tr": "Oslo halk kütüphanesi; bazı şubeler alet ödünç verir."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-helmet",
+   "section": "learn",
+   "scope": "helsinki",
+   "kind": "library",
+   "name": "Helmet",
+   "url": "https://www.helmet.fi/",
+   "desc": {
+    "en": "Helsinki-region public libraries, incl. Oodi.",
+    "da": "Helsinki-regionens folkebiblioteker, inkl. Oodi.",
+    "tr": "Oodi dahil Helsinki bölgesi halk kütüphaneleri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-elementsofai",
+   "section": "learn",
+   "scope": "EU",
+   "kind": "course",
+   "name": "Elements of AI",
+   "url": "https://www.elementsofai.com/",
+   "desc": {
+    "en": "Free online AI course by the University of Helsinki and MinnaLearn.",
+    "da": "Gratis onlinekursus i AI fra Helsinki Universitet og MinnaLearn.",
+    "tr": "Helsinki Üniversitesi ve MinnaLearn'den ücretsiz çevrimiçi yapay zekâ kursu."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-mooc",
+   "section": "learn",
+   "scope": "EU",
+   "kind": "course",
+   "name": "MOOC.fi",
+   "url": "https://www.mooc.fi/en/",
+   "desc": {
+    "en": "Free university-level online courses from the University of Helsinki.",
+    "da": "Gratis onlinekurser på universitetsniveau fra Helsinki Universitet.",
+    "tr": "Helsinki Üniversitesi'nden ücretsiz üniversite düzeyinde çevrimiçi kurslar."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "eu-europass",
+   "section": "learn",
+   "scope": "EU",
+   "kind": "official",
+   "name": "Europass",
+   "url": "https://europass.europa.eu/",
+   "desc": {
+    "en": "EU tools for CVs, skills and learning opportunities.",
+    "da": "EU-værktøjer til CV, kompetencer og læring.",
+    "tr": "CV, beceri ve öğrenme fırsatları için AB araçları."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "int-repaircafe",
+   "section": "repair",
+   "scope": "EU",
+   "kind": "repair",
+   "name": "Repair Café — find one near you",
+   "url": "https://www.repaircafe.org/en/",
+   "desc": {
+    "en": "International map of free volunteer repair cafés.",
+    "da": "Internationalt kort over gratis frivillige repair caféer.",
+    "tr": "Ücretsiz gönüllü tamir kafelerinin uluslararası haritası."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-repaircafe",
+   "section": "repair",
+   "scope": "DK",
+   "kind": "repair",
+   "name": "Repair Café Danmark",
+   "url": "https://repaircafedanmark.dk/",
+   "desc": {
+    "en": "Danish network of free repair cafés run by volunteers.",
+    "da": "Dansk netværk af gratis repair caféer drevet af frivillige.",
+    "tr": "Gönüllülerce işletilen Danimarka ücretsiz tamir kafeleri ağı."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-brugbyen",
+   "section": "repair",
+   "scope": "copenhagen",
+   "kind": "reuse",
+   "name": "BrugByen (City of Copenhagen)",
+   "url": "https://brugbyen.kk.dk/",
+   "desc": {
+    "en": "Copenhagen's guide to repair, reuse, sharing and swaps.",
+    "da": "Københavns guide til reparation, genbrug, deling og bytte.",
+    "tr": "Kopenhag'ın tamir, yeniden kullanım, paylaşım ve takas rehberi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-kredslob",
+   "section": "repair",
+   "scope": "aarhus",
+   "kind": "reuse",
+   "name": "Kredsløb (Aarhus)",
+   "url": "https://www.kredslob.dk/",
+   "desc": {
+    "en": "Aarhus utility running recycling centres with reuse corners.",
+    "da": "Aarhus' forsyning med genbrugsstationer og genbrugshjørner.",
+    "tr": "Yeniden kullanım köşeli geri dönüşüm merkezleri işleten Aarhus kurumu."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-sysav",
+   "section": "repair",
+   "scope": "malmo",
+   "kind": "reuse",
+   "name": "Sysav (Malmö region)",
+   "url": "https://www.sysav.se/",
+   "desc": {
+    "en": "Recycling centres in the Malmö region, with reuse drop-off.",
+    "da": "Genbrugsstationer i Malmö-regionen med genbrugsaflevering.",
+    "tr": "Malmö bölgesinde yeniden kullanım teslim noktalı geri dönüşüm merkezleri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-returrundan",
+   "section": "repair",
+   "scope": "stockholm",
+   "kind": "reuse",
+   "name": "Returrundan — Stockholm Vatten och Avfall",
+   "url": "https://www.svoa.se/returrundan",
+   "desc": {
+    "en": "Mobile Stockholm service collecting reuse items, recycling and hazardous waste.",
+    "da": "Mobil Stockholm-tjeneste til genbrug, genanvendelse og farligt affald.",
+    "tr": "Yeniden kullanım, geri dönüşüm ve tehlikeli atık toplayan mobil Stockholm hizmeti."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-myrorna",
+   "section": "repair",
+   "scope": "SE",
+   "kind": "secondhand",
+   "name": "Myrorna",
+   "url": "https://www.myrorna.se/",
+   "desc": {
+    "en": "Second-hand shops run by the Salvation Army in Sweden.",
+    "da": "Genbrugsbutikker drevet af Frelsens Hær i Sverige.",
+    "tr": "İsveç'te Kurtuluş Ordusu'nun ikinci el mağazaları."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-osloombruk",
+   "section": "repair",
+   "scope": "oslo",
+   "kind": "reuse",
+   "name": "Oslo kommune — Ombruk",
+   "url": "https://www.oslo.kommune.no/avfall-og-gjenvinning/ombruk-og-gjenbruk/",
+   "desc": {
+    "en": "Drop off or pick up reusable items at Oslo's recycling stations and reuse tents.",
+    "da": "Aflever eller hent genbrugsting på Oslos genbrugsstationer og genbrugstelte.",
+    "tr": "Oslo geri dönüşüm istasyonlarında ve yeniden kullanım çadırlarında eşya bırak veya al."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-bua",
+   "section": "repair",
+   "scope": "NO",
+   "kind": "sharing",
+   "name": "BUA — free equipment lending",
+   "url": "https://bua.io/",
+   "desc": {
+    "en": "Free lending of sports and outdoor equipment across Norway.",
+    "da": "Gratis udlån af sports- og friluftsudstyr i hele Norge.",
+    "tr": "Norveç genelinde ücretsiz spor ve doğa ekipmanı ödünç verme."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-fretex",
+   "section": "repair",
+   "scope": "NO",
+   "kind": "secondhand",
+   "name": "Fretex",
+   "url": "https://www.fretex.no/",
+   "desc": {
+    "en": "Second-hand shops and textile reuse in Norway.",
+    "da": "Genbrugsbutikker og tekstilgenbrug i Norge.",
+    "tr": "Norveç'te ikinci el mağazalar ve tekstil yeniden kullanımı."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-kierratyskeskus",
+   "section": "repair",
+   "scope": "helsinki",
+   "kind": "secondhand",
+   "name": "Kierrätyskeskus (Helsinki region reuse centre)",
+   "url": "https://www.kierratyskeskus.fi/",
+   "desc": {
+    "en": "Reuse centre and second-hand stores in the Helsinki region.",
+    "da": "Genbrugscenter og genbrugsbutikker i Helsinki-regionen.",
+    "tr": "Helsinki bölgesinde yeniden kullanım merkezi ve ikinci el mağazalar."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-dvl",
+   "section": "meet",
+   "scope": "DK",
+   "kind": "walking",
+   "name": "Dansk Vandrelaug",
+   "url": "https://dvl.dk/",
+   "desc": {
+    "en": "Guided walks and hiking groups across Denmark.",
+    "da": "Guidede ture og vandregrupper i hele Danmark.",
+    "tr": "Danimarka genelinde rehberli yürüyüş grupları."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-stf",
+   "section": "meet",
+   "scope": "SE",
+   "kind": "walking",
+   "name": "Svenska Turistföreningen",
+   "url": "https://www.svenskaturistforeningen.se/",
+   "desc": {
+    "en": "Hiking, outdoor activities and group trips in Sweden.",
+    "da": "Vandring, friluftsliv og fællesture i Sverige.",
+    "tr": "İsveç'te doğa yürüyüşü ve grup gezileri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-dnt",
+   "section": "meet",
+   "scope": "NO",
+   "kind": "walking",
+   "name": "DNT — Den Norske Turistforening",
+   "url": "https://www.dnt.no/",
+   "desc": {
+    "en": "Group hikes and outdoor activities across Norway.",
+    "da": "Fællesture og friluftsaktiviteter i hele Norge.",
+    "tr": "Norveç genelinde grup yürüyüşleri ve doğa etkinlikleri."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-suomenlatu",
+   "section": "meet",
+   "scope": "FI",
+   "kind": "walking",
+   "name": "Suomen Latu",
+   "url": "https://www.suomenlatu.fi/",
+   "desc": {
+    "en": "Outdoor association with group activities across Finland.",
+    "da": "Friluftsforening med fællesaktiviteter i hele Finland.",
+    "tr": "Finlandiya genelinde grup etkinlikleri düzenleyen doğa derneği."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-dgi",
+   "section": "meet",
+   "scope": "DK",
+   "kind": "sports",
+   "name": "DGI — find a sports club",
+   "url": "https://www.dgi.dk/",
+   "desc": {
+    "en": "Find local sports and martial-arts clubs in Denmark.",
+    "da": "Find lokale idræts- og kampsportsforeninger i Danmark.",
+    "tr": "Danimarka'da yerel spor ve dövüş sanatları kulüpleri bul."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-rf",
+   "section": "meet",
+   "scope": "SE",
+   "kind": "sports",
+   "name": "Riksidrottsförbundet",
+   "url": "https://www.rf.se/",
+   "desc": {
+    "en": "Swedish sports confederation — member federations and clubs.",
+    "da": "Det svenske idrætsforbund — forbund og klubber.",
+    "tr": "İsveç spor konfederasyonu — federasyonlar ve kulüpler."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-nif",
+   "section": "meet",
+   "scope": "NO",
+   "kind": "sports",
+   "name": "Norges idrettsforbund",
+   "url": "https://www.idrettsforbundet.no/",
+   "desc": {
+    "en": "Norwegian sports federation — find clubs and activities.",
+    "da": "Norges idrætsforbund — find klubber og aktiviteter.",
+    "tr": "Norveç spor federasyonu — kulüp ve etkinlik bul."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-olympiakomitea",
+   "section": "meet",
+   "scope": "FI",
+   "kind": "sports",
+   "name": "Finnish Olympic Committee — sports federations",
+   "url": "https://www.olympiakomitea.fi/",
+   "desc": {
+    "en": "Finnish sports federations and club information.",
+    "da": "Finske idrætsforbund og klubinformation.",
+    "tr": "Fin spor federasyonları ve kulüp bilgisi."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "dk-frivilligjob",
+   "section": "meet",
+   "scope": "DK",
+   "kind": "volunteering",
+   "name": "Frivilligjob.dk",
+   "url": "https://www.frivilligjob.dk/",
+   "desc": {
+    "en": "Find volunteering opportunities in Denmark.",
+    "da": "Find frivilligt arbejde i Danmark.",
+    "tr": "Danimarka'da gönüllülük fırsatları bul."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "se-volontarbyran",
+   "section": "meet",
+   "scope": "SE",
+   "kind": "volunteering",
+   "name": "Volontärbyrån",
+   "url": "https://www.volontarbyran.org/",
+   "desc": {
+    "en": "Find volunteering assignments in Sweden.",
+    "da": "Find frivillige opgaver i Sverige.",
+    "tr": "İsveç'te gönüllülük görevleri bul."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "no-frivillig",
+   "section": "meet",
+   "scope": "NO",
+   "kind": "volunteering",
+   "name": "Frivillig.no",
+   "url": "https://frivillig.no/",
+   "desc": {
+    "en": "Find volunteering in Norway.",
+    "da": "Find frivilligt arbejde i Norge.",
+    "tr": "Norveç'te gönüllülük bul."
+   },
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "fi-vapaaehtoistyo",
+   "section": "meet",
+   "scope": "FI",
+   "kind": "volunteering",
+   "name": "Vapaaehtoistyö.fi",
+   "url": "https://www.vapaaehtoistyo.fi/",
+   "desc": {
+    "en": "Find volunteering tasks in Finland.",
+    "da": "Find frivillige opgaver i Finland.",
+    "tr": "Finlandiya'da gönüllülük görevleri bul."
+   },
+   "verified": "2026-12-22"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-22T00:00:00Z",
+ "note": "City registry for the Europe & Nordic Radar. 'events_source' says where event listings come from: 'collected' = verified listings in data/city_events.json; 'official_calendars' = we link the city's official calendars only and never invent events.",
+ "cities": [
+  {
+   "id": "copenhagen",
+   "name": {
+    "en": "Copenhagen",
+    "da": "København",
+    "tr": "Kopenhag"
+   },
+   "country": "DK",
+   "lat": 55.6761,
+   "lon": 12.5683,
+   "tz": "Europe/Copenhagen",
+   "status": "live",
+   "events_source": "collected",
+   "calendars": [
+    {
+     "name": "VisitCopenhagen — Events",
+     "url": "https://www.visitcopenhagen.com/copenhagen/activities/events"
+    },
+    {
+     "name": "Københavns Biblioteker",
+     "url": "https://bib.kk.dk/"
+    }
+   ]
+  },
+  {
+   "id": "aarhus",
+   "name": {
+    "en": "Aarhus",
+    "da": "Aarhus",
+    "tr": "Aarhus"
+   },
+   "country": "DK",
+   "lat": 56.1567,
+   "lon": 10.2108,
+   "tz": "Europe/Copenhagen",
+   "status": "live",
+   "events_source": "official_calendars",
+   "calendars": [
+    {
+     "name": "VisitAarhus",
+     "url": "https://www.visitaarhus.com/"
+    },
+    {
+     "name": "Aarhus Kommunes Biblioteker",
+     "url": "https://www.aakb.dk/"
+    }
+   ]
+  },
+  {
+   "id": "malmo",
+   "name": {
+    "en": "Malmö",
+    "da": "Malmø",
+    "tr": "Malmö"
+   },
+   "country": "SE",
+   "lat": 55.605,
+   "lon": 13.0038,
+   "tz": "Europe/Stockholm",
+   "status": "live",
+   "events_source": "official_calendars",
+   "calendars": [
+    {
+     "name": "Visit Malmö",
+     "url": "https://www.visitmalmo.se/"
+    },
+    {
+     "name": "Malmö stadsbibliotek",
+     "url": "https://malmo.se/stadsbiblioteket"
+    }
+   ]
+  },
+  {
+   "id": "stockholm",
+   "name": {
+    "en": "Stockholm",
+    "da": "Stockholm",
+    "tr": "Stockholm"
+   },
+   "country": "SE",
+   "lat": 59.3293,
+   "lon": 18.0686,
+   "tz": "Europe/Stockholm",
+   "status": "live",
+   "events_source": "official_calendars",
+   "calendars": [
+    {
+     "name": "Visit Stockholm",
+     "url": "https://www.visitstockholm.com/"
+    },
+    {
+     "name": "Stockholms stadsbibliotek",
+     "url": "https://biblioteket.stockholm.se/"
+    }
+   ]
+  },
+  {
+   "id": "oslo",
+   "name": {
+    "en": "Oslo",
+    "da": "Oslo",
+    "tr": "Oslo"
+   },
+   "country": "NO",
+   "lat": 59.9139,
+   "lon": 10.7522,
+   "tz": "Europe/Oslo",
+   "status": "live",
+   "events_source": "official_calendars",
+   "calendars": [
+    {
+     "name": "VisitOSLO",
+     "url": "https://www.visitoslo.com/"
+    },
+    {
+     "name": "Deichman (Oslo public library)",
+     "url": "https://deichman.no/"
+    }
+   ]
+  },
+  {
+   "id": "helsinki",
+   "name": {
+    "en": "Helsinki",
+    "da": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "country": "FI",
+   "lat": 60.1699,
+   "lon": 24.9384,
+   "tz": "Europe/Helsinki",
+   "status": "live",
+   "events_source": "official_calendars",
+   "calendars": [
+    {
+     "name": "MyHelsinki",
+     "url": "https://www.myhelsinki.fi/"
+    },
+    {
+     "name": "Helmet libraries",
+     "url": "https://www.helmet.fi/"
+    }
+   ]
+  }
+ ],
+ "planned": [
+  "Berlin",
+  "Hamburg",
+  "Amsterdam",
+  "Paris",
+  "Vienna",
+  "Prague",
+  "Barcelona"
+ ]
+}

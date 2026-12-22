@@ -35,6 +35,8 @@ def check(url):
 
 def main():
     curated = {r["source_url"] for name, k in (("events.json", "events"), ("kungfu.json", "items")) for r in load(name, {}).get(k, [])}
+    curated |= {r["url"] for r in load("europe/directory.json", {}).get("entries", [])}
+    curated |= {c["url"] for city in load("europe/cities.json", {}).get("cities", []) for c in city.get("calendars", [])}
     today = now().date().isoformat()
     events = [e["url"] for e in load("city_events.json", {"events": []})["events"] if e["start"][:10] >= today][:EVENT_LIMIT]
     # Links hidden earlier are checked again, so an event returns when its page does.

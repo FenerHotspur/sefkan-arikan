@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Min dag i Norden — Sefkan Arıkan</title>
+  <meta name="description" content="Daglig oversigt for København, Aarhus, Malmö, Stockholm, Oslo og Helsinki: vejr, verificerede begivenheder, gode nyheder, offentlige tjenester, reparation og fællesskaber — med kilder." />
+  <link rel="canonical" href="https://sefkanarikan.dk/daily.html" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4; --paper: #FFFFFF; --ink: #1E1D1B; --muted: #5F5B54; --line: #E6E0D6;
+      --jade: #2F5D50; --jade-soft: #EEF4F1; --seal: #A63429; --seal-soft: #F9EFED; --sand: #F3EEE5;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: var(--jade); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    .hdr { position: sticky; top: 0; z-index: 40; background: rgba(250,248,244,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .hdr-in { display: flex; justify-content: space-between; align-items: center; min-height: 64px; gap: 14px; flex-wrap: wrap; padding-block: 8px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+    .seal-mark { width: 10px; height: 10px; background: var(--seal); display: inline-block; }
+    .nav { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-size: .85rem; }
+    .nav a:hover { color: var(--ink); text-decoration: none; }
+    .langs { display: inline-flex; border: 1px solid var(--line); background: var(--paper); padding: 2px; gap: 2px; }
+    .lang-btn { border: 0; background: transparent; padding: 4px 10px; font-size: .78rem; color: var(--muted); }
+    .lang-btn.active { background: var(--ink); color: #fff; font-weight: 500; }
+
+    .hero { padding: 56px 0 28px; }
+    .kicker { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--seal); font-weight: 500; display: block; margin-bottom: 10px; }
+    h1 { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; font-weight: 500; max-width: 20ch; }
+    .hero p { margin-top: 14px; max-width: 62ch; color: var(--muted); }
+    .date { margin-top: 10px; font-size: .9rem; color: var(--ink); }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 16px 0; border-block: 1px solid var(--line); margin-bottom: 26px; }
+    .controls label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+    .cities { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip { border: 1px solid var(--line); background: var(--paper); padding: 6px 12px; font-size: .85rem; min-height: 36px; }
+    .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .chip.small { font-size: .78rem; padding: 4px 10px; min-height: 32px; }
+    .search { flex: 1 1 220px; min-width: 0; border: 1px solid var(--line); background: var(--paper); padding: 8px 12px; min-height: 40px; }
+
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+    .card { background: var(--paper); border: 1px solid var(--line); padding: 20px 22px; min-width: 0; }
+    .span-4 { grid-column: span 4; } .span-8 { grid-column: span 8; } .span-6 { grid-column: span 6; } .span-12 { grid-column: span 12; }
+    @media (max-width: 900px) { .span-4, .span-8, .span-6 { grid-column: span 12; } }
+    .card h2 { font-family: var(--serif); font-size: 1.6rem; font-weight: 500; line-height: 1.1; margin-bottom: 4px; }
+    .q { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--jade); font-weight: 600; }
+    .meta { font-size: .76rem; color: var(--muted); margin-top: 12px; }
+    .empty { color: var(--muted); font-size: .9rem; padding: 10px 0; }
+
+    .wx-now { display: flex; align-items: baseline; gap: 12px; margin: 10px 0 6px; }
+    .wx-temp { font-family: var(--serif); font-size: 3.2rem; line-height: 1; }
+    .wx-days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+    .wx-day { background: var(--sand); padding: 8px; font-size: .8rem; text-align: center; }
+    .wx-day b { display: block; font-weight: 600; }
+
+    .list { list-style: none; margin-top: 8px; }
+    .list li { border-top: 1px solid var(--line); padding: 11px 0; display: flex; gap: 12px; align-items: flex-start; }
+    .list li:first-child { border-top: 0; }
+    .when { flex: 0 0 64px; font-size: .78rem; color: var(--seal); font-weight: 600; padding-top: 2px; }
+    .body { flex: 1; min-width: 0; }
+    .body a.t { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
+    .body small { display: block; color: var(--muted); font-size: .78rem; overflow-wrap: anywhere; }
+    .fav { border: 0; background: transparent; font-size: 1.1rem; color: var(--muted); min-width: 36px; min-height: 36px; }
+    .fav[aria-pressed="true"] { color: var(--seal); }
+    .ics { font-size: .74rem; border: 1px solid var(--line); background: var(--paper); padding: 2px 8px; margin-top: 4px; }
+
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 4px; }
+    .dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin-top: 10px; }
+    .dir a { display: block; border: 1px solid var(--line); background: var(--bg); padding: 12px 14px; color: var(--ink); }
+    .dir a:hover { border-color: var(--jade); text-decoration: none; }
+    .dir b { display: block; font-weight: 600; font-size: .92rem; }
+    .dir span { display: block; font-size: .8rem; color: var(--muted); margin-top: 2px; }
+    .dir em { font-style: normal; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--jade); }
+    .note { background: var(--jade-soft); padding: 12px 14px; font-size: .86rem; margin-top: 10px; }
+    .warn { background: var(--seal-soft); }
+
+    .foot { margin: 40px 0 30px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+  <!-- live:head -->
+  <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="./css/live.css?v=70d9e591" />
+  <link rel="canonical" href="https://sefkanarikan.dk/daily.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sefkan Arıkan" />
+  <meta property="og:title" content="Min dag i Norden — Sefkan Arıkan" />
+  <meta property="og:description" content="Daglig oversigt for København, Aarhus, Malmö, Stockholm, Oslo og Helsinki: vejr, verificerede begivenheder, gode nyheder, offentlige tjenester, reparation og fællesskaber — med kilder." />
+  <meta property="og:url" content="https://sefkanarikan.dk/daily.html" />
+  <meta property="og:image" content="https://sefkanarikan.dk/assets/editorial-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- /live:head -->
+</head>
+<body>
+  <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->
+  <header class="hdr">
+    <div class="container hdr-in">
+      <a class="brand" href="./index.html"><span class="seal-mark" aria-hidden="true"></span>Sefkan Arıkan</a>
+      <nav class="nav" aria-label="Main">
+        <a href="./index.html" data-t="nav_home">Forside</a>
+        <a href="./copenhagen/" data-t="nav_cph">København</a>
+        <a href="./radar/" data-t="nav_radar">Radar</a>
+        <a href="./wellbeing.html" data-t="nav_well">Trivsel</a>
+        <div class="langs" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="da">DA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="tr">TR</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero">
+      <span class="kicker" data-t="kicker">Europa &amp; Norden · dagligt</span>
+      <h1 data-t="title">Min dag i Norden</h1>
+      <p data-t="lead">Vejret, hvad der sker i dag og i weekenden, gode nyheder, praktisk hjælp og steder at møde mennesker — kun med åbne kilder, links og tidsstempler. Intet er opfundet.</p>
+      <p class="date" id="today"></p>
+    </section>
+
+    <div class="controls">
+      <label id="city-l" data-t="city">By</label>
+      <div class="cities" id="cities" role="group" aria-labelledby="city-l"></div>
+      <label for="q" class="sr" data-t="search">Søg</label>
+      <input class="search" id="q" type="search" data-tp="search_ph" placeholder="Søg i begivenheder, nyheder og guider…" />
+    </div>
+
+    <div class="grid">
+      <section class="card span-4" aria-labelledby="h-wx">
+        <span class="q" data-t="q_wx">Hvordan bliver vejret?</span>
+        <h2 id="h-wx" data-t="wx">Vejr</h2>
+        <div id="wx"><p class="empty" data-t="loading">Henter…</p></div>
+      </section>
+
+      <section class="card span-8" aria-labelledby="h-ev">
+        <span class="q" data-t="q_ev">Hvad sker der i dag?</span>
+        <h2 id="h-ev" data-t="ev">I dag og i weekenden</h2>
+        <div class="tabs" id="ev-tabs" role="group" aria-label="Filter">
+          <button class="chip small" data-when="today" aria-pressed="true" data-t="today_t">I dag</button>
+          <button class="chip small" data-when="weekend" aria-pressed="false" data-t="weekend_t">Weekend</button>
+          <button class="chip small" data-when="free" aria-pressed="false" data-t="free_t">Gratis</button>
+          <button class="chip small" data-when="saved" aria-pressed="false" data-t="saved_t">Gemte</button>
+        </div>
+        <div class="tabs" id="topics" role="group" aria-label="Topics"></div>
+        <div id="ev"></div>
+      </section>
+
+      <section class="card span-6" aria-labelledby="h-gn">
+        <span class="q" data-t="q_gn">Hvad er godt at vide?</span>
+        <h2 id="h-gn" data-t="gn">Gode nyheder</h2>
+        <div id="gn"></div>
+      </section>
+
+      <section class="card span-6" aria-labelledby="h-me">
+        <span class="q" data-t="q_me">Hvordan har jeg det i dag?</span>
+        <h2 id="h-me" data-t="me">Lær noget · pas på dig selv</h2>
+        <div id="me"></div>
+      </section>
+
+      <section class="card span-12" aria-labelledby="h-dir">
+        <span class="q" data-t="q_dir">Hvem kan jeg møde, og hvor finder jeg hjælp?</span>
+        <h2 id="h-dir" data-t="dir">Byens guide</h2>
+        <div class="tabs" id="dir-tabs" role="group" aria-label="Sections"></div>
+        <div class="dir" id="dir"></div>
+        <p class="note" data-t="dir_note">Links går til officielle eller etablerede non-profit kilder. Beskrivelserne er korte resuméer — følg linket for den gældende information. Vi erstatter ingen myndighed.</p>
+      </section>
+    </div>
+
+    <p class="foot"><span data-t="foot">Kilder og opdatering:</span> <span id="fresh"></span> · <a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/docs/SOURCE_REGISTRY.md" data-t="registry">Kilderegister</a> · <span data-t="privacy">Favoritter og valg gemmes kun i din egen browser.</span></p>
+  </main>
+
+  <script src="./js/daily.js?v=ed7532dd"></script>
+  <!-- live:script --><script src="./js/live.js?v=862b9179"></script><!-- /live:script -->
+</body>
+</html>
