@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="stylesheet" href="./css/editorial.css?v=0ab8bfd1" />
+  <link rel="stylesheet" href="./css/myday.css?v=9e72171d" />
   <link rel="stylesheet" href="./css/radio.css?v=4c401809" />
   <!-- live:head -->
   <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -80,7 +81,7 @@
     </div>
   </div>
 
-  <nav class="sl" aria-label="On this page"><div class="sl-in"><a href="#pages"><svg class="ico" aria-hidden="true"><use href="#i-pages"/></svg><span data-i18n="top_pages">Pages</span></a><a href="#kungfu"><svg class="ico" aria-hidden="true"><use href="#i-kungfu"/></svg><span data-i18n="top_kungfu">Kung-Fu</span></a><a href="#copenhagen"><svg class="ico" aria-hidden="true"><use href="#i-city"/></svg><span data-i18n="top_city">City</span></a><a href="#social"><svg class="ico" aria-hidden="true"><use href="#i-social"/></svg><span data-i18n="top_social">Social</span></a><a href="#notebook"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg><span data-i18n="top_notes">Notes</span></a><a href="#observatory"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="top_code">Code</span></a><a href="#search"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="top_search">Search</span></a></div></nav>
+  <nav class="sl" aria-label="On this page"><div class="sl-in"><a href="#my-day"><svg class="ico" aria-hidden="true"><use href="#i-day"/></svg><span data-yd="kicker">Your day</span></a><a href="#pages"><svg class="ico" aria-hidden="true"><use href="#i-pages"/></svg><span data-i18n="top_pages">Pages</span></a><a href="#kungfu"><svg class="ico" aria-hidden="true"><use href="#i-kungfu"/></svg><span data-i18n="top_kungfu">Kung-Fu</span></a><a href="#copenhagen"><svg class="ico" aria-hidden="true"><use href="#i-city"/></svg><span data-i18n="top_city">City</span></a><a href="#social"><svg class="ico" aria-hidden="true"><use href="#i-social"/></svg><span data-i18n="top_social">Social</span></a><a href="#notebook"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg><span data-i18n="top_notes">Notes</span></a><a href="#observatory"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="top_code">Code</span></a><a href="#search"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="top_search">Search</span></a></div></nav>
 
   <main id="main">
     <!-- Helium -->
@@ -122,6 +123,36 @@
     </div>
 
     <!-- Live: good news and weather -->
+    <!-- Your day: personal, local-only modules (js/myday-home.js) -->
+    <section class="band yd" id="my-day" aria-labelledby="yd-title">
+      <div class="container">
+        <div class="yd-head">
+          <div>
+            <span class="sec-num" data-yd="kicker">Your day</span>
+            <h2 id="yd-title" data-yd="hello">Good day</h2>
+            <p class="yd-date" id="yd-date"></p>
+          </div>
+          <div class="yd-controls">
+            <div class="yd-cities" id="yd-cities" role="group" aria-label="City"></div>
+            <details class="yd-int" id="yd-int">
+              <summary data-yd="interests">Your interests</summary>
+              <div class="yd-int-p">
+                <p data-yd="int_help">Choose what you'd like to see first. Saved only on this device.</p>
+                <div class="yd-int-list" id="yd-int-list"></div>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="yd-grid">
+          <article class="yd-card yd-c-wx" aria-labelledby="yd-h-wx"><p class="yd-q" data-yd="q_wx">Weather</p><h3 id="yd-h-wx" class="sr-only" data-yd="q_wx">Weather</h3><div id="yd-wx" class="yd-body"><p class="yd-empty" data-yd="loading">Loading…</p></div></article>
+          <article class="yd-card yd-c-ev" aria-labelledby="yd-h-ev"><p class="yd-q" data-yd="q_ev">Today near you</p><h3 id="yd-h-ev" class="sr-only" data-yd="q_ev">Today near you</h3><div id="yd-ev" class="yd-body"></div></article>
+          <article class="yd-card yd-c-sv" aria-labelledby="yd-h-sv"><p class="yd-q" data-yd="q_sv">Saved</p><h3 id="yd-h-sv" class="sr-only" data-yd="q_sv">Saved</h3><div id="yd-sv" class="yd-body"></div></article>
+          <article class="yd-card yd-c-dc" aria-labelledby="yd-h-dc"><p class="yd-q" data-yd="q_dc">Daily discovery</p><h3 id="yd-h-dc" class="sr-only" data-yd="q_dc">Daily discovery</h3><div id="yd-dc" class="yd-body"></div></article>
+        </div>
+        <p class="yd-foot"><a href="./daily.html" data-yd="full">Open the full “My day” →</a> <span data-yd="privacy">City, interests and saved items stay on this device. No account needed.</span></p>
+      </div>
+    </section>
+
     <section class="band white" id="today">
       <div class="container">
         <div class="band-head">
@@ -415,6 +446,7 @@
     </div>
   </footer>
 
+  <script src="./js/myday-home.js?v=d3daebe5" defer></script>
   <script src="./js/editorial.js?v=5c71c591"></script>
   <div class="rd" id="radio" role="region" hidden></div>
   <script src="./js/radio.js?v=04b5af63"></script>

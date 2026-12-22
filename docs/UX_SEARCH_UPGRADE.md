@@ -25,8 +25,15 @@
 - Header search button with `/` hint on desktop. The floating search button is shown only on small screens, and hidden while a menu is open.
 - Tested on all pages at 390, 820 and 1440 px: no horizontal overflow, no script errors, keyboard and no-JS behaviour verified.
 
+## Milestone 3 — shipped Dec 2026: "Your day" on the home page
+- New band `#my-day` (`js/myday-home.js`, `css/myday.css`) under the hero: a time-of-day greeting in the chosen city's time zone, a city picker for the six Nordic cities, and four modules: **Weather** (now + 3 days), **Today near you** (up to 4 verified events, filtered by interests; after the last one it shows tomorrow and says so), **Saved** (upcoming favourites only — ended ones are dropped), and **Daily discovery** (rotates daily between a great mind, a well-being guide, a useful official link for the city and a cultural pick).
+- **Interests** (music, culture, community, outdoor, family, workshops, sports) are chosen in a small panel and stored locally.
+- City, interests and favourites are the **same local settings as `daily.html`**, so both pages always agree, also across tabs (`storage` event). No account and no server.
+- Cities whose events we don't collect yet show their official calendars instead of invented listings.
+- Loads on `requestIdleCallback`, so it never competes with the first paint. DA/EN/TR follow the site language. Untranslated content is marked "In English".
+- Tested at 390, 820 and 1440 px: no overflow, no errors. Interests, city switch, language switch and cross-page sync are verified.
+
 ## Known limits / next milestones
 - **hreflang:** languages switch client-side on one URL, so hreflang alternates would point to the same address. Real hreflang needs per-language URLs (`?lang=` or `/en/`). That's the next SEO step.
-- **Personal home modules:** `daily.html` already has city, weather, events, good news, saved items and a daily practice. Bringing these modules onto the home page is milestone 3.
 - **Helium:** hand the search query and its results to Helium as context (explainable, linked answers) — milestone 4.
 - **Performance:** self-host fonts (Google Fonts is render-blocking) and measure LCP/INP/CLS with Lighthouse CI.
