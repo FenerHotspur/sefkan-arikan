@@ -20,17 +20,13 @@
       pg_wb_d: "Evidence-based well-being guides with clear safety boundaries and a private weekly reflection.",
       pg_mind_t: "Human Mind",
       pg_mind_d: "The Human Mind Project — great minds, guided exercises and a private daily training space.",
-      lv_h2: "The World Today",
       lv_copy: "Selected good news from named sources, collected automatically every few hours. Headlines are shown in the language of the source.",
       mk_gj: "YouTube · street videos from Copenhagen",
       mk_ba: "YouTube · Nordic humour and everyday oddities",
       mk_tv: "Webshop for dogs and cats · opening soon",
       hel_d: "Calm mental training by voice, with guided exercises. An AI, not a psychologist.",
       hero_h1: "Train your mind. Meet people. Get out in the city.",
-      hero_cap: "Training hall, illustration",
-      hero_lead: "A motto for the day, places to meet others, good news and what is on in Copenhagen. I am Sefkan, and I put it together here.",
       s1_h2: "Hello, I am Sefkan",
-      s2_h2: "Kung Fu and Wing Tsun",
       s2_copy: "Forms, history and masters. Legends are marked as legends, and research as research.",
       kf_cap: "Notebook and seal, illustration",
       kf_prose_h: "Structure before force. Clarity before speed.",
@@ -63,7 +59,6 @@
       j_add: "Save session",
       j_empty: "No sessions yet. Write the first one above.",
       j_del: "Remove",
-      s3_h2: "Out in the city",
       s3_copy: "Concerts, exhibitions, film and get-togethers in and around Copenhagen, with a link to the organiser each time.",
       cph_cap: "Gallery courtyard, illustration",
       cph_h: "Every event has a source",
@@ -72,7 +67,6 @@
       cph_cph: "Copenhagen",
       cph_cult: "Culture",
       cph_dat: "Social",
-      s4_h2: "Meeting people",
       s4_copy: "Places to go, something to talk about and a few ground rules. For friendship as much as for dating.",
       soc_p_t: "Core principles",
       soc_i_t: "First-date ideas in Copenhagen",
@@ -90,7 +84,6 @@
       n_save: "Save Note",
       n_export: "Export",
       n_empty: "No notes yet.",
-      s7_h2: "Search everything",
       s7_copy: "Mottos, events, Kung Fu, date ideas and your own notes. The search runs in your browser.",
       sr_ph: "Try walk, VEGA or Wing Tsun",
       sr_btn: "Search",
@@ -123,14 +116,12 @@
       min: "min",
       load_err: "This list could not be loaded. Reload the page to try again.",
       footer_src: "Sources and privacy ↗",
-      top_mental: "Motto",
       top_ex: "Mental training",
       top_news: "News",
       top_act: "Activities",
       mt_k: "Motto of the day",
       mt_try: "Try this:",
       mt_next: "Another motto",
-      mx_h2: "Mental training",
       mx_copy: "Four exercises of 3 to 25 minutes. No equipment and no account.",
       mx_hel: "Talk with Helium",
       mx_mind_d: "Eighteen thinkers and what you can use them for today.",
@@ -152,17 +143,13 @@
       pg_wb_d: "Evidensbaserede trivselsguider med klare sikkerhedsgrænser og en privat ugentlig refleksion.",
       pg_mind_t: "Menneskets sind",
       pg_mind_d: "Menneskets Sind-projektet — store tænkere, guidede øvelser og et privat dagligt træningsrum.",
-      lv_h2: "Verden i dag",
       lv_copy: "Udvalgte gode nyheder fra navngivne kilder, hentet automatisk med få timers mellemrum. Overskrifter vises på kildens sprog.",
       mk_gj: "YouTube · gadevideoer fra København",
       mk_ba: "YouTube · nordisk humor og skæv hverdag",
       mk_tv: "Webshop til hunde og katte · åbner snart",
       hel_d: "Rolig mental træning med stemme og guidede øvelser. En AI, ikke en psykolog.",
       hero_h1: "Træn hovedet. Mød nogen. Kom ud i byen.",
-      hero_cap: "Træningssal, illustration",
-      hero_lead: "Et motto til dagen, steder at møde andre, gode nyheder og det, der sker i København. Jeg hedder Sefkan, og jeg samler det her.",
       s1_h2: "Hej, jeg hedder Sefkan",
-      s2_h2: "Kung Fu og Wing Tsun",
       s2_copy: "Former, historie og mestre. Legender står som legender og forskning som forskning.",
       kf_cap: "Notesbog og segl, illustration",
       kf_prose_h: "Struktur før kraft. Klarhed før fart.",
@@ -195,7 +182,6 @@
       j_add: "Gem træning",
       j_empty: "Ingen træninger endnu. Skriv den første ovenfor.",
       j_del: "Fjern",
-      s3_h2: "Ude i byen",
       s3_copy: "Koncerter, udstillinger, film og fællesskaber i og omkring København. Hver gang med link til arrangøren.",
       cph_cap: "Gårdhave ved et galleri, illustration",
       cph_h: "Hvert arrangement har en kilde",
@@ -204,7 +190,6 @@
       cph_cph: "København",
       cph_cult: "Kultur",
       cph_dat: "Socialt",
-      s4_h2: "Mød nogen",
       s4_copy: "Steder at gå hen, noget at tale om og et par grundregler. Til venskaber lige så meget som til dates.",
       soc_p_t: "Grundregler",
       soc_i_t: "Idéer til første date i København",
@@ -222,7 +207,6 @@
       n_save: "Gem note",
       n_export: "Eksportér",
       n_empty: "Ingen noter endnu.",
-      s7_h2: "Søg i det hele",
       s7_copy: "Mottoer, arrangementer, Kung Fu, idéer til dates og dine egne noter. Søgningen foregår i din browser.",
       sr_ph: "Prøv gåtur, VEGA eller Wing Tsun",
       sr_btn: "Søg",
@@ -255,14 +239,12 @@
       min: "min.",
       load_err: "Listen kunne ikke hentes. Genindlæs siden for at prøve igen.",
       footer_src: "Kilder og privatliv ↗",
-      top_mental: "Motto",
       top_ex: "Mental træning",
       top_news: "Nyheder",
       top_act: "Aktiviteter",
       mt_k: "Dagens motto",
       mt_try: "Prøv det:",
       mt_next: "Et nyt motto",
-      mx_h2: "Mental træning",
       mx_copy: "Fire øvelser på 3 til 25 minutter. Uden udstyr og uden konto.",
       mx_hel: "Tal med Helium",
       mx_mind_d: "Atten tænkere, og hvad du kan bruge dem til i dag.",
@@ -284,17 +266,13 @@
       pg_wb_d: "Net güvenlik sınırlarıyla kanıta dayalı iyi oluş rehberleri ve gizli haftalık değerlendirme.",
       pg_mind_t: "İnsan Zihni",
       pg_mind_d: "İnsan Zihni Projesi — büyük düşünürler, rehberli egzersizler ve gizli günlük antrenman alanı.",
-      lv_h2: "Dünyada Bugün",
       lv_copy: "Adı belli kaynaklardan seçilmiş iyi haberler, birkaç saatte bir otomatik toplanır. Başlıklar kaynağın dilinde gösterilir.",
       mk_gj: "YouTube · Kopenhag sokak videoları",
       mk_ba: "YouTube · İskandinav mizahı ve tuhaf gündelik hayat",
       mk_tv: "Kedi ve köpek ürünleri mağazası · yakında açılıyor",
       hel_d: "Sesli, sakin zihinsel antrenman ve rehberli egzersizler. Yapay zekâ, psikolog değil.",
       hero_h1: "Zihnini çalıştır. İnsanlarla tanış. Şehre çık.",
-      hero_cap: "Antrenman salonu, illüstrasyon",
-      hero_lead: "Güne bir motto, insanlarla tanışılacak yerler, iyi haberler ve Kopenhag'da olup bitenler. Ben Sefkan; hepsini burada topluyorum.",
       s1_h2: "Merhaba, ben Sefkan",
-      s2_h2: "Kung Fu ve Wing Tsun",
       s2_copy: "Formlar, tarih ve ustalar. Efsane efsane olarak, araştırma araştırma olarak işaretli.",
       kf_cap: "Defter ve mühür, illüstrasyon",
       kf_prose_h: "Kuvvetten önce yapı. Hızdan önce netlik.",
@@ -327,7 +305,6 @@
       j_add: "Antrenmanı kaydet",
       j_empty: "Henüz antrenman yok. İlkini yukarıya yaz.",
       j_del: "Sil",
-      s3_h2: "Şehirde dışarıda",
       s3_copy: "Kopenhag ve çevresinde konser, sergi, film ve buluşmalar. Her birinde düzenleyenin bağlantısı var.",
       cph_cap: "Galeri avlusu, illüstrasyon",
       cph_h: "Her etkinliğin bir kaynağı var",
@@ -336,7 +313,6 @@
       cph_cph: "Kopenhag",
       cph_cult: "Kültür",
       cph_dat: "Sosyal",
-      s4_h2: "İnsanlarla tanışmak",
       s4_copy: "Gidilecek yerler, konuşacak konular ve birkaç temel kural. Flört kadar arkadaşlık için de.",
       soc_p_t: "Temel ilkeler",
       soc_i_t: "Kopenhag için ilk buluşma fikirleri",
@@ -354,7 +330,6 @@
       n_save: "Notu Kaydet",
       n_export: "Dışa aktar",
       n_empty: "Henüz not yok.",
-      s7_h2: "Her şeyde ara",
       s7_copy: "Mottolar, etkinlikler, Kung Fu, buluşma fikirleri ve kendi notların. Arama tarayıcında çalışır.",
       sr_ph: "Yürüyüş, VEGA ya da Wing Tsun dene",
       sr_btn: "Ara",
@@ -387,14 +362,12 @@
       min: "dk",
       load_err: "Liste yüklenemedi. Yeniden denemek için sayfayı yenile.",
       footer_src: "Kaynaklar ve gizlilik ↗",
-      top_mental: "Motto",
       top_ex: "Mental antrenman",
       top_news: "Haberler",
       top_act: "Aktiviteler",
       mt_k: "Günün mottosu",
       mt_try: "Şunu dene:",
       mt_next: "Başka bir motto",
-      mx_h2: "Mental antrenman",
       mx_copy: "3 ile 25 dakika arası dört egzersiz. Alet de hesap da gerekmez.",
       mx_hel: "Helium ile konuş",
       mx_mind_d: "On sekiz düşünür ve bugün işine yarayacak yanları.",
@@ -446,11 +419,15 @@
     $("mt-text").textContent = m.text[lang] || m.text.en;
     $("mt-try").textContent = m.try[lang] || m.try.en;
   }
+  // The line beside a name in the index: what is behind it today.
+  const now = (k, text) => { const el = document.querySelector(`[data-now="${k}"]`); if (el) el.textContent = text; };
   function renderExercises() {
     const box = $("mx-list");
     if (state.exercises === null) return;
     if (state.exercises === false) { box.innerHTML = failed(); return; }
     const pick = (x, f) => x[`${f}_${lang}`] || x[`${f}_en`];
+    const one = state.exercises[Math.floor(Date.parse(today()) / 864e5) % state.exercises.length]; // a new one each day
+    now("exercise", pick(one, "title"));
     box.innerHTML = state.exercises.map((x) => `
       <details class="mx-i"><summary><span class="mx-t">${esc(pick(x, "title"))}</span><span class="mx-d">${esc(x.duration.replace(" min", ""))} ${esc(t("min"))}</span></summary>
         <ol>${(pick(x, "steps").match(/[^.]+[.]\s*/g) || [pick(x, "steps")]).map((s) => `<li>${esc(s.trim())}</li>`).join("")}</ol>
@@ -465,6 +442,7 @@
     const starters = dPick("conversation_starters");
     if (question === null) question = Math.floor(Date.now() / 864e5) % starters.length; // a new one each day
     $("soc-question").textContent = starters[question % starters.length];
+    now("question", starters[question % starters.length]);
     $("soc-starters").innerHTML = starters.map((s) => `<li>${esc(s)}</li>`).join("");
     $("soc-principles").innerHTML = dPick("principles").map((p) => `<div><dt>${esc(p.title)}</dt><dd>${esc(p.summary)}</dd></div>`).join("");
     $("soc-ideas").innerHTML = dPick("first_date_ideas").map((i) => `<li><p class="so-area">${esc(i.area)}${i.free ? ` · ${esc(t("free"))}` : ""}</p><h4>${esc(i.title)}</h4><p>${esc(i.description)}</p><a href="${safe(i.source_url)}" ${OUT} aria-label="${esc(t("official_link").replace(" ↗", "") + ": " + i.title)}">${esc(t("official_link"))}</a></li>`).join("");

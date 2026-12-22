@@ -242,6 +242,21 @@
     el.innerHTML = `<h2 class="lv-title" style="margin-bottom:16px">${esc(t("health"))}</h2><div class="lv-scroll" tabindex="0" role="region" aria-label="${esc(t("health"))}"><table class="lv-health"><thead><tr>${["section", "state", "last", "change", "fresh", "failed"].map(k => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
   }
 
+  /* ---------- Home index: one living line for news, weather and activities ---------- */
+  async function lines() {
+    const at = k => document.querySelector(`[data-now="${k}"]`);
+    if (!at("news")) return;
+    const [feed, weather] = await Promise.all([load("live_feed").catch(() => null), load("weather").catch(() => null)]);
+    const items = feed?.items || [], put = (k, html) => { at(k).innerHTML = html; };
+    const says = x => `<span lang="${esc(x.lang)}" translate="no">${esc(x.title)}</span>`;
+    const news = items.filter(x => x.type !== "event"), near = news.find(x => x.region === (lang() === "da" ? "denmark" : "world")) || news[0];
+    put("news", near ? says(near) : "");
+    const e = items.find(x => x.type === "event" && !over(x));
+    put("event", e ? `${says(e)}<span class="ix-when">${esc(`${dayName(e.start.slice(0, 10))} ${clock(e.start)}`.trim())}</span>` : "");
+    const h = weather && hoursFromNow(weather)[0];
+    put("weather", h ? esc(`${h.temp}°, ${t(weatherKind(h.code)).toLowerCase()}`) : "");
+  }
+
   const DRAW = { city: events, social: events, world, health };
   // Blocks far down the page are drawn when they come near the viewport, so their data never delays the first screen.
   const drawn = new WeakSet();
@@ -249,7 +264,7 @@
     if (!e.isIntersecting) return;
     io.unobserve(e.target); drawn.add(e.target); DRAW[e.target.dataset.live]?.(e.target);
   }), { rootMargin: "700px 0px" }) : null;
-  const render = () => { bar(); document.querySelectorAll("[data-live]").forEach(el => { if (!io || drawn.has(el)) DRAW[el.dataset.live]?.(el); else io.observe(el); }); };
+  const render = () => { bar(); lines(); document.querySelectorAll("[data-live]").forEach(el => { if (!io || drawn.has(el)) DRAW[el.dataset.live]?.(el); else io.observe(el); }); };
   window.SefkanLive = { load };
   let shown = lang();
   new MutationObserver(() => { if (lang() !== shown) { shown = lang(); render(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });

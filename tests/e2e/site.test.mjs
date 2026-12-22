@@ -106,6 +106,7 @@ for (const width of [390, 1280]) test(`direct links land on their section at ${w
     const { page, close } = await open(`index.html?lang=da#${id}`, { width, settle: 3000 });
     const top = await page.evaluate((x) => document.getElementById(x).getBoundingClientRect().top, id);
     assert.ok(top >= 0 && top <= 130, `#${id} is at ${Math.round(top)}px`);
+    if (id !== "mental") assert.ok(await page.evaluate((x) => document.querySelector(`#${x} > details`).open, id), `#${id} is open`);
     await close();
   }
 });
@@ -130,6 +131,10 @@ test("mental training leads the home page", async () => {
     const { page, close } = await open(`index.html?lang=${l}`, { locale: LOCALE[l] });
     const order = await page.evaluate(() => [...document.querySelectorAll("main > section[id]")].map((s) => s.id));
     assert.deepEqual(order.slice(0, 7), ["top", "mental", "exercises", "social", "today", "my-day", "copenhagen"]);
+    const calm = await page.evaluate(() => ({ open: document.querySelectorAll("main > section > details[open]").length, lines: [...document.querySelectorAll("[data-now]")].map((e) => e.textContent.trim().length), h: document.documentElement.scrollHeight / innerHeight }));
+    assert.equal(calm.open, 0, "the home page starts folded"); assert.ok(calm.h < 2, `home page is ${calm.h} screens long`);
+    assert.ok(calm.lines.length === 5 && calm.lines.every((n) => n > 1), "every line of the index says something: " + calm.lines);
+    await page.click("#exercises > details > summary");
     const first = await page.textContent("#mt-text"); assert.ok(data.some((m) => m.text[l] === first));
     await page.click("#mt-next"); assert.notEqual(await page.textContent("#mt-text"), first);
     assert.equal(await page.locator(".mx-i").count(), 4);
@@ -186,13 +191,14 @@ test("an outdated forecast is never shown as now", async () => {
 
 test("notes and journal survive refresh and stay as written in every language", async () => {
   const { page, close } = await open("index.html?lang=da");
+  await page.click("#notebook > details > summary"); await page.click("#kungfu > details > summary");
   await page.fill("#n-title", "Mindfulness"); await page.fill("#n-body", "<b>Helium</b> & te"); await page.click('#note-form button[type="submit"]');
   await page.fill("#j-focus", "Siu Nim Tau"); await page.click('#journal-form button[type="submit"]');
   await page.goto(base + "index.html?lang=tr"); await page.waitForTimeout(900);
   assert.equal(await page.textContent("#note-list strong"), "Mindfulness");
   assert.equal(await page.textContent("#note-list .note-body"), "<b>Helium</b> & te");
   assert.equal(await page.textContent("#journal-list strong"), "Siu Nim Tau");
-  await page.click("#note-list .log-del"); assert.equal(await page.locator("#note-list strong").count(), 0);
+  await page.click("#notebook > details > summary"); await page.click("#note-list .log-del"); assert.equal(await page.locator("#note-list strong").count(), 0);
   await close();
 });
 
@@ -205,6 +211,7 @@ test("works when the browser blocks storage", async () => {
 
 for (const path of [...PAGES, "offline.html"]) test(`${path}: fits every width`, async () => {
   const { page, close } = await open(`${path}?lang=da`, { width: 360 });
+  await page.evaluate(() => document.querySelectorAll("details.ix").forEach((d) => { d.open = true; }));
   for (const width of [360, 390, 430, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 844 }); await page.waitForTimeout(150);
     const r = await page.evaluate(() => ({ over: document.documentElement.scrollWidth - document.documentElement.clientWidth, small: [...document.querySelectorAll("button,select,input:not([type=checkbox]):not([type=radio]):not([type=range]),summary")].filter((e) => { const b = e.getBoundingClientRect(); return e.offsetParent && b.width && b.height < 24; }).map((e) => (e.id || e.className) + ":" + Math.round(e.getBoundingClientRect().height)) }));
@@ -237,7 +244,7 @@ test("the menu is inside the window at every width and holds every page", async 
 test("text is readable in all three colour themes", async () => {
   for (const theme of ["", "sand", "night"]) for (const path of ["index.html", "daily.html", "copenhagen/", "wellbeing.html", "toolbox.html", "helium.html"]) {
     const { page, close } = await open(`${path}?lang=da`, { width: 1280 });
-    await page.evaluate((t) => { if (t) document.documentElement.dataset.theme = t; }, theme); await page.waitForTimeout(400);
+    await page.evaluate((t) => { if (t) document.documentElement.dataset.theme = t; document.querySelectorAll("details.ix").forEach((d) => { d.open = true; }); }, theme); await page.waitForTimeout(700);
     const bad = await page.evaluate(() => {
       const ctx = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
       const rgba = (c) => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = c; ctx.fillRect(0, 0, 1, 1); const d = ctx.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };

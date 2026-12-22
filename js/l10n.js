@@ -155,6 +155,8 @@
     var id = ""; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
     var el = id && document.getElementById(id);
     if (!el) return;
+    // A section that is folded away opens when someone is sent to it.
+    for (var d = el.querySelector(":scope > details") || el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
     var margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
     hold(function () {
       if (!document.contains(el)) el = document.getElementById(id) || el;
@@ -178,6 +180,11 @@
     new MutationObserver(function () { markButtons(); use(lang()); }).observe(root, { attributes: true, attributeFilter: ["lang"] });
     if (location.hash) land();
     addEventListener("hashchange", land);
+    // The same link again: the address does not change, but the section may have been folded since.
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href*='#']");
+      if (a && a.hash.length > 1 && a.href === location.href) land();
+    });
   }
   if (document.body && document.readyState !== "loading") start(); else document.addEventListener("DOMContentLoaded", start);
 })();

@@ -35,7 +35,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="./css/search.css?v=2e10772b" />
   <link rel="stylesheet" href="./css/nav.css?v=6f5cc9b6" />
-  <link rel="stylesheet" href="./css/quiet.css?v=a2bfe2d2" />
+  <link rel="stylesheet" href="./css/quiet.css?v=03fc5e15" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <meta name="theme-color" content="#FFFFFF" />
   <link rel="apple-touch-icon" href="./assets/icon-192.png" />
@@ -91,36 +91,24 @@
     </div>
   </div>
 
-  <nav class="sl" aria-label="On this page"><div class="sl-in"><a href="#mental"><svg class="ico" aria-hidden="true"><use href="#i-mind"/></svg><span data-i18n="top_mental">Motto</span></a><a href="#exercises"><svg class="ico" aria-hidden="true"><use href="#i-well"/></svg><span data-i18n="top_ex">Mental training</span></a><a href="#social"><svg class="ico" aria-hidden="true"><use href="#i-social"/></svg><span data-i18n="top_social">Social</span></a><a href="#today"><svg class="ico" aria-hidden="true"><use href="#i-pages"/></svg><span data-i18n="top_news">News</span></a><a href="#my-day"><svg class="ico" aria-hidden="true"><use href="#i-day"/></svg><span data-yd="kicker">Your day</span></a><a href="#copenhagen"><svg class="ico" aria-hidden="true"><use href="#i-city"/></svg><span data-i18n="top_act">Activities</span></a><a href="#kungfu"><svg class="ico" aria-hidden="true"><use href="#i-kungfu"/></svg><span data-i18n="top_kungfu">Kung Fu</span></a><a href="#identity"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg><span data-i18n="top_about">About</span></a><a href="#search"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="top_search">Search</span></a></div></nav>
-
   <main id="main" tabindex="-1">
-    <!-- Who and what, in two sentences -->
+    <!-- One screen: who, the motto of the day, and an index whose lines are alive -->
     <section class="hero" id="top">
-      <div class="container intro">
-        <h1 data-i18n="hero_h1">Train your mind. Meet people. Get out in the city.</h1>
-        <p class="hero-lead" data-i18n="hero_lead">A motto for the day, places to meet others, good news and what is on in Copenhagen. I am Sefkan, and I put it together here.</p>
-      </div>
+      <h1 class="container intro" data-i18n="hero_h1">Train your mind. Meet people. Get out in the city.</h1>
     </section>
-
-    <!-- The motto of the day hangs alone on the wall, with its label below -->
     <section class="mt" id="mental" aria-labelledby="mt-h">
       <div class="container mt-motto">
-        <p class="mt-k" id="mt-h" role="heading" aria-level="2" data-i18n="mt_k">Motto of the day</p>
+        <h2 class="ix-sr" id="mt-h" data-i18n="mt_k">Motto of the day</h2>
         <p class="mt-q" id="mt-text" aria-live="polite"></p>
         <p class="mt-try"><span class="mt-try-k" data-i18n="mt_try">Try this:</span> <span id="mt-try"></span></p>
         <button class="btn mt-next" type="button" id="mt-next" data-i18n="mt_next">Another motto</button>
       </div>
-      <figure class="container plate">
-        <picture><source type="image/webp" srcset="./assets/editorial-hero-720.webp 720w, ./assets/editorial-hero-1344.webp 1344w" sizes="(max-width: 1268px) 100vw, 1220px" /><img src="./assets/editorial-hero.jpg" alt="Sunlit white architectural martial arts studio with a wooden Wing Chun dummy" width="1344" height="756" fetchpriority="high" decoding="async" /></picture>
-        <figcaption data-i18n="hero_cap">Training hall, illustration</figcaption>
-      </figure>
     </section>
-    <section class="band white" id="exercises">
-      <div class="container">
-        <div class="band-head">
-          <div><h2 data-i18n="mx_h2">Mental training</h2></div>
-          <p class="band-copy" data-i18n="mx_copy">Four exercises of 3 to 25 minutes. No equipment and no account.</p>
-        </div>
+
+    <section class="ix-s" id="exercises"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-well"/></svg><h2 data-i18n="top_ex">Mental training</h2><span class="ix-now" data-now="exercise"></span></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="mx_copy">Four exercises of 3 to 25 minutes. No equipment and no account.</p>
         <div class="mx" id="mx-list"></div>
         <ul class="mx-more">
           <li><a href="./helium.html" data-i18n="mx_hel">Talk with Helium</a><p data-i18n="hel_d">Calm mental training by voice, with guided exercises. An AI, not a psychologist.</p></li>
@@ -129,17 +117,13 @@
         </ul>
         <p class="hint" data-i18n="mx_safe">For learning and self-help, not treatment. In immediate danger call 112. In Denmark, Livslinien is on 70 201 201.</p>
       </div>
-    </section>
+    </details></section>
 
     <!-- Social -->
-    <section class="band white" id="social">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="s4_h2">Meeting people</h2>
-          </div>
-          <p class="band-copy" data-i18n="s4_copy">Places to go, something to talk about and a few ground rules. For friendship as much as for dating.</p>
-        </div>
+    <section class="ix-s" id="social"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-social"/></svg><h2 data-i18n="top_social">Social</h2><span class="ix-now" data-now="question"></span></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="s4_copy">Places to go, something to talk about and a few ground rules. For friendship as much as for dating.</p>
 
         <div class="so-ask">
           <p class="so-k" data-i18n="soc_c_t">Conversation starters</p>
@@ -165,27 +149,23 @@
         <div class="lv lv-block" data-live="social" data-topics="community,workshop,sports" data-limit="6"></div>
         <p class="sec-more"><a href="./dating/" data-subpage="dating" data-i18n="soc_more">More about dating, profiles and confidence →</a></p>
       </div>
-    </section>
+    </details></section>
 
-    <section class="band white" id="today">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="lv_h2">The World Today</h2>
-          </div>
-          <p class="band-copy" data-i18n="lv_copy">Selected good news from named sources, collected automatically every few hours. Headlines are shown in the language of the source.</p>
-        </div>
+    <section class="ix-s" id="today"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-pages"/></svg><h2 data-i18n="top_news">News</h2><span class="ix-now" data-now="news"></span></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="lv_copy">Selected good news from named sources, collected automatically every few hours. Headlines are shown in the language of the source.</p>
         <div class="lv" data-live="world"></div>
       </div>
-    </section>
+    </details></section>
 
     <!-- Your day: personal, local-only modules (js/myday-home.js) -->
-    <section class="band yd" id="my-day" aria-labelledby="yd-title">
-      <div class="container">
+    <section class="ix-s yd" id="my-day"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-day"/></svg><h2 data-yd="kicker">Your day</h2><span class="ix-now" data-now="weather"></span></span></summary>
+      <div class="container ix-body">
         <div class="yd-head">
           <div>
-            <span class="sec-num" data-yd="kicker">Your day</span>
-            <h2 id="yd-title" data-yd="hello">Good day</h2>
+            <p class="yd-hello" id="yd-title" data-yd="hello">Good day</p>
             <p class="yd-date" id="yd-date"></p>
           </div>
           <div class="yd-controls">
@@ -207,17 +187,13 @@
         </div>
         <p class="yd-foot"><a href="./daily.html" data-yd="full">Open the full “My day” →</a> <span data-yd="privacy">City, interests and saved items stay on this device. No account needed.</span></p>
       </div>
-    </section>
+    </details></section>
 
     <!-- 03 Copenhagen Discovery -->
-    <section class="band" id="copenhagen">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="s3_h2">Out in the city</h2>
-          </div>
-          <p class="band-copy" data-i18n="s3_copy">Concerts, exhibitions, film and get-togethers in and around Copenhagen, with a link to the organiser each time.</p>
-        </div>
+    <section class="ix-s" id="copenhagen"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-city"/></svg><h2 data-i18n="top_act">Activities</h2><span class="ix-now" data-now="event"></span></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="s3_copy">Concerts, exhibitions, film and get-togethers in and around Copenhagen, with a link to the organiser each time.</p>
 
         <div class="split">
           <div class="split-prose">
@@ -242,17 +218,13 @@
         <div class="grid-3" id="cph-grid"></div>
         <p class="sec-more"><a href="./copenhagen/" data-subpage="copenhagen" data-i18n="cph_more">The whole Copenhagen directory →</a></p>
       </div>
-    </section>
+    </details></section>
 
     <!-- 02 Kung-Fu & Wing Tsun -->
-    <section class="band white" id="kungfu">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="s2_h2">Kung Fu and Wing Tsun</h2>
-          </div>
-          <p class="band-copy" data-i18n="s2_copy">Forms, history and masters. Legends are marked as legends, and research as research.</p>
-        </div>
+    <section class="ix-s ix-minor" id="kungfu"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-kungfu"/></svg><h2 data-i18n="top_kungfu">Kung Fu</h2></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="s2_copy">Forms, history and masters. Legends are marked as legends, and research as research.</p>
 
         <div class="split">
           <figure>
@@ -290,13 +262,14 @@
           <div class="log-list" id="journal-list" aria-live="polite"></div>
         </div>
       </div>
-    </section>
+    </details></section>
 
     <!-- About and where to find the work -->
-    <section class="band" id="identity">
-      <div class="container about">
+    <section class="ix-s ix-minor" id="identity"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg><h2 data-i18n="top_about">About</h2></span></summary>
+      <div class="container ix-body about">
         <div class="about-text">
-          <h2 data-i18n="s1_h2">Hello, I am Sefkan</h2>
+          <h3 class="about-h" data-i18n="s1_h2">Hello, I am Sefkan</h3>
           <p data-i18n="id_p1">I live in Copenhagen, train Wing Tsun and film the city for two YouTube channels.</p>
           <p data-i18n="id_p2">In Wing Tsun, structure comes before force. The mottos and exercises on this page start from the same place.</p>
           <p data-i18n="id_p3">This site collects news, events and weather from sources named beside each item. What you write or save here stays in your own browser.</p>
@@ -311,17 +284,13 @@
           <p class="hint" data-i18n="find_p">Write to me in the comments on YouTube.</p>
         </div>
       </div>
-    </section>
+    </details></section>
 
     <!-- Platform pages -->
-    <section class="band" id="pages">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="pg_h2">More on this site</h2>
-          </div>
-          <p class="band-copy" data-i18n="pg_copy">Ten pages with their own subject. All of them in Danish, English and Turkish.</p>
-        </div>
+    <section class="ix-s ix-minor" id="pages"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-pages"/></svg><h2 data-i18n="pg_h2">More on this site</h2></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="pg_copy">Ten pages with their own subject. All of them in Danish, English and Turkish.</p>
         <div class="toc">
           <a class="toc-i" href="./radar/" data-subpage="radar">
             <h3 data-i18n="pg_radar_t">Daily Radar</h3><p data-i18n="pg_radar_d">Today's verified events, knowledge and sources at a glance.</p>
@@ -355,17 +324,13 @@
           </a>
         </div>
       </div>
-    </section>
+    </details></section>
 
     <!-- 05 Private Notebook & Reflections -->
-    <section class="band white" id="notebook">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="s5_h2">Your own notes</h2>
-          </div>
-          <p class="band-copy" data-i18n="s5_copy">A quiet place to write. Nothing leaves your browser.</p>
-        </div>
+    <section class="ix-s ix-minor" id="notebook"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-notes"/></svg><h2 data-i18n="s5_h2">Your own notes</h2></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="s5_copy">A quiet place to write. Nothing leaves your browser.</p>
         <div class="panel">
           <h3 data-i18n="n_title">New note</h3>
           <p class="hint" data-i18n="n_hint">Saved on this device only. You can export everything as a file.</p>
@@ -388,24 +353,20 @@
           <div class="log-list" id="note-list" aria-live="polite"></div>
         </div>
       </div>
-    </section>
+    </details></section>
 
     <!-- 07 Unified Smart Search -->
-    <section class="band" id="search">
-      <div class="container">
-        <div class="band-head">
-          <div>
-            <h2 data-i18n="s7_h2">Search everything</h2>
-          </div>
-          <p class="band-copy" data-i18n="s7_copy">Mottos, events, Kung Fu, date ideas and your own notes. The search runs in your browser.</p>
-        </div>
+    <section class="ix-s ix-minor" id="search"><details class="ix">
+      <summary><span class="container ix-row"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><h2 data-i18n="top_search">Search</h2></span></summary>
+      <div class="container ix-body">
+        <p class="band-copy" data-i18n="s7_copy">Mottos, events, Kung Fu, date ideas and your own notes. The search runs in your browser.</p>
         <form class="search-bar" id="sr-form" role="search">
           <input class="field" id="sr-input" type="search" placeholder="Search Wing Tsun, Ip Man, Louisiana, VEGA, Bastard Café, Aether9..." data-ph="sr_ph" aria-label="Unified search" />
           <button class="btn" type="submit" data-i18n="sr_btn">Search</button>
         </form>
         <div id="sr-results" aria-live="polite"></div>
       </div>
-    </section>
+    </details></section>
   </main>
 
   <footer class="site-footer">
@@ -426,9 +387,9 @@
   </footer>
 
   <script src="./js/myday-home.js?v=f79a7399" defer></script>
-  <script src="./js/editorial.js?v=96d2f09f"></script>
+  <script src="./js/editorial.js?v=9b8871dc"></script>
   <div class="rd" id="radio" role="region" hidden></div>
   <script src="./js/radio.js?v=04b5af63"></script>
-  <!-- live:script --><script src="./js/l10n.js?v=2401eea5" data-v="fcee16e7"></script><script src="./js/live.js?v=0905c64a"></script><script src="./js/nav.js?v=8b9ae7d4" defer></script><script src="./js/search.js?v=2d1d545f" defer></script><script src="./js/pwa.js?v=4f6070c1" defer></script><!-- /live:script -->
+  <!-- live:script --><script src="./js/l10n.js?v=d316fc6e" data-v="fcee16e7"></script><script src="./js/live.js?v=62c3e7a2"></script><script src="./js/nav.js?v=8b9ae7d4" defer></script><script src="./js/search.js?v=2d1d545f" defer></script><script src="./js/pwa.js?v=4f6070c1" defer></script><!-- /live:script -->
 </body>
 </html>
