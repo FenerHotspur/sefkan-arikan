@@ -6,7 +6,11 @@ Run it after editing any file in css/ or js/. It can be run any number of times.
 import hashlib
 import html
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import site_nav  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sefkanarikan.dk/"
@@ -35,6 +39,10 @@ for page in pages:
     s = re.sub(r"\n  <!-- live:head -->.*?<!-- /live:head -->", "", s, flags=re.S)
     s = re.sub(r"\n  <!-- live:bar -->.*?<!-- /live:bar -->", "", s, flags=re.S)
     s = re.sub(r"\n?  <!-- live:script -->.*?<!-- /live:script -->", "", s, flags=re.S)
+    # The shared navigation (scripts/site_nav.py) goes between site:nav markers, in the page's language.
+    plang = (re.search(r'<html lang="(\w+)"', s) or [None, "en"])[1]
+    s = re.sub(r"<!-- site:nav( drawer)? -->.*?<!-- /site:nav -->",
+               lambda m: f"<!-- site:nav{m[1] or ''} -->" + site_nav.render(rel, plang, "drawer" if m[1] else "bar") + "<!-- /site:nav -->", s, flags=re.S)
     title = html.unescape(re.search(r"<title>(.*?)</title>", s, re.S)[1])
     about = html.unescape(re.search(r'name="description" content="([^"]*)"', s)[1])
     url = SITE + rel.removesuffix("index.html")
@@ -52,6 +60,7 @@ for page in pages:
   <meta property="og:image" content="{SITE}assets/editorial-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="{up}css/search.css?v={version("css/search.css")}" />
+  <link rel="stylesheet" href="{up}css/nav.css?v={version("css/nav.css")}" />
   <link rel="manifest" href="{up}manifest.webmanifest" />
   <meta name="theme-color" content="#FAF8F4" />
   <link rel="apple-touch-icon" href="{up}assets/icon-192.png" />{ldjson(rel, title, about, url)}
@@ -60,7 +69,7 @@ for page in pages:
     bar = '\n  <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->'
     anchor = re.search(r'<a class="skip-link".*?</a>', s) or re.search(r"<body[^>]*>", s)
     s = s[:anchor.end()] + bar + s[anchor.end():]
-    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
+    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/nav.js?v={version("js/nav.js")}" defer></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
     # A content hash on every stylesheet and script: cached files never run with a newer page.
     s = re.sub(r'(["/])((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={version(m[2])}"', s)
     page.write_text(s, encoding="utf-8")
