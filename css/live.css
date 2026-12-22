@@ -149,3 +149,6 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 @media (max-width: 760px) { .site-header { position: static; } }
 @media (max-width: 900px) { .lv-today { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
 @media (max-width: 640px) { .lv-cols { grid-template-columns: minmax(0, 1fr); } .lv-event { padding: 16px 14px; gap: 12px; } .lv-band { padding: 40px 0; } }
+
+/* WCAG 1.4.1: links inside running text must not rely on colour alone. */
+:is(p, td, li, .gov, .foot, .notice, #radar-meta) a:not(.btn):not(.tab):not(.lux-cta) { text-decoration: underline; text-underline-offset: 2px; }

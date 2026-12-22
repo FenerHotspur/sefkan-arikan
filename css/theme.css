@@ -120,7 +120,7 @@ button, input, select { font: inherit; color: inherit; }
   font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em;
   padding: 3px 9px; border-radius: 999px; background: var(--jade-light); color: var(--jade); font-weight: 600;
 }
-.badge.gold { background: var(--gold-light); color: var(--gold); }
+.badge.gold { background: var(--gold-light); color: #6f5525; } /* 6.3:1 on gold-light (WCAG AA) */
 .badge.neutral { background: var(--bg-subtle); color: var(--ink-secondary); }
 .card h3 { font-size: 1.08rem; line-height: 1.35; color: var(--ink); }
 .card p { font-size: 0.9rem; color: var(--ink-secondary); line-height: 1.55; }

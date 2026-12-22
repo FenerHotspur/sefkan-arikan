@@ -112,7 +112,7 @@
   </style>
   <!-- live:head -->
   <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="./css/live.css?v=70d9e591" />
+  <link rel="stylesheet" href="./css/live.css?v=da90f941" />
   <link rel="canonical" href="https://sefkanarikan.dk/mind.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sefkan Arıkan" />
@@ -193,7 +193,7 @@
         </div>
         <div class="controls">
           <input id="mindSearch" class="search" type="search" placeholder="Search thinker, philosophy, or concept..." aria-label="Search Great Minds" />
-          <div id="traditionTabs" class="tabs" role="tablist" aria-label="Traditions"></div>
+          <div id="traditionTabs" class="tabs" role="group" aria-label="Traditions"></div>
         </div>
         <div id="mindsGrid" class="grid-2"></div>
       </div>
@@ -413,7 +413,7 @@
         const items = [{ id: "all", label: t("all") }, ...data.traditions.map(tr => ({
           id: tr.id, label: lang === "tr" ? tr.tr : (lang === "da" ? tr.da : tr.en)
         }))];
-        bar.innerHTML = items.map(it => `<button class="tab ${activeTrad === it.id ? "active" : ""}" type="button" data-trad="${esc(it.id)}">${esc(it.label)}</button>`).join("");
+        bar.innerHTML = items.map(it => `<button class="tab ${activeTrad === it.id ? "active" : ""}" type="button" aria-pressed="${activeTrad === it.id}" data-trad="${esc(it.id)}">${esc(it.label)}</button>`).join("");
         bar.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", () => {
           activeTrad = btn.dataset.trad;
           renderTabs();
