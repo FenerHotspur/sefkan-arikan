@@ -55,5 +55,12 @@ What changed:
 - Voice input in search plus Helium's language (DA/EN/TR) give natural-language, multilingual questions. Answers are explainable because every statement points to a result.
 - Tested in the browser against a simulated server (supported / outdated / not set up). The real server deploys from GitHub via Cloudflare Workers Builds.
 
+## Milestone 6 — shipped Dec 2026: multilingual SEO (one address per language)
+- **Decision:** language versions are `?lang=da`, `?lang=en`, `?lang=tr` on the same page, with the plain URL as `x-default`. Separate `/en/` `/tr/` copies were rejected: they would freeze live event lists into static HTML that could show outdated events, and duplicate every page three times.
+- Every multilingual page (home, My day, Human Mind, Well-being, Radar, Copenhagen, Culture, Kung Fu, Meet people, AI) has `hreflang` alternates for da/en/tr plus x-default, `og:locale` with alternates, and an early inline script. That script makes `?lang=` the visitor's language for every script on the page (menu, search, Your day) and points the canonical at the version shown. Danish-only pages (Helium, Mental toolbox) get no alternates.
+- `sitemap.xml` lists all 41 URLs with `xhtml:link` hreflang alternates (Google reads these too).
+- Tab titles now follow the language on every page. `<meta name="title-i18n">` adds this to pages without their own title translation.
+- Verified in the browser: 10 pages × 3 languages, the headline, `<html lang>`, menu and canonical all match the requested language (30/30).
+- **Search Console readiness:** submit `https://sefkanarikan.dk/sitemap.xml` in Google Search Console (owner action, needs the domain owner's Google account).
+
 ## Known limits / next milestones
-- **hreflang:** languages switch client-side on one URL, so hreflang alternates would point to the same address. Real hreflang needs per-language URLs (`?lang=` or `/en/`). That's the next SEO step.

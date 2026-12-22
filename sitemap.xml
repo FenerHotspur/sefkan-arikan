@@ -1,14 +1,244 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sefkanarikan.dk/ai/</loc></url>
-  <url><loc>https://sefkanarikan.dk/copenhagen/</loc></url>
-  <url><loc>https://sefkanarikan.dk/culture/</loc></url>
-  <url><loc>https://sefkanarikan.dk/daily.html</loc></url>
-  <url><loc>https://sefkanarikan.dk/dating/</loc></url>
-  <url><loc>https://sefkanarikan.dk/</loc></url>
-  <url><loc>https://sefkanarikan.dk/kung-fu/</loc></url>
-  <url><loc>https://sefkanarikan.dk/mind.html</loc></url>
-  <url><loc>https://sefkanarikan.dk/radar/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://sefkanarikan.dk/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/ai/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/ai/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/ai/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/ai/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/ai/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/ai/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/ai/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/ai/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/ai/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/ai/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/ai/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/ai/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/ai/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/ai/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/ai/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/ai/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/ai/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/ai/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/ai/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/copenhagen/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/copenhagen/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/copenhagen/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/copenhagen/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/copenhagen/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/copenhagen/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/copenhagen/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/copenhagen/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/copenhagen/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/copenhagen/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/copenhagen/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/copenhagen/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/copenhagen/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/copenhagen/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/copenhagen/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/copenhagen/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/copenhagen/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/copenhagen/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/copenhagen/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/copenhagen/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/culture/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/culture/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/culture/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/culture/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/culture/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/culture/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/culture/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/culture/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/culture/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/culture/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/culture/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/culture/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/culture/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/culture/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/culture/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/culture/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/culture/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/culture/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/culture/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/culture/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/daily.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/daily.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/daily.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/daily.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/daily.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/daily.html?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/daily.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/daily.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/daily.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/daily.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/daily.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/daily.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/daily.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/daily.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/daily.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/daily.html?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/daily.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/daily.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/daily.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/daily.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/dating/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/dating/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/dating/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/dating/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/dating/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/dating/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/dating/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/dating/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/dating/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/dating/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/dating/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/dating/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/dating/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/dating/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/dating/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/dating/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/dating/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/dating/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/dating/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/dating/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/kung-fu/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/kung-fu/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/kung-fu/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/kung-fu/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/kung-fu/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/kung-fu/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/kung-fu/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/kung-fu/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/kung-fu/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/kung-fu/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/kung-fu/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/kung-fu/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/kung-fu/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/kung-fu/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/kung-fu/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/kung-fu/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/kung-fu/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/kung-fu/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/kung-fu/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/kung-fu/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/mind.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/mind.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/mind.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/mind.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/mind.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/mind.html?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/mind.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/mind.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/mind.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/mind.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/mind.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/mind.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/mind.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/mind.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/mind.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/mind.html?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/mind.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/mind.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/mind.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/mind.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/radar/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/radar/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/radar/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/radar/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/radar/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/radar/?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/radar/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/radar/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/radar/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/radar/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/radar/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/radar/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/radar/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/radar/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/radar/"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/radar/?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/radar/?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/radar/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/radar/?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/radar/"/>
+  </url>
   <url><loc>https://sefkanarikan.dk/toolbox.html</loc></url>
-  <url><loc>https://sefkanarikan.dk/wellbeing.html</loc></url>
+  <url><loc>https://sefkanarikan.dk/wellbeing.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/wellbeing.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/wellbeing.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/wellbeing.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/wellbeing.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/wellbeing.html?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/wellbeing.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/wellbeing.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/wellbeing.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/wellbeing.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/wellbeing.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/wellbeing.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/wellbeing.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/wellbeing.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/wellbeing.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/wellbeing.html?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/wellbeing.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/wellbeing.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/wellbeing.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/wellbeing.html"/>
+  </url>
 </urlset>

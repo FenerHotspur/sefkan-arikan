@@ -18,6 +18,9 @@
     var l = lang();
     document.querySelectorAll(".sn [data-en]").forEach(function (el) { var v = el.getAttribute("data-" + l); if (v && el.textContent !== v) el.textContent = v; });
     document.querySelectorAll(".sn-q[data-al-en]").forEach(function (b) { b.setAttribute("aria-label", b.getAttribute("data-al-" + l)); });
+    // Pages without their own title translation can declare one: <meta name="title-i18n" content='{"da":"…","tr":"…"}'>
+    var tm = document.querySelector('meta[name="title-i18n"]');
+    if (tm) { try { var map = JSON.parse(tm.content); if (map[l]) document.title = map[l] + " — Sefkan Arıkan"; } catch (e) {} }
     var site = { en: "Site", da: "Hjemmeside", tr: "Site" }[l];
     document.querySelectorAll("nav.sn").forEach(function (n) { n.setAttribute("aria-label", site); });
   }

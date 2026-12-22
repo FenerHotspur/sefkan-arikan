@@ -18,6 +18,32 @@ THEME = '<script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.do
 pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html")
 version = lambda f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
 
+# Pages that switch between Danish, English and Turkish with ?lang= (the others are Danish only).
+SINGLE_LANG = {"helium.html", "toolbox.html"}
+LANGS = ("da", "en", "tr")
+OG_LOCALE = {"da": "da_DK", "en": "en_GB", "tr": "tr_TR"}
+
+
+def multilingual(rel):
+    return rel not in SINGLE_LANG
+
+
+def alternates(rel, url, plang):
+    """hreflang alternates (?lang=da|en|tr, x-default = plain URL) and a tiny early script that
+    1) makes ?lang= the visitor's language for every script on the page and
+    2) points the canonical at the language version actually shown."""
+    if not multilingual(rel):
+        return f'\n  <meta property="og:locale" content="{OG_LOCALE.get(plang, "da_DK")}" />'
+    links = "".join(f'\n  <link rel="alternate" hreflang="{l}" href="{url}?lang={l}" />' for l in LANGS)
+    links += f'\n  <link rel="alternate" hreflang="x-default" href="{url}" />'
+    links += f'\n  <meta property="og:locale" content="{OG_LOCALE.get(plang, "en_GB")}" />'
+    links += "".join(f'\n  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != plang)
+    script = ('<script>try{var l=new URLSearchParams(location.search).get("lang");if(/^(da|en|tr)$/.test(l)){'
+              'localStorage.setItem("sefkan_lang",l);document.documentElement.lang=l;'
+              'var c=document.querySelector(\'link[rel="canonical"]\');if(c)c.href=c.href.split("?")[0]+"?lang="+l}}catch(e){}</script>')
+    return links + "\n  " + script
+
+
 def ldjson(rel, title, about, url):
     """Schema.org data: WebSite + search action and Person on the home page, WebPage elsewhere."""
     import json
@@ -57,7 +83,7 @@ for page in pages:
   <meta property="og:title" content="{q(title)}" />
   <meta property="og:description" content="{q(about)}" />
   <meta property="og:url" content="{url}" />
-  <meta property="og:image" content="{SITE}assets/editorial-hero.jpg" />
+  <meta property="og:image" content="{SITE}assets/editorial-hero.jpg" />{alternates(rel, url, plang)}
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="{up}css/search.css?v={version("css/search.css")}" />
   <link rel="stylesheet" href="{up}css/nav.css?v={version("css/nav.css")}" />
@@ -74,6 +100,15 @@ for page in pages:
     s = re.sub(r'(["/])((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={version(m[2])}"', s)
     page.write_text(s, encoding="utf-8")
 
-index = [p.relative_to(ROOT).as_posix().removesuffix("index.html") for p in pages if 'content="noindex"' not in p.read_text(encoding="utf-8")]
-(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in index) + "</urlset>\n")
-print(f"{len(pages)} pages linked, {len(index)} in sitemap.xml")
+index = [p.relative_to(ROOT).as_posix() for p in pages if 'content="noindex"' not in p.read_text(encoding="utf-8")]
+entries = []
+for rel in index:
+    loc = SITE + rel.removesuffix("index.html")
+    if not multilingual(rel):
+        entries.append(f"  <url><loc>{loc}</loc></url>\n")
+        continue
+    alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{loc}?lang={l}"/>\n' for l in LANGS) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{loc}"/>\n'
+    for variant in [loc] + [f"{loc}?lang={l}" for l in LANGS]:
+        entries.append(f"  <url><loc>{html.escape(variant)}</loc>\n{alts.replace('&', '&amp;')}  </url>\n")
+(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(entries) + "</urlset>\n")
+print(f"{len(pages)} pages linked, {len(index)} pages / {len(entries)} URLs in sitemap.xml")
