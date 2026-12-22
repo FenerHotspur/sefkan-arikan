@@ -52,7 +52,9 @@
   const t = (k, v = {}) => k === "results" && v.n === 1 ? WORDS[lang()].result1 : WORDS[lang()][k].replace(/\{(\w)\}/g, (_, x) => v[x]);
   const store = { get: k => { try { return localStorage.getItem(k); } catch (_) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (_) { /* optional */ } } };
   const cache = {};
-  const load = name => cache[name] ??= fetch(new URL(`data/${name}.json?t=${Math.floor(Date.now() / 3e5)}`, ROOT)).then(r => { if (!r.ok) throw new Error(name); return r.json(); });
+  const load = name => cache[name] ??= fetch(new URL(`data/${name}.json?t=${Math.floor(Date.now() / 3e5)}`, ROOT), { signal: window.AbortSignal?.timeout?.(12000) })
+    .then(r => { if (!r.ok) throw new Error(name); return r.json(); })
+    .catch(e => { delete cache[name]; throw e; }); // the next attempt may succeed
 
   /* ---------- Copenhagen time ---------- */
   const ZONE = "Europe/Copenhagen";
@@ -237,7 +239,7 @@
       const n = k === "weather" ? "–" : k === "social" ? h?.sections?.social?.counts?.new ?? "–" : st.counts.new;
       return `<tr><th scope="row">${esc(t("h_" + k))}</th><td><span class="lv-status" data-state="${j.state}"><strong>${esc(t("s_" + j.state))}</strong></span></td><td>${esc(moment(st.last_checked))}</td><td>${esc(st.last_change ? moment(st.last_change) : "–")}</td><td>${esc(n)}</td><td>${esc(bad.join(", ") || t("nofail"))}</td></tr>`;
     }));
-    el.innerHTML = `<h2 class="lv-title" style="margin-bottom:16px">${esc(t("health"))}</h2><div class="lv-scroll"><table class="lv-health"><thead><tr>${["section", "state", "last", "change", "fresh", "failed"].map(k => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    el.innerHTML = `<h2 class="lv-title" style="margin-bottom:16px">${esc(t("health"))}</h2><div class="lv-scroll" tabindex="0" role="region" aria-label="${esc(t("health"))}"><table class="lv-health"><thead><tr>${["section", "state", "last", "change", "fresh", "failed"].map(k => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
   }
 
   const DRAW = { city: events, social: events, world, health };

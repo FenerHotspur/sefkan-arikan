@@ -17,7 +17,7 @@
       all_events: "All events today →", for_you: "Matching your interests", saved_none: "Nothing saved yet. Tap ☆ on an event in “My day” to keep it here.",
       saved_n: "upcoming", saved_more: "See all saved →", ongoing: "ongoing", free: "free", src: "Source",
       dc_mind: "A mind to meet", dc_well: "A calm guide", dc_guide: "Useful in {c}", dc_pick: "A cultural pick", read: "Read more →", en_only: "In English",
-      wx_none: "No forecast stored for this city yet.", updated: "updated",
+      wx_none: "No current forecast is stored for this city.", updated: "updated", at: "at", failed: "This could not be loaded. Check your connection and", retry: "try again",
       t_music: "Music", t_culture: "Culture", t_community: "Community", t_outdoor: "Outdoor", t_family: "Family", t_workshop: "Workshops", t_sports: "Sports", t_service: "Services" },
     da: { kicker: "Din dag", morning: "Godmorgen", day: "God eftermiddag", evening: "Godaften", night: "Godnat",
       interests: "Dine interesser", int_help: "Vælg, hvad du helst vil se først. Gemmes kun på denne enhed.", loading: "Henter…",
@@ -28,7 +28,7 @@
       all_events: "Alle dagens begivenheder →", for_you: "Passer til dine interesser", saved_none: "Intet gemt endnu. Tryk ☆ ved en begivenhed i “Min dag” for at gemme den her.",
       saved_n: "kommende", saved_more: "Se alle gemte →", ongoing: "i gang", free: "gratis", src: "Kilde",
       dc_mind: "En tænker at møde", dc_well: "En rolig guide", dc_guide: "Nyttigt i {c}", dc_pick: "Et kulturtip", read: "Læs mere →", en_only: "På engelsk",
-      wx_none: "Ingen prognose gemt for denne by endnu.", updated: "opdateret",
+      wx_none: "Der er ingen aktuel prognose for denne by.", updated: "opdateret", at: "kl.", failed: "Det kunne ikke hentes. Tjek forbindelsen, og", retry: "prøv igen",
       t_music: "Musik", t_culture: "Kultur", t_community: "Fællesskab", t_outdoor: "Udendørs", t_family: "Familie", t_workshop: "Værksteder", t_sports: "Sport", t_service: "Service" },
     tr: { kicker: "Günün", morning: "Günaydın", day: "İyi günler", evening: "İyi akşamlar", night: "İyi geceler",
       interests: "İlgi alanların", int_help: "Önce ne görmek istediğini seç. Yalnızca bu cihazda saklanır.", loading: "Yükleniyor…",
@@ -39,7 +39,7 @@
       all_events: "Bugünün tüm etkinlikleri →", for_you: "İlgi alanlarına uygun", saved_none: "Henüz bir şey kaydedilmedi. “Günüm”de bir etkinliğe ☆ ile dokun, burada görünsün.",
       saved_n: "yaklaşan", saved_more: "Tüm kaydedilenler →", ongoing: "sürüyor", free: "ücretsiz", src: "Kaynak",
       dc_mind: "Tanışılacak bir düşünür", dc_well: "Sakin bir rehber", dc_guide: "{c} için faydalı", dc_pick: "Bir kültür önerisi", read: "Devamı →", en_only: "İngilizce",
-      wx_none: "Bu şehir için henüz kayıtlı tahmin yok.", updated: "güncellendi",
+      wx_none: "Bu şehir için güncel tahmin yok.", updated: "güncellendi", at: "saat", failed: "Yüklenemedi. Bağlantını kontrol et ve", retry: "yeniden dene",
       t_music: "Müzik", t_culture: "Kültür", t_community: "Topluluk", t_outdoor: "Açık hava", t_family: "Aile", t_workshop: "Atölyeler", t_sports: "Spor", t_service: "Hizmetler" }
   };
   var TOPICS = ["music", "culture", "community", "outdoor", "family", "workshop", "sports"];
@@ -47,7 +47,7 @@
   var WMO = { 0: "☀️", 1: "🌤️", 2: "⛅", 3: "☁️", 45: "🌫️", 48: "🌫️", 51: "🌦️", 53: "🌦️", 55: "🌧️", 61: "🌧️", 63: "🌧️", 65: "🌧️", 71: "🌨️", 73: "🌨️", 75: "❄️", 80: "🌦️", 81: "🌧️", 82: "⛈️", 95: "⛈️" };
 
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
-  function lang() { var l; try { l = localStorage.getItem("sefkan_lang"); } catch (e) {} if (!S[l]) l = document.documentElement.lang; return S[l] ? l : "en"; }
+  function lang() { var l = document.documentElement.lang; return S[l] ? l : "en"; }
   function t(k) { return S[lang()][k] || S.en[k] || k; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safe(u) { return /^https:\/\//.test(u || "") || /^\.\//.test(u || "") ? u : "#"; }
@@ -81,7 +81,9 @@
     var c = city(), w = D.ewx && D.ewx.cities && c && D.ewx.cities[c.id], box = $("yd-wx");
     if (!w) { box.innerHTML = '<p class="yd-empty">' + esc(t("wx_none")) + "</p>"; return; }
     var today = ymd(new Date()), days = w.days.filter(function (d) { return d.date >= today; }).slice(0, 3);
-    box.innerHTML = '<div class="yd-wx-now"><span class="yd-big">' + esc(w.now.temp) + "°</span><span>" + (WMO[w.now.code] || "") + " " + esc(t("now")) + " · " + esc(t("wind")) + " " + esc(w.now.wind) + " m/s</span></div>" +
+    if (!days.length || days[0].date !== today) { box.innerHTML = '<p class="yd-empty">' + esc(t("wx_none")) + "</p>"; return; } // never an outdated forecast
+    var fresh = Date.now() - Date.parse(D.ewx.updated_at) < 90 * 60e3;
+    box.innerHTML = '<div class="yd-wx-now"><span class="yd-big">' + esc(w.now.temp) + "°</span><span>" + (WMO[w.now.code] || "") + " " + esc(fresh ? t("now") : t("at") + " " + w.now.time.slice(11, 16)) + " · " + esc(t("wind")) + " " + esc(w.now.wind) + " m/s</span></div>" +
       '<div class="yd-wx-days">' + days.map(function (d) { return "<div><b>" + esc(fday(d.date)) + "</b>" + (WMO[d.code] || "") + " " + esc(d.min) + "°/" + esc(d.max) + "°<br>" + esc(t("rain")) + " " + esc(d.rain) + "%</div>"; }).join("") + "</div>" +
       '<p class="yd-meta">Open-Meteo · ' + esc(t("updated")) + " " + new Intl.DateTimeFormat(LOC[lang()], { hour: "2-digit", minute: "2-digit", timeZone: tz() }).format(new Date(D.ewx.updated_at)) + "</p>";
   }
@@ -94,6 +96,7 @@
         (c.calendars || []).map(function (k) { return '<li><span class="yd-when">↗</span><div><a href="' + esc(safe(k.url)) + '" target="_blank" rel="noopener">' + esc(k.name) + "</a></div></li>"; }).join("") + "</ul>";
       return;
     }
+    if (!D.ev) { box.innerHTML = '<p class="yd-empty" role="status">' + esc(t("failed")) + ' <button type="button" class="yd-retry" data-yd-retry>' + esc(t("retry")) + "</button>.</p>"; return; }
     var ints = prefs.interests || [], today = ymd(new Date()), label = "", list;
     function on(day) {
       return ((D.ev && D.ev.events) || []).filter(function (e) {
@@ -135,7 +138,7 @@
     var dir = ((D.dir && D.dir.entries) || []).filter(function (e) { return c && (e.scope === c.id || e.scope === c.country); });
     if (dir.length) { var g = dir[dayIndex(dir.length)]; opts.push({ k: t("dc_guide").replace("{c}", cname(c)), title: g.name, text: (g.desc && (g.desc[l] || g.desc.en)) || "", url: g.url, ext: true }); }
     var picks = ((D.picks && D.picks.events) || []).filter(function (p) { return /^https:/.test(p.source_url) && (p.evergreen || !p.date || p.date.slice(0, 10) >= ymd(new Date())); });
-    if (picks.length) { var p = picks[dayIndex(picks.length)]; opts.push({ k: t("dc_pick"), title: p.title, text: p.summary, fb: true, url: p.source_url, ext: true }); }
+    if (picks.length) { var p = picks[dayIndex(picks.length)]; opts.push({ k: t("dc_pick"), title: p.title, text: p.summary, url: p.source_url, ext: true }); }
     if (!opts.length) { $("yd-dc").innerHTML = ""; return; }
     var o = opts[dayIndex(opts.length * 7) % opts.length];
     $("yd-dc").innerHTML = '<div class="yd-dc"><span class="yd-dc-k">' + esc(o.k) + '</span><p class="yd-dc-t"><a href="' + esc(safe(o.url)) + '"' + (o.ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(o.title) + "</a></p><p" + (o.fb && l !== "en" ? ' lang="en"' : "") + ">" + esc(o.text) + "</p></div>" +
@@ -143,9 +146,15 @@
   }
 
   function render() { head(); weather(); events(); saved(); discovery(); }
+  // Nothing arrived: say so in every box and offer a retry instead of "Loading…" for ever.
+  function failed() {
+    head(); saved();
+    ["yd-wx", "yd-ev", "yd-dc"].forEach(function (id) { $(id).innerHTML = '<p class="yd-empty" role="status">' + esc(t("failed")) + ' <button type="button" class="yd-retry" data-yd-retry>' + esc(t("retry")) + "</button>.</p>"; });
+  }
 
   root.addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
+    if ("ydRetry" in b.dataset) { load(); return; }
     if (b.dataset.ydCity) { prefs.city = b.dataset.ydCity; store("sefkan_daily_prefs", prefs); render(); }
     else if (b.dataset.ydInt) {
       var ints = prefs.interests || [], i = ints.indexOf(b.dataset.ydInt);
@@ -154,7 +163,7 @@
     }
   });
   document.addEventListener("click", function (e) {
-    if (e.target.closest("[data-lang]")) setTimeout(function () { if (D.cities) render(); }, 0);
+    if (e.target.closest("[data-lang]")) setTimeout(function () { if (D.cities) render(); else head(); }, 0);
     var d = $("yd-int"); if (d && d.open && !e.target.closest("#yd-int")) d.open = false;
   });
   document.addEventListener("keydown", function (e) { var d = $("yd-int"); if (e.key === "Escape" && d && d.open) { d.open = false; d.querySelector("summary").focus(); } });
@@ -168,7 +177,7 @@
   }
   function load() {
     Promise.all([get("europe/cities.json"), get("europe/weather.json"), get("city_events.json"), get("human_mind_library.json"), get("wellbeing_library.json"), get("europe/directory.json"), get("events.json")])
-      .then(function (r) { D = { cities: r[0], ewx: r[1], ev: r[2], mind: r[3], well: r[4], dir: r[5], picks: r[6] }; if (D.cities) render(); });
+      .then(function (r) { D = { cities: r[0], ewx: r[1], ev: r[2], mind: r[3], well: r[4], dir: r[5], picks: r[6] }; if (D.cities) render(); else failed(); });
   }
   head();
   (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(load, { timeout: 1500 });

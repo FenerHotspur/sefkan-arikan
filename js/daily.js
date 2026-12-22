@@ -22,12 +22,12 @@
       q_dir: "Who can I meet, and where do I find help?", dir: "City guide",
       dir_note: "Links go to official or established non-profit sources. Descriptions are short summaries — follow the link for current information. We do not replace any authority.",
       foot: "Sources and freshness:", registry: "Source registry", privacy: "Favourites and choices are stored only in your own browser.",
-      all: "All", now: "Now", wind: "wind", rain: "rain", updated: "updated",
+      all: "All", at: "at", now: "Now", wind: "wind", rain: "rain", updated: "updated",
       no_events: "No verified events match right now.",
       no_saved: "You haven't saved anything yet. Tap ☆ on an event.",
       not_collected: "We don't collect listings for {c} yet, so we show none rather than guess. Today's programme is on the official calendars:",
       cal: "Add to calendar", save: "Save", source: "Source",
-      wx_none: "No forecast stored for this city yet. It is fetched from Open-Meteo every six hours.",
+      wx_none: "No forecast stored for this city yet. It is fetched from Open-Meteo every three hours.",
       gn_none: "No good-news items right now.",
       kind_title: "Small kindness for today", ex_title: "A practice to try",
       more_mind: "Human Mind library", more_well: "Well-being guide", more_tools: "Mental toolbox",
@@ -49,12 +49,12 @@
       q_dir: "Hvem kan jeg møde, og hvor finder jeg hjælp?", dir: "Byens guide",
       dir_note: "Links går til officielle eller etablerede non-profit kilder. Beskrivelserne er korte resuméer — følg linket for den gældende information. Vi erstatter ingen myndighed.",
       foot: "Kilder og opdatering:", registry: "Kilderegister", privacy: "Favoritter og valg gemmes kun i din egen browser.",
-      all: "Alle", now: "Nu", wind: "vind", rain: "regn", updated: "opdateret",
+      all: "Alle", at: "kl.", now: "Nu", wind: "vind", rain: "regn", updated: "opdateret",
       no_events: "Ingen verificerede begivenheder passer lige nu.",
       no_saved: "Du har ikke gemt noget endnu. Tryk ☆ ved en begivenhed.",
       not_collected: "Vi indsamler endnu ikke begivenheder for {c}, så vi viser ingen frem for at gætte. Dagens program findes i de officielle kalendere:",
       cal: "Føj til kalender", save: "Gem", source: "Kilde",
-      wx_none: "Ingen prognose gemt for denne by endnu. Den hentes fra Open-Meteo hver sjette time.",
+      wx_none: "Ingen prognose gemt for denne by endnu. Den hentes fra Open-Meteo hver tredje time.",
       gn_none: "Ingen gode nyheder lige nu.",
       kind_title: "Dagens lille venlighed", ex_title: "En øvelse at prøve",
       more_mind: "Human Mind-biblioteket", more_well: "Trivselsguide", more_tools: "Mental værktøjskasse",
@@ -76,12 +76,12 @@
       q_dir: "Kimlerle tanışabilirim, yardımı nerede bulurum?", dir: "Şehir rehberi",
       dir_note: "Bağlantılar resmi veya köklü kâr amacı gütmeyen kaynaklara gider. Açıklamalar kısa özetlerdir — güncel bilgi için bağlantıyı izleyin. Hiçbir resmi kurumun yerini tutmayız.",
       foot: "Kaynaklar ve güncellik:", registry: "Kaynak kaydı", privacy: "Favoriler ve seçimler yalnızca kendi tarayıcınızda saklanır.",
-      all: "Tümü", now: "Şimdi", wind: "rüzgâr", rain: "yağış", updated: "güncellendi",
+      all: "Tümü", at: "saat", now: "Şimdi", wind: "rüzgâr", rain: "yağış", updated: "güncellendi",
       no_events: "Şu an eşleşen doğrulanmış etkinlik yok.",
       no_saved: "Henüz bir şey kaydetmediniz. Bir etkinlikte ☆'a dokunun.",
       not_collected: "{c} için henüz etkinlik toplamıyoruz; tahmin etmek yerine hiçbirini göstermiyoruz. Günün programı resmi takvimlerde:",
       cal: "Takvime ekle", save: "Kaydet", source: "Kaynak",
-      wx_none: "Bu şehir için henüz kayıtlı tahmin yok. Open-Meteo'dan altı saatte bir alınır.",
+      wx_none: "Bu şehir için henüz kayıtlı tahmin yok. Open-Meteo'dan üç saatte bir alınır.",
       gn_none: "Şu an iyi haber yok.",
       kind_title: "Bugünün küçük iyiliği", ex_title: "Denenecek bir alıştırma",
       more_mind: "İnsan Zihni kütüphanesi", more_well: "İyi Oluş rehberi", more_tools: "Zihinsel alet çantası",
@@ -96,7 +96,7 @@
 
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function rawLang() { try { return localStorage.getItem("sefkan_lang"); } catch (e) { return null; } }
-  var lang = STR[rawLang()] ? rawLang() : "da";
+  var lang = STR[document.documentElement.lang] ? document.documentElement.lang : "en"; // settled in the page head
   function t(k) { return (STR[lang] && STR[lang][k]) || STR.en[k] || k; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : "#"; }
@@ -109,7 +109,7 @@
   var D = {};
 
   function get(path) {
-    return fetch("./data/" + path, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return fetch("./data/" + path, { cache: "no-cache", signal: window.AbortSignal && AbortSignal.timeout ? AbortSignal.timeout(12000) : undefined }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
 
   // ---- time helpers (city time zone) --------------------------------------
@@ -139,8 +139,10 @@
     if (!days || !days.length) { box.innerHTML = '<p class="empty">' + esc(t("wx_none")) + "</p>"; return; }
     var today = ymd(new Date(), cityTz());
     days = days.filter(function (d) { return d.date >= today; }).slice(0, 4);
+    if (!days.length || days[0].date !== today) { box.innerHTML = '<p class="empty">' + esc(t("wx_none")) + "</p>"; return; } // the stored forecast has run out
+    if (now && now.time.slice(0, 10) !== today) now = null;
     var h = "";
-    if (now) h += '<div class="wx-now"><span class="wx-temp">' + esc(now.temp) + '°</span><span>' + icon(now.code) + " " + esc(t("now")) + " · " + esc(t("wind")) + " " + esc(now.wind) + " m/s</span></div>";
+    if (now) h += '<div class="wx-now"><span class="wx-temp">' + esc(now.temp) + '°</span><span>' + icon(now.code) + " " + esc(Date.now() - Date.parse(stamp) < 90 * 60e3 ? t("now") : t("at") + " " + fmtTime(now.time)) + " · " + esc(t("wind")) + " " + esc(now.wind) + " m/s</span></div>";
     else if (days[0]) h += '<div class="wx-now"><span class="wx-temp">' + esc(days[0].max) + '°</span><span>' + icon(days[0].code) + " " + esc(days[0].min) + "° / " + esc(days[0].max) + "°</span></div>";
     h += '<div class="wx-days">' + days.map(function (d) {
       return '<div class="wx-day"><b>' + esc(fmtDay(d.date)) + "</b>" + icon(d.code) + "<br>" + esc(d.min) + "° / " + esc(d.max) + "°" + (d.rain != null ? "<br><small>" + esc(t("rain")) + " " + esc(d.rain) + "%</small>" : "") + "</div>";
@@ -208,7 +210,7 @@
       var k = evKey(e); shown[k] = e;
       var day = e.start.slice(0, 10), multi = e.end && e.end.slice(0, 10) > day;
       var when = state.when === "today" ? (multi && day < today ? t("ongoing") : fmtTime(e.start) || t("today_t")) : fmtDay(e.start);
-      return '<li><span class="when">' + esc(when) + '</span><div class="body"><a class="t" href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener">' + esc(e.title) + "</a>" +
+      return '<li><span class="when">' + esc(when) + '</span><div class="body"><a class="t" href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener" lang="da">' + esc(e.title) + "</a>" +
         "<small>" + esc([e.venue, e.free === true ? t("free") : price(e.price)].filter(Boolean).join(" · ")) + "</small>" +
         "<small>" + esc(t("source")) + ": " + esc(e.source_name || e.source) + (e.last_verified ? " · ✓ " + esc(e.last_verified) : "") + "</small>" +
         '<button class="ics" data-ics="' + esc(k) + '">' + esc(t("cal")) + "</button></div>" +
@@ -244,7 +246,7 @@
     if (ex.length) {
       var x = ex[dayIndex(ex.length)], xt = pick(x, "title"), xs = pick(x, "steps");
       note = note || xt.fb;
-      var steps = Array.isArray(xs.v) ? xs.v : [];
+      var steps = Array.isArray(xs.v) ? xs.v : String(xs.v || "").match(/[^.]+[.]["”]?\s*/g) || [];
       h += '<p class="q" style="margin-top:14px">' + esc(t("ex_title")) + '</p><p lang="' + (xt.fb ? "en" : lang) + '"><b>' + esc(xt.v) + "</b> · " + esc(x.duration || "") + "</p>" +
         (steps.length ? '<ol style="margin:6px 0 0 18px;font-size:.9rem">' + steps.slice(0, 4).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" : "") +
         (x.source_url ? '<p class="meta"><a href="' + esc(safeUrl(x.source_url)) + '" target="_blank" rel="noopener">' + esc(t("source")) + "</a></p>" : "");

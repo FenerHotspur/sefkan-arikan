@@ -167,3 +167,7 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 /* Publisher type (press release, advocacy, retold) next to the source name */
 .lv-st { font-style: normal; font-weight: 600; color: var(--l-gold); }
 .lv-sthelp { margin-top: 12px; font-size: .8rem; }
+
+/* Night theme: pressed buttons and gold badges keep readable contrast */
+[data-theme=night] .chip[aria-pressed=true]{color:#151411}
+[data-theme=night] .badge.gold{color:#E3C98B}

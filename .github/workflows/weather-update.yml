@@ -3,7 +3,7 @@ name: Weather Update
 on:
   schedule:
     # Every 6 hours (UTC)
-    - cron: "7 */6 * * *"
+    - cron: "7 */3 * * *"
   workflow_dispatch:
 
 permissions:
