@@ -1,0 +1,21 @@
+{
+  "name": "Sefkan Arıkan — Copenhagen & the Nordics",
+  "short_name": "Sefkan",
+  "description": "Daily discovery for Copenhagen and the Nordics: weather, verified events, good news, city guides, well-being and learning.",
+  "lang": "da",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FAF8F4",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "My day", "url": "./daily.html", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Search", "url": "./?q=", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

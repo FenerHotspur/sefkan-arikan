@@ -8,7 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = sorted([*ROOT.glob("*.html"), *ROOT.glob("*/index.html")])
+PAGES = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html")  # offline.html is a bare fallback page
 DATE = re.compile(r"\d{4}-\d\d-\d\d(T\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d)?)?")
 
 

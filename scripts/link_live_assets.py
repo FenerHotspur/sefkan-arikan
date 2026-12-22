@@ -11,8 +11,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sefkanarikan.dk/"
 THEME = '<script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>'
-pages = sorted([*ROOT.glob("*.html"), *ROOT.glob("*/index.html")])
+pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html")
 version = lambda f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
+
+def ldjson(rel, title, about, url):
+    """Schema.org data: WebSite + search action and Person on the home page, WebPage elsewhere."""
+    import json
+    if rel == "index.html":
+        data = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Sefkan Arıkan", "url": SITE, "inLanguage": ["da", "en", "tr"],
+                 "potentialAction": {"@type": "SearchAction", "target": SITE + "?q={search_term_string}", "query-input": "required name=search_term_string"}},
+                {"@context": "https://schema.org", "@type": "Person", "name": "Sefkan Arıkan", "url": SITE, "homeLocation": {"@type": "Place", "name": "Copenhagen, Denmark"},
+                 "sameAs": ["https://github.com/FenerHotspur", "https://www.youtube.com/@sjourneydk"]}]
+    else:
+        data = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": about, "url": url,
+                "isPartOf": {"@type": "WebSite", "name": "Sefkan Arıkan", "url": SITE}}
+    return "\n  <script type=\"application/ld+json\">" + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
 
 for page in pages:
     s = page.read_text(encoding="utf-8")
@@ -37,12 +51,16 @@ for page in pages:
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{SITE}assets/editorial-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="{up}css/search.css?v={version("css/search.css")}" />
+  <link rel="manifest" href="{up}manifest.webmanifest" />
+  <meta name="theme-color" content="#FAF8F4" />
+  <link rel="apple-touch-icon" href="{up}assets/icon-192.png" />{ldjson(rel, title, about, url)}
   <!-- /live:head -->'''
     s = s.replace("\n</head>", head + "\n</head>", 1)
     bar = '\n  <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->'
     anchor = re.search(r'<a class="skip-link".*?</a>', s) or re.search(r"<body[^>]*>", s)
     s = s[:anchor.end()] + bar + s[anchor.end():]
-    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><!-- /live:script -->\n</body>', 1)
+    s = s.replace("\n</body>", f'\n  <!-- live:script --><script src="{up}js/live.js?v={version("js/live.js")}"></script><script src="{up}js/search.js?v={version("js/search.js")}" defer></script><script src="{up}js/pwa.js?v={version("js/pwa.js")}" defer></script><!-- /live:script -->\n</body>', 1)
     # A content hash on every stylesheet and script: cached files never run with a newer page.
     s = re.sub(r'(["/])((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={version(m[2])}"', s)
     page.write_text(s, encoding="utf-8")
