@@ -216,7 +216,30 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/radar/?lang=tr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/radar/"/>
   </url>
-  <url><loc>https://sefkanarikan.dk/toolbox.html</loc></url>
+  <url><loc>https://sefkanarikan.dk/toolbox.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/toolbox.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/toolbox.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/toolbox.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/toolbox.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/toolbox.html?lang=da</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/toolbox.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/toolbox.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/toolbox.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/toolbox.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/toolbox.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/toolbox.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/toolbox.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/toolbox.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/toolbox.html"/>
+  </url>
+  <url><loc>https://sefkanarikan.dk/toolbox.html?lang=tr</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/toolbox.html?lang=da"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/toolbox.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sefkanarikan.dk/toolbox.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sefkanarikan.dk/toolbox.html"/>
+  </url>
   <url><loc>https://sefkanarikan.dk/wellbeing.html</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://sefkanarikan.dk/wellbeing.html?lang=da"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sefkanarikan.dk/wellbeing.html?lang=en"/>

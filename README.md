@@ -22,7 +22,7 @@ Live URL (once deployed): `https://sefkanarikan.dk/`
 ├── copenhagen/index.html       # Copenhagen activity directory
 ├── mind.html                   # Human Mind library, exercises & private journal
 ├── wellbeing.html              # Well-being guides & weekly review
-├── toolbox.html                # Mental Værktøjskasse (Danish): journals, thought tools, mentors, qigong
+├── toolbox.html                # Mental toolbox (da/en/tr): journals, thought tools, mentors, qigong
 ├── helium.html                # Helium (Danish): voice companion, guided sessions, local conversations
 ├── prompts/                    # Helium system prompt
 ├── worker/                     # Private Cloudflare Worker for Gemini, ChatGPT & Claude (see worker/README.md)
