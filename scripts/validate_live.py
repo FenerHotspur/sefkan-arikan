@@ -30,6 +30,7 @@ def main():
     if d := read("news.json"):
         for x in d["items"]:
             assert x["title"] and x["url"].startswith("https://") and x["source_name"] and DATE.fullmatch(x["published"]), x
+            assert x.get("stype") in ("journalism", "press_release", "advocacy", "curated"), f"{x['id']}: missing or unknown source type"
         print(f"OK news.json: {len(d['items'])} headlines")
     if d := read("weather.json"):
         assert len(d["hours"]) == 72 and d["source_name"], "weather.json incomplete"

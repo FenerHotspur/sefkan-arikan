@@ -13,6 +13,13 @@ Every data source the site shows, where it comes from and how fresh it is. Nothi
 | Well-being & mind content | `data/wellbeing_library.json`, `data/human_mind_library.json` | Cited per item (`source_url`) | weekly validation | — |
 
 ## Rules
+- **Every news source has a publisher type** (`stype` in `data/news.json`, set in `SOURCE_TYPE` in `scripts/discover_news.py`). The site shows it next to the source name, so an institution's own announcement is never presented as independent reporting:
+  - `journalism`: an editorially independent newsroom doing its own reporting (DR, Videnskab.dk, Magasinet KBH, Mongabay, Reasons to be Cheerful). No label.
+  - `press_release`: an institution about its own work (NASA, MIT News). A primary source, but not independent. Label "Pressemeddelelse / Press release".
+  - `advocacy`: promotes a cause or an industry (State of Green). Label "Interesseorganisation / Advocacy group".
+  - `curated`: positive-news sites that often retell reporting first published elsewhere (Good News Network, Good Good Good). Label "Genfortalt / Retold"; the original report should be read before relying on it.
+- A new source cannot be added without a type: `validate_live.py` fails and `tests/test_live.py` checks that every source in `WORLD` and `DENMARK` has one.
+- Only headline, date and link are stored. Headlines without a publication date are skipped, and a shared block list keeps out conflict, crime, politics and health promises (`BLOCK`).
 - Events in other cities than Copenhagen are **not** collected yet. The dashboard links each city's official calendars instead of guessing.
 - Administrative information is never machine-translated. Untranslated text is shown in English and labelled as such.
 - Personal choices (city, favourites) stay in the visitor's `localStorage`. There are no accounts.

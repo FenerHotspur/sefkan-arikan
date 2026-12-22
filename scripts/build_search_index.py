@@ -105,7 +105,7 @@ def main():
 
     for n in load("news.json").get("items", []):
         if https(n.get("url")):
-            recs.append({"t": clean(n["title"], 140), "d": f"{n.get('source_name', '')} · {n.get('topic', '')}", "u": n["url"], "k": "news",
+            recs.append({"t": clean(n["title"], 140), "d": " · ".join(x for x in (n.get("source_name"), {"press_release": "press release", "advocacy": "advocacy organisation", "curated": "retold from other outlets"}.get(n.get("stype")), n.get("topic")) if x), "u": n["url"], "k": "news",
                          "s": n.get("source_name"), "dt": n.get("published"), "l": n.get("lang"), "tp": [n.get("kind", ""), n.get("topic", "")]})
 
     for e in load("europe/directory.json").get("entries", []):

@@ -40,6 +40,19 @@ MAX_AGE = {"world": 14, "denmark": 45}
 PER_SOURCE = {"world": 6, "denmark": 7}
 
 
+# What kind of publisher each source is, so readers can tell reporting from an institution's own news.
+#   journalism     editorially independent newsroom doing its own reporting
+#   press_release  an institution announcing its own work (primary source, not independent)
+#   advocacy       an organisation that promotes a cause or an industry
+#   curated        positive-news site that often retells reporting first published elsewhere
+SOURCE_TYPE = {
+    "gnn": "curated", "goodgoodgood": "curated", "cheerful": "journalism", "mongabay": "journalism",
+    "nasa": "press_release", "mit": "press_release",
+    "magasinetkbh": "journalism", "videnskab": "journalism", "dr-viden": "journalism", "dr-kultur": "journalism",
+    "stateofgreen": "advocacy",
+}
+
+
 def collect(region, sid, conf):
     name, url, lang, topic, want = conf
     root = ET.fromstring(fetch(url))
@@ -57,7 +70,7 @@ def collect(region, sid, conf):
             continue
         # City planning is useful, but not automatically good news. It is labelled as city news.
         out.append({"id": key(link), "title": title, "url": link, "source": sid, "source_name": name, "lang": lang,
-                    "region": region, "topic": topic, "kind": "city_news" if topic == "city" else "good_news",
+                    "region": region, "topic": topic, "kind": "city_news" if topic == "city" else "good_news", "stype": SOURCE_TYPE.get(sid, "unknown"),  # validate_live.py rejects "unknown"
                     "published": when.astimezone(CPH).isoformat(timespec="minutes")})
     out.sort(key=lambda x: x["published"], reverse=True)
     return out[:PER_SOURCE[region]], sum(1 for _ in root.iter("item"))

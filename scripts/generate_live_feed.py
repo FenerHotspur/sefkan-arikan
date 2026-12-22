@@ -31,7 +31,7 @@ def main():
     # Soonest first, but a concert or exhibition may pass a routine meeting within the same three days.
     rank = lambda e: ((dt.date.fromisoformat(e["start"][:10]) - today).days // 3, -max(SCORE.get(t, 0) for t in e["topics"] or ["x"]) - bool(e["free"]), e["start"])
     events = sorted(events, key=rank)
-    news_item = lambda x: {"type": "news", **{k: x[k] for k in ("id", "title", "url", "source_name", "lang", "region", "topic", "kind", "published")}}
+    news_item = lambda x: {"type": "news", **{k: x[k] for k in ("id", "title", "url", "source_name", "lang", "region", "topic", "kind", "published")}, "stype": x.get("stype", "journalism")}
     event_item = lambda e: {"type": "event", **{k: e[k] for k in ("id", "title", "url", "source_name", "venue", "city", "start", "end", "free", "topics")}, "lang": "da"}
     world = [news_item(x) for x in spread([x for x in news if x["region"] == "world"], 9, 2)]
     denmark = [news_item(x) for x in spread([x for x in news if x["region"] == "denmark"], 8, 3)]

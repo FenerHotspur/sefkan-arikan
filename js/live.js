@@ -7,7 +7,7 @@
   const WORDS = {
     en: { live: "World Live", updated: "updated {t}", pause: "Pause the news bar", play: "Start the news bar", theme: "Choose theme", t0: "Original white", t1: "Sand", t2: "Night",
       none: "The news bar has no verified items right now.", now: "Copenhagen", rain: "rain", wind: "wind", forecast: "Forecast for {t}", free: "Free", soldout: "Sold out", cancelled: "Cancelled", from: "from {p} DKK", price: "{p} DKK",
-      world: "Good news from the world", denmark: "Good news from Denmark", citynews: "City news", weather: "Weather in Copenhagen", city: "What is on in Copenhagen", social: "Meet people and join in", today: "Today", tomorrow: "Tomorrow",
+      world: "Good news from the world", denmark: "Good news from Denmark", citynews: "City news", st_press_release: "Press release", st_advocacy: "Advocacy group", st_curated: "Retold", st_help: "Press release: an institution about its own work. Advocacy group: promotes a cause or industry. Retold: retells reporting first published elsewhere.", weather: "Weather in Copenhagen", city: "What is on in Copenhagen", social: "Meet people and join in", today: "Today", tomorrow: "Tomorrow",
       week: "7 days", weekend: "Weekend", all: "All upcoming", any: "Everything", music: "Music", culture: "Culture", workshop: "Workshops", community: "Community", family: "Family", outdoor: "Outdoor", sports: "Sports", service: "Help and advice",
       find: "Search events, venues, places", more: "Show more", every: "See all events", dates: "+{n} more dates", verified: "checked {d}", empty: "No verified events match this choice. Try another day or category.", results: "{n} events", result1: "1 event",
       error: "The live data could not be loaded. Try reloading the page.", s_updated: "Updated recently", s_monitoring: "Monitoring", s_attention: "Needs attention", s_unavailable: "Data source unavailable", checked: "checked {t}", sources: "{a} of {b} sources",
@@ -15,7 +15,7 @@
       w0: "Clear", w1: "Partly cloudy", w3: "Cloudy", w45: "Fog", w61: "Rain", w71: "Snow", w95: "Thunder", srcnote: "Forecast: {s}, refreshed {t}" },
     tr: { live: "Dünya Canlı", updated: "güncellendi {t}", pause: "Haber şeridini durdur", play: "Haber şeridini başlat", theme: "Tema seç", t0: "Orijinal beyaz", t1: "Kum", t2: "Gece",
       none: "Haber şeridinde şu an doğrulanmış içerik yok.", now: "Kopenhag", rain: "yağış", wind: "rüzgâr", forecast: "{t} için tahmin", free: "Ücretsiz", soldout: "Tükendi", cancelled: "İptal", from: "{p} DKK'dan", price: "{p} DKK",
-      world: "Dünyadan iyi haberler", denmark: "Danimarka'dan iyi haberler", citynews: "Şehir haberi", weather: "Kopenhag'da hava", city: "Kopenhag'da neler var", social: "İnsanlarla tanış, katıl", today: "Bugün", tomorrow: "Yarın",
+      world: "Dünyadan iyi haberler", denmark: "Danimarka'dan iyi haberler", citynews: "Şehir haberi", st_press_release: "Basın bülteni", st_advocacy: "Savunu kuruluşu", st_curated: "Derleme", st_help: "Basın bülteni: bir kurumun kendi çalışması hakkında. Savunu kuruluşu: bir amacı ya da sektörü tanıtır. Derleme: başka yerde yayımlanan haberi yeniden anlatır.", weather: "Kopenhag'da hava", city: "Kopenhag'da neler var", social: "İnsanlarla tanış, katıl", today: "Bugün", tomorrow: "Yarın",
       week: "7 gün", weekend: "Hafta sonu", all: "Tüm yaklaşanlar", any: "Hepsi", music: "Müzik", culture: "Kültür", workshop: "Atölye", community: "Topluluk", family: "Aile", outdoor: "Açık hava", sports: "Spor", service: "Yardım ve danışma",
       find: "Etkinlik, mekân veya semt ara", more: "Daha fazla göster", every: "Tüm etkinlikleri gör", dates: "+{n} tarih daha", verified: "kontrol {d}", empty: "Bu seçime uyan doğrulanmış etkinlik yok. Başka bir gün veya kategori dene.", results: "{n} etkinlik", result1: "1 etkinlik",
       error: "Canlı veriler yüklenemedi. Sayfayı yenilemeyi dene.", s_updated: "Yakın zamanda güncellendi", s_monitoring: "İzleniyor", s_attention: "Dikkat gerekiyor", s_unavailable: "Veri kaynağına ulaşılamıyor", checked: "kontrol {t}", sources: "{b} kaynaktan {a}'i açık",
@@ -23,7 +23,7 @@
       w0: "Açık", w1: "Parçalı bulutlu", w3: "Bulutlu", w45: "Sisli", w61: "Yağmurlu", w71: "Karlı", w95: "Gök gürültülü", srcnote: "Tahmin: {s}, yenilendi {t}" },
     da: { live: "Verden Live", updated: "opdateret {t}", pause: "Sæt nyhedsbåndet på pause", play: "Start nyhedsbåndet", theme: "Vælg tema", t0: "Original hvid", t1: "Sand", t2: "Nat",
       none: "Nyhedsbåndet har ingen bekræftede indslag lige nu.", now: "København", rain: "regn", wind: "vind", forecast: "Prognose for {t}", free: "Gratis", soldout: "Udsolgt", cancelled: "Aflyst", from: "fra {p} kr.", price: "{p} kr.",
-      world: "Gode nyheder fra verden", denmark: "Gode nyheder fra Danmark", citynews: "Bynyt", weather: "Vejret i København", city: "Det sker i København", social: "Mød andre, og vær med", today: "I dag", tomorrow: "I morgen",
+      world: "Gode nyheder fra verden", denmark: "Gode nyheder fra Danmark", citynews: "Bynyt", st_press_release: "Pressemeddelelse", st_advocacy: "Interesseorganisation", st_curated: "Genfortalt", st_help: "Pressemeddelelse: en institution om sit eget arbejde. Interesseorganisation: fremmer en sag eller en branche. Genfortalt: genfortæller nyheder, der først er bragt andre steder.", weather: "Vejret i København", city: "Det sker i København", social: "Mød andre, og vær med", today: "I dag", tomorrow: "I morgen",
       week: "7 dage", weekend: "Weekend", all: "Alle kommende", any: "Alt", music: "Musik", culture: "Kultur", workshop: "Workshops", community: "Fællesskab", family: "Familie", outdoor: "Udendørs", sports: "Sport", service: "Hjælp og råd",
       find: "Søg efter arrangement, sted eller bydel", more: "Vis flere", every: "Se alle arrangementer", dates: "+{n} datoer", verified: "tjekket {d}", empty: "Ingen bekræftede arrangementer passer til valget. Prøv en anden dag eller kategori.", results: "{n} arrangementer", result1: "1 arrangement",
       error: "Live-data kunne ikke hentes. Prøv at genindlæse siden.", s_updated: "Opdateret for nylig", s_monitoring: "Overvåges", s_attention: "Kræver opmærksomhed", s_unavailable: "Datakilde utilgængelig", checked: "tjekket {t}", sources: "{a} af {b} kilder",
@@ -90,7 +90,7 @@
         out.push(link(safe(x.url), `${icon(x.topics[0] || "city")}<b lang="${esc(x.lang)}">${esc(x.title)}</b><span>${esc([x.venue, `${dayName(x.start.slice(0, 10))} ${clock(x.start)}`.trim(), x.free ? t("free") : ""].filter(Boolean).join(" · "))}</span>`));
       } else {
         const k = x.kind === "city_news" ? "city" : x.region === "denmark" ? "denmark" : { science: "science", nature: "nature" }[x.topic] || "world";
-        out.push(link(safe(x.url), `${icon(k)}<b lang="${esc(x.lang)}">${esc(x.title)}</b><span>${x.kind === "city_news" ? esc(t("citynews")) + " · " : ""}${esc(x.source_name)}</span>`));
+        out.push(link(safe(x.url), `${icon(k)}<b lang="${esc(x.lang)}">${esc(x.title)}</b><span>${x.kind === "city_news" ? esc(t("citynews")) + " · " : ""}${esc(x.source_name)}${stype(x)}</span>`));
       }
     }
     if (w) { out.unshift(w); if (out.length > 14) out.splice(Math.ceil(out.length / 2), 0, w); }
@@ -207,7 +207,9 @@
   }
 
   /* ---------- News and weather ---------- */
-  const newsList = items => `<ul class="lv-news">${items.map(x => `<li><a href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">${icon({ science: "science", nature: "nature", culture: "culture", city: "city", people: "people" }[x.topic] || "world")}<div><strong lang="${esc(x.lang)}">${esc(x.title)}</strong><span>${x.kind === "city_news" ? esc(t("citynews")) + " · " : ""}${esc(x.source_name)} · ${esc(fmt(x.published.slice(0, 10), { day: "numeric", month: "short" }))}</span></div></a></li>`).join("")}</ul>`;
+  // Publisher type next to the name, so a press release is never mistaken for independent reporting.
+  const stype = x => x.stype && x.stype !== "journalism" && WORDS[lang()]["st_" + x.stype] ? ` · <em class="lv-st">${esc(t("st_" + x.stype))}</em>` : "";
+  const newsList = items => `<ul class="lv-news">${items.map(x => `<li><a href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">${icon({ science: "science", nature: "nature", culture: "culture", city: "city", people: "people" }[x.topic] || "world")}<div><strong lang="${esc(x.lang)}">${esc(x.title)}</strong><span>${x.kind === "city_news" ? esc(t("citynews")) + " · " : ""}${esc(x.source_name)}${stype(x)} · ${esc(fmt(x.published.slice(0, 10), { day: "numeric", month: "short" }))}</span></div></a></li>`).join("")}</ul>`;
   const mix = (items, n, each) => { const used = {}; return items.filter(x => (used[x.source] = (used[x.source] || 0) + 1) <= each).slice(0, n); };
   function weatherPanel(w) {
     const hours = hoursFromNow(w), now = hours[0];
@@ -224,7 +226,7 @@
     const [news, weather, s] = await Promise.all([load("news").catch(() => null), load("weather").catch(() => null), status("news")]);
     const pick = r => mix((news?.items || []).filter(x => x.region === r), 6, 2);
     const col = (k, r) => { const list = pick(r); return `<section><h3>${esc(t(k))}</h3>${list.length ? newsList(list) : `<p class="lv-note">${esc(t("none"))}</p>`}</section>`; };
-    el.innerHTML = `<div class="lv-today"><div><div class="lv-head">${s}</div>${news ? `<div class="lv-cols">${col("world", "world")}${col("denmark", "denmark")}</div>` : `<p class="lv-note" role="alert">${esc(t("error"))}</p>`}</div>${weather ? weatherPanel(weather) : `<div class="lv-weather"><h3>${esc(t("weather"))}</h3><p>${esc(t("s_unavailable"))}</p></div>`}</div>`;
+    el.innerHTML = `<div class="lv-today"><div><div class="lv-head">${s}</div>${news ? `<div class="lv-cols">${col("world", "world")}${col("denmark", "denmark")}</div><p class="lv-note lv-sthelp">${esc(t("st_help"))}</p>` : `<p class="lv-note" role="alert">${esc(t("error"))}</p>`}</div>${weather ? weatherPanel(weather) : `<div class="lv-weather"><h3>${esc(t("weather"))}</h3><p>${esc(t("s_unavailable"))}</p></div>`}</div>`;
   }
   async function health(el) {
     const h = await load("status/health").catch(() => null);

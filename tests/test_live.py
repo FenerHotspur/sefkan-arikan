@@ -166,6 +166,8 @@ class News(unittest.TestCase):
         rfc = lambda d: (livelib.now() + d).strftime("%a, %d %b %Y %H:%M:%S %z")
         item = lambda title, date: f"<item><title>{title}</title><link>https://x.org/{title[:5]}</link>{f'<pubDate>{date}</pubDate>' if date else ''}</item>"
         feed = "<rss><channel>" + item("Fresh story about otters", rfc(-DAY)) + item("Undated story here", None) + item("Older story about bees", rfc(-60 * DAY)) + item("Tomorrow never knows", rfc(2 * DAY)) + "</channel></rss>"
+        self.assertEqual(set(news.SOURCE_TYPE), set(news.WORLD) | set(news.DENMARK), "every news source needs a publisher type")
+        self.assertTrue(set(news.SOURCE_TYPE.values()) <= {"journalism", "press_release", "advocacy", "curated"})
         with mock.patch.object(news, "fetch", lambda u: feed.encode()):
             got, total = news.collect("world", "x", ("X", "u", "en", "people", None))
         self.assertEqual((len(got), total), (1, 4))
