@@ -54,7 +54,7 @@ def pages():
     files = sorted([*ROOT.glob("*.html"), *ROOT.glob("*/index.html")])
     for p in files:
         s = p.read_text(encoding="utf-8")
-        if 'content="noindex"' in s:
+        if 'content="noindex"' in s or p.name.startswith("google") or "<title>" not in s:
             continue
         rel = p.relative_to(ROOT).as_posix()
         url = "./" + rel.removesuffix("index.html")

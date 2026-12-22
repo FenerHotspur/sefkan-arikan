@@ -15,7 +15,7 @@ import site_nav  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sefkanarikan.dk/"
 THEME = '<script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>'
-pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html")
+pages = sorted(p for p in [*ROOT.glob("*.html"), *ROOT.glob("*/index.html")] if p.name != "offline.html" and not p.name.startswith("google"))
 version = lambda f: hashlib.sha256((ROOT / f).read_bytes()).hexdigest()[:8]
 
 # Pages that switch between Danish, English and Turkish with ?lang= (the others are Danish only).
