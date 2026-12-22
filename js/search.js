@@ -11,28 +11,28 @@
 
   var L = {
     en: { ph: "Search events, news, guides, pages…", btn: "Search", close: "Close", hint: "Try: “free concerts this weekend”, “library Oslo”, “repair café”, “breathing exercise”",
-      all: "All", event: "Events", news: "News", guide: "City guide", page: "Pages", learn: "Learn", well: "Well-being",
+      all: "All", event: "Events", news: "News", guide: "City guide", project: "Project", page: "Pages", learn: "Learn", well: "Well-being",
       any: "Any time", today: "Today", weekend: "Weekend", week: "Next 7 days", free: "Free only", city: "City", anyc: "All cities",
       none: "Nothing found. Check the spelling or try fewer words.", nonef: "Nothing matches that date or price right now — we only list verified, upcoming events.", widen: "Show {n} results for any date and price", res: "results", src: "Source", ver: "verified", built: "Index updated",
       voice: "Search by voice", listening: "Listening…", notebook: "Search my private notebook", helium: "Ask Helium (optional AI)", understood: "Understood",
       ask: "Ask Helium about these results", asking: "Helium is reading {n} results…", ai_note: "Answered only from the results below. AI can be wrong — check the source.", ai_err: "Helium couldn't answer right now", ai_setup: "Set up Helium to ask questions in your own words (optional)", ai_old: "Your Helium server needs an update to answer search questions.", from: "Sources",
       ended: "", ongoing: "ongoing", freeL: "free" },
     da: { ph: "Søg i begivenheder, nyheder, guider, sider…", btn: "Søg", close: "Luk", hint: "Prøv: “gratis koncert i weekenden”, “bibliotek Oslo”, “repair café”, “åndedrætsøvelse”",
-      all: "Alt", event: "Begivenheder", news: "Nyheder", guide: "Byguide", page: "Sider", learn: "Lær", well: "Trivsel",
+      all: "Alt", event: "Begivenheder", news: "Nyheder", guide: "Byguide", project: "Projekt", page: "Sider", learn: "Lær", well: "Trivsel",
       any: "Når som helst", today: "I dag", weekend: "Weekend", week: "Næste 7 dage", free: "Kun gratis", city: "By", anyc: "Alle byer",
       none: "Intet fundet. Tjek stavningen eller prøv færre ord.", nonef: "Intet passer til den dato eller pris lige nu — vi viser kun verificerede, kommende begivenheder.", widen: "Vis {n} resultater for alle datoer og priser", res: "resultater", src: "Kilde", ver: "verificeret", built: "Indeks opdateret",
       voice: "Søg med stemmen", listening: "Lytter…", notebook: "Søg i min private notesbog", helium: "Spørg Helium (valgfri AI)", understood: "Forstået",
       ask: "Spørg Helium om resultaterne", asking: "Helium læser {n} resultater…", ai_note: "Svaret bygger kun på resultaterne nedenfor. AI kan tage fejl — tjek kilden.", ai_err: "Helium kunne ikke svare lige nu", ai_setup: "Opsæt Helium for at spørge med dine egne ord (valgfrit)", ai_old: "Din Helium-server skal opdateres for at kunne svare på søgninger.", from: "Kilder",
       ongoing: "i gang", freeL: "gratis" },
     tr: { ph: "Etkinlik, haber, rehber, sayfa ara…", btn: "Ara", close: "Kapat", hint: "Deneyin: “hafta sonu ücretsiz konser”, “kütüphane Oslo”, “tamir kafe”, “nefes egzersizi”",
-      all: "Tümü", event: "Etkinlikler", news: "Haberler", guide: "Şehir rehberi", page: "Sayfalar", learn: "Öğren", well: "İyi Oluş",
+      all: "Tümü", event: "Etkinlikler", news: "Haberler", guide: "Şehir rehberi", project: "Proje", page: "Sayfalar", learn: "Öğren", well: "İyi Oluş",
       any: "Her zaman", today: "Bugün", weekend: "Hafta sonu", week: "Önümüzdeki 7 gün", free: "Yalnızca ücretsiz", city: "Şehir", anyc: "Tüm şehirler",
       none: "Sonuç yok. Yazımı kontrol edin veya daha az kelime deneyin.", nonef: "Şu an bu tarih veya fiyata uyan bir şey yok — yalnızca doğrulanmış, yaklaşan etkinlikleri gösteriyoruz.", widen: "Tüm tarih ve fiyatlar için {n} sonucu göster", res: "sonuç", src: "Kaynak", ver: "doğrulandı", built: "Dizin güncellendi",
       voice: "Sesle ara", listening: "Dinliyor…", notebook: "Özel not defterimde ara", helium: "Helium'a sor (isteğe bağlı YZ)", understood: "Anlaşılan",
       ask: "Bu sonuçlar hakkında Helium'a sor", asking: "Helium {n} sonucu okuyor…", ai_note: "Yalnızca aşağıdaki sonuçlara dayanır. YZ yanılabilir — kaynağı kontrol et.", ai_err: "Helium şu an cevap veremedi", ai_setup: "Kendi cümlelerinle sormak için Helium'u kur (isteğe bağlı)", ai_old: "Helium sunucunun arama sorularını yanıtlamak için güncellenmesi gerekiyor.", from: "Kaynaklar",
       ongoing: "sürüyor", freeL: "ücretsiz" }
   };
-  function lang() { try { var l = localStorage.getItem("sefkan_lang"); return L[l] ? l : (document.documentElement.lang in L ? document.documentElement.lang : "en"); } catch (e) { return "en"; } }
+  function lang() { var l = document.documentElement.lang; return L[l] ? l : "en"; }
   function t(k) { var l = lang(); return (L[l][k] != null ? L[l][k] : L.en[k]) || ""; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
@@ -117,7 +117,8 @@
     loading = fetch(root + "data/search_index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
       j.docs.forEach(function (d) {
         var dl = d.dl ? Object.keys(d.dl).map(function (k) { return d.dl[k]; }).join(" ") : "";
-        d._t = norm([d.t, d.ttr].join(" ")); d._b = norm([d.d, d.dtr, dl, d.s, (d.tp || []).join(" ")].join(" "));
+        var tl = d.tl ? Object.keys(d.tl).map(function (k) { return d.tl[k]; }).join(" ") : "";
+        d._t = norm([d.t, d.ttr, tl].join(" ")); d._b = norm([d.d, d.dtr, dl, d.s, (d.tp || []).join(" ")].join(" "));
         d._w = (d._t + " " + d._b).split(" ").filter(function (w) { return w.length > 1; });
         d._c = d._t.replace(/ /g, ""); d._cb = d._b.replace(/ /g, "");  // "wingtsun" finds "Wing Tsun"
         d._groups = {}; d._w.forEach(function (w) { if (SYNMAP[w] != null) d._groups[SYNMAP[w]] = 1; });
@@ -162,7 +163,7 @@
   }
 
   var F = { kind: "all", when: null, city: null, free: false };
-  var KINDGROUP = { event: ["event", "pick"], news: ["news"], guide: ["guide"], page: ["page", "section"], learn: ["mind", "kungfu", "radio"], well: ["wellbeing"] };
+  var KINDGROUP = { event: ["event", "pick"], news: ["news"], guide: ["guide"], page: ["page", "section", "project"], learn: ["mind", "kungfu", "radio"], well: ["wellbeing"] };
 
   function search(q, relax) {
     var p = parse(q), when = relax ? null : F.when || p.when, city = F.city || p.city, free = relax ? false : F.free || p.free, kind = F.kind !== "all" ? F.kind : p.kind;
@@ -230,7 +231,7 @@
       var prov = hel("provider"); prov = prov === "claude" ? "claude" : "gemini";
       var l = lang();
       var payload = { provider: prov, lang: l, today: cph(new Date()), question: q, items: items.map(function (d) {
-        return { title: (l === "tr" && d.ttr) || d.t, text: (l === "tr" && d.dtr) || (d.dl && d.dl[l]) || d.d || "", kind: d.k, date: d.dt || "", source: d.s || "", verified: d.v || "", url: d.u };
+        return { title: (l === "tr" && d.ttr) || (d.tl && d.tl[l]) || d.t, text: (l === "tr" && d.dtr) || (d.dl && d.dl[l]) || d.d || "", kind: d.k, date: d.dt || "", source: d.s || "", verified: d.v || "", url: d.u };
       }) };
       fetch(h.base + "/discover", { method: "POST", headers: { "content-type": "application/json", "x-access-code": h.code }, body: JSON.stringify(payload) })
         .then(function (res) { return res.json().then(function (j) { if (!res.ok) throw new Error(j.error || res.status); return j; }); })
@@ -250,7 +251,7 @@
   var LOC = { en: "en-GB", da: "da-DK", tr: "tr-TR" };
   function fmt(iso) { if (!iso) return ""; var d = new Date(iso); if (isNaN(d)) return ""; var o = { day: "numeric", month: "short", timeZone: "Europe/Copenhagen" }; if (iso.length > 10) { o.hour = "2-digit"; o.minute = "2-digit"; } return new Intl.DateTimeFormat(LOC[lang()], o).format(d); }
   function href(u) { return /^https:\/\//.test(u) ? u : /^\.\//.test(u) ? root + u.slice(2) : "#"; }
-  var KLABEL = { event: "event", pick: "event", news: "news", guide: "guide", page: "page", section: "page", mind: "learn", kungfu: "learn", radio: "learn", wellbeing: "well" };
+  var KLABEL = { event: "event", pick: "event", news: "news", guide: "guide", page: "page", section: "page", project: "project", mind: "learn", kungfu: "learn", radio: "learn", wellbeing: "well" };
 
   function build() {
     dlg = document.createElement("div");
@@ -327,7 +328,7 @@
       }
       var l = lang();
       list.innerHTML = r.items.map(function (d, i) {
-        var title = (l === "tr" && d.ttr) || d.t, body = (l === "tr" && d.dtr) || (d.dl && d.dl[l]) || d.d || "";
+        var title = (l === "tr" && d.ttr) || (d.tl && d.tl[l]) || d.t, body = (l === "tr" && d.dtr) || (d.dl && d.dl[l]) || d.d || "";
         var ext = /^https:/.test(d.u), meta = [];
         if (d.dt && (d.k === "event" || d.k === "pick")) meta.push((d.de && d.de.slice(0, 10) > d.dt.slice(0, 10) && Date.parse(d.dt) < Date.now()) ? t("ongoing") : fmt(d.dt));
         if (d.k === "news" && d.dt) meta.push(fmt(d.dt.slice(0, 10)));

@@ -15,6 +15,8 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import site_nav
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
@@ -49,6 +51,10 @@ def city_of(raw):
     return r
 
 
+# Page names in the three languages come from the menu.
+NAV = {href: {l: names[l][0] for l in names} for _, _, _, items in site_nav.AREAS for href, names in items}
+
+
 def pages():
     out = []
     files = sorted([*ROOT.glob("*.html"), *ROOT.glob("*/index.html")])
@@ -61,7 +67,9 @@ def pages():
         title = clean(re.search(r"<title>(.*?)</title>", s, re.S)[1]).split(" — ")[0]
         desc = re.search(r'name="description" content="([^"]*)"', s)
         lang = re.search(r'<html lang="(\w+)"', s)
-        out.append({"t": title, "d": clean(desc[1] if desc else ""), "u": url, "k": "page", "l": lang[1] if lang else "en"})
+        meta = lambda name: json.loads(html.unescape((re.search(f'name="{name}" content="([^"]*)"', s) or [0, "{}"])[1]))
+        out.append({"t": title, "tl": {**NAV.get(rel.removesuffix("index.html") or "index.html", {}), **meta("title-i18n")}, "d": clean(desc[1] if desc else ""),
+                    "dl": {k: clean(v) for k, v in meta("description-i18n").items()}, "u": url, "k": "page", "l": lang[1] if lang else "en"})
         # Sections with an id and a heading become deep links.
         for m in re.finditer(r'<section[^>]*\bid="([\w-]+)"[^>]*>(.*?)</section>', s, re.S):
             h = re.search(r"<h2[^>]*>(.*?)</h2>", m[2], re.S)
@@ -75,6 +83,43 @@ def pages():
             if ht and ht.lower() != title.lower():
                 out.append({"t": ht, "d": " · ".join(x for x in (title, clean(para[1] if para else "", 120)) if x), "u": f"{url}#{m[1]}", "k": "section"})
     return out
+
+
+LANGS = ("da", "en", "tr")
+
+
+def translations():
+    """Sentence -> {lang: text}: data/l10n/*.json plus the interface dictionaries inside the pages and scripts."""
+    out = {}
+    for f in sorted((DATA / "l10n").glob("*.json")):
+        lang = f.stem.split(".")[1]
+        for k, v in json.loads(f.read_text(encoding="utf-8")).items():
+            out.setdefault(clean(k, 400), {})[lang] = v
+    for f in [ROOT / "js/editorial.js", ROOT / "js/i18n.js", ROOT / "js/daily.js", *ROOT.glob("*.html")]:
+        s, keys = f.read_text(encoding="utf-8"), {}
+        # Each dictionary is three blocks "en: {", "da: {", "tr: {" holding the same keys.
+        marks = sorted((m.start(), m[1]) for m in re.finditer(r"^\s+(en|da|tr): \{", s, re.M))
+        for m in re.finditer(r'[\s{,]"?(\w+)"?:\s*"((?:[^"\\]|\\.)*)"', s):
+            lang = next((l for at, l in reversed(marks) if at < m.start()), None)
+            if lang:
+                keys.setdefault(m[1], {}).setdefault(lang, clean(m[2].replace('\\"', '"'), 400))
+        for v in keys.values():
+            if len(v) == 3 and len(v["en"]) > 2:
+                for text in (v["en"], v["da"]):
+                    out.setdefault(text, {}).update({l: x for l, x in v.items() if l not in out.get(text, {})})
+    return out
+
+
+def localise(recs):
+    """Titles (tl) and texts (dl) in every language we have them in, so results and matching follow the visitor."""
+    known = translations()
+    for r in recs:
+        for field, to in (("t", "tl"), ("d", "dl")):
+            text = r.get(field) or ""
+            hit = known.get(text) or next((v for k, v in known.items() if text.endswith("…") and len(text) > 40 and k.startswith(text[:-1])), None)
+            if hit:
+                got = {l: clean(x, 160) for l, x in hit.items() if clean(x, 160) != text}
+                r[to] = {**got, **(r.get(to) or {})}
 
 
 def main():
@@ -98,6 +143,15 @@ def main():
                      "u": e["url"], "k": "event", "c": city_of(e.get("city")), "s": e.get("source_name") or e.get("source"),
                      "dt": e["start"], "de": e.get("end"), "f": e.get("free"), "tp": e.get("topics") or [], "v": e.get("last_verified")})
 
+    for x in load("projects.json").get("featured", []):
+        recs.append({"t": x["name"], "d": clean(f"{x['purpose']['en']}. {x['summary']['en']}", 160), "dl": {l: clean(f"{x['purpose'][l]}. {x['summary'][l]}", 160) for l in ("da", "tr")},
+                     "u": x.get("pages_url") or x["url"], "k": "project", "tp": [x["kind"], x["status"], x["language"]]})
+    social = load("dating_intelligence.json")
+    for i, x in enumerate(social.get("first_date_ideas", [])):
+        tr = {l: social["i18n"][l]["first_date_ideas"][i] for l in ("da", "tr")}
+        recs.append({"t": x["title"], "tl": {l: v["title"] for l, v in tr.items()}, "d": clean(x["description"], 160), "dl": {l: clean(v["description"], 160) for l, v in tr.items()},
+                     "u": x["source_url"], "k": "guide", "c": "copenhagen", "f": x.get("free"), "tp": ["date", x["area"]]})
+
     for e in load("events.json").get("events", []) + load("recommendations.json").get("picks", []):
         if https(e.get("source_url")):
             recs.append({"t": clean(e["title"], 120), "d": clean(e.get("summary"), 160), "u": e["source_url"], "k": "pick",
@@ -119,11 +173,11 @@ def main():
 
     mind = load("human_mind_library.json")
     for m in mind.get("minds", []):
-        recs.append({"t": m["name"], "d": clean(m.get("summary_en"), 160), "dtr": clean(m.get("summary_tr"), 160), "u": f"./mind.html#{m['id']}", "k": "mind", "tp": [m.get("tradition", ""), m.get("focus", "")]})
+        recs.append({"t": m["name"], "d": clean(m.get("summary_en"), 160), "dtr": clean(m.get("summary_tr"), 160), "dl": {"da": clean(m.get("summary_da"), 160)}, "u": f"./mind.html#{m['id']}", "k": "mind", "tp": [m.get("tradition", ""), m.get("focus", "")]})
     for x in mind.get("exercises", []):
-        recs.append({"t": x["title_en"], "ttr": x.get("title_tr"), "d": f"{x.get('category', '')} · {x.get('duration', '')}", "u": "./mind.html#exercises", "k": "mind"})
+        recs.append({"t": x["title_en"], "ttr": x.get("title_tr"), "tl": {"da": x.get("title_da", x["title_en"])}, "d": f"{x.get('category', '')} · {x.get('duration', '')}", "u": "./mind.html#exercises", "k": "mind"})
     for s in load("wellbeing_library.json").get("sections", []):
-        recs.append({"t": s["title_en"], "ttr": s.get("title_tr"), "d": clean(s.get("summary_en"), 160), "dtr": clean(s.get("summary_tr"), 160), "u": f"./wellbeing.html#{s['id']}", "k": "wellbeing"})
+        recs.append({"t": s["title_en"], "ttr": s.get("title_tr"), "tl": {"da": s.get("title_da", s["title_en"])}, "dl": {"da": clean(s.get("summary_da"), 160)}, "d": clean(s.get("summary_en"), 160), "dtr": clean(s.get("summary_tr"), 160), "u": f"./wellbeing.html#{s['id']}", "k": "wellbeing"})
 
     # Mental Værktøjskasse (Danish): every diary, thought tool, mentor, motivation tool and the qigong routine.
     box = load("mental_toolbox.json")
@@ -146,6 +200,7 @@ def main():
         if key not in seen:
             seen.add(key); uniq.append(r)
     recs = uniq
+    localise(recs)
     for r in recs:
         for k in [k for k, v in r.items() if v in (None, "", [], {})]:
             del r[k]
