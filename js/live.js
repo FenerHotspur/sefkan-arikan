@@ -9,7 +9,7 @@
       none: "The news bar has no verified items right now.", now: "Copenhagen", rain: "rain", wind: "wind", forecast: "Forecast for {t}", free: "Free", soldout: "Sold out", cancelled: "Cancelled", from: "from {p} DKK", price: "{p} DKK",
       world: "Good news from the world", denmark: "Good news from Denmark", citynews: "City news", weather: "Weather in Copenhagen", city: "What is on in Copenhagen", social: "Meet people and join in", today: "Today", tomorrow: "Tomorrow",
       week: "7 days", weekend: "Weekend", all: "All upcoming", any: "Everything", music: "Music", culture: "Culture", workshop: "Workshops", community: "Community", family: "Family", outdoor: "Outdoor", sports: "Sports", service: "Help and advice",
-      find: "Search events, venues, places", more: "Show more", every: "See all events", dates: "+{n} more dates", verified: "checked {d}", empty: "No verified events match this choice. Try another day or category.", results: "{n} events",
+      find: "Search events, venues, places", more: "Show more", every: "See all events", dates: "+{n} more dates", verified: "checked {d}", empty: "No verified events match this choice. Try another day or category.", results: "{n} events", result1: "1 event",
       error: "The live data could not be loaded. Try reloading the page.", s_updated: "Updated recently", s_monitoring: "Monitoring", s_attention: "Needs attention", s_unavailable: "Data source unavailable", checked: "checked {t}", sources: "{a} of {b} sources",
       health: "Update status", section: "Section", state: "Status", last: "Last check", change: "Last new content", fresh: "New", failed: "Failed sources", nofail: "None", h_city: "City", h_social: "Social", h_news: "News", h_weather: "Weather", when: "When", what: "Category", day: "Pick a day",
       w0: "Clear", w1: "Partly cloudy", w3: "Cloudy", w45: "Fog", w61: "Rain", w71: "Snow", w95: "Thunder", srcnote: "Forecast: {s}, refreshed {t}" },
@@ -17,7 +17,7 @@
       none: "Haber şeridinde şu an doğrulanmış içerik yok.", now: "Kopenhag", rain: "yağış", wind: "rüzgâr", forecast: "{t} için tahmin", free: "Ücretsiz", soldout: "Tükendi", cancelled: "İptal", from: "{p} DKK'dan", price: "{p} DKK",
       world: "Dünyadan iyi haberler", denmark: "Danimarka'dan iyi haberler", citynews: "Şehir haberi", weather: "Kopenhag'da hava", city: "Kopenhag'da neler var", social: "İnsanlarla tanış, katıl", today: "Bugün", tomorrow: "Yarın",
       week: "7 gün", weekend: "Hafta sonu", all: "Tüm yaklaşanlar", any: "Hepsi", music: "Müzik", culture: "Kültür", workshop: "Atölye", community: "Topluluk", family: "Aile", outdoor: "Açık hava", sports: "Spor", service: "Yardım ve danışma",
-      find: "Etkinlik, mekân veya semt ara", more: "Daha fazla göster", every: "Tüm etkinlikleri gör", dates: "+{n} tarih daha", verified: "kontrol {d}", empty: "Bu seçime uyan doğrulanmış etkinlik yok. Başka bir gün veya kategori dene.", results: "{n} etkinlik",
+      find: "Etkinlik, mekân veya semt ara", more: "Daha fazla göster", every: "Tüm etkinlikleri gör", dates: "+{n} tarih daha", verified: "kontrol {d}", empty: "Bu seçime uyan doğrulanmış etkinlik yok. Başka bir gün veya kategori dene.", results: "{n} etkinlik", result1: "1 etkinlik",
       error: "Canlı veriler yüklenemedi. Sayfayı yenilemeyi dene.", s_updated: "Yakın zamanda güncellendi", s_monitoring: "İzleniyor", s_attention: "Dikkat gerekiyor", s_unavailable: "Veri kaynağına ulaşılamıyor", checked: "kontrol {t}", sources: "{b} kaynaktan {a}'i açık",
       health: "Güncelleme durumu", section: "Bölüm", state: "Durum", last: "Son kontrol", change: "Son yeni içerik", fresh: "Yeni", failed: "Ulaşılamayan kaynaklar", nofail: "Yok", h_city: "Şehir", h_social: "Sosyal", h_news: "Haberler", h_weather: "Hava", when: "Ne zaman", what: "Kategori", day: "Gün seç",
       w0: "Açık", w1: "Parçalı bulutlu", w3: "Bulutlu", w45: "Sisli", w61: "Yağmurlu", w71: "Karlı", w95: "Gök gürültülü", srcnote: "Tahmin: {s}, yenilendi {t}" },
@@ -25,7 +25,7 @@
       none: "Nyhedsbåndet har ingen bekræftede indslag lige nu.", now: "København", rain: "regn", wind: "vind", forecast: "Prognose for {t}", free: "Gratis", soldout: "Udsolgt", cancelled: "Aflyst", from: "fra {p} kr.", price: "{p} kr.",
       world: "Gode nyheder fra verden", denmark: "Gode nyheder fra Danmark", citynews: "Bynyt", weather: "Vejret i København", city: "Det sker i København", social: "Mød andre, og vær med", today: "I dag", tomorrow: "I morgen",
       week: "7 dage", weekend: "Weekend", all: "Alle kommende", any: "Alt", music: "Musik", culture: "Kultur", workshop: "Workshops", community: "Fællesskab", family: "Familie", outdoor: "Udendørs", sports: "Sport", service: "Hjælp og råd",
-      find: "Søg efter arrangement, sted eller bydel", more: "Vis flere", every: "Se alle arrangementer", dates: "+{n} datoer", verified: "tjekket {d}", empty: "Ingen bekræftede arrangementer passer til valget. Prøv en anden dag eller kategori.", results: "{n} arrangementer",
+      find: "Søg efter arrangement, sted eller bydel", more: "Vis flere", every: "Se alle arrangementer", dates: "+{n} datoer", verified: "tjekket {d}", empty: "Ingen bekræftede arrangementer passer til valget. Prøv en anden dag eller kategori.", results: "{n} arrangementer", result1: "1 arrangement",
       error: "Live-data kunne ikke hentes. Prøv at genindlæse siden.", s_updated: "Opdateret for nylig", s_monitoring: "Overvåges", s_attention: "Kræver opmærksomhed", s_unavailable: "Datakilde utilgængelig", checked: "tjekket {t}", sources: "{a} af {b} kilder",
       health: "Opdateringsstatus", section: "Sektion", state: "Status", last: "Seneste tjek", change: "Seneste nye indhold", fresh: "Nye", failed: "Fejlede kilder", nofail: "Ingen", h_city: "Byen", h_social: "Socialt", h_news: "Nyheder", h_weather: "Vejr", when: "Hvornår", what: "Kategori", day: "Vælg en dag",
       w0: "Klart", w1: "Let skyet", w3: "Skyet", w45: "Tåge", w61: "Regn", w71: "Sne", w95: "Torden", srcnote: "Prognose: {s}, opdateret {t}" }
@@ -49,7 +49,7 @@
   const safe = u => /^https:\/\//.test(u) ? esc(u) : "#";
   const icon = k => `<svg class="lv-ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[k] || ICONS.world}</svg>`;
   const lang = () => WORDS[document.documentElement.lang] ? document.documentElement.lang : "en";
-  const t = (k, v = {}) => WORDS[lang()][k].replace(/\{(\w)\}/g, (_, x) => v[x]);
+  const t = (k, v = {}) => k === "results" && v.n === 1 ? WORDS[lang()].result1 : WORDS[lang()][k].replace(/\{(\w)\}/g, (_, x) => v[x]);
   const store = { get: k => { try { return localStorage.getItem(k); } catch (_) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (_) { /* optional */ } } };
   const cache = {};
   const load = name => cache[name] ??= fetch(new URL(`data/${name}.json?t=${Math.floor(Date.now() / 3e5)}`, ROOT)).then(r => { if (!r.ok) throw new Error(name); return r.json(); });
@@ -155,7 +155,7 @@
   function card(e, d, rest) {
     const day = d.start.slice(0, 10), time = clock(d.start);
     return `<a class="lv-event" href="${safe(d.url)}" target="_blank" rel="noopener noreferrer"><div class="lv-date">${esc(fmt(day, { weekday: "short" }))}<b>${+day.slice(8)}</b>${esc(fmt(day, { month: "short" }))}</div>
-      <div><h4 lang="da">${esc(e.title)}</h4><div class="lv-meta"><span>${icon(e.topics[0])}${esc([e.venue, time].filter(Boolean).join(" · "))}</span>${priceOf(e)}${rest > 0 ? `<span>${esc(t("dates", { n: rest }))}</span>` : ""}</div>
+      <div><h3 class="lv-et" lang="da">${esc(e.title)}</h3><div class="lv-meta"><span>${icon(e.topics[0])}${esc([e.venue, time].filter(Boolean).join(" · "))}</span>${priceOf(e)}${rest > 0 ? `<span>${esc(t("dates", { n: rest }))}</span>` : ""}</div>
       ${e.summary ? `<p lang="da">${esc(e.summary)}</p>` : ""}<div class="lv-src">${esc([e.address && `${e.address} ${e.city}`, e.source_name, t("verified", { d: fmt(e.last_verified, { day: "numeric", month: "short" }) })].filter(Boolean).join(" · "))}</div></div></a>`;
   }
   const TOPICS = ["music", "culture", "workshop", "community", "family", "outdoor", "sports"];
@@ -168,7 +168,7 @@
   async function events(el) {
     const section = el.dataset.live, full = el.hasAttribute("data-full"), preset = (el.dataset.topics || "").split(",").filter(Boolean);
     const view = el._view ??= { when: "all", topic: "", free: false, q: "", n: full ? 24 : +el.dataset.limit || 6 };
-    const head = async () => `<div class="lv-head"><h3>${esc(t(section === "social" ? "social" : "city"))}</h3>${await status(section)}</div>`;
+    const head = async () => `<div class="lv-head"><h2 class="lv-h">${esc(t(section === "social" ? "social" : "city"))}</h2>${await status(section)}</div>`;
     if (!el.innerHTML) el.innerHTML = skeleton(full ? 6 : 3);
     let data;
     try { data = (await load("city_events")).events; } catch (_) { el.innerHTML = `${await head()}<p class="lv-note" role="alert">${esc(t("error"))}</p>`; return; }
@@ -176,7 +176,7 @@
     const chip = (name, value, text, on) => `<button class="lv-chip" type="button" data-set="${name}" data-v="${value}" aria-pressed="${on}">${text}</button>`;
     const tools = full ? `<div class="lv-tools">
       <div class="lv-chips" role="group" aria-label="${esc(t("when"))}">${["all", "today", "week", "weekend"].map(w => chip("when", w, esc(t(w)), view.when === w)).join("")}</div>
-      <div class="lv-days" role="group" aria-label="${esc(t("day"))}">${Array.from({ length: 14 }, (_, i) => { const d = plus(today(), i), n = base.filter(e => datesOf(e).some(x => x.start.slice(0, 10) === d)).length; return `<button class="lv-day" type="button" data-set="when" data-v="${d}" aria-pressed="${view.when === d}"${n ? "" : " disabled"} aria-label="${esc(fmt(d, { weekday: "long", day: "numeric", month: "long" }))}: ${esc(t("results", { n }))}"><span>${esc(fmt(d, { weekday: "short" }))}</span><b>${+d.slice(8)}</b><span>${n || "–"}</span></button>`; }).join("")}</div>
+      <div class="lv-days" role="group" aria-label="${esc(t("day"))}">${Array.from({ length: 14 }, (_, i) => { const d = plus(today(), i), n = base.filter(e => datesOf(e).some(x => x.start.slice(0, 10) === d)).length; return `<button class="lv-day" type="button" data-set="when" data-v="${d}" aria-pressed="${view.when === d}"${n ? "" : " disabled"}><span>${esc(fmt(d, { weekday: "short" }))}</span><b>${+d.slice(8)}</b><span>${n || "–"}</span><span class="lv-sr">: ${esc(fmt(d, { weekday: "long", day: "numeric", month: "long" }))}, ${esc(t("results", { n }))}</span></button>`; }).join("")}</div>
       <div class="lv-chips" role="group" aria-label="${esc(t("what"))}">${chip("topic", "", esc(t("any")), !view.topic)}${TOPICS.filter(x => !preset.length || preset.includes(x) || base.some(e => e.topics.includes(x))).map(x => chip("topic", x, `${esc(t(x))} <small>${base.filter(e => e.topics.includes(x)).length}</small>`, view.topic === x)).join("")}${chip("free", "1", esc(t("free")), view.free)}</div>
       <input class="lv-find" type="search" placeholder="${esc(t("find"))}" aria-label="${esc(t("find"))}" value="${esc(view.q)}" /></div>` : "";
     el.innerHTML = `${await head()}${tools}<div class="lv-out"></div>`;

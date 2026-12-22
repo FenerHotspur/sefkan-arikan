@@ -80,7 +80,7 @@ a.wl-item:hover, .wl-item:hover b { color: var(--l-red); text-decoration: none; 
 /* ---------- Live sections ---------- */
 .lv { color: var(--l-ink); font-family: var(--sans, sans-serif); font-size: 15px; line-height: 1.5; }
 .lv [hidden] { display: none !important; }
-.lv h3, .lv-title { font-family: var(--serif, Georgia, serif); font-weight: 500; font-size: clamp(1.55rem, 2.6vw, 2.05rem); line-height: 1.12; letter-spacing: 0; color: var(--l-ink); }
+.lv h3, .lv-h, .lv-title { font-family: var(--serif, Georgia, serif); font-weight: 500; font-size: clamp(1.55rem, 2.6vw, 2.05rem); line-height: 1.12; letter-spacing: 0; color: var(--l-ink); }
 .lv a { color: inherit; }
 .lv-head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 18px; }
 .lv-status { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--l-muted); }
@@ -107,10 +107,10 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 .lv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); border-top: 1px solid var(--l-line); border-left: 1px solid var(--l-line); }
 .lv-event { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 16px; padding: 20px 18px; background: var(--l-paper); border-right: 1px solid var(--l-line); border-bottom: 1px solid var(--l-line); text-decoration: none; position: relative; }
 .lv-event:hover { text-decoration: none; background: var(--l-wash); }
-.lv-event:hover h4 { color: var(--l-red); }
+.lv-event:hover .lv-et { color: var(--l-red); }
 .lv-date { text-align: center; font-size: 13px; color: var(--l-muted); line-height: 1.25; }
 .lv-date b { display: block; font-family: var(--serif, Georgia, serif); font-weight: 500; font-size: 2.3rem; line-height: 1; color: var(--l-red); }
-.lv-event h4 { font-family: var(--serif, Georgia, serif); font-weight: 500; font-size: 1.32rem; line-height: 1.18; overflow-wrap: anywhere; }
+.lv-event .lv-et { font-family: var(--serif, Georgia, serif); font-weight: 500; font-size: 1.32rem; line-height: 1.18; overflow-wrap: anywhere; }
 .lv-event p { font-size: 14px; color: var(--l-soft); margin-top: 6px; overflow-wrap: anywhere; }
 .lv-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; font-size: 13.5px; color: var(--l-soft); margin-top: 6px; }
 .lv-meta .lv-ico { width: 17px; height: 17px; vertical-align: -3px; margin-right: 6px; }
@@ -156,3 +156,10 @@ html[data-theme="night"] .lv-day[aria-pressed="true"], html[data-theme="night"] 
 /* WCAG 2.4.1: "skip to content" link for pages without their own (first Tab stop, visible on focus). */
 .lv-skip { position: absolute; left: -9999px; top: 8px; z-index: 300; background: #1C1B19; color: #fff; padding: 10px 16px; font-size: .9rem; }
 .lv-skip:focus { left: 16px; color: #fff; outline: 2px solid #fff; outline-offset: 2px; }
+
+/* Full event lists sit right under the page intro and are thousands of pixels tall once drawn.
+   Reserve a screen while they load so the rest of the page does not jump (CLS). */
+.lv-wrap[data-live][data-full]:empty { min-height: 100vh; }
+/* Text only for screen readers */
+.lv-day { position: relative; }
+.lv-sr { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
