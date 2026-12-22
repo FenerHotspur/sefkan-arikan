@@ -4,7 +4,7 @@ name: Browser tests
 on:
   push:
     branches: ["main"]
-    paths: ["**.html", "js/**", "css/**", "data/l10n/**", "data/projects.json", "data/dating_intelligence.json", "data/*_library.json", "data/mental_toolbox.json", "data/helium.json", "tests/e2e/**", ".github/workflows/e2e.yml"]
+    paths: ["**.html", "js/**", "css/**", "data/l10n/**", "data/mottos.json", "data/dating_intelligence.json", "data/*_library.json", "data/mental_toolbox.json", "data/helium.json", "tests/e2e/**", ".github/workflows/e2e.yml"]
   pull_request:
   schedule:
     # Weekly: new events and news must not break a page either

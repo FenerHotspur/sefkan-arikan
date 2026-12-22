@@ -15,7 +15,7 @@ One rule: **`<html lang>` is the truth.** A small script in every page head (wri
 |---|---|
 | Headings, buttons, fixed texts | the page's own dictionary: `js/editorial.js` (home), `js/i18n.js` (subpages), `js/daily.js`, inline in `mind.html` and `wellbeing.html` |
 | Mind and well-being libraries | `_da`, `_en`, `_tr` fields in `data/*_library.json` |
-| Social content, projects | `data/dating_intelligence.json` (`i18n`), `data/projects.json` (`{da,en,tr}`) |
+| Social content, mottos | `data/dating_intelligence.json` (`i18n`), `data/mottos.json` (`{da,en,tr}`) |
 | Cards from `events.json` and `kungfu.json`, labels, alt texts, status messages | `data/l10n/site.<lang>.json` |
 | Mental toolbox and Helium (written in Danish) | `data/l10n/toolbox.<lang>.json`, `data/l10n/helium.<lang>.json` |
 

@@ -12,6 +12,18 @@ import html
 
 # (key, {lang: (title, description)}, href from site root)
 AREAS = [
+    ("wellbeing", {"en": "Wellbeing", "da": "Trivsel", "tr": "İyi Oluş"},
+     {"en": "Calm, practical care", "da": "Ro og praktisk omsorg", "tr": "Sakin, pratik özen"}, [
+        ("wellbeing.html", {"en": ("Well-being guide", "Evidence-based guides with clear safety limits"),
+                            "da": ("Trivselsguide", "Evidensbaserede guider med klare sikkerhedsgrænser"),
+                            "tr": ("İyi oluş rehberi", "Net güvenlik sınırlarıyla kanıta dayalı rehberler")}),
+        ("toolbox.html", {"en": ("Mental toolbox", "Private journals and thought tools"),
+                          "da": ("Mental værktøjskasse", "Private dagbøger og tankeværktøjer"),
+                          "tr": ("Zihinsel alet çantası", "Gizli günlükler ve düşünce araçları")}),
+        ("helium.html", {"en": ("Talk with Helium", "Optional voice companion — an AI, not a psychologist"),
+                         "da": ("Tal med Helium", "Valgfri stemmemakker — en AI, ikke en psykolog"),
+                         "tr": ("Helium ile konuş", "İsteğe bağlı sesli yardımcı — bir YZ, psikolog değil")}),
+    ]),
     ("discover", {"en": "Discover", "da": "Opdag", "tr": "Keşfet"},
      {"en": "Today, near you", "da": "I dag, tæt på dig", "tr": "Bugün, yakınında"}, [
         ("daily.html", {"en": ("My day", "Weather, today's events and good news for your city"),
@@ -42,18 +54,6 @@ AREAS = [
                                 "da": ("Vejret i Norden", "København, Aarhus, Malmö, Stockholm, Oslo, Helsinki"),
                                 "tr": ("İskandinav hava durumu", "Kopenhag, Aarhus, Malmö, Stockholm, Oslo, Helsinki")}),
     ]),
-    ("wellbeing", {"en": "Wellbeing", "da": "Trivsel", "tr": "İyi Oluş"},
-     {"en": "Calm, practical care", "da": "Ro og praktisk omsorg", "tr": "Sakin, pratik özen"}, [
-        ("wellbeing.html", {"en": ("Well-being guide", "Evidence-based guides with clear safety limits"),
-                            "da": ("Trivselsguide", "Evidensbaserede guider med klare sikkerhedsgrænser"),
-                            "tr": ("İyi oluş rehberi", "Net güvenlik sınırlarıyla kanıta dayalı rehberler")}),
-        ("toolbox.html", {"en": ("Mental toolbox", "Private journals and thought tools"),
-                          "da": ("Mental værktøjskasse", "Private dagbøger og tankeværktøjer"),
-                          "tr": ("Zihinsel alet çantası", "Gizli günlükler ve düşünce araçları")}),
-        ("helium.html", {"en": ("Talk with Helium", "Optional voice companion — an AI, not a psychologist"),
-                         "da": ("Tal med Helium", "Valgfri stemmemakker — en AI, ikke en psykolog"),
-                         "tr": ("Helium ile konuş", "İsteğe bağlı sesli yardımcı — bir YZ, psikolog değil")}),
-    ]),
     ("learn", {"en": "Learn", "da": "Lær", "tr": "Öğren"},
      {"en": "Ideas, practice and skills", "da": "Idéer, praksis og færdigheder", "tr": "Fikirler, pratik ve beceriler"}, [
         ("mind.html", {"en": ("Human Mind", "Great thinkers, guided exercises and a daily practice"),
@@ -71,7 +71,7 @@ AREAS = [
         ("index.html#identity", {"en": ("About Sefkan", "Who is behind this site"),
                                  "da": ("Om Sefkan", "Hvem står bag siden"),
                                  "tr": ("Sefkan hakkında", "Bu sitenin arkasındaki kişi")}),
-        ("index.html#observatory", {"en": ("Projects & code", "Open-source work on GitHub"),
+        ("https://fenerhotspur.github.io/", {"en": ("Projects & code", "Open-source work on GitHub"),
                                     "da": ("Projekter & kode", "Open source-arbejde på GitHub"),
                                     "tr": ("Projeler & kod", "GitHub'daki açık kaynak çalışmalar")}),
         ("index.html#notebook", {"en": ("Private notebook", "Notes stored only in your browser"),

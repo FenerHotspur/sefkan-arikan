@@ -13,7 +13,8 @@ Static, light-themed website with Copenhagen discovery, Kung Fu research, cultur
 ## Languages, tests and projects
 - Three languages on every page: see `docs/LANGUAGES.md`. Never hard-code a visible string in one language.
 - Browser tests: `tests/e2e` (runs in `.github/workflows/e2e.yml`). Run them before pushing.
-- `data/projects.json` is curated by hand from each repository's README and PROJECT_STATUS.md: `released`, `active` or `experimental`. Do not promote a project without evidence. Pictures in `assets/projects/` are real screenshots.
+- The home page puts mental training, social life, news and activities first, by the owner's wish (Dec 2026). His GitHub projects are not shown there; the menu links to https://fenerhotspur.github.io/.
+- `data/mottos.json`: mottos in our own words, never attributed to a person.
 - Weather: `now` is only called "now" for 90 minutes; after that the time is shown, and an expired forecast is not shown at all.
 
 ## Rules for agents

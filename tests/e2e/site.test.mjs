@@ -67,8 +67,8 @@ for (const path of PAGES) test(`${path}: three complete languages, no errors`, a
     await close();
   }
   // A sentence that is identical in two languages is a missing translation, unless it is a name.
-  const NAMES = /^@?\W*(Sefkan|SEFKAN|Global Journeys|BA\. |Teddy Vera|GitHub|Digital Universe|Kung[- ]Fu|Wing (Tsun|Chun)|Aether9|RetroVision|Holte|KarıncaTube|GHOSTING|Hygge H|ANTTUBE|Echoes|Arda|Alperen|Cykelbud|Future T|Copenhagen Contemporary|Meetup|Frivilligjob|Københavns Bib|Language cafés|Dansk Vandrelaug|International House|New to Denmark|borger\.dk|DOT|Rejseplanen|Life in Denmark|Your Europe|EURES|Marcus Aur|Epictetus|Seneca|Socrates|Aristotle|Laozi|Zhuangzi|Confucius|Gautama|Thich|Viktor|Aaron|Jon Kabat|Daniel K|Mihaly|Jigoro|Gichin|Bruce|Ip Man|988|Kim Boye|Ahmet Demir|Freja Clausen|EmpowerMind|The Accountability|The 40|Callusing|The Cookie|David Goggins|Coach Pain|Shi Heng|Gemini|ChatGPT|Claude|Copilot|Helium|https?:|Open-Meteo|docs\/|data\/|Unreal|Java|HTML|TypeScript|Kotlin|Unity|Louisiana|VEGA|On Belonging|Inside Other|The Shaolin|Mindfulness-Based|Siu Nim|Chum Kiu|Biu Jee|Muk Yan|Stockholm|Helsinki|Aarhus|Malmö|Oslo|Indre By|Nørrebro|Vesterbro|Refshale|Orientkaj|Christianshavn|Humlebæk|Livslinien|VisitCopenhagen|\d)/;
-  const WORDS = new Set(["Mindfulness", "Qigong", "Weekend", "Workshop", "Workshops", "Radio", "Menu", "Profil", "Shaolin", "MBSR", "Guangdong", "Stop", "Start", "Pause", "Web", "Service", "Link", "Balance", "Sport", "Filter", "Data", "Forum", "Site", "Send", "Status", "Social", "Motivation", "Kategori", "Hong Kong", "Türkiye", "Start qigong", "YouTube, GitHub, Teddy Vera", "Transport · DK"]);
+  const NAMES = /^@?\W*(Sefkan|SEFKAN|Global Journeys|BA\. |Teddy Vera|GitHub|Digital Universe|Kung[- ]Fu|Wing (Tsun|Chun)|Copenhagen Contemporary|Meetup|Frivilligjob|Københavns Bib|Language cafés|Dansk Vandrelaug|International House|New to Denmark|borger\.dk|DOT|Rejseplanen|Life in Denmark|Your Europe|EURES|Marcus Aur|Epictetus|Seneca|Socrates|Aristotle|Laozi|Zhuangzi|Confucius|Gautama|Thich|Viktor|Aaron|Jon Kabat|Daniel K|Mihaly|Jigoro|Gichin|Bruce|Ip Man|988|Kim Boye|Ahmet Demir|Freja Clausen|EmpowerMind|The Accountability|The 40|Callusing|The Cookie|David Goggins|Coach Pain|Shi Heng|Gemini|ChatGPT|Claude|Copilot|Helium|https?:|Open-Meteo|docs\/|data\/|Unreal|Java|HTML|TypeScript|Kotlin|Unity|Louisiana|VEGA|On Belonging|Inside Other|The Shaolin|Mindfulness-Based|Siu Nim|Chum Kiu|Biu Jee|Muk Yan|Stockholm|Helsinki|Aarhus|Malmö|Oslo|Indre By|Nørrebro|Vesterbro|Refshale|Orientkaj|Christianshavn|Humlebæk|Livslinien|VisitCopenhagen|\d)/;
+  const WORDS = new Set(["Mindfulness", "Qigong", "Weekend", "Workshop", "Workshops", "Radio", "Menu", "Profil", "Shaolin", "MBSR", "Guangdong", "Stop", "Start", "Pause", "Web", "Service", "Link", "Balance", "Sport", "Filter", "Data", "Forum", "Site", "Send", "Status", "Social", "Motivation", "Kategori", "Hong Kong", "Türkiye", "Start qigong", "YouTube, GitHub, Teddy Vera", "Transport · DK", "Motto", "Mental", "YouTube, Teddy Vera"]);
   const same = (a, b) => seen[a].filter((s) => seen[b].includes(s) && /[a-zæøåçğışöü]{4}/i.test(s) && !NAMES.test(s) && !WORDS.has(s.replace(/^@/, "")));
   assert.deepEqual({ "da=en": same("da", "en"), "en=tr": same("en", "tr"), "da=tr": same("da", "tr") }, { "da=en": [], "en=tr": [], "da=tr": [] }, "untranslated");
 });
@@ -102,7 +102,7 @@ test("changing language keeps the reader's place", async () => {
 });
 
 for (const width of [390, 1280]) test(`direct links land on their section at ${width}px`, async () => {
-  for (const id of ["social", "copenhagen", "kungfu", "notebook", "observatory"]) {
+  for (const id of ["social", "copenhagen", "kungfu", "notebook", "mental", "today"]) {
     const { page, close } = await open(`index.html?lang=da#${id}`, { width, settle: 3000 });
     const top = await page.evaluate((x) => document.getElementById(x).getBoundingClientRect().top, id);
     assert.ok(top >= 0 && top <= 130, `#${id} is at ${Math.round(top)}px`);
@@ -123,19 +123,20 @@ test("Social is complete and its controls work", async () => {
   }
 });
 
-test("projects: statuses, filter, show all, valid links", async () => {
-  const data = JSON.parse(readFileSync(join(ROOT, "data/projects.json"), "utf8")).featured;
-  for (const p of data) {
-    assert.ok(["active", "released", "experimental"].includes(p.status), p.id);
-    for (const l of LANGS) assert.ok(p.purpose[l] && p.summary[l], `${p.id} ${l}`);
-    if (p.image) assert.ok(existsSync(join(ROOT, p.image)), p.image);
-    assert.match(p.url, /^https:\/\/github\.com\/FenerHotspur\//);
+test("mental training leads the home page", async () => {
+  const data = JSON.parse(readFileSync(join(ROOT, "data/mottos.json"), "utf8")).mottos;
+  for (const m of data) for (const l of LANGS) assert.ok(m.text[l] && m.try[l], m.text.en);
+  for (const l of LANGS) {
+    const { page, close } = await open(`index.html?lang=${l}`, { locale: LOCALE[l] });
+    const order = await page.evaluate(() => [...document.querySelectorAll("main > section[id]")].map((s) => s.id));
+    assert.deepEqual(order.slice(0, 7), ["top", "mental", "exercises", "social", "today", "my-day", "copenhagen"]);
+    const first = await page.textContent("#mt-text"); assert.ok(data.some((m) => m.text[l] === first));
+    await page.click("#mt-next"); assert.notEqual(await page.textContent("#mt-text"), first);
+    assert.equal(await page.locator(".mx-i").count(), 4);
+    await page.click(".mx-i summary"); assert.ok(await page.isVisible(".mx-i li"));
+    assert.equal(await page.locator('main a[href*="github.com/FenerHotspur"]').count(), 0, "no repositories on the home page");
+    await close();
   }
-  const { page, close } = await open("index.html?lang=da", { width: 1280 });
-  assert.equal(await page.locator(".work-i").count(), 5);
-  await page.click("#obs-more"); assert.equal(await page.locator(".work-i").count(), data.length);
-  await page.click('[data-pr-tab="experimental"]'); assert.equal(await page.locator(".work-i").count(), data.filter((p) => p.status === "experimental").length);
-  await close();
 });
 
 test("internal links lead to pages and sections that exist", async () => {
@@ -165,7 +166,7 @@ test("data unavailable: every page explains itself and nothing loads for ever", 
   const { page, close } = await open("index.html?lang=da", { block: /\/data\/(?!l10n)/, settle: 1800 });
   assert.match(await page.textContent("#yd-wx"), /kunne ikke hentes/);
   assert.equal(await page.locator("[data-yd-retry]").count(), 3);
-  assert.match(await page.textContent("#obs-grid"), /kunne ikke hentes/);
+  assert.match(await page.textContent("#mx-list"), /kunne ikke hentes/);
   assert.match(await page.textContent("#soc-ideas"), /kunne ikke hentes/);
   await close();
 });

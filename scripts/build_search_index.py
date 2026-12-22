@@ -143,9 +143,8 @@ def main():
                      "u": e["url"], "k": "event", "c": city_of(e.get("city")), "s": e.get("source_name") or e.get("source"),
                      "dt": e["start"], "de": e.get("end"), "f": e.get("free"), "tp": e.get("topics") or [], "v": e.get("last_verified")})
 
-    for x in load("projects.json").get("featured", []):
-        recs.append({"t": x["name"], "d": clean(f"{x['purpose']['en']}. {x['summary']['en']}", 160), "dl": {l: clean(f"{x['purpose'][l]}. {x['summary'][l]}", 160) for l in ("da", "tr")},
-                     "u": x.get("pages_url") or x["url"], "k": "project", "tp": [x["kind"], x["status"], x["language"]]})
+    for x in load("mottos.json").get("mottos", []):
+        recs.append({"t": x["text"]["en"], "tl": x["text"], "d": x["try"]["en"], "dl": x["try"], "u": "./index.html#mental", "k": "wellbeing", "tp": ["motto", "mental"]})
     social = load("dating_intelligence.json")
     for i, x in enumerate(social.get("first_date_ideas", [])):
         tr = {l: social["i18n"][l]["first_date_ideas"][i] for l in ("da", "tr")}

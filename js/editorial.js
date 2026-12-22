@@ -1,4 +1,4 @@
-/* Home page: projects, social, city, Kung Fu, private notes. Danish, English and Turkish. */
+/* Home page: motto, exercises, social, city, Kung Fu, private notes. Danish, English and Turkish. */
 (() => {
   const JOURNAL_KEY = "sefkan_training_journal_v1";
   const NOTES_KEY = "sefkan_private_notebook_v1";
@@ -6,16 +6,14 @@
 
   const I18N = {
     en: {
-      page_title: "Sefkan Arıkan — games, television and street films from Copenhagen",
+      page_title: "Sefkan Arıkan — mental training, people and Copenhagen",
       skip: "Skip to content",
-      brand_sub: "Games · Television · Copenhagen",
+      brand_sub: "Mind · People · Copenhagen",
       pg_day_t: "My day in the Nordics",
       pg_day_d: "Weather, verified events, good news and official city guides for Copenhagen, Aarhus, Malmö, Stockholm, Oslo and Helsinki.",
       top_kungfu: "Kung Fu",
       top_city: "City",
       top_social: "Social",
-      top_notes: "Notes",
-      top_code: "Projects",
       top_search: "Search",
       pg_tb_t: "Mental Toolbox",
       pg_tb_d: "Journals, thought tools, mentors and a guided qigong routine.",
@@ -29,11 +27,9 @@
       mk_gj: "YouTube · street videos from Copenhagen",
       mk_ba: "YouTube · Nordic humour and everyday oddities",
       mk_tv: "Webshop for dogs and cats · opening soon",
-      hel_t: "Talk with Helium",
       hel_d: "Calm mental training by voice, with guided exercises. An AI, not a psychologist.",
-      hel_cta: "Open Helium",
-      hero_h1: "Games, television and <em>street films</em> from Copenhagen.",
-      hero_lead: "I build games and TV apps, film the city for two YouTube channels and train Wing Tsun. You will find the work here, along with a daily page about Copenhagen.",
+      hero_h1: "Train your mind. Meet people. Get out in the <em>city</em>.",
+      hero_lead: "A motto for the day, places to meet others, good news and what is on in Copenhagen. I am Sefkan, and I put it together here.",
       s1_h2: "Hello, I am Sefkan",
       s2_h2: "Kung Fu and <em>Wing Tsun</em>",
       s2_copy: "Forms, history and masters. Legends are marked as legends, and research as research.",
@@ -95,13 +91,9 @@
       n_save: "Save Note",
       n_export: "Export",
       n_empty: "No notes yet.",
-      s6_h2: "What I am <em>building</em>",
-      s6_copy: "Games, television and small tools. Each project says how far it has come, and the pictures are from the projects themselves.",
-      obs_live: "Open ↗",
-      obs_repo: "Code ↗",
       s7_h2: "Search <em>everything</em>",
-      s7_copy: "Projects, events, Kung Fu, date ideas and your own notes. The search runs in your browser.",
-      sr_ph: "Try Wing Tsun, VEGA or Aether9",
+      s7_copy: "Mottos, events, Kung Fu, date ideas and your own notes. The search runs in your browser.",
+      sr_ph: "Try walk, VEGA or Wing Tsun",
       sr_btn: "Search",
       sr_hint: "Write a word above.",
       sr_empty: "Nothing found for “{q}”.",
@@ -111,21 +103,11 @@
       evergreen: "Evergreen",
       footer_note: "Public sources only. No cookies, no tracking.",
       top_about: "About",
-      cta_work: "See the projects",
-      cta_about: "About me",
-      st_active: "In progress",
-      st_released: "Released",
-      st_experimental: "Experiment",
-      pr_more: "Show all projects",
-      k_game: "Game",
-      k_tv: "Television",
-      k_web: "Web",
-      id_p1: "I live in Copenhagen and make games set in Danish neighbourhoods, televisions that behave like televisions, and films from the street.",
-      id_p2: "I train Wing Tsun. Structure comes before force there, and I try to build software the same way.",
+      id_p1: "I live in Copenhagen, train Wing Tsun and film the city for two YouTube channels.",
+      id_p2: "In Wing Tsun, structure comes before force. The mottos and exercises on this page start from the same place.",
       id_p3: "This site collects news, events and weather from sources named beside each item. What you write or save here stays in your own browser.",
       find_t: "Find me here",
-      find_p: "Write in the comments on YouTube, or open an issue on GitHub if something here is wrong.",
-      mk_gh: "All code and open issues · FenerHotspur",
+      find_p: "Write to me in the comments on YouTube.",
       soc_next: "Another question",
       soc_all: "See all the questions",
       soc_r_t: "Where to find company",
@@ -138,23 +120,35 @@
       kd_kf: "Kung Fu",
       kd_ev: "Copenhagen",
       kd_so: "Social",
-      kd_pr: "Project",
       kd_no: "Note",
       min: "min",
       load_err: "This list could not be loaded. Reload the page to try again.",
-      footer_src: "Sources and privacy ↗"
+      footer_src: "Sources and privacy ↗",
+      cta_mental: "Motto of the day",
+      cta_social: "Meet people",
+      top_mental: "Motto",
+      top_ex: "Mental training",
+      top_news: "News",
+      top_act: "Activities",
+      mt_k: "Motto of the day",
+      mt_try: "Try this:",
+      mt_next: "Another motto",
+      mx_h2: "Mental <em>training</em>",
+      mx_copy: "Four exercises of 3 to 25 minutes. No equipment and no account.",
+      mx_hel: "Talk with Helium",
+      mx_mind_d: "Eighteen thinkers and what you can use them for today.",
+      mx_safe: "For learning and self-help, not treatment. In immediate danger call 112. In Denmark, Livslinien is on 70 201 201.",
+      kd_mo: "Motto"
     },
     da: {
-      page_title: "Sefkan Arıkan — spil, fjernsyn og gadefilm fra København",
+      page_title: "Sefkan Arıkan — mental træning, mennesker og København",
       skip: "Spring til indhold",
-      brand_sub: "Spil · Fjernsyn · København",
+      brand_sub: "Sind · Mennesker · København",
       pg_day_t: "Min dag i Norden",
       pg_day_d: "Vejr, verificerede begivenheder, gode nyheder og officielle byguider for København, Aarhus, Malmö, Stockholm, Oslo og Helsinki.",
       top_kungfu: "Kung Fu",
       top_city: "Byen",
       top_social: "Socialt",
-      top_notes: "Noter",
-      top_code: "Projekter",
       top_search: "Søg",
       pg_tb_t: "Mental Værktøjskasse",
       pg_tb_d: "Dagbøger, tankeværktøjer, mentorer og guidet qigong.",
@@ -168,11 +162,9 @@
       mk_gj: "YouTube · gadevideoer fra København",
       mk_ba: "YouTube · nordisk humor og skæv hverdag",
       mk_tv: "Webshop til hunde og katte · åbner snart",
-      hel_t: "Tal med Helium",
       hel_d: "Rolig mental træning med stemme og guidede øvelser. En AI, ikke en psykolog.",
-      hel_cta: "Åbn Helium",
-      hero_h1: "Spil, fjernsyn og <em>gadefilm</em> fra København.",
-      hero_lead: "Jeg bygger spil og tv-apps, filmer byen til to YouTube-kanaler og træner Wing Tsun. Her finder du arbejdet og en daglig side om København.",
+      hero_h1: "Træn hovedet. Mød nogen. Kom ud i <em>byen</em>.",
+      hero_lead: "Et motto til dagen, steder at møde andre, gode nyheder og det, der sker i København. Jeg hedder Sefkan, og jeg samler det her.",
       s1_h2: "Hej, jeg hedder Sefkan",
       s2_h2: "Kung Fu og <em>Wing Tsun</em>",
       s2_copy: "Former, historie og mestre. Legender står som legender og forskning som forskning.",
@@ -234,13 +226,9 @@
       n_save: "Gem note",
       n_export: "Eksportér",
       n_empty: "Ingen noter endnu.",
-      s6_h2: "Det, jeg <em>bygger</em>",
-      s6_copy: "Spil, fjernsyn og små værktøjer. Ved hvert projekt står der, hvor langt det er, og billederne er fra projekterne selv.",
-      obs_live: "Åbn ↗",
-      obs_repo: "Kode ↗",
       s7_h2: "Søg i <em>det hele</em>",
-      s7_copy: "Projekter, arrangementer, Kung Fu, idéer til dates og dine egne noter. Søgningen foregår i din browser.",
-      sr_ph: "Prøv Wing Tsun, VEGA eller Aether9",
+      s7_copy: "Mottoer, arrangementer, Kung Fu, idéer til dates og dine egne noter. Søgningen foregår i din browser.",
+      sr_ph: "Prøv gåtur, VEGA eller Wing Tsun",
       sr_btn: "Søg",
       sr_hint: "Skriv et ord ovenfor.",
       sr_empty: "Ingen resultater for ”{q}”.",
@@ -250,21 +238,11 @@
       evergreen: "Altid aktiv",
       footer_note: "Kun offentlige kilder. Ingen cookies, ingen sporing.",
       top_about: "Om mig",
-      cta_work: "Se projekterne",
-      cta_about: "Om mig",
-      st_active: "I gang",
-      st_released: "Udgivet",
-      st_experimental: "Eksperiment",
-      pr_more: "Vis alle projekter",
-      k_game: "Spil",
-      k_tv: "Fjernsyn",
-      k_web: "Web",
-      id_p1: "Jeg bor i København og laver spil, der foregår i danske kvarterer, fjernsyn, der opfører sig som fjernsyn, og film fra gaden.",
-      id_p2: "Jeg træner Wing Tsun. Dér kommer struktur før kraft, og sådan prøver jeg også at bygge software.",
+      id_p1: "Jeg bor i København, træner Wing Tsun og filmer byen til to YouTube-kanaler.",
+      id_p2: "I Wing Tsun kommer struktur før kraft. Mottoerne og øvelserne her på siden begynder samme sted.",
       id_p3: "Siden samler nyheder, arrangementer og vejr fra kilder, der står ved hvert indslag. Det, du skriver eller gemmer her, bliver i din egen browser.",
       find_t: "Find mig her",
-      find_p: "Skriv i kommentarerne på YouTube, eller opret et issue på GitHub, hvis noget her er forkert.",
-      mk_gh: "Al kode og åbne issues · FenerHotspur",
+      find_p: "Skriv til mig i kommentarerne på YouTube.",
       soc_next: "Et nyt spørgsmål",
       soc_all: "Se alle spørgsmålene",
       soc_r_t: "Steder, hvor man møder andre",
@@ -277,25 +255,37 @@
       kd_kf: "Kung Fu",
       kd_ev: "København",
       kd_so: "Socialt",
-      kd_pr: "Projekt",
       kd_no: "Note",
       min: "min.",
       load_err: "Listen kunne ikke hentes. Genindlæs siden for at prøve igen.",
-      footer_src: "Kilder og privatliv ↗"
+      footer_src: "Kilder og privatliv ↗",
+      cta_mental: "Dagens motto",
+      cta_social: "Mød nogen",
+      top_mental: "Motto",
+      top_ex: "Mental træning",
+      top_news: "Nyheder",
+      top_act: "Aktiviteter",
+      mt_k: "Dagens motto",
+      mt_try: "Prøv det:",
+      mt_next: "Et nyt motto",
+      mx_h2: "Mental <em>træning</em>",
+      mx_copy: "Fire øvelser på 3 til 25 minutter. Uden udstyr og uden konto.",
+      mx_hel: "Tal med Helium",
+      mx_mind_d: "Atten tænkere, og hvad du kan bruge dem til i dag.",
+      mx_safe: "Til læring og selvhjælp, ikke behandling. Ring 112 ved akut fare. Livslinien har nummer 70 201 201.",
+      kd_mo: "Motto"
     },
     tr: {
-      page_title: "Sefkan Arıkan — Kopenhag'dan oyunlar, televizyon ve sokak filmleri",
+      page_title: "Sefkan Arıkan — mental antrenman, insanlar ve Kopenhag",
       skip: "İçeriğe atla",
-      brand_sub: "Oyun · Televizyon · Kopenhag",
+      brand_sub: "Zihin · İnsanlar · Kopenhag",
       pg_day_t: "Kuzey'de günüm",
       pg_day_d: "Kopenhag, Aarhus, Malmö, Stockholm, Oslo ve Helsinki için hava, doğrulanmış etkinlikler, iyi haberler ve resmi şehir rehberleri.",
       top_kungfu: "Kung Fu",
       top_city: "Şehir",
       top_social: "Sosyal",
-      top_notes: "Notlar",
-      top_code: "Projeler",
       top_search: "Ara",
-      pg_tb_t: "Zihinsel Araç Kutusu",
+      pg_tb_t: "Zihinsel Alet Çantası",
       pg_tb_d: "Günlükler, düşünce araçları, mentorlar ve rehberli qigong.",
       pg_wb_t: "İyi Oluş",
       pg_wb_d: "Net güvenlik sınırlarıyla kanıta dayalı iyi oluş rehberleri ve gizli haftalık değerlendirme.",
@@ -307,11 +297,9 @@
       mk_gj: "YouTube · Kopenhag sokak videoları",
       mk_ba: "YouTube · İskandinav mizahı ve tuhaf gündelik hayat",
       mk_tv: "Kedi ve köpek ürünleri mağazası · yakında açılıyor",
-      hel_t: "Helium ile konuş",
       hel_d: "Sesli, sakin zihinsel antrenman ve rehberli egzersizler. Yapay zekâ, psikolog değil.",
-      hel_cta: "Helium'u aç",
-      hero_h1: "Kopenhag'dan oyunlar, televizyon ve <em>sokak filmleri</em>.",
-      hero_lead: "Oyunlar ve TV uygulamaları geliştiriyorum, iki YouTube kanalı için şehri çekiyorum ve Wing Tsun çalışıyorum. İşlerim ve her gün yenilenen bir Kopenhag sayfası burada.",
+      hero_h1: "Zihnini çalıştır. İnsanlarla tanış. <em>Şehre</em> çık.",
+      hero_lead: "Güne bir motto, insanlarla tanışılacak yerler, iyi haberler ve Kopenhag'da olup bitenler. Ben Sefkan; hepsini burada topluyorum.",
       s1_h2: "Merhaba, ben Sefkan",
       s2_h2: "Kung Fu ve <em>Wing Tsun</em>",
       s2_copy: "Formlar, tarih ve ustalar. Efsane efsane olarak, araştırma araştırma olarak işaretli.",
@@ -373,13 +361,9 @@
       n_save: "Notu Kaydet",
       n_export: "Dışa aktar",
       n_empty: "Henüz not yok.",
-      s6_h2: "Neler <em>yapıyorum</em>",
-      s6_copy: "Oyunlar, televizyon ve küçük araçlar. Her projede ne aşamada olduğu yazıyor; görseller projelerin kendisinden.",
-      obs_live: "Aç ↗",
-      obs_repo: "Kod ↗",
       s7_h2: "Her şeyde <em>ara</em>",
-      s7_copy: "Projeler, etkinlikler, Kung Fu, buluşma fikirleri ve kendi notların. Arama tarayıcında çalışır.",
-      sr_ph: "Wing Tsun, VEGA ya da Aether9 dene",
+      s7_copy: "Mottolar, etkinlikler, Kung Fu, buluşma fikirleri ve kendi notların. Arama tarayıcında çalışır.",
+      sr_ph: "Yürüyüş, VEGA ya da Wing Tsun dene",
       sr_btn: "Ara",
       sr_hint: "Yukarıya bir kelime yaz.",
       sr_empty: "“{q}” için sonuç yok.",
@@ -389,21 +373,11 @@
       evergreen: "Sürekli",
       footer_note: "Yalnızca açık kaynaklar. Çerez yok, izleme yok.",
       top_about: "Hakkımda",
-      cta_work: "Projelere bak",
-      cta_about: "Hakkımda",
-      st_active: "Geliştiriliyor",
-      st_released: "Yayınlandı",
-      st_experimental: "Deneysel",
-      pr_more: "Tüm projeleri göster",
-      k_game: "Oyun",
-      k_tv: "Televizyon",
-      k_web: "Web",
-      id_p1: "Kopenhag'da yaşıyorum. Danimarka mahallelerinde geçen oyunlar, televizyon gibi davranan televizyonlar ve sokaktan filmler yapıyorum.",
-      id_p2: "Wing Tsun çalışıyorum. Orada yapı kuvvetten önce gelir; yazılımı da böyle kurmaya çalışıyorum.",
+      id_p1: "Kopenhag'da yaşıyorum, Wing Tsun çalışıyorum ve iki YouTube kanalı için şehri çekiyorum.",
+      id_p2: "Wing Tsun'da yapı kuvvetten önce gelir. Bu sayfadaki mottolar ve egzersizler de aynı yerden başlıyor.",
       id_p3: "Bu site haberleri, etkinlikleri ve havayı, her kaydın yanında adı yazan kaynaklardan toplar. Burada yazdıkların ve kaydettiklerin kendi tarayıcında kalır.",
       find_t: "Beni burada bul",
-      find_p: "YouTube'da yorum yaz ya da burada bir hata görürsen GitHub'da issue aç.",
-      mk_gh: "Tüm kod ve açık kayıtlar · FenerHotspur",
+      find_p: "Bana YouTube yorumlarından yazabilirsin.",
       soc_next: "Başka bir soru",
       soc_all: "Tüm soruları gör",
       soc_r_t: "İnsanlarla buluşulan yerler",
@@ -416,11 +390,25 @@
       kd_kf: "Kung Fu",
       kd_ev: "Kopenhag",
       kd_so: "Sosyal",
-      kd_pr: "Proje",
       kd_no: "Not",
       min: "dk",
       load_err: "Liste yüklenemedi. Yeniden denemek için sayfayı yenile.",
-      footer_src: "Kaynaklar ve gizlilik ↗"
+      footer_src: "Kaynaklar ve gizlilik ↗",
+      cta_mental: "Günün mottosu",
+      cta_social: "İnsanlarla tanış",
+      top_mental: "Motto",
+      top_ex: "Mental antrenman",
+      top_news: "Haberler",
+      top_act: "Aktiviteler",
+      mt_k: "Günün mottosu",
+      mt_try: "Şunu dene:",
+      mt_next: "Başka bir motto",
+      mx_h2: "Mental <em>antrenman</em>",
+      mx_copy: "3 ile 25 dakika arası dört egzersiz. Alet de hesap da gerekmez.",
+      mx_hel: "Helium ile konuş",
+      mx_mind_d: "On sekiz düşünür ve bugün işine yarayacak yanları.",
+      mx_safe: "Öğrenme ve öz yardım içindir, tedavi değildir. Acil tehlikede 112'yi ara. Danimarka'da Livslinien: 70 201 201.",
+      kd_mo: "Motto"
     }
   };
 
@@ -432,9 +420,9 @@
 
   // The page head has already settled the language (address, saved choice, browser) in <html lang>.
   let lang = SUPPORTED.includes(document.documentElement.lang) ? document.documentElement.lang : "en";
-  let kfCat = "all", cphCat = "all", prCat = "all", allProjects = false, question = null;
+  let kfCat = "all", cphCat = "all", question = null, motto = null;
   const LIMIT = 6; // cards per list on this page; the subpages show everything
-  const state = { events: null, kungfu: null, dating: null, projects: null }; // null = not loaded, false = failed
+  const state = { events: null, kungfu: null, dating: null, mottos: null, exercises: null }; // null = not loaded, false = failed
 
   const t = (k, vars = {}) => String((I18N[lang] && I18N[lang][k]) || I18N.en[k] || k).replace(/\{(\w+)\}/g, (_, x) => (vars[x] !== undefined ? String(vars[x]) : ""));
   const low = (s) => String(s || "").toLocaleLowerCase(LOCALE[lang]);
@@ -458,25 +446,25 @@
     document.querySelectorAll("[data-ph]").forEach((el) => el.setAttribute("placeholder", t(el.getAttribute("data-ph"))));
   }
 
-  /* ---------- Projects ---------- */
-  function renderProjects() {
-    const grid = $("obs-grid"), more = $("obs-more");
-    if (!grid || state.projects === null) return;
-    if (state.projects === false) { grid.innerHTML = failed(); more.hidden = true; return; }
-    const list = state.projects.filter((p) => prCat === "all" || p.status === prCat);
-    const show = allProjects || prCat !== "all" ? list : list.slice(0, 5);
-    more.hidden = show.length === list.length;
-    grid.innerHTML = show.map((p) => `
-      <article class="work-i">
-        ${p.image ? `<img src="./${esc(p.image)}" alt="" width="800" height="450" loading="lazy" decoding="async" />` : `<div class="work-blank" aria-hidden="true">${esc(p.name)}</div>`}
-        <div class="work-t">
-          <p class="work-m"><span class="st st-${esc(p.status)}">${esc(t("st_" + p.status))}</span> ${esc(t("k_" + p.kind))}</p>
-          <h3>${esc(p.name)}</h3>
-          <p class="work-p">${esc(p.purpose[lang] || p.purpose.en)}</p>
-          <p>${esc(p.summary[lang] || p.summary.en)}</p>
-          <p class="work-l">${p.pages_url ? `<a href="${safe(p.pages_url)}" ${OUT} aria-label="${esc(t("obs_live").replace(" ↗", "") + ": " + p.name)}">${esc(t("obs_live"))}</a>` : ""}<a href="${safe(p.url)}" ${OUT} aria-label="${esc(t("obs_repo").replace(" ↗", "") + ": " + p.name)}">${esc(t("obs_repo"))}</a><span translate="no">${esc(p.language)}</span></p>
-        </div>
-      </article>`).join("");
+  /* ---------- Mental training ---------- */
+  function renderMotto() {
+    if (state.mottos === null) return;
+    if (state.mottos === false) { $("mt-text").textContent = t("kf_prose_h"); $("mt-next").hidden = document.querySelector(".mt-try").hidden = true; return; } // one motto always works
+    if (motto === null) motto = Math.floor(Date.parse(today()) / 864e5) % state.mottos.length; // a new one each day
+    const m = state.mottos[motto % state.mottos.length];
+    $("mt-text").textContent = m.text[lang] || m.text.en;
+    $("mt-try").textContent = m.try[lang] || m.try.en;
+  }
+  function renderExercises() {
+    const box = $("mx-list");
+    if (state.exercises === null) return;
+    if (state.exercises === false) { box.innerHTML = failed(); return; }
+    const pick = (x, f) => x[`${f}_${lang}`] || x[`${f}_en`];
+    box.innerHTML = state.exercises.map((x) => `
+      <details class="mx-i"><summary><span class="mx-t">${esc(pick(x, "title"))}</span><span class="mx-d">${esc(x.duration.replace(" min", ""))} ${esc(t("min"))}</span></summary>
+        <ol>${(pick(x, "steps").match(/[^.]+[.]\s*/g) || [pick(x, "steps")]).map((s) => `<li>${esc(s.trim())}</li>`).join("")}</ol>
+        <p class="hint">${esc(pick(x, "limit"))}</p>
+      </details>`).join("");
   }
 
   /* ---------- Social ---------- */
@@ -554,7 +542,7 @@
     const words = low(query).split(/\s+/).filter((w) => w.length >= 2);
     const item = (kind, title, desc, url, extra) => ({ kind, title: tr(title), desc: tr(desc), url, hay: low([title, desc, tr(title), tr(desc), extra].join(" ")) });
     const pool = [
-      ...(state.projects || []).map((x) => item(t("kd_pr"), x.name, x.summary[lang] || x.summary.en, x.pages_url || x.url, `${x.purpose[lang]} ${x.language}`)),
+      ...(state.mottos || []).map((x) => ({ kind: t("kd_mo"), title: x.text[lang], desc: x.try[lang], url: "#mental", own: true, hay: low(`${x.text[lang]} ${x.try[lang]}`) })),
       ...dPick("first_date_ideas").map((x) => item(t("kd_so"), x.title, x.description, x.source_url, x.area)),
       ...(state.events || []).map((x) => item(t("kd_ev"), x.title, x.summary, x.source_url, `${x.category} ${x.area || ""}`)),
       ...(state.kungfu || []).map((x) => item(t("kd_kf"), x.title, x.summary, x.source_url, `${x.category} ${(x.tags || []).join(" ")}`)),
@@ -568,7 +556,7 @@
 
   function renderAll() {
     applyStaticI18n();
-    renderProjects(); renderSocial(); renderEvents(); renderKungFu(); renderJournal(); renderNotebook();
+    renderMotto(); renderExercises(); renderSocial(); renderEvents(); renderKungFu(); renderJournal(); renderNotebook();
     if ($("sr-input").value.trim()) runSearch($("sr-input").value);
   }
 
@@ -583,13 +571,9 @@
       document.querySelectorAll(`[${attr}]`).forEach((x) => { x.classList.toggle("active", x === btn); x.setAttribute("aria-pressed", String(x === btn)); });
       set(btn.getAttribute(attr));
     }));
-    tabs("data-pr-tab", (v) => { prCat = v; renderProjects(); });
     tabs("data-kf-tab", (v) => { kfCat = v; renderKungFu(); });
     tabs("data-cph-tab", (v) => { cphCat = v; renderEvents(); });
-    $("obs-more").addEventListener("click", () => {
-      allProjects = true; renderProjects();
-      const next = $("obs-grid").children[5]; if (next) next.querySelector("a").focus({ preventScroll: true });
-    });
+    $("mt-next").addEventListener("click", () => { if (state.mottos) { motto = (motto + 1) % state.mottos.length; renderMotto(); } });
     $("soc-next").addEventListener("click", () => {
       const n = dPick("conversation_starters").length; if (!n) return;
       question = (question + 1) % n; renderSocial();
@@ -633,7 +617,8 @@
     bind(); renderAll();
     // Each list draws as soon as its own file is here, and one failure never empties the others.
     const get = (key, file, pick, draw) => load(file).then((d) => { state[key] = pick(d); if (!state[key]) throw new Error(file); }).catch(() => { state[key] = false; }).then(draw);
-    get("projects", "projects", (d) => d.featured, renderProjects);
+    get("mottos", "mottos", (d) => d.mottos, renderMotto);
+    get("exercises", "human_mind_library", (d) => d.exercises, renderExercises);
     get("dating", "dating_intelligence", (d) => d.conversation_starters && d, renderSocial);
     get("events", "events", (d) => d.events && d.events.filter((e) => e.evergreen || !e.date || String(e.end_date || e.date).slice(0, 10) >= today()), renderEvents);
     get("kungfu", "kungfu", (d) => d.items, renderKungFu);
