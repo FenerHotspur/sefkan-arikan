@@ -17,6 +17,7 @@
   function applyLang() {
     var l = lang();
     document.querySelectorAll(".sn [data-en]").forEach(function (el) { var v = el.getAttribute("data-" + l); if (v && el.textContent !== v) el.textContent = v; });
+    document.querySelectorAll(".sn-q[data-al-en]").forEach(function (b) { b.setAttribute("aria-label", b.getAttribute("data-al-" + l)); });
     var site = { en: "Site", da: "Hjemmeside", tr: "Site" }[l];
     document.querySelectorAll("nav.sn").forEach(function (n) { n.setAttribute("aria-label", site); });
   }

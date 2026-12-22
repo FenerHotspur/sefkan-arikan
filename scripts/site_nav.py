@@ -139,5 +139,5 @@ def render(rel, lang, variant="bar"):
             f'<li class="sn-g sn-{key}{active}"><details><summary>{_t(label, lang)}{CHEV}</summary>'
             f'<div class="sn-p">{_t(kicker, lang, "p", "sn-k")}<ul>{_items(items, lang, up, rel)}</ul></div></details></li>')
     return (f'<nav class="sn" aria-label="{_q(UI["site"][lang])}"><ul class="sn-bar">{"".join(groups)}</ul>'
-            f'<button type="button" class="sn-q" data-gsearch>{SEARCH}{_t(UI["search"], lang)}<kbd>/</kbd></button>'
+            f'<button type="button" class="sn-q" data-gsearch aria-label="{_q(UI["search"][lang])} (/)" data-al-en="Search (/)" data-al-da="Søg (/)" data-al-tr="Ara (/)">{SEARCH}{_t(UI["search"], lang)}<kbd>/</kbd></button>'
             f'<details class="sn-m"><summary>{_t(UI["menu"], lang)}{CHEV}</summary><div class="sn-sheet">{stacked}</div></details></nav>')
