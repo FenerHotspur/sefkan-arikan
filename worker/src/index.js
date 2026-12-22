@@ -2,6 +2,7 @@
    Gemmer og logger ingen samtaler. */
 import PROMPT from "../../prompts/helium-system-prompt.da.md";
 import HELIUM from "../../data/helium.json";
+import DISCOVER_PROMPT from "../../prompts/helium-discovery-prompt.md";
 
 const MAX_BODY = 120_000;
 const LANGUAGES = { da: "dansk", tr: "tyrkisk", en: "engelsk" };
@@ -93,6 +94,37 @@ async function chat(env, body) {
   return Response.json({ text });
 }
 
+/* Discovery: answers a question about the website only from the search results the page sends.
+   The prompt is fixed here on the server; the page can only send a question and up to 12 results. */
+const DISCOVER_LANGS = { da: "da", en: "en", tr: "tr" };
+const httpsUrl = u => { const v = clean(u, 400); return /^https:\/\//.test(v) || /^\.\//.test(v) ? v : ""; };
+
+function discoveryInput(body) {
+  const question = clean(body.question, 500);
+  if (question.length < 2) throw new Problem(400, "Question is missing.");
+  const items = (Array.isArray(body.items) ? body.items : []).slice(0, 12).map((it, i) => ({
+    n: i + 1, title: clean(it?.title, 200), text: clean(it?.text, 400), kind: clean(it?.kind, 20),
+    date: clean(it?.date, 40), source: clean(it?.source, 80), verified: clean(it?.verified, 20), url: httpsUrl(it?.url)
+  })).filter(it => it.title);
+  const lang = DISCOVER_LANGS[body.lang] ?? "en";
+  const today = /^\d{4}-\d{2}-\d{2}$/.test(body.today ?? "") ? body.today : new Date().toISOString().slice(0, 10);
+  const list = items.length ? items.map(it => `[${it.n}] (${it.kind || "page"}${it.date ? ", " + it.date : ""}${it.source ? ", source: " + it.source : ""}${it.verified ? ", verified " + it.verified : ""}) ${it.title}${it.text ? " — " + it.text : ""}`).join("\n") : "(no results)";
+  return { items, text: `Language: ${lang}\nToday's date (Copenhagen): ${today}\n\nQuestion: ${question}\n\nSearch results:\n${list}` };
+}
+
+async function discover(env, body) {
+  const provider = body.provider === "claude" ? "claude" : "gemini";
+  const usable = available(env);
+  const pick = usable[provider] ? provider : ["gemini", "claude"].find(p => usable[p]);
+  if (!pick) throw new Problem(400, "No AI key for discovery on this server.");
+  const { items, text: prompt } = discoveryInput(body);
+  const text = (await CHAT[pick](env, DISCOVER_PROMPT, [{ role: "user", text: prompt }])).trim();
+  if (!text) throw new Problem(502, "The AI returned an empty answer. Try again.");
+  // Only citations that point to a real result are kept, so every [n] on the page links somewhere true.
+  const cited = [...new Set([...text.matchAll(/\[(\d{1,2})\]/g)].map(m => +m[1]))].filter(n => n >= 1 && n <= items.length);
+  return Response.json({ text, cited, provider: pick });
+}
+
 async function speech(env, body) {
   if (!env.GEMINI_API_KEY) throw new Problem(400, "Den naturlige stemme kræver en Gemini-nøgle.");
   const text = String(body.text ?? "").trim().slice(0, 3000);
@@ -131,7 +163,7 @@ async function live(env, body) {
   return Response.json({ sdp: await res.text() });
 }
 
-const ROUTES = { "/status": env => Response.json({ providers: available(env) }), "/chat": chat, "/speech": speech, "/live": live };
+const ROUTES = { "/status": env => Response.json({ providers: available(env), discover: true }), "/chat": chat, "/discover": discover, "/speech": speech, "/live": live };
 
 async function handle(request, env) {
   const route = ROUTES[new URL(request.url).pathname];

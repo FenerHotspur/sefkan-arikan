@@ -49,6 +49,11 @@ What changed:
 - **Accessibility:** category buttons use `role="group"` and `aria-pressed` (they were a `tablist` without tabs), the note-type select has a label, links in lists are underlined, and the floating search button moves left where the radio pill sits, so the touch targets no longer overlap.
 - Production adds gzip/brotli and HTTP/2 from GitHub Pages, so real-world numbers should be better than the local measurement.
 
+## Milestone 5 — shipped Dec 2026: Helium as an optional discovery assistant
+- **Server** (`worker/src/index.js`, new route `/discover`, prompt `prompts/helium-discovery-prompt.md`): the prompt is fixed on the server, and the page can only send a question, language, today's date and up to 12 search results (each field length-capped, URLs restricted to https/relative). Helium must answer only from those results, cite every claim as [n], never invent events, times, prices or ticket availability, and say so when the results don't answer the question. Citations that don't point to a real result are dropped before the answer is returned. Crisis wording gives 112 and Livslinien. `/status` now reports `discover: true`. Covered by worker tests (9/9).
+- **Search window** (`js/search.js`): when the visitor has connected their Helium server on `helium.html` (address and access code stay in their browser) and that server supports discovery, an **"Ask Helium about these results"** button appears. The answer shows numbered citation chips that link straight to the source, plus a source list and a note ("Answered only from the results below. AI can be wrong — check the source."). It clears when the query changes. With an older server it says an update is needed. Without Helium, nothing changes: ordinary search stays complete, and the footer offers optional setup.
+- Voice input in search plus Helium's language (DA/EN/TR) give natural-language, multilingual questions. Answers are explainable because every statement points to a result.
+- Tested in the browser against a simulated server (supported / outdated / not set up). The real server deploys from GitHub via Cloudflare Workers Builds.
+
 ## Known limits / next milestones
 - **hreflang:** languages switch client-side on one URL, so hreflang alternates would point to the same address. Real hreflang needs per-language URLs (`?lang=` or `/en/`). That's the next SEO step.
-- **Helium:** hand the search query and its results to Helium as context (explainable, linked answers) — milestone 4.

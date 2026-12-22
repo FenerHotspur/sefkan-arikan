@@ -42,3 +42,18 @@
 .gs-fab{transition:none}
 body:has(.rd) .gs-fab{right:auto;left:16px}
 @media (max-width:640px){body:has(.rd) .gs-fab{left:12px}}
+/* Helium discovery answers */
+.gs-ai:empty{display:none}
+.gs-ai{padding:0 14px 6px}
+.gs-ask{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid #2F5D50;background:#EEF4F1;color:#2F5D50;font:inherit;font-size:.85rem;font-weight:500;cursor:pointer}
+.gs-ask:hover{background:#2F5D50;color:#fff}
+.gs-answer{background:#fff;border:1px solid #E6E0D6;border-left:3px solid #2F5D50;padding:12px 14px;font-size:.92rem;line-height:1.6}
+.gs-ai-h{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#2F5D50;font-weight:600;margin:0 0 6px}
+.gs-answer p{margin:0 0 8px}
+.gs-cite{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;margin:0 1px;border-radius:10px;background:#F3EEE5;color:#A63429;font-size:.72rem;font-weight:600;text-decoration:none;vertical-align:1px}
+a.gs-cite:hover{background:#A63429;color:#fff}
+.gs-src{margin:0 0 8px 0;padding:0;list-style:none;font-size:.84rem}
+.gs-src li{margin:4px 0}.gs-src a{color:#1E1D1B;text-decoration:none}.gs-src a:hover{text-decoration:underline}.gs-src small{color:#5F5B54}
+.gs-ai-note{font-size:.76rem;color:#5F5B54;margin:4px 0}
+[data-theme=night] .gs-answer{background:#201F1C;border-color:#34312C;border-left-color:#7FB09D}
+[data-theme=night] .gs-src a{color:#EDE9E2}

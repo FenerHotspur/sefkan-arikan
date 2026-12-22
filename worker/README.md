@@ -16,6 +16,10 @@ Holder API-nøglerne skjult, så `helium.html` kan bruge Gemini, ChatGPT og Clau
 
 Menunavne kan ændre sig. Én nøgle er nok til at begynde.
 
+## Søgning med Helium (`/discover`)
+
+Sidens søgevindue kan spørge Helium om søgeresultaterne. Siden sender kun spørgsmålet og op til 12 resultater fra sitets eget indeks. Prompten står fast på serveren (`prompts/helium-discovery-prompt.md`): Helium må kun svare ud fra resultaterne, skal henvise med [1], [2] og må aldrig opfinde begivenheder, tider, priser eller billetter. Citater, der ikke peger på et rigtigt resultat, fjernes. `/status` svarer `discover: true`, så siden ved, at serveren kan det. Bruger Gemini eller Claude (ChatGPT bruges kun til live-stemme).
+
 ## Vigtigt
 
 - **Sæt et månedligt loft** hos hver AI-udbyder. Et abonnement på ChatGPT, Gemini eller Claude dækker ikke API-forbrug.

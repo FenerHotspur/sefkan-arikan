@@ -15,18 +15,21 @@
       any: "Any time", today: "Today", weekend: "Weekend", week: "Next 7 days", free: "Free only", city: "City", anyc: "All cities",
       none: "Nothing found. Check the spelling or try fewer words.", nonef: "Nothing matches that date or price right now — we only list verified, upcoming events.", widen: "Show {n} results for any date and price", res: "results", src: "Source", ver: "verified", built: "Index updated",
       voice: "Search by voice", listening: "Listening…", notebook: "Search my private notebook", helium: "Ask Helium (optional AI)", understood: "Understood",
+      ask: "Ask Helium about these results", asking: "Helium is reading {n} results…", ai_note: "Answered only from the results below. AI can be wrong — check the source.", ai_err: "Helium couldn't answer right now", ai_setup: "Set up Helium to ask questions in your own words (optional)", ai_old: "Your Helium server needs an update to answer search questions.", from: "Sources",
       ended: "", ongoing: "ongoing", freeL: "free" },
     da: { ph: "Søg i begivenheder, nyheder, guider, sider…", btn: "Søg", close: "Luk", hint: "Prøv: “gratis koncert i weekenden”, “bibliotek Oslo”, “repair café”, “åndedrætsøvelse”",
       all: "Alt", event: "Begivenheder", news: "Nyheder", guide: "Byguide", page: "Sider", learn: "Lær", well: "Trivsel",
       any: "Når som helst", today: "I dag", weekend: "Weekend", week: "Næste 7 dage", free: "Kun gratis", city: "By", anyc: "Alle byer",
       none: "Intet fundet. Tjek stavningen eller prøv færre ord.", nonef: "Intet passer til den dato eller pris lige nu — vi viser kun verificerede, kommende begivenheder.", widen: "Vis {n} resultater for alle datoer og priser", res: "resultater", src: "Kilde", ver: "verificeret", built: "Indeks opdateret",
       voice: "Søg med stemmen", listening: "Lytter…", notebook: "Søg i min private notesbog", helium: "Spørg Helium (valgfri AI)", understood: "Forstået",
+      ask: "Spørg Helium om resultaterne", asking: "Helium læser {n} resultater…", ai_note: "Svaret bygger kun på resultaterne nedenfor. AI kan tage fejl — tjek kilden.", ai_err: "Helium kunne ikke svare lige nu", ai_setup: "Opsæt Helium for at spørge med dine egne ord (valgfrit)", ai_old: "Din Helium-server skal opdateres for at kunne svare på søgninger.", from: "Kilder",
       ongoing: "i gang", freeL: "gratis" },
     tr: { ph: "Etkinlik, haber, rehber, sayfa ara…", btn: "Ara", close: "Kapat", hint: "Deneyin: “hafta sonu ücretsiz konser”, “kütüphane Oslo”, “tamir kafe”, “nefes egzersizi”",
       all: "Tümü", event: "Etkinlikler", news: "Haberler", guide: "Şehir rehberi", page: "Sayfalar", learn: "Öğren", well: "İyi Oluş",
       any: "Her zaman", today: "Bugün", weekend: "Hafta sonu", week: "Önümüzdeki 7 gün", free: "Yalnızca ücretsiz", city: "Şehir", anyc: "Tüm şehirler",
       none: "Sonuç yok. Yazımı kontrol edin veya daha az kelime deneyin.", nonef: "Şu an bu tarih veya fiyata uyan bir şey yok — yalnızca doğrulanmış, yaklaşan etkinlikleri gösteriyoruz.", widen: "Tüm tarih ve fiyatlar için {n} sonucu göster", res: "sonuç", src: "Kaynak", ver: "doğrulandı", built: "Dizin güncellendi",
       voice: "Sesle ara", listening: "Dinliyor…", notebook: "Özel not defterimde ara", helium: "Helium'a sor (isteğe bağlı YZ)", understood: "Anlaşılan",
+      ask: "Bu sonuçlar hakkında Helium'a sor", asking: "Helium {n} sonucu okuyor…", ai_note: "Yalnızca aşağıdaki sonuçlara dayanır. YZ yanılabilir — kaynağı kontrol et.", ai_err: "Helium şu an cevap veremedi", ai_setup: "Kendi cümlelerinle sormak için Helium'u kur (isteğe bağlı)", ai_old: "Helium sunucunun arama sorularını yanıtlamak için güncellenmesi gerekiyor.", from: "Kaynaklar",
       ongoing: "sürüyor", freeL: "ücretsiz" }
   };
   function lang() { try { var l = localStorage.getItem("sefkan_lang"); return L[l] ? l : (document.documentElement.lang in L ? document.documentElement.lang : "en"); } catch (e) { return "en"; } }
@@ -185,6 +188,60 @@
     return { p: p, when: when, city: city, free: free, kind: kind, items: res.slice(0, 40).map(function (r) { return r[1]; }), total: res.length };
   }
 
+  // ---- Helium (optional) ----------------------------------------------------------
+  // Uses the visitor's own Helium server (set up on helium.html; address and code stay in this browser).
+  // The server holds a fixed, grounded prompt: it may answer only from the results sent here.
+  function hel(k) { try { return JSON.parse(localStorage.getItem("helium_" + k)); } catch (e) { return null; } }
+  var helState = null;
+  function helium() {
+    var url = hel("server"), code = hel("code");
+    if (!url || !code || !/^https:\/\//.test(url)) return Promise.resolve({ on: false });
+    if (helState) return helState;
+    var base = url.replace(/\/+$/, "");
+    helState = fetch(base + "/status", { method: "POST", headers: { "content-type": "application/json", "x-access-code": code }, body: "{}" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { var p = (j && j.providers) || {}; return { on: !!(j && j.discover && (p.gemini || p.claude)), old: !!(j && !j.discover), base: base, code: code }; })
+      .catch(function () { helState = null; return { on: false }; });
+    return helState;
+  }
+  var aiBox, aiFor = "";
+  function aiRender(r) {
+    if (!aiBox) return;
+    var q = input.value.trim();
+    if (aiFor && aiFor !== q) { aiBox.innerHTML = ""; aiFor = ""; }
+    if (!q || !r || !r.items.length) { if (!aiFor) aiBox.innerHTML = ""; return; }
+    helium().then(function (h) {
+      if (aiFor) return;
+      if (h.on) aiBox.innerHTML = '<button type="button" class="gs-ask"><span aria-hidden="true">✦</span> ' + esc(t("ask")) + "</button>";
+      else if (h.old) aiBox.innerHTML = '<p class="gs-ai-note">' + esc(t("ai_old")) + "</p>";
+      else aiBox.innerHTML = "";
+    });
+  }
+  function ask() {
+    var r = last, q = input.value.trim(); if (!r || !q) return;
+    var items = r.items.slice(0, 8);
+    helium().then(function (h) {
+      if (!h.on) return;
+      aiFor = q;
+      aiBox.innerHTML = '<p class="gs-ai-note">' + esc(t("asking").replace("{n}", items.length)) + "</p>";
+      var prov = hel("provider"); prov = prov === "claude" ? "claude" : "gemini";
+      var l = lang();
+      var payload = { provider: prov, lang: l, today: cph(new Date()), question: q, items: items.map(function (d) {
+        return { title: (l === "tr" && d.ttr) || d.t, text: (l === "tr" && d.dtr) || (d.dl && d.dl[l]) || d.d || "", kind: d.k, date: d.dt || "", source: d.s || "", verified: d.v || "", url: d.u };
+      }) };
+      fetch(h.base + "/discover", { method: "POST", headers: { "content-type": "application/json", "x-access-code": h.code }, body: JSON.stringify(payload) })
+        .then(function (res) { return res.json().then(function (j) { if (!res.ok) throw new Error(j.error || res.status); return j; }); })
+        .then(function (j) {
+          if (aiFor !== q) return;
+          var cite = function (n) { var d = items[n - 1]; return d ? '<a class="gs-cite" href="' + esc(href(d.u)) + '"' + (/^https:/.test(d.u) ? ' target="_blank" rel="noopener"' : "") + ' title="' + esc(d.t) + '">' + n + "</a>" : ""; };
+          var body = esc(j.text).replace(/\[(\d{1,2})\]/g, function (m, n) { return cite(+n) || ""; }).replace(/\n/g, "<br>");
+          var src = (j.cited || []).map(function (n) { var d = items[n - 1]; return d ? '<li><a href="' + esc(href(d.u)) + '"' + (/^https:/.test(d.u) ? ' target="_blank" rel="noopener"' : "") + '><span class="gs-cite">' + n + "</span> " + esc(d.t) + "</a>" + (d.s ? " <small>" + esc(d.s) + "</small>" : "") + "</li>" : ""; }).join("");
+          aiBox.innerHTML = '<div class="gs-answer"><p class="gs-ai-h"><span aria-hidden="true">✦</span> Helium</p><p>' + body + "</p>" + (src ? '<p class="gs-ai-h">' + esc(t("from")) + '</p><ol class="gs-src">' + src + "</ol>" : "") + '<p class="gs-ai-note">' + esc(t("ai_note")) + "</p></div>";
+        })
+        .catch(function (e) { if (aiFor === q) aiBox.innerHTML = '<p class="gs-ai-note">' + esc(t("ai_err")) + ": " + esc(e.message) + "</p>"; });
+    });
+  }
+
   // ---- UI -----------------------------------------------------------------------
   var dlg, input, list, status, chips, sel = -1, last = null;
   var LOC = { en: "en-GB", da: "da-DK", tr: "tr-TR" };
@@ -200,10 +257,11 @@
       '<svg class="gs-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.7 15.7l5.3 5.3"/></svg>' +
       '<input id="gs-q" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="gs-list" aria-autocomplete="list" />' +
       '<button type="button" class="gs-mic" hidden></button><button type="button" class="gs-x"></button></div>' +
-      '<div class="gs-chips" role="group"></div><p class="gs-status" aria-live="polite"></p><ul class="gs-list" id="gs-list" role="listbox"></ul>' +
+      '<div class="gs-chips" role="group"></div><p class="gs-status" aria-live="polite"></p><div class="gs-ai" aria-live="polite"></div><ul class="gs-list" id="gs-list" role="listbox"></ul>' +
       '<div class="gs-foot"><a data-nb></a><a data-he></a><span class="gs-built"></span></div></div>';
     document.body.appendChild(dlg);
-    input = dlg.querySelector("#gs-q"); list = dlg.querySelector(".gs-list"); status = dlg.querySelector(".gs-status"); chips = dlg.querySelector(".gs-chips");
+    input = dlg.querySelector("#gs-q"); list = dlg.querySelector(".gs-list"); aiBox = dlg.querySelector(".gs-ai");
+    aiBox.addEventListener("click", function (e) { if (e.target.closest(".gs-ask")) ask(); }); status = dlg.querySelector(".gs-status"); chips = dlg.querySelector(".gs-chips");
     dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
     dlg.querySelector(".gs-x").addEventListener("click", close);
     var qt; input.addEventListener("input", function () { clearTimeout(qt); qt = setTimeout(run, 80); });
@@ -235,7 +293,7 @@
     var mic = dlg.querySelector(".gs-mic"); mic.setAttribute("aria-label", t("voice")); mic.title = t("voice");
     mic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
     var nb = dlg.querySelector("[data-nb]"); nb.textContent = t("notebook"); nb.href = root + "index.html#search"; nb.setAttribute("data-gsearch-skip", "");
-    var he = dlg.querySelector("[data-he]"); he.textContent = t("helium"); he.href = root + "helium.html";
+    var he = dlg.querySelector("[data-he]"); he.textContent = hel("server") ? t("helium") : t("ai_setup"); he.href = root + "helium.html" + (hel("server") ? "" : "#profil");
     chipsRender();
   }
   function chipsRender() {
@@ -249,7 +307,7 @@
     var q = input.value.trim();
     loadIndex().then(function () {
       dlg.querySelector(".gs-built").textContent = t("built") + " " + fmt(IDX.built);
-      if (!q && F.kind === "all" && !F.when && !F.city && !F.free) { list.innerHTML = ""; status.textContent = t("hint"); sel = -1; return; }
+      if (!q && F.kind === "all" && !F.when && !F.city && !F.free) { list.innerHTML = ""; status.textContent = t("hint"); sel = -1; aiRender(null); return; }
       var r = search(q); last = r; sel = r.items.length ? 0 : -1;
       var und = [];
       if (r.p.when) und.push(t(r.p.when === "tomorrow" ? "week" : r.p.when) || r.p.when);
@@ -257,6 +315,7 @@
       if (r.p.free) und.push(t("freeL"));
       status.textContent = r.total + " " + t("res") + (und.length ? " · " + t("understood") + ": " + und.join(", ") : "");
       if (!r.items.length) {
+        aiRender(null);
         var wide = (r.when || r.free) ? search(q, true).total : 0;
         list.innerHTML = '<li class="gs-empty">' + esc(wide ? t("nonef") : t("none")) + (wide ? ' <button type="button" class="gs-wide">' + esc(t("widen").replace("{n}", wide)) + "</button>" : "") + "</li>";
         var wb = list.querySelector(".gs-wide");
@@ -277,6 +336,7 @@
           (body ? "<span>" + esc(body) + "</span>" : "") + (meta.length ? '<small>' + esc(meta.join(" · ")) + "</small>" : "") + "</a></li>";
       }).join("");
       input.setAttribute("aria-activedescendant", "gs-o0");
+      aiRender(r);
     }).catch(function () { status.textContent = t("none"); });
   }
   function keys(e) {
