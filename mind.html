@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <title>The Human Mind Project — Sefkan Arıkan</title>
   <meta name="title-i18n" content='{"en":"The Human Mind Project","da":"Menneskets Sind-projektet","tr":"İnsan Zihni Projesi"}' />
   <meta name="description" content="A calm, scientifically grounded editorial library exploring philosophy, meditation, psychology, mental discipline, and practical daily exercises." />
+  <meta name="description-i18n" content="{&quot;en&quot;: &quot;A calm, scientifically grounded editorial library exploring philosophy, meditation, psychology, mental discipline, and practical daily exercises.&quot;, &quot;da&quot;: &quot;Et roligt, videnskabeligt funderet bibliotek om filosofi, meditation, psykologi, mental disciplin og praktiske daglige øvelser.&quot;, &quot;tr&quot;: &quot;Felsefe, meditasyon, psikoloji, zihinsel disiplin ve günlük pratik egzersizleri ele alan sakin, bilimsel temelli bir kütüphane.&quot;}" />
   <link rel="preload" href="./assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="./css/fonts.css?v=7425e78f" />
@@ -112,7 +114,7 @@
   </style>
   <!-- live:head -->
   <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="./css/live.css?v=da90f941" />
+  <link rel="stylesheet" href="./css/live.css?v=ea2a3e9f" />
   <link rel="canonical" href="https://sefkanarikan.dk/mind.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sefkan Arıkan" />
@@ -138,6 +140,7 @@
   <!-- /live:head -->
 </head>
 <body>
+  <a class="skip-link lv-skip" href="#main" data-i18n="skip">Skip to content</a>
   <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->
   <header class="hdr">
     <div class="container hdr-in">
@@ -154,7 +157,7 @@
   </header>
   <nav class="sl" aria-label="On this page"><div class="sl-in"><a href="#minds" data-i18n="nav_minds">Great Minds</a><a href="#practice" data-i18n="nav_practice">Practice</a><a href="#daily" data-i18n="nav_daily">Daily Space</a><a href="#journeys" data-i18n="nav_journeys">Journeys</a><a href="#support" data-i18n="nav_support">Support</a></div></nav>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="hero">
       <div class="container">
         <span class="kicker" data-i18n="kicker">The Human Mind Project · Editorial Knowledge Library</span>
@@ -307,7 +310,7 @@
     (function () {
       const I18N = {
         en: {
-          nav_home: "Home", nav_wellbeing: "Well-being", nav_toolbox: "Toolbox (Danish)", nav_minds: "Great Minds", nav_practice: "Practice", nav_daily: "Daily Space", nav_journeys: "Journeys", nav_support: "Support",
+          nav_home: "Home", skip: "Skip to content", nav_wellbeing: "Well-being", nav_toolbox: "Toolbox (Danish)", nav_minds: "Great Minds", nav_practice: "Practice", nav_daily: "Daily Space", nav_journeys: "Journeys", nav_support: "Support",
           kicker: "The Human Mind Project · Editorial Knowledge Library",
           hero_title: "Where timeless wisdom meets responsible science.",
           hero_lead: "Practical ways to understand yourself, build mental resilience, steady your attention, and cultivate calm discipline — clearly separating scientific evidence from philosophical and spiritual traditions.",
@@ -326,7 +329,7 @@
           saved_ok: "Saved privately to this browser.", cleared_ok: "Local journal & habits cleared.", search_ph: "Search thinker, philosophy, or concept..."
         },
         tr: {
-          nav_home: "Ana Sayfa", nav_wellbeing: "İyi Oluş", nav_toolbox: "Araç Kutusu (Danca)", nav_minds: "Büyük Zihinler", nav_practice: "Pratik", nav_daily: "Günlük Alan", nav_journeys: "Yolculuklar", nav_support: "Destek",
+          nav_home: "Ana Sayfa", skip: "İçeriğe geç", nav_wellbeing: "İyi Oluş", nav_toolbox: "Araç Kutusu (Danca)", nav_minds: "Büyük Zihinler", nav_practice: "Pratik", nav_daily: "Günlük Alan", nav_journeys: "Yolculuklar", nav_support: "Destek",
           kicker: "İnsan Zihni Projesi · Editoryal Bilgi Kütüphanesi",
           hero_title: "Zamansız bilgeliğin sorumlu bilimle buluştuğu yer.",
           hero_lead: "Kendinizi tanımanın, zihinsel dayanıklılık geliştirmenin, dikkati toplamanın ve sakin disiplin kurmanın pratik yolları — bilimsel kanıtı felsefi ve manevi geleneklerden açıkça ayırarak.",
@@ -345,7 +348,7 @@
           saved_ok: "Bu tarayıcıda gizlice kaydedildi.", cleared_ok: "Yerel günlük ve alışkanlıklar silindi.", search_ph: "Düşünür, felsefe veya kavram ara..."
         },
         da: {
-          nav_home: "Hjem", nav_wellbeing: "Trivsel", nav_toolbox: "Værktøjskasse", nav_minds: "Store Tænkere", nav_practice: "Øvelser", nav_daily: "Dagligt Rum", nav_journeys: "Forløb", nav_support: "Støtte",
+          nav_home: "Hjem", skip: "Spring til indhold", nav_wellbeing: "Trivsel", nav_toolbox: "Værktøjskasse", nav_minds: "Store Tænkere", nav_practice: "Øvelser", nav_daily: "Dagligt Rum", nav_journeys: "Forløb", nav_support: "Støtte",
           kicker: "The Human Mind Project · Redaktionelt Vidensbibliotek",
           hero_title: "Hvor tidløs visdom møder ansvarlig videnskab.",
           hero_lead: "Praktiske måder at forstå dig selv, opbygge mental modstandskraft, samle opmærksomheden og skabe rolig disciplin — med klar skelnen mellem evidens og filosofi.",
@@ -620,6 +623,6 @@
       }
     })();
   </script>
-  <!-- live:script --><script src="./js/live.js?v=018e42f4"></script><script src="./js/nav.js?v=b234aacf" defer></script><script src="./js/search.js?v=fc33b18b" defer></script><script src="./js/pwa.js?v=d35b5dbc" defer></script><!-- /live:script -->
+  <!-- live:script --><script src="./js/live.js?v=f3c12f56"></script><script src="./js/nav.js?v=3799bd3b" defer></script><script src="./js/search.js?v=faa1824c" defer></script><script src="./js/pwa.js?v=d35b5dbc" defer></script><!-- /live:script -->
 </body>
 </html>

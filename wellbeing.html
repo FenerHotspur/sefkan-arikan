@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <title>Human Well-being — Sefkan Arıkan</title>
   <meta name="title-i18n" content='{"en":"Human Well-being","da":"Menneskelig trivsel","tr":"İnsan İyi Oluşu"}' />
   <meta name="description" content="Accessible, evidence-classified public education for emotional well-being, human connection, sleep, digital health, finding professional support, and calm daily reflection." />
+  <meta name="description-i18n" content="{&quot;en&quot;: &quot;Accessible, evidence-classified public education for emotional well-being, human connection, sleep, digital health, finding professional support, and calm daily reflection.&quot;, &quot;da&quot;: &quot;Tilgængelig viden med evidensniveauer om følelsesmæssig trivsel, relationer, søvn, digital sundhed, at finde professionel hjælp og rolig daglig refleksion.&quot;, &quot;tr&quot;: &quot;Duygusal iyi oluş, insan ilişkileri, uyku, dijital sağlık, profesyonel destek bulma ve sakin günlük düşünme üzerine kanıt düzeyleriyle erişilebilir bilgiler.&quot;}" />
   <link rel="preload" href="./assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="./css/fonts.css?v=7425e78f" />
@@ -86,7 +88,7 @@
   </style>
   <!-- live:head -->
   <script>try{var t=localStorage.getItem("sefkan_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="./css/live.css?v=da90f941" />
+  <link rel="stylesheet" href="./css/live.css?v=ea2a3e9f" />
   <link rel="canonical" href="https://sefkanarikan.dk/wellbeing.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sefkan Arıkan" />
@@ -112,6 +114,7 @@
   <!-- /live:head -->
 </head>
 <body>
+  <a class="skip-link lv-skip" href="#main" data-i18n="skip">Skip to content</a>
   <!-- live:bar --><div class="wl" id="world-live" role="region" aria-label="World Live"></div><!-- /live:bar -->
   <header class="hdr">
     <div class="container hdr-in">
@@ -133,7 +136,7 @@
   </header>
   <nav class="sl" aria-label="On this page"><div class="sl-in"><a href="#sections" data-i18n="nav_guides">Guides</a><a href="#review" data-i18n="nav_review">Weekly Review</a><a href="#directory" data-i18n="nav_dir">Resources</a></div></nav>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="hero">
       <div class="container">
         <span class="kicker" data-i18n="kicker">Human Well-being Expansion · Free &amp; Privacy-First</span>
@@ -225,7 +228,7 @@
 
       const I18N = {
         en: {
-          nav_home: "Home", nav_mind: "Human Mind", nav_toolbox: "Toolbox (Danish)", nav_guides: "Guides", nav_review: "Weekly Review", nav_dir: "Resources",
+          nav_home: "Home", skip: "Skip to content", nav_mind: "Human Mind", nav_toolbox: "Toolbox (Danish)", nav_guides: "Guides", nav_review: "Weekly Review", nav_dir: "Resources",
           kicker: "Human Well-being Expansion · Free & Privacy-First", title: "Steady support for ordinary life.",
           lead: "Ten governed, accessible educational guides covering difficult seasons, human connection, emotional intelligence, sleep, digital fatigue, and finding licensed professional help — with zero diagnosis, zero ads, and no pressure.",
           np_on: "No Pressure Mode: On", np_off: "No Pressure Mode: Off", cta_explore: "Explore 10 Core Guides",
@@ -240,7 +243,7 @@
           ev: "Evidence", src: "Verified Source ↗", saved: "Saved privately on this device.", cleared: "Local review cleared."
         },
         tr: {
-          nav_home: "Ana Sayfa", nav_mind: "İnsan Zihni", nav_toolbox: "Araç Kutusu (Danca)", nav_guides: "Rehberler", nav_review: "Haftalık Değerlendirme", nav_dir: "Kaynaklar",
+          nav_home: "Ana Sayfa", skip: "İçeriğe geç", nav_mind: "İnsan Zihni", nav_toolbox: "Araç Kutusu (Danca)", nav_guides: "Rehberler", nav_review: "Haftalık Değerlendirme", nav_dir: "Kaynaklar",
           kicker: "İnsan İyi Oluş Genişlemesi · Ücretsiz ve Gizlilik Odaklı", title: "Günlük yaşam için sakin destek.",
           lead: "Zor dönemler, insan ilişkileri, duygusal zekâ, uyku, dijital yorgunluk ve profesyonel destek bulma üzerine denetimli 10 eğitsel rehber — teşhis yok, reklam yok, baskı yok.",
           np_on: "Baskısız Mod: Açık", np_off: "Baskısız Mod: Kapalı", cta_explore: "10 Temel Rehberi Keşfet",
@@ -255,7 +258,7 @@
           ev: "Kanıt", src: "Doğrulanmış Kaynak ↗", saved: "Bu cihazda gizlice kaydedildi.", cleared: "Yerel kayıt silindi."
         },
         da: {
-          nav_home: "Hjem", nav_mind: "Menneskets sind", nav_toolbox: "Værktøjskasse", nav_guides: "Guider", nav_review: "Ugeoversigt", nav_dir: "Ressourcer",
+          nav_home: "Hjem", skip: "Spring til indhold", nav_mind: "Menneskets sind", nav_toolbox: "Værktøjskasse", nav_guides: "Guider", nav_review: "Ugeoversigt", nav_dir: "Ressourcer",
           kicker: "Human Well-being · Gratis & Privat", title: "Rolig støtte til hverdagen.",
           lead: "Ti gennemgåede, tilgængelige undervisningsguider om svære perioder, relationer, søvn, digital trivsel og professionel hjælp.",
           np_on: "Uden pres-tilstand: Til", np_off: "Uden pres-tilstand: Fra", cta_explore: "Udforsk 10 guider",
@@ -412,6 +415,6 @@
       }
     })();
   </script>
-  <!-- live:script --><script src="./js/live.js?v=018e42f4"></script><script src="./js/nav.js?v=b234aacf" defer></script><script src="./js/search.js?v=fc33b18b" defer></script><script src="./js/pwa.js?v=d35b5dbc" defer></script><!-- /live:script -->
+  <!-- live:script --><script src="./js/live.js?v=f3c12f56"></script><script src="./js/nav.js?v=3799bd3b" defer></script><script src="./js/search.js?v=faa1824c" defer></script><script src="./js/pwa.js?v=d35b5dbc" defer></script><!-- /live:script -->
 </body>
 </html>

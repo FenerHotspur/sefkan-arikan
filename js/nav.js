@@ -14,6 +14,14 @@
     if (LANGS.indexOf(l) < 0) l = document.documentElement.lang;
     return LANGS.indexOf(l) >= 0 ? l : "en";
   }
+  function setMeta(desc) {
+    [['meta[name="description"]', desc], ['meta[property="og:description"]', desc], ['meta[name="twitter:description"]', desc]].forEach(function (x) {
+      var m = document.querySelector(x[0]); if (m) m.setAttribute("content", x[1]);
+    });
+  }
+  function syncTitle() {  // page scripts translate document.title; previews follow it
+    ['meta[property="og:title"]', 'meta[name="twitter:title"]'].forEach(function (q) { var m = document.querySelector(q); if (m && document.title) m.setAttribute("content", document.title); });
+  }
   function applyLang() {
     var l = lang();
     document.querySelectorAll(".sn [data-en]").forEach(function (el) { var v = el.getAttribute("data-" + l); if (v && el.textContent !== v) el.textContent = v; });
@@ -21,6 +29,9 @@
     // Pages without their own title translation can declare one: <meta name="title-i18n" content='{"da":"…","tr":"…"}'>
     var tm = document.querySelector('meta[name="title-i18n"]');
     if (tm) { try { var map = JSON.parse(tm.content); if (map[l]) document.title = map[l] + " — Sefkan Arıkan"; } catch (e) {} }
+    // Search results and link previews in the visitor's language: <meta name="description-i18n" content='{"da":"…","en":"…","tr":"…"}'>
+    var dm = document.querySelector('meta[name="description-i18n"]');
+    if (dm) { try { var dmap = JSON.parse(dm.content); if (dmap[l]) setMeta(dmap[l]); } catch (e) {} }
     var site = { en: "Site", da: "Hjemmeside", tr: "Site" }[l];
     document.querySelectorAll("nav.sn").forEach(function (n) { n.setAttribute("aria-label", site); });
   }
@@ -30,6 +41,11 @@
 
   function init() {
     applyLang();
+    syncTitle();
+    // Previews follow later title changes made by the page's own scripts.
+    if ("MutationObserver" in window) {
+      var ti = document.querySelector("title"); if (ti) new MutationObserver(syncTitle).observe(ti, { childList: true, characterData: true, subtree: true });
+    }
     document.querySelectorAll(".sn details").forEach(function (d) {
       d.addEventListener("toggle", function () { if (d.open) closeAll(d); });
     });

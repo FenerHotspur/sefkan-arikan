@@ -11,7 +11,7 @@
   var STR = {
     en: {
       nav_home: "Home", nav_cph: "Copenhagen", nav_radar: "Radar", nav_well: "Well-being",
-      kicker: "Europe & the Nordics · daily", title: "My day in the Nordics",
+      kicker: "Europe & the Nordics · daily", title: "My day in the Nordics", skip: "Skip to content",
       lead: "The weather, what's on today and this weekend, good news, practical help and places to meet people — only from open sources, with links and timestamps. Nothing is invented.",
       city: "City", search: "Search", search_ph: "Search events, news and guides…",
       q_wx: "What's the weather like?", wx: "Weather", loading: "Loading…",
@@ -38,7 +38,7 @@
     },
     da: {
       nav_home: "Forside", nav_cph: "København", nav_radar: "Radar", nav_well: "Trivsel",
-      kicker: "Europa & Norden · dagligt", title: "Min dag i Norden",
+      kicker: "Europa & Norden · dagligt", title: "Min dag i Norden", skip: "Spring til indhold",
       lead: "Vejret, hvad der sker i dag og i weekenden, gode nyheder, praktisk hjælp og steder at møde mennesker — kun med åbne kilder, links og tidsstempler. Intet er opfundet.",
       city: "By", search: "Søg", search_ph: "Søg i begivenheder, nyheder og guider…",
       q_wx: "Hvordan bliver vejret?", wx: "Vejr", loading: "Henter…",
@@ -65,7 +65,7 @@
     },
     tr: {
       nav_home: "Ana sayfa", nav_cph: "Kopenhag", nav_radar: "Radar", nav_well: "İyi Oluş",
-      kicker: "Avrupa & İskandinavya · günlük", title: "Kuzey'de günüm",
+      kicker: "Avrupa & İskandinavya · günlük", title: "Kuzey'de günüm", skip: "İçeriğe geç",
       lead: "Hava durumu, bugün ve hafta sonu neler var, iyi haberler, pratik yardım ve insanlarla tanışma yerleri — yalnızca açık kaynaklardan, bağlantı ve zaman damgasıyla. Hiçbir şey uydurulmaz.",
       city: "Şehir", search: "Ara", search_ph: "Etkinlik, haber ve rehberlerde ara…",
       q_wx: "Hava nasıl olacak?", wx: "Hava", loading: "Yükleniyor…",
