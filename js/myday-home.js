@@ -160,7 +160,12 @@
   document.addEventListener("keydown", function (e) { var d = $("yd-int"); if (e.key === "Escape" && d && d.open) { d.open = false; d.querySelector("summary").focus(); } });
   window.addEventListener("storage", function (e) { if (/^sefkan_daily_|^sefkan_lang/.test(e.key || "")) { prefs = store("sefkan_daily_prefs") || {}; if (D.cities) render(); } });
 
-  function get(p) { return fetch("./data/" + p, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  // Share live.js's downloads (same file, same cache) instead of fetching city_events.json twice.
+  function get(p) {
+    var name = p.replace(/\.json$/, "");
+    if (window.SefkanLive && window.SefkanLive.load) return window.SefkanLive.load(name).catch(function () { return null; });
+    return fetch("./data/" + p, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
   function load() {
     Promise.all([get("europe/cities.json"), get("europe/weather.json"), get("city_events.json"), get("human_mind_library.json"), get("wellbeing_library.json"), get("europe/directory.json"), get("events.json")])
       .then(function (r) { D = { cities: r[0], ewx: r[1], ev: r[2], mind: r[3], well: r[4], dir: r[5], picks: r[6] }; if (D.cities) render(); });

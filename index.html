@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sefkan Arıkan — White Martial Arts Editorial &amp; Discovery</title>
   <meta name="description" content="White Martial Arts Editorial platform uniting Wing Tsun learning, Copenhagen cultural discovery, respectful social events, private reflections, and GitHub observatory — in English, Turkish, and Danish." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" href="./assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./css/fonts.css?v=7425e78f" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-  <link rel="stylesheet" href="./css/editorial.css?v=0ab8bfd1" />
+  <link rel="stylesheet" href="./css/editorial.css?v=82e4336d" />
   <link rel="stylesheet" href="./css/myday.css?v=9e72171d" />
   <link rel="stylesheet" href="./css/radio.css?v=4c401809" />
   <!-- live:head -->
@@ -23,7 +23,7 @@
   <meta property="og:url" content="https://sefkanarikan.dk/" />
   <meta property="og:image" content="https://sefkanarikan.dk/assets/editorial-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="./css/search.css?v=6b9ce347" />
+  <link rel="stylesheet" href="./css/search.css?v=dbe9fb08" />
   <link rel="stylesheet" href="./css/nav.css?v=cbc6694d" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <meta name="theme-color" content="#FAF8F4" />
@@ -105,7 +105,7 @@
           </div>
         </div>
         <div class="hero-media">
-          <img src="./assets/editorial-hero.jpg" alt="Sunlit white architectural martial arts studio with a wooden Wing Chun dummy" />
+          <picture><source type="image/webp" srcset="./assets/editorial-hero-720.webp 720w, ./assets/editorial-hero-1344.webp 1344w" sizes="(max-width: 900px) 100vw, 50vw" /><img src="./assets/editorial-hero.jpg" alt="Sunlit white architectural martial arts studio with a wooden Wing Chun dummy" width="1344" height="756" fetchpriority="high" decoding="async" /></picture>
           <span class="hero-caption" data-i18n="hero_cap">Studio Study · Daylight &amp; Wooden Dummy</span>
         </div>
       </div>
@@ -271,7 +271,7 @@
 
         <div class="split">
           <figure>
-            <img src="./assets/editorial-study.jpg" alt="Calligraphy brush, cream notebook, and cinnabar red seal on warm ivory linen" loading="lazy" />
+            <picture><source type="image/webp" srcset="./assets/editorial-study-720.webp 720w, ./assets/editorial-study-1248.webp 1248w" sizes="(max-width: 900px) 100vw, 45vw" /><img src="./assets/editorial-study.jpg" alt="Calligraphy brush, cream notebook, and cinnabar red seal on warm ivory linen" width="1248" height="832" loading="lazy" decoding="async" /></picture>
             <figcaption data-i18n="kf_cap">Editorial Plate · Study, Notebook &amp; Cinnabar Seal</figcaption>
           </figure>
           <div class="split-prose">
@@ -281,13 +281,13 @@
           </div>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="Kung-Fu categories">
-          <button class="tab active" type="button" data-kf-tab="all" data-i18n="tab_all">All</button>
-          <button class="tab" type="button" data-kf-tab="forms" data-i18n="tab_forms">Forms</button>
-          <button class="tab" type="button" data-kf-tab="wing-chun" data-i18n="tab_wc">Principles</button>
-          <button class="tab" type="button" data-kf-tab="history" data-i18n="tab_history">History</button>
-          <button class="tab" type="button" data-kf-tab="masters" data-i18n="tab_masters">Masters</button>
-          <button class="tab" type="button" data-kf-tab="mindfulness" data-i18n="tab_mind">Mindfulness</button>
+        <div class="tabs" role="group" aria-label="Kung-Fu categories">
+          <button class="tab active" type="button" aria-pressed="true" data-kf-tab="all" data-i18n="tab_all">All</button>
+          <button class="tab" type="button" aria-pressed="false" data-kf-tab="forms" data-i18n="tab_forms">Forms</button>
+          <button class="tab" type="button" aria-pressed="false" data-kf-tab="wing-chun" data-i18n="tab_wc">Principles</button>
+          <button class="tab" type="button" aria-pressed="false" data-kf-tab="history" data-i18n="tab_history">History</button>
+          <button class="tab" type="button" aria-pressed="false" data-kf-tab="masters" data-i18n="tab_masters">Masters</button>
+          <button class="tab" type="button" aria-pressed="false" data-kf-tab="mindfulness" data-i18n="tab_mind">Mindfulness</button>
         </div>
 
         <div class="grid-3" id="kf-grid" aria-live="polite"></div>
@@ -323,18 +323,18 @@
             <p data-i18n="cph_p">Expired dated events are filtered out and archived daily by GitHub Actions. Each entry carries its official venue source and last-verified date.</p>
           </div>
           <figure>
-            <img src="./assets/editorial-copenhagen.jpg" alt="Bright minimalist Copenhagen contemporary art gallery courtyard" loading="lazy" />
+            <picture><source type="image/webp" srcset="./assets/editorial-copenhagen-720.webp 720w, ./assets/editorial-copenhagen-1248.webp 1248w" sizes="(max-width: 900px) 100vw, 45vw" /><img src="./assets/editorial-copenhagen.jpg" alt="Bright minimalist Copenhagen contemporary art gallery courtyard" width="1248" height="832" loading="lazy" decoding="async" /></picture>
             <figcaption data-i18n="cph_cap">Copenhagen · Contemporary Gallery Courtyard</figcaption>
           </figure>
         </div>
 
         <div class="lv lv-block" data-live="city" data-limit="9"></div>
 
-        <div class="tabs" role="tablist" aria-label="Copenhagen categories">
-          <button class="tab active" type="button" data-cph-tab="all" data-i18n="cph_all">All</button>
-          <button class="tab" type="button" data-cph-tab="copenhagen" data-i18n="cph_cph">Copenhagen</button>
-          <button class="tab" type="button" data-cph-tab="culture" data-i18n="cph_cult">Culture</button>
-          <button class="tab" type="button" data-cph-tab="dating" data-i18n="cph_dat">Social</button>
+        <div class="tabs" role="group" aria-label="Copenhagen categories">
+          <button class="tab active" type="button" aria-pressed="true" data-cph-tab="all" data-i18n="cph_all">All</button>
+          <button class="tab" type="button" aria-pressed="false" data-cph-tab="copenhagen" data-i18n="cph_cph">Copenhagen</button>
+          <button class="tab" type="button" aria-pressed="false" data-cph-tab="culture" data-i18n="cph_cult">Culture</button>
+          <button class="tab" type="button" aria-pressed="false" data-cph-tab="dating" data-i18n="cph_dat">Social</button>
         </div>
 
         <div class="grid-3" id="cph-grid" aria-live="polite"></div>
@@ -376,7 +376,7 @@
           <form id="note-form" style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
             <div style="display:grid;grid-template-columns:1fr 200px;gap:10px">
               <input class="field" id="n-title" type="text" placeholder="Note title" data-ph="n_title_ph" required />
-              <select class="field" id="n-tag">
+              <select class="field" id="n-tag" aria-label="Note type">
                 <option value="Reflection" data-i18n="n_tag_sel">Reflection</option>
                 <option value="Goal" data-i18n="n_tag_goal">Goal</option>
                 <option value="Kung-Fu Study" data-i18n="n_tag_study">Kung-Fu Study</option>
@@ -446,10 +446,10 @@
     </div>
   </footer>
 
-  <script src="./js/myday-home.js?v=d3daebe5" defer></script>
-  <script src="./js/editorial.js?v=5c71c591"></script>
+  <script src="./js/myday-home.js?v=8104a1c2" defer></script>
+  <script src="./js/editorial.js?v=3f6d02fa"></script>
   <div class="rd" id="radio" role="region" hidden></div>
   <script src="./js/radio.js?v=04b5af63"></script>
-  <!-- live:script --><script src="./js/live.js?v=862b9179"></script><script src="./js/nav.js?v=f85a58cb" defer></script><script src="./js/search.js?v=9afbc446" defer></script><script src="./js/pwa.js?v=0a77379c" defer></script><!-- /live:script -->
+  <!-- live:script --><script src="./js/live.js?v=018e42f4"></script><script src="./js/nav.js?v=f85a58cb" defer></script><script src="./js/search.js?v=9afbc446" defer></script><script src="./js/pwa.js?v=d35b5dbc" defer></script><!-- /live:script -->
 </body>
 </html>

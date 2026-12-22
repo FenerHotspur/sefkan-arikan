@@ -662,14 +662,14 @@
     // Kung-Fu tabs
     document.querySelectorAll("[data-kf-tab]").forEach((btn) => btn.addEventListener("click", () => {
       kfCat = btn.getAttribute("data-kf-tab");
-      document.querySelectorAll("[data-kf-tab]").forEach((x) => x.classList.toggle("active", x === btn));
+      document.querySelectorAll("[data-kf-tab]").forEach((x) => { x.classList.toggle("active", x === btn); x.setAttribute("aria-pressed", String(x === btn)); });
       renderKungFu();
     }));
 
     // Copenhagen tabs
     document.querySelectorAll("[data-cph-tab]").forEach((btn) => btn.addEventListener("click", () => {
       cphCat = btn.getAttribute("data-cph-tab");
-      document.querySelectorAll("[data-cph-tab]").forEach((x) => x.classList.toggle("active", x === btn));
+      document.querySelectorAll("[data-cph-tab]").forEach((x) => { x.classList.toggle("active", x === btn); x.setAttribute("aria-pressed", String(x === btn)); });
       renderEvents();
     }));
 

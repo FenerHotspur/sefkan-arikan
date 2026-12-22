@@ -239,7 +239,14 @@
   }
 
   const DRAW = { city: events, social: events, world, health };
-  const render = () => { bar(); document.querySelectorAll("[data-live]").forEach(el => DRAW[el.dataset.live]?.(el)); };
+  // Blocks far down the page are drawn when they come near the viewport, so their data never delays the first screen.
+  const drawn = new WeakSet();
+  const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target); drawn.add(e.target); DRAW[e.target.dataset.live]?.(e.target);
+  }), { rootMargin: "700px 0px" }) : null;
+  const render = () => { bar(); document.querySelectorAll("[data-live]").forEach(el => { if (!io || drawn.has(el)) DRAW[el.dataset.live]?.(el); else io.observe(el); }); };
+  window.SefkanLive = { load };
   let shown = lang();
   new MutationObserver(() => { if (lang() !== shown) { shown = lang(); render(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   render();

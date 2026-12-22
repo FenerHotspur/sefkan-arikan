@@ -4,7 +4,7 @@
    - Offline with nothing cached: offline.html.
    Event pages filter out anything that has already ended on the visitor's clock, so an old cached
    copy can never present an ended event as upcoming. */
-const VERSION = "v1-2026-12-22";
+const VERSION = "v2-2026-12-22";
 const CORE = ["./", "./index.html", "./daily.html", "./offline.html", "./manifest.webmanifest", "./assets/favicon.svg", "./assets/icon-192.png"];
 const PAGES = "pages-" + VERSION, STATIC = "static-" + VERSION;
 

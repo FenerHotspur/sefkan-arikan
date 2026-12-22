@@ -38,3 +38,7 @@
 [data-theme=night] .gs-row button[aria-pressed=true]{background:#EDE9E2;color:#171614}
 @media (prefers-reduced-motion:reduce){.gs-list li a{transition:none}}
 .gs-wide{display:block;margin-top:10px;min-height:40px;padding:0 14px;border:1px solid #1E1D1B;background:#1E1D1B;color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
+/* Where the radio pill sits bottom-right, the search button moves bottom-left so the two never overlap */
+.gs-fab{transition:none}
+body:has(.rd) .gs-fab{right:auto;left:16px}
+@media (max-width:640px){body:has(.rd) .gs-fab{left:12px}}

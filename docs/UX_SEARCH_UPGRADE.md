@@ -33,7 +33,22 @@
 - Loads on `requestIdleCallback`, so it never competes with the first paint. DA/EN/TR follow the site language. Untranslated content is marked "In English".
 - Tested at 390, 820 and 1440 px: no overflow, no errors. Interests, city switch, language switch and cross-page sync are verified.
 
+## Milestone 4 — shipped Dec 2026: speed & accessibility
+Lighthouse (mobile, simulated slow 4G, local server without compression), home page:
+
+| | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS | Page weight |
+|---|---|---|---|---|---|---|---|---|
+| before | 62 | 86 | 100 | 100 | 10.1 s | 430 ms | 0.001 | 1.5 MB |
+| after | **86** | **100** | 100 | 100 | 3.9 s | **0 ms** | 0.001 | ~0.5 MB |
+
+What changed:
+- **Self-hosted variable fonts** (`css/fonts.css`, `assets/fonts/`, OFL licences included): Inter, Cormorant Garamond (+ italic), JetBrains Mono. Latin + Latin Extended only (Danish and Turkish covered), `font-display: swap`, the two main fonts preloaded. No third-party connection to Google any more, which is also better for privacy.
+- **Images:** responsive WebP (720 px + full) via `<picture>` with width/height, `fetchpriority="high"` on the hero and lazy loading for the rest. The hero went from 545 KB to 11–32 KB, and the JPEG fallbacks were recompressed (~600 KB → ~110 KB).
+- **Live blocks** (`js/live.js`) are drawn only when they come within 700 px of the viewport, so the 500 KB event file no longer competes with the first screen. "Your day" reuses live.js's downloads (`window.SefkanLive.load`) instead of fetching the same file twice.
+- **Bug fix:** on a first visit the service worker's `clients.claim()` fired `controllerchange` and `pwa.js` reloaded the page (every new visitor loaded the home page twice, ~4 s). The page now reloads only after the visitor taps "Update".
+- **Accessibility:** category buttons use `role="group"` and `aria-pressed` (they were a `tablist` without tabs), the note-type select has a label, links in lists are underlined, and the floating search button moves left where the radio pill sits, so the touch targets no longer overlap.
+- Production adds gzip/brotli and HTTP/2 from GitHub Pages, so real-world numbers should be better than the local measurement.
+
 ## Known limits / next milestones
 - **hreflang:** languages switch client-side on one URL, so hreflang alternates would point to the same address. Real hreflang needs per-language URLs (`?lang=` or `/en/`). That's the next SEO step.
 - **Helium:** hand the search query and its results to Helium as context (explainable, linked answers) — milestone 4.
-- **Performance:** self-host fonts (Google Fonts is render-blocking) and measure LCP/INP/CLS with Lighthouse CI.

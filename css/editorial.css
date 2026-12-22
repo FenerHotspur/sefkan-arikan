@@ -319,3 +319,7 @@ textarea.field { min-height: 92px; resize: vertical; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+/* <picture> wrappers (responsive WebP) must not change image layout */
+picture { display: contents; }
+/* Links inside running lists must be recognisable without colour (WCAG 1.4.1) */
+#soc-ideas a, .clean-list a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
