@@ -1,6 +1,58 @@
 {
- "updated_at": "2026-12-23T15:38:58Z",
+ "updated_at": "2026-12-23T19:03:18Z",
  "items": [
+  {
+   "id": "c1b642f09203",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-23T18:00+01:00"
+  },
+  {
+   "id": "5155d07bcda5",
+   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-23T17:30+01:00"
+  },
+  {
+   "id": "7980afe341d9",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-23T17:02+01:00"
+  },
+  {
+   "id": "a91ec1c6b7f7",
+   "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-23T17:00+01:00"
+  },
   {
    "id": "43e6d1b0ccc3",
    "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
@@ -132,19 +184,6 @@
    "published": "2026-12-22T16:57+01:00"
   },
   {
-   "id": "dc5783197df4",
-   "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-22T15:00+01:00"
-  },
-  {
    "id": "8b283777543c",
    "title": "Grønt lys til at vokse i højden ved Østerport",
    "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
@@ -156,45 +195,6 @@
    "kind": "city_news",
    "stype": "journalism",
    "published": "2026-12-22T13:59+01:00"
-  },
-  {
-   "id": "e3ee12d57308",
-   "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-   "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-22T13:00+01:00"
-  },
-  {
-   "id": "bad74d8359e6",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-21T23:06+01:00"
-  },
-  {
-   "id": "ffc0746352c3",
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-21T22:27+01:00"
   },
   {
    "id": "13382261161f",
@@ -314,19 +314,6 @@
    "published": "2026-12-19T14:00+01:00"
   },
   {
-   "id": "adc970432cf1",
-   "title": "Elton John slår flere rekorder med 53 år gammelt julenummer",
-   "url": "https://www.dr.dk/nyheder/kultur/elton-john-slaar-flere-rekorder-med-53-aar-gammelt-julenummer",
-   "source": "dr-kultur",
-   "source_name": "DR Kultur",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-18T21:58+01:00"
-  },
-  {
    "id": "62f3be1cf131",
    "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
    "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
@@ -416,19 +403,6 @@
    "kind": "city_news",
    "stype": "journalism",
    "published": "2026-12-17T06:59+01:00"
-  },
-  {
-   "id": "7a76077e391f",
-   "title": "From waste to walls: Growing buildings out of seaweed",
-   "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-   "source": "mit",
-   "source_name": "MIT News",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-17T06:00+01:00"
   },
   {
    "id": "a4a475ecdeb2",
