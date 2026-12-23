@@ -1,14 +1,14 @@
 {
  "section": "news",
- "last_checked": "2026-12-22T19:23:59Z",
- "last_success": "2026-12-22T19:23:59Z",
- "last_change": "2026-12-22T19:23:59Z",
+ "last_checked": "2026-12-23T01:27:11Z",
+ "last_success": "2026-12-23T01:27:11Z",
+ "last_change": "2026-12-23T01:27:11Z",
  "counts": {
   "total": 46,
   "world": 30,
   "denmark": 16,
-  "new": 5,
-  "expired_removed": 7,
+  "new": 4,
+  "expired_removed": 4,
   "duplicates_merged": 0
  },
  "sources": {
@@ -17,77 +17,77 @@
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "cheerful": {
    "name": "Reasons to be Cheerful",
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "goodgoodgood": {
    "name": "Good Good Good",
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "mongabay": {
    "name": "Mongabay",
    "ok": true,
    "records": 1,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "nasa": {
    "name": "NASA",
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "mit": {
    "name": "MIT News",
    "ok": true,
    "records": 5,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "magasinetkbh": {
    "name": "Magasinet KBH",
    "ok": true,
    "records": 7,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "videnskab": {
    "name": "Videnskab.dk",
    "ok": true,
    "records": 1,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "stateofgreen": {
    "name": "State of Green",
    "ok": true,
    "records": 4,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "dr-viden": {
    "name": "DR Viden",
    "ok": true,
    "records": 2,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   },
   "dr-kultur": {
    "name": "DR Kultur",
    "ok": true,
    "records": 2,
    "error": null,
-   "last_ok": "2026-12-22T19:23:59Z"
+   "last_ok": "2026-12-23T01:27:11Z"
   }
  }
 }

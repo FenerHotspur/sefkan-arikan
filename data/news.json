@@ -1,6 +1,58 @@
 {
- "updated_at": "2026-12-22T19:23:59Z",
+ "updated_at": "2026-12-23T01:27:11Z",
  "items": [
+  {
+   "id": "b4cd195f2183",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-22T23:28+01:00"
+  },
+  {
+   "id": "32735b7ec05b",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-22T22:57+01:00"
+  },
+  {
+   "id": "8e794b3c946a",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-22T21:29+01:00"
+  },
+  {
+   "id": "45472c856a0c",
+   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-22T20:30+01:00"
+  },
   {
    "id": "e460b5541774",
    "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
@@ -93,19 +145,6 @@
    "published": "2026-12-21T22:27+01:00"
   },
   {
-   "id": "23ded68d04fc",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-21T22:05+01:00"
-  },
-  {
    "id": "13382261161f",
    "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
    "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
@@ -117,32 +156,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-21T21:32+01:00"
-  },
-  {
-   "id": "823db97135de",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-21T21:28+01:00"
-  },
-  {
-   "id": "aeb6f128bde2",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-21T20:56+01:00"
   },
   {
    "id": "36cd25cff6f8",
@@ -169,19 +182,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-21T17:40+01:00"
-  },
-  {
-   "id": "e9617e2a724b",
-   "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
-   "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-21T17:30+01:00"
   },
   {
    "id": "90d9bbaf8b53",

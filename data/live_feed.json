@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-22T23:30:52Z",
+ "updated_at": "2026-12-23T01:27:11Z",
  "items": [
   {
    "type": "news",
-   "id": "e460b5541774",
-   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-   "source_name": "Good News Network",
+   "id": "b4cd195f2183",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-22T17:30+01:00",
-   "stype": "curated"
+   "published": "2026-12-22T23:28+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -62,15 +62,15 @@
   },
   {
    "type": "news",
-   "id": "6d2aa140b855",
-   "title": "Space Out in the Large Magellanic Cloud",
-   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "id": "32735b7ec05b",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "source_name": "NASA",
    "lang": "en",
    "region": "world",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-22T16:57+01:00",
+   "published": "2026-12-22T22:57+01:00",
    "stype": "press_release"
   },
   {
@@ -123,15 +123,15 @@
   },
   {
    "type": "news",
-   "id": "dc5783197df4",
-   "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+   "id": "45472c856a0c",
+   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-22T15:00+01:00",
+   "published": "2026-12-22T20:30+01:00",
    "stype": "curated"
   },
   {
@@ -184,16 +184,16 @@
   },
   {
    "type": "news",
-   "id": "bad74d8359e6",
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "source_name": "NASA",
+   "id": "e460b5541774",
+   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T23:06+01:00",
-   "stype": "press_release"
+   "published": "2026-12-22T17:30+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
