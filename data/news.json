@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-23T01:27:11Z",
+ "updated_at": "2026-12-23T10:13:10Z",
  "items": [
+  {
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "source": "magasinetkbh",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "stype": "journalism",
+   "published": "2026-12-23T09:08+01:00"
+  },
+  {
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source": "cheerful",
+   "source_name": "Reasons to be Cheerful",
+   "lang": "en",
+   "region": "world",
+   "topic": "society",
+   "kind": "good_news",
+   "stype": "journalism",
+   "published": "2026-12-23T09:00+01:00"
+  },
   {
    "id": "b4cd195f2183",
    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -509,19 +535,6 @@
    "published": "2026-12-11T09:00+01:00"
   },
   {
-   "id": "cb678b549719",
-   "title": "Montana’s Speedy New Path to In-Demand Jobs",
-   "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
-   "source": "cheerful",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-10T16:53+01:00"
-  },
-  {
    "id": "eb24bcd61594",
    "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
    "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
@@ -546,19 +559,6 @@
    "kind": "city_news",
    "stype": "journalism",
    "published": "2026-12-08T07:12+01:00"
-  },
-  {
-   "id": "0273817c87c5",
-   "title": "16 københavnske gader får 'grøn bølge' for cyklerne",
-   "url": "https://www.magasinetkbh.dk/indhold/16-kobenhavnske-gader-gron-bolge-cykler",
-   "source": "magasinetkbh",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "stype": "journalism",
-   "published": "2026-12-07T08:49+01:00"
   },
   {
    "id": "a2723f259efb",

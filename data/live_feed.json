@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-23T01:27:11Z",
+ "updated_at": "2026-12-23T10:13:10Z",
  "items": [
   {
    "type": "news",
-   "id": "b4cd195f2183",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source_name": "NASA",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-22T23:28+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -33,15 +33,15 @@
   },
   {
    "type": "news",
-   "id": "8b283777543c",
-   "title": "Grønt lys til at vokse i højden ved Østerport",
-   "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-22T13:59+01:00",
+   "published": "2026-12-23T09:08+01:00",
    "stype": "journalism"
   },
   {
@@ -62,15 +62,15 @@
   },
   {
    "type": "news",
-   "id": "32735b7ec05b",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "id": "b4cd195f2183",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
    "source_name": "NASA",
    "lang": "en",
    "region": "world",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-22T22:57+01:00",
+   "published": "2026-12-22T23:28+01:00",
    "stype": "press_release"
   },
   {
@@ -93,6 +93,67 @@
   },
   {
    "type": "news",
+   "id": "8b283777543c",
+   "title": "Grønt lys til at vokse i højden ved Østerport",
+   "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-22T13:59+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-110d385edb26",
+   "title": "KreaLørdag",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-26T10:30+01:00",
+   "end": "2026-12-26T15:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "32735b7ec05b",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-22T22:57+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-2f10a2c0ca1d",
+   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
+   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-23T13:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
    "id": "90d9bbaf8b53",
    "title": "København vil mere end fordoble byens trækronedække",
    "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
@@ -106,14 +167,14 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-110d385edb26",
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -136,13 +197,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-2f10a2c0ca1d",
-   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "id": "vandrelaug-ba1a83e4071b",
+   "title": "Motionstur fra Lergravsparksen Metro St.",
+   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-23T13:00+01:00",
+   "start": "2026-12-24T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -167,14 +228,14 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -193,67 +254,6 @@
    "topic": "people",
    "kind": "good_news",
    "published": "2026-12-22T17:30+01:00",
-   "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "vandrelaug-ba1a83e4071b",
-   "title": "Motionstur fra Lergravsparksen Metro St.",
-   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-24T10:00+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "4d435120d5f9",
-   "title": "Nørrebro får alligevel grøn 'regnvejrsgade' ned mod Søerne",
-   "url": "https://www.magasinetkbh.dk/indhold/noerrebros-skrottede-regnvandsgader-genopstaar",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-20T14:26+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-21T21:32+01:00",
    "stype": "curated"
   },
   {
@@ -303,16 +303,16 @@
   },
   {
    "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-21T21:32+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -361,9 +361,9 @@
   },
   {
    "type": "news",
-   "id": "add57e10b954",
-   "title": "Study finds the brain knows when its sensory perceptions may be off",
-   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
    "source_name": "MIT News",
    "lang": "en",
    "region": "world",
@@ -419,16 +419,16 @@
   },
   {
    "type": "news",
-   "id": "231503f1f971",
-   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "add57e10b954",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "source_name": "MIT News",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-21T11:00+01:00",
+   "stype": "press_release"
   },
   {
    "type": "news",
@@ -445,16 +445,16 @@
   },
   {
    "type": "news",
-   "id": "5da291cb70d6",
-   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-   "source_name": "Good Good Good",
+   "id": "231503f1f971",
+   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-19T14:00+01:00",
-   "stype": "curated"
+   "published": "2026-12-21T09:00+01:00",
+   "stype": "journalism"
   }
  ]
 }
