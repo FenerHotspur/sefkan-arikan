@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:38:36Z",
+ "updated_at": "2026-12-23T20:10:04Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -25,63 +25,6 @@
    "id": "vandrelaug-2f10a2c0ca1d",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vild vævning og garnkunst for børn og unge",
-   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Kom til gratis, åbne væveværksteder i Tingbjerg, hvor børn, unge og familier kan udforske vævning med farver, genbrugsmaterialer og utraditionelle teknikker",
-   "venue": "Tingbjerg Bibliotek · Kulturhus",
-   "address": "Skolesiden 4, 2700",
-   "city": "Brønshøj",
-   "start": "2026-12-23T14:00+01:00",
-   "end": "2026-12-23T17:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "culture",
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-3a8389b60f7a",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Samtalecafé på dansk/Conversation café in Danish",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20",
-   "source": "roedovre-bibliotek",
-   "source_name": "Rødovre Bibliotek",
-   "summary": "For dig der vil øve det danske sprog",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "address": "Rødovrevej 405, 2610",
-   "city": "Rødovre",
-   "start": "2026-12-23T17:00+01:00",
-   "end": "2026-12-23T18:30+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-23T17:00+01:00",
-     "end": "2026-12-23T18:30+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
-    },
-    {
-     "start": "2026-12-30T17:00+01:00",
-     "end": "2026-12-30T18:30+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21"
-    }
-   ],
-   "id": "roedovre-bibliotek-31f79e4aa344",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-23"
   },
   {
    "title": "Motionstur fra Lergravsparksen Metro St.",
@@ -1089,6 +1032,28 @@
    "id": "drkoncerthuset-aa23d93edf97",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Samtalecafé på dansk/Conversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For dig der vil øve det danske sprog",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-30T17:00+01:00",
+   "end": "2026-12-30T18:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-31f79e4aa344",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "VEGA BACKSTAGE",
@@ -6996,7 +6961,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
