@@ -1,65 +1,7 @@
 {
- "updated_at": "2026-12-23T14:17:23Z",
+ "updated_at": "2026-12-23T15:38:36Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "IT-café",
-   "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-23",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Caféen er et åbent tilbud til alle, der har brug for hjælp til computer, tablet eller smartphone.",
-   "venue": "Christianshavns Bibliotek",
-   "address": "Dronningensgade 53, 1., 1420",
-   "city": "København K",
-   "start": "2026-12-23T13:00+01:00",
-   "end": "2026-12-23T16:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "service"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-23T13:00+01:00",
-     "end": "2026-12-23T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-23"
-    },
-    {
-     "start": "2026-12-30T13:00+01:00",
-     "end": "2026-12-30T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30"
-    },
-    {
-     "start": "2027-01-06T13:00+01:00",
-     "end": "2027-01-06T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-06"
-    },
-    {
-     "start": "2027-01-13T13:00+01:00",
-     "end": "2027-01-13T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-13"
-    },
-    {
-     "start": "2027-01-20T13:00+01:00",
-     "end": "2027-01-20T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-20"
-    },
-    {
-     "start": "2027-01-27T13:00+01:00",
-     "end": "2027-01-27T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-27"
-    },
-    {
-     "start": "2027-02-03T13:00+01:00",
-     "end": "2027-02-03T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-03"
-    }
-   ],
-   "id": "kk-bibliotek-06a250ea5a19",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
-  },
   {
    "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
    "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
@@ -1003,6 +945,59 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-14ef71b842d9",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "IT-café",
+   "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Caféen er et åbent tilbud til alle, der har brug for hjælp til computer, tablet eller smartphone.",
+   "venue": "Christianshavns Bibliotek",
+   "address": "Dronningensgade 53, 1., 1420",
+   "city": "København K",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-30T13:00+01:00",
+     "end": "2026-12-30T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30"
+    },
+    {
+     "start": "2027-01-06T13:00+01:00",
+     "end": "2027-01-06T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-06"
+    },
+    {
+     "start": "2027-01-13T13:00+01:00",
+     "end": "2027-01-13T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-13"
+    },
+    {
+     "start": "2027-01-20T13:00+01:00",
+     "end": "2027-01-20T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-20"
+    },
+    {
+     "start": "2027-01-27T13:00+01:00",
+     "end": "2027-01-27T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-27"
+    },
+    {
+     "start": "2027-02-03T13:00+01:00",
+     "end": "2027-02-03T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-03"
+    }
+   ],
+   "id": "kk-bibliotek-06a250ea5a19",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
   },
