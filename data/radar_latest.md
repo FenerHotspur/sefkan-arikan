@@ -1,14 +1,14 @@
-# SEFKAN DAILY RADAR — 2026-12-22
-Generated: 2026-12-22T10:54:15Z (UTC)
+# SEFKAN DAILY RADAR — 2026-12-23
+Generated: 2026-12-23T11:02:25Z (UTC)
 
 - Active verified records: 74
-- New discoveries: 33
-- Happening today: 11
-- Next 7 days: 20
-- Plan ahead: 31
+- New discoveries: 7
+- Happening today: 4
+- Next 7 days: 26
+- Plan ahead: 32
 
 ## Highlights
-- Jul i Ramasjang (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/jul-i-ramasjang/jul-i-ramasjang-en-musikalsk-julefortaelling-2/
+- Morgensang #497: Nu er det jul igen (Hovedbiblioteket) — https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23
 - Pil (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/
 - Den Tid På Året vol: 1 (Amager Bio) — https://ab-b.dk/k/den-tid-paa-aaret-vol-1/
 - Sort Sol - Ekstrakoncert (Store VEGA) — https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28
@@ -18,10 +18,6 @@ Generated: 2026-12-22T10:54:15Z (UTC)
 ## Plan Ahead
 - 2027-02-12: Inside Other Spaces — Women Pioneers of Installation Art — https://copenhagencontemporary.org/en
 - 2026-12-31: On Belonging and Becoming in Kalaallit Nunaat (Greenland) — https://copenhagencontemporary.org/en
-- 2026-12-30T10:30+01:00: Faster Cools Familiediskotek holder Nytårsfest — https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0
-- 2026-12-30T13:00+01:00: Syng nytåret ind — https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind
-- 2026-12-30T14:00+01:00: Kort & Godt fra Frederiksberg Metro St. (ved spisevognene) — https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene
-- 2026-12-30T15:00+01:00: Nytårsgalla 2026 — https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/
 - 2026-12-31: Nytårsløbet 2026 — https://sparta.dk/events/nytaarsloebet-2026/
 - 2026-12-31T10:00+01:00: Motionstur fra Farum St. — https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st
 - 2026-12-31T12:00+01:00: Årets sidste tur - Nordhavn - nyt og gammelt — https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt
@@ -29,7 +25,6 @@ Generated: 2026-12-22T10:54:15Z (UTC)
 - 2027-01-01T11:30+01:00: Årets Første tur - Køge Bugt Strandpark — https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark
 - 2027-01-02T10:00+01:00: Nytårsforsæt-skattejagt — https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt
 - 2027-01-02T13:00+01:00: Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle. — https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all
-- 2027-01-03T10:00+01:00: Vinter i Værkstedet — https://www.smk.dk/event/vinter-i-vaerkstedet/
 - 2027-01-03T10:55+01:00: Nytårstur til Charlottenlund — https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund
 - 2027-01-03T13:00+01:00: Collage & Krea for voksne — https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03
 - 2027-01-03T13:00+01:00: Familietur: Fyld kurven — https://www.smk.dk/event/familietur-fyld-kurven/
@@ -47,5 +42,11 @@ Generated: 2026-12-22T10:54:15Z (UTC)
 - 2027-01-05T10:00+01:00: Dansk snakkeklub — https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-05
 - 2027-01-05T10:00+01:00: Gå dig Glad fra Ordrup St. — https://www.dvl.dk/ture/ec447986-1d39-4227-9c86-ee306bcc3ebe/gaa-dig-glad-fra-ordrup-st
 - 2027-01-05T10:00+01:00: Legestuen — https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/legestuen/2027-01-05
+- 2027-01-05T10:00+01:00: Udstilling: Kaj er her! — https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her
+- 2027-01-05T10:00+01:00: Vores verden - sammen om nyhederne — https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/vores-verden-sammen-om-nyhederne/2027
+- 2027-01-05T11:00+01:00: Højtlæsning for voksne — https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-05
+- 2027-01-05T16:00+01:00: Repair Café — https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-05
+- 2027-01-05T17:00+01:00: Con altre ord. Italiensk-dansk snakkeklub — https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/con-altre-ord-italiensk-dansk-12
+- 2027-01-05T19:30+01:00: Original Schönbrunn Slottsfilharmonikere — https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/
 
 Notification delivery: No external channel connected yet. See docs/NOTIFICATION_SETUP.md.
