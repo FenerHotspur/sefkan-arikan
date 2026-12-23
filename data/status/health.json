@@ -1,30 +1,30 @@
 {
- "checked_at": "2026-12-23T12:28:32Z",
+ "checked_at": "2026-12-23T15:54:16Z",
  "sections": {
   "city": {
    "state": "updated",
-   "last_checked": "2026-12-23T06:29:44Z",
-   "last_success": "2026-12-23T06:29:44Z",
-   "last_change": "2026-12-22T23:30:52Z",
+   "last_checked": "2026-12-23T15:38:36Z",
+   "last_success": "2026-12-23T15:38:36Z",
+   "last_change": "2026-12-23T15:38:36Z",
    "failed_sources": [],
    "counts": {
-    "total": 586,
-    "new": 14,
-    "updated": 0,
+    "total": 613,
+    "new": 0,
+    "updated": 1,
     "expired_removed": 0,
     "duplicates_merged": 1,
     "broken_links_hidden": 0,
-    "upcoming": 586,
-    "today": 5
+    "upcoming": 613,
+    "today": 3
    },
    "problems": [],
    "missing_categories": []
   },
   "news": {
    "state": "updated",
-   "last_checked": "2026-12-23T10:13:10Z",
-   "last_success": "2026-12-23T10:13:10Z",
-   "last_change": "2026-12-23T10:13:10Z",
+   "last_checked": "2026-12-23T15:38:58Z",
+   "last_success": "2026-12-23T15:38:58Z",
+   "last_change": "2026-12-23T15:38:58Z",
    "failed_sources": [],
    "counts": {
     "total": 46,
@@ -38,9 +38,9 @@
   },
   "weather": {
    "state": "updated",
-   "last_checked": "2026-12-23T05:45:37Z",
-   "last_success": "2026-12-23T05:45:37Z",
-   "last_change": "2026-12-23T05:45:37Z",
+   "last_checked": "2026-12-23T13:32:00Z",
+   "last_success": "2026-12-23T13:32:00Z",
+   "last_change": "2026-12-23T13:32:00Z",
    "failed_sources": [],
    "counts": {
     "total": 72
@@ -48,43 +48,43 @@
    "problems": []
   },
   "social": {
-   "last_checked": "2026-12-23T06:29:44Z",
-   "last_success": "2026-12-23T06:29:44Z",
-   "last_change": "2026-12-22T23:30:52Z",
+   "last_checked": "2026-12-23T15:38:36Z",
+   "last_success": "2026-12-23T15:38:36Z",
+   "last_change": "2026-12-23T15:38:36Z",
    "failed_sources": [],
    "state": "updated",
    "problems": [],
    "counts": {
-    "upcoming": 205,
-    "new": 6
+    "upcoming": 218,
+    "new": 22
    },
    "newest_record": "2026-12-23"
   }
  },
  "website": {
   "city_events.json": {
-   "served": "2026-12-22T23:30:52Z",
-   "repository": "2026-12-22T23:30:52Z",
+   "served": "2026-12-23T15:38:36Z",
+   "repository": "2026-12-23T15:38:36Z",
    "ok": true
   },
   "news.json": {
-   "served": "2026-12-23T10:13:10Z",
-   "repository": "2026-12-23T10:13:10Z",
+   "served": "2026-12-23T15:38:58Z",
+   "repository": "2026-12-23T15:38:58Z",
    "ok": true
   },
   "weather.json": {
-   "served": "2026-12-23T05:45:37Z",
-   "repository": "2026-12-23T05:45:37Z",
+   "served": "2026-12-23T13:32:00Z",
+   "repository": "2026-12-23T13:32:00Z",
    "ok": true
   },
   "live_feed.json": {
-   "served": "2026-12-23T10:13:10Z",
-   "repository": "2026-12-23T10:13:10Z",
+   "served": "2026-12-23T15:38:58Z",
+   "repository": "2026-12-23T15:38:58Z",
    "ok": true
   }
  },
  "links": {
-  "last_checked": "2026-12-23T12:28:28Z",
+  "last_checked": "2026-12-23T15:54:12Z",
   "checked": 158,
   "ok": 150,
   "broken": 0
