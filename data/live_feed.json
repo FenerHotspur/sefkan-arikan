@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:13:10Z",
+ "updated_at": "2026-12-23T14:17:24Z",
  "items": [
   {
    "type": "news",
@@ -16,18 +16,19 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-491c697e60bd",
-   "title": "Morgensang #497: Nu er det jul igen",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
+   "id": "kk-bibliotek-3a8389b60f7a",
+   "title": "Vild vævning og garnkunst for børn og unge",
+   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
    "source_name": "Københavns Biblioteker",
-   "venue": "Hovedbiblioteket",
-   "city": "København K",
-   "start": "2026-12-23T08:30+01:00",
-   "end": "2026-12-23T09:00+01:00",
+   "venue": "Tingbjerg Bibliotek · Kulturhus",
+   "city": "Brønshøj",
+   "start": "2026-12-23T14:00+01:00",
+   "end": "2026-12-23T17:00+01:00",
    "free": null,
    "topics": [
-    "community",
-    "music"
+    "culture",
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -75,19 +76,19 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-3a8389b60f7a",
-   "title": "Vild vævning og garnkunst for børn og unge",
-   "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Tingbjerg Bibliotek · Kulturhus",
-   "city": "Brønshøj",
-   "start": "2026-12-23T14:00+01:00",
-   "end": "2026-12-23T17:00+01:00",
+   "id": "vandrelaug-2f10a2c0ca1d",
+   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
+   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-23T13:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "culture",
-    "family",
-    "workshop"
+    "community",
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -136,13 +137,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-2f10a2c0ca1d",
-   "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-   "url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km",
+   "id": "vandrelaug-ba1a83e4071b",
+   "title": "Motionstur fra Lergravsparksen Metro St.",
+   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-23T13:00+01:00",
+   "start": "2026-12-24T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -197,18 +198,17 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-ba1a83e4071b",
-   "title": "Motionstur fra Lergravsparksen Metro St.",
-   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-24T10:00+01:00",
-   "end": null,
+   "id": "kk-bibliotek-aebc442e3069",
+   "title": "Skak for børn på BIBLIOTEKET",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13",
+   "source_name": "Københavns Biblioteker",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "city": "København NV",
+   "start": "2026-12-24T16:00+01:00",
+   "end": "2026-12-24T17:30+01:00",
    "free": null,
    "topics": [
-    "community",
-    "outdoor",
+    "family",
     "sports"
    ],
    "lang": "da"
@@ -258,14 +258,14 @@
   },
   {
    "type": "event",
-   "id": "gladsaxe-bibliotek-49b8a1fd8196",
-   "title": "Pakkespil på Værebro bibliotek",
-   "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
-   "source_name": "Gladsaxe Bibliotekerne",
-   "venue": "Værebro Bibliotek",
-   "city": "Bagsværd",
-   "start": "2026-12-23T14:00+01:00",
-   "end": "2026-12-23T15:00+01:00",
+   "id": "roedovre-bibliotek-31f79e4aa344",
+   "title": "Samtalecafé på dansk/Conversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-23T17:00+01:00",
+   "end": "2026-12-23T18:30+01:00",
    "free": null,
    "topics": [
     "community"

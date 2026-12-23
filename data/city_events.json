@@ -1,30 +1,7 @@
 {
- "updated_at": "2026-12-22T23:30:52Z",
+ "updated_at": "2026-12-23T14:17:23Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "Morgensang #497: Nu er det jul igen",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Start din dag ud med morgensang på Hovedbibliotekets 4. sal.",
-   "venue": "Hovedbiblioteket",
-   "address": "Krystalgade 15, 1172",
-   "city": "København K",
-   "start": "2026-12-23T08:30+01:00",
-   "end": "2026-12-23T09:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "music"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-491c697e60bd",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-22"
-  },
   {
    "title": "IT-café",
    "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-23",
@@ -108,28 +85,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Pakkespil på Værebro bibliotek",
-   "url": "https://gladbib.dk/vaerebro-bibliotek/arrangementer/pakkespil-pa-vaerebro-bibliotek",
-   "source": "gladsaxe-bibliotek",
-   "source_name": "Gladsaxe Bibliotekerne",
-   "summary": "Vi slutter året af med en hyggelig pakkeleg på biblioteket",
-   "venue": "Værebro Bibliotek",
-   "address": "Værebrovej 72, 2880",
-   "city": "Bagsværd",
-   "start": "2026-12-23T14:00+01:00",
-   "end": "2026-12-23T15:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "gladsaxe-bibliotek-49b8a1fd8196",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
-  },
-  {
    "title": "Vild vævning og garnkunst for børn og unge",
    "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3",
    "source": "kk-bibliotek",
@@ -152,6 +107,39 @@
    "id": "kk-bibliotek-3a8389b60f7a",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Samtalecafé på dansk/Conversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For dig der vil øve det danske sprog",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2026-12-23T17:00+01:00",
+   "end": "2026-12-23T18:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-23T17:00+01:00",
+     "end": "2026-12-23T18:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
+    },
+    {
+     "start": "2026-12-30T17:00+01:00",
+     "end": "2026-12-30T18:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21"
+    }
+   ],
+   "id": "roedovre-bibliotek-31f79e4aa344",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Motionstur fra Lergravsparksen Metro St.",
@@ -711,7 +699,38 @@
     "workshop"
    ],
    "status": "scheduled",
-   "dates": null,
+   "dates": [
+    {
+     "start": "2026-12-29T10:00+01:00",
+     "end": "2026-12-29T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29"
+    },
+    {
+     "start": "2027-01-05T10:00+01:00",
+     "end": "2027-01-05T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/strikkecafe/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T10:00+01:00",
+     "end": "2027-01-12T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/strikkecafe/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T10:00+01:00",
+     "end": "2027-01-19T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/strikkecafe/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T10:00+01:00",
+     "end": "2027-01-26T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/strikkecafe/2027-01-26"
+    },
+    {
+     "start": "2027-02-02T10:00+01:00",
+     "end": "2027-02-02T12:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/strikkecafe/2027-02-02"
+    }
+   ],
    "id": "roedovre-bibliotek-981fb01a78c4",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
@@ -1272,6 +1291,40 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Repair Café",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Næsten alt kan fikses!",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-02T10:30+01:00",
+   "end": "2027-01-02T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-02T10:30+01:00",
+     "end": "2027-01-02T13:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02"
+    },
+    {
+     "start": "2027-02-06T10:30+01:00",
+     "end": "2027-02-06T13:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-02-06"
+    }
+   ],
+   "id": "roedovre-bibliotek-5800b6c2bca0",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
    "url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all",
    "source": "vandrelaug",
@@ -1372,7 +1425,7 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "Familietur: Fyld kurven",
+   "title": "Fyld kurven",
    "url": "https://www.smk.dk/event/familietur-fyld-kurven/",
    "source": "smk",
    "source_name": "SMK – Statens Museum for Kunst",
@@ -1426,9 +1479,9 @@
      "url": "https://www.smk.dk/event/familietur-fyld-kurven/"
     }
    ],
-   "id": "smk-bbba772130f0",
+   "id": "smk-5200b755863b",
    "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Fars Legestue",
@@ -2655,6 +2708,54 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Fars Legestue",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For 0-3 årige og deres fædre",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-06T11:30+01:00",
+   "end": "2027-01-06T13:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T11:30+01:00",
+     "end": "2027-01-06T13:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06"
+    },
+    {
+     "start": "2027-01-13T11:30+01:00",
+     "end": "2027-01-13T13:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-13"
+    },
+    {
+     "start": "2027-01-20T11:30+01:00",
+     "end": "2027-01-20T13:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-20"
+    },
+    {
+     "start": "2027-01-27T11:30+01:00",
+     "end": "2027-01-27T13:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-27"
+    },
+    {
+     "start": "2027-02-03T11:30+01:00",
+     "end": "2027-02-03T13:30+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-02-03"
+    }
+   ],
+   "id": "roedovre-bibliotek-b738d8d0fa48",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Bogklub",
    "url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/born-og-unge/bogklub/2027-01-06",
    "source": "kk-bibliotek",
@@ -2766,6 +2867,45 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Nørklecafé",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/norklecafe/2027-01-06",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Første og tredje onsdag i hver måned",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-06T16:00+01:00",
+   "end": "2027-01-06T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T16:00+01:00",
+     "end": "2027-01-06T18:00+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/norklecafe/2027-01-06"
+    },
+    {
+     "start": "2027-01-20T16:00+01:00",
+     "end": "2027-01-20T18:00+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/norklecafe/2027-01-20"
+    },
+    {
+     "start": "2027-02-03T16:00+01:00",
+     "end": "2027-02-03T18:00+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/norklecafe/2027-02-03"
+    }
+   ],
+   "id": "roedovre-bibliotek-765e14acf09a",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Workshop: Mandalas",
    "url": "https://bibliotek.kk.dk/obro-jagtvej-bibliotek/arrangementer/vaerksteder-og-workshops/workshop-mandalas",
    "source": "kk-bibliotek",
@@ -2842,6 +2982,54 @@
    "id": "gladsaxe-bibliotek-3595159d423b",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Samtalecafé på dansk/ Concversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk/concversation",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For dig der vil øve det danske sprog",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-06T17:00+01:00",
+   "end": "2027-01-06T19:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T17:00+01:00",
+     "end": "2027-01-06T19:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk/concversation"
+    },
+    {
+     "start": "2027-01-13T17:00+01:00",
+     "end": "2027-01-13T19:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-0"
+    },
+    {
+     "start": "2027-01-20T17:00+01:00",
+     "end": "2027-01-20T19:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-1"
+    },
+    {
+     "start": "2027-01-27T17:00+01:00",
+     "end": "2027-01-27T19:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-2"
+    },
+    {
+     "start": "2027-02-03T17:00+01:00",
+     "end": "2027-02-03T19:00+01:00",
+     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-3"
+    }
+   ],
+   "id": "roedovre-bibliotek-385df760e043",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Bibliografen Scenekunst: The Audience - National Theatre Live",
@@ -3057,6 +3245,30 @@
    "id": "hvidovre-bibliotek-fff26dd0446e",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Motionstur fra Ballerup St",
+   "url": "https://www.dvl.dk/ture/b4da6dcc-e944-4b88-acdd-9b0023fe5fe8/motionstur-fra-ballerup-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Motionstur fra Ballerup St.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-07T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-e1d31ab0c30f",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Strik & Lyt",
@@ -5202,6 +5414,63 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motionstur fra Rødovre St.",
+   "url": "https://www.dvl.dk/ture/055f4970-2d41-4270-8717-2e2941add4ee/motionstur-fra-roedovre-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Motionstur fra Rødovre St.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-14T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-14T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/055f4970-2d41-4270-8717-2e2941add4ee/motionstur-fra-roedovre-st"
+    },
+    {
+     "start": "2027-02-18T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/5c59e7b7-44ee-4d7f-b282-43d05e4ebc22/motionstur-fra-roedovre-st"
+    }
+   ],
+   "id": "vandrelaug-6e913aa9f6ed",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vi læser krimier sammen",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-voksne/vi-laeser-krimier-sammen",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Er du vild med krimier eller bare nysgerrig på genren?",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-14T10:00+01:00",
+   "end": "2027-01-14T11:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-f0d041e7da9a",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Magic: The Gathering",
    "url": "https://genbib.dk/gentofte-hovedbibliotek/arrangementer/faste-aktiviteter/magic-gathering-17",
    "source": "gentofte-bibliotek",
@@ -5269,6 +5538,39 @@
    "id": "lyngby-bibliotek-6a20c5f936bb",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Advokatvagt",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/advokatvagt/2027-01-14",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Advokatvagten giver dig råd og vejledning i dagligdagens juridiske spørgsmål",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-14T16:30+01:00",
+   "end": "2027-01-14T17:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-14T16:30+01:00",
+     "end": "2027-01-14T17:30+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/advokatvagt/2027-01-14"
+    },
+    {
+     "start": "2027-01-28T16:30+01:00",
+     "end": "2027-01-28T17:30+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/advokatvagt/2027-01-28"
+    }
+   ],
+   "id": "roedovre-bibliotek-29ada8533eb3",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Dagbogsværksted",
@@ -5462,6 +5764,29 @@
    "id": "vega-6b51cdcf7e31",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vi læser klimalitteratur sammen",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-voksne/vi-laeser-klimalitteratur-sammen",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Vil du være med i en selvkørende læsekreds, hvor vi diskuterer litteratur, der forholder sig til klima og natur?",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-14T20:00+01:00",
+   "end": "2027-01-14T21:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-2bdd26d69842",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Skrivegruppe med Center for kunst og Mental sundhed",
@@ -5663,6 +5988,53 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Lørdagsrytmik 1-2 år",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-1-2-ar/2027-01-16",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 1-2 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik…",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2027-01-16T09:30+01:00",
+   "end": "2027-01-16T10:30+01:00",
+   "price": {
+    "min": 60.0,
+    "max": 60.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-16T09:30+01:00",
+     "end": "2027-01-16T10:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-1-2-ar/2027-01-16"
+    },
+    {
+     "start": "2027-01-23T09:30+01:00",
+     "end": "2027-01-23T10:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-1-2-ar/2027-01-23"
+    },
+    {
+     "start": "2027-01-30T09:30+01:00",
+     "end": "2027-01-30T10:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-1-2-ar/2027-01-30"
+    },
+    {
+     "start": "2027-02-06T09:30+01:00",
+     "end": "2027-02-06T10:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-1-2-ar/2027-02-06"
+    }
+   ],
+   "id": "kk-bibliotek-f8f931aac74e",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Italiensk salon",
    "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/italiensk-salon-12",
    "source": "gentofte-bibliotek",
@@ -5694,6 +6066,53 @@
    "id": "gentofte-bibliotek-76cd51612875",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lørdagsrytmik 2-4 år",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-16",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Syng, dans og leg jer gennem en hyggelig lørdag med rytmik for børn på 2-4 år og deres voksne. I selskab med rytmikpædagog Daggrós får I en sanselig stund med musik…",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2027-01-16T10:30+01:00",
+   "end": "2027-01-16T11:30+01:00",
+   "price": {
+    "min": 60.0,
+    "max": 60.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-16T10:30+01:00",
+     "end": "2027-01-16T11:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-16"
+    },
+    {
+     "start": "2027-01-23T10:30+01:00",
+     "end": "2027-01-23T11:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-23"
+    },
+    {
+     "start": "2027-01-30T10:30+01:00",
+     "end": "2027-01-30T11:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-01-30"
+    },
+    {
+     "start": "2027-02-06T10:30+01:00",
+     "end": "2027-02-06T11:30+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lordagsrytmik-2-4-ar/2027-02-06"
+    }
+   ],
+   "id": "kk-bibliotek-6777e0fcc41d",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Ord der rejser",
@@ -5828,6 +6247,28 @@
    "id": "gentofte-bibliotek-0ad3f9e98735",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Tyrkisk Læseklub",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/tyrkisk-laeseklub",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Har du lyst til at læse bøger på tyrkisk og snakke om dem med andre?",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-16T12:00+01:00",
+   "end": "2027-01-16T13:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-dde495c1f73a",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Sebastian & Lis – Tiderne Skifter",
@@ -5975,6 +6416,63 @@
    "id": "drkoncerthuset-5c0655f2284d",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogsalg",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/bogsalg/2027-01-18",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Kom og gør et kup!",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-18",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-1cd413d6a1ff",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Motionstur fra Hareskov St.",
+   "url": "https://www.dvl.dk/ture/79b580b9-e9a6-4712-b0e2-bb80594c2339/motionstur-fra-hareskov-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Motionstur fra Hareskov St.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-18T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-18T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/79b580b9-e9a6-4712-b0e2-bb80594c2339/motionstur-fra-hareskov-st"
+    },
+    {
+     "start": "2027-01-21T10:00+01:00",
+     "end": null,
+     "url": "https://www.dvl.dk/ture/158f3e09-dc50-43f3-a219-723d08f40f60/motionstur-fra-hareskov-st"
+    }
+   ],
+   "id": "vandrelaug-03f185a51ba8",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Magisk Mandag",
@@ -6156,6 +6654,32 @@
    "id": "kk-bibliotek-8828a1ae12ed",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Ink - Forpremiere og foredrag med Poul Madsen",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/ink-forpremiere-og-foredrag-med-poul-madsen",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Vi går ind bag tabloidpressen med forpremiere på filmen \"Ink\" - om den britiske avis The Sun. Inden filmen vil der være et foredrag med journalist og tidligere…",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2027-01-19T19:30+01:00",
+   "end": "2027-01-19T22:15+01:00",
+   "price": {
+    "min": 150.0,
+    "max": 150.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-1d1ea69cd389",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Dagdriverbanden: Øresundskysten fra Taarbæk til Strandmøllen",
@@ -6477,7 +7001,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
@@ -6791,6 +7315,28 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Fastelavn Byttebiks",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/fastelavn-byttebiks",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Vi varmer op til fastelavn ved at lave en byttebiks for fastelavnskostumer for børn.",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-22",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-ecd32258f4d8",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Gå grønt gennem København - fra Frederiksberg Metro St. til Åmarken St. - gratis for alle.",
    "url": "https://www.dvl.dk/ture/da45343d-b506-462a-825f-0555237f2a8c/gaa-groent-gennem-koebenhavn-fra-frederiksberg-metro-st-til-aamarken-st-gratis-f",
    "source": "vandrelaug",
@@ -6958,6 +7504,28 @@
    "id": "kk-bibliotek-4023251f3757",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Åben legestue for de mindste",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born/aben-legestue-de-mindste/2027-01-23",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "For 0-2 årige og deres voksne",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-23T10:00+01:00",
+   "end": "2027-01-23T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-96bb55948394",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Lørdagsrytmik 3-6 år",
@@ -7870,6 +8438,33 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Fællessang",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/faellessang/2027-01-27",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Kom og syng med, når vi fylder salen på Rødovre Bibliotek med toner fra den danske sangskat.",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-27T11:00+01:00",
+   "end": "2027-01-27T12:00+01:00",
+   "price": {
+    "min": 50.0,
+    "max": 50.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-71891edda629",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Korte ture - Forum - Frederiksberg",
    "url": "https://www.dvl.dk/ture/99bca41d-49e5-4664-8ee0-8415b49e2205/korte-ture-forum-frederiksberg",
    "source": "vandrelaug",
@@ -8204,6 +8799,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Motionstur fra Hvidovre St.",
+   "url": "https://www.dvl.dk/ture/b7f301d5-65e3-4c9f-b45a-9b5c0e3f45cf/motionstur-fra-hvidovre-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Motionstur · 10 km · Motionstur fra Hvidovre St.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-28T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-9071d0ef15a7",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Bogmærket",
    "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/bogmaerket/2027-01-28",
    "source": "lyngby-bibliotek",
@@ -8228,6 +8847,39 @@
    "id": "lyngby-bibliotek-577c1c4c6305",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Meld jer som læsefamilie",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-born-og-voksne/meld-jer-som-laesefamilie/2027-01-28",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Er I nysgerrige på, hvordan I kan styrke jeres læsevaner derhjemme?",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-28T16:30+01:00",
+   "end": "2027-01-28T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-28T16:30+01:00",
+     "end": "2027-01-28T18:00+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-born-og-voksne/meld-jer-som-laesefamilie/2027-01-28"
+    },
+    {
+     "start": "2027-02-04T16:30+01:00",
+     "end": "2027-02-04T18:00+01:00",
+     "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-born-og-voksne/meld-jer-som-laesefamilie/2027-02-04"
+    }
+   ],
+   "id": "roedovre-bibliotek-5d5f041dde56",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Majse Aymo-Boot og Lilian Munk Rösing - Det vidunderlige og det nære",
@@ -8697,6 +9349,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Violinas vilde fortælling",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-born/violinas-vilde-fortaelling",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Violinkoncert for børn 5 -10 år og deres voksne",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-01-30T10:30+01:00",
+   "end": "2027-01-30T11:15+01:00",
+   "price": {
+    "min": 50.0,
+    "max": 50.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-3d19eb5bd55e",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Familieworkshop: Fastelavnsmasker!",
    "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-born/familieworkshop-fastelavnsmasker",
    "source": "frb-bibliotek",
@@ -8812,8 +9490,8 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "DVL Nordsjælland indkaldelse til generalforsamling TILMELDING NØDVENDIG senest 15.1.2027",
-   "url": "https://www.dvl.dk/ture/6a7a97df-e815-4a36-b14a-0228e36c7bcf/dvl-nordsjaelland-indkaldelse-til-generalforsamling-tilmelding-noedvendig-senest",
+   "title": "Generalforsamling DVL Nordsjælland TILMELDING NØDVENDIG senest 15.1.2027",
+   "url": "https://www.dvl.dk/ture/6a7a97df-e815-4a36-b14a-0228e36c7bcf/generalforsamling-dvl-nordsjaelland-tilmelding-noedvendig-senest-15-1-2027",
    "source": "vandrelaug",
    "source_name": "Dansk Vandrelaug",
    "summary": "Generalforsamling · 0.5 km · Generalforsamling 2027 med spisning og mulighed for vandreture inden. Tilmelding til Monica Ferringlund:ferringlund@gmail.com eller sms: 28…",
@@ -8831,9 +9509,9 @@
    ],
    "status": "scheduled",
    "dates": null,
-   "id": "vandrelaug-2da65f94e7a1",
+   "id": "vandrelaug-1a8054db2d8b",
    "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Hvad venter kineserne i Gedens år?",
@@ -9061,6 +9739,32 @@
    "first_seen": "2026-12-22"
   },
   {
+   "title": "Forpremiere + et glas vin: Kvinde Ukendt",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/forpremiere-et-glas-vin-kvinde-ukendt",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "Prisvindende dansk storfilm – før tid! Bibliografen har forpremiere på Venedig-vinderen KVINDE UKENDT. Billetten er inklusiv et glas vin.",
+   "venue": "Bibliografen Bagsværd",
+   "address": "Bagsværd Hovedgade 116, 2880",
+   "city": "Bagsværd",
+   "start": "2027-01-31T19:30+01:00",
+   "end": "2027-01-31T21:30+01:00",
+   "price": {
+    "min": 120.0,
+    "max": 120.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-5971c2066400",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Motionstur fra Østerport St.",
    "url": "https://www.dvl.dk/ture/6121695e-2b6f-47b8-be65-9ec9ed4f3ff2/motionstur-fra-oesterport-st",
    "source": "vandrelaug",
@@ -9094,6 +9798,29 @@
    "id": "vandrelaug-4f860bbb940b",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kreaklub: Evighedsblomster af piberensere",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/kreaklub-evighedsblomster-af",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Til sæsonens første Kreaklub tyvstarter vi på foråret sammen!",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-01T11:00+01:00",
+   "end": "2027-02-01T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-601216579dfa",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "IT-café på Hovedbiblioteket",
@@ -9222,6 +9949,32 @@
    "id": "kk-bibliotek-d597391d7843",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Foredrag med Matilde Kimer",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/foredrag-med-matilde-kimer",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Ikke uden kamp",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-01T19:00+01:00",
+   "end": "2027-02-01T21:00+01:00",
+   "price": {
+    "min": 50.0,
+    "max": 50.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-9c9c1cabc4fa",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Gå dig Glad fra Trianglen Metro St.",
@@ -9412,6 +10165,32 @@
    "id": "kk-bibliotek-4c633fad5f0c",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "One Piece-skattejagt",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-born/one-piece-skattejagt",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Er du vild med manga, pirater og One Piece-universet?",
+   "venue": "Rødovre Bibliotek",
+   "address": "Rødovre Parkvej 140, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-02T16:00+01:00",
+   "end": "2027-02-02T17:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 25.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-431868a1c058",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Forfatterspirerne skrivehold på Bibliotekshuset 11-15 år",
@@ -9646,6 +10425,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Oplæsning i pandekagehytten",
+   "url": "https://www.rdb.dk/tremilen/arrangementer/oplevelser-voksne/oplaesning-i-pandekagehytten",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Hjørnet mellem Agerkær og Nørrekær (mellem Café Biblioteket og Vestbad)",
+   "venue": "Tremilen",
+   "address": "Nørrekær 8, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-03T11:00+01:00",
+   "end": "2027-02-03T12:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-39bd4ee170a2",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "Guidet fælleslæsning & højtlæsning",
    "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/litteratur-og-lyrik/guidet-faelleslaesning-hojtlaesning-0",
    "source": "kk-bibliotek",
@@ -9862,6 +10667,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "The Mary Wallopers",
+   "url": "https://vega.dk/event/the-mary-wallopers-2027-02-03",
+   "source": "vega",
+   "source_name": "VEGA",
+   "summary": "Rock",
+   "venue": "Store VEGA",
+   "address": "Enghavevej 40, 1674",
+   "city": "København V",
+   "start": "2027-02-03T20:00+01:00",
+   "end": null,
+   "price": {
+    "min": 340.0,
+    "max": 340.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vega-94dcbf6e13fb",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "title": "DA GOOGIE + CARA TIVEY",
    "url": "https://loppen.dk/kalender/da-googie-cara-tivey",
    "source": "loppen",
@@ -9938,6 +10769,32 @@
    "id": "kk-bibliotek-a4e9b75afd1b",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Ulvetime: Vend det hele om!",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born/ulvetime-vend-det-hele-om",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Kender du det at blive rigtig vred?",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-04T17:00+01:00",
+   "end": "2027-02-04T18:30+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 50.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-ab829f23172f",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Forlagsaften på Gentofte Hovedbibliotek",
@@ -11387,30 +12244,6 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-bac2cea739bc",
-   "last_verified": "2026-12-23",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Motionstur fra Rødovre St.",
-   "url": "https://www.dvl.dk/ture/5c59e7b7-44ee-4d7f-b282-43d05e4ebc22/motionstur-fra-roedovre-st",
-   "source": "vandrelaug",
-   "source_name": "Dansk Vandrelaug",
-   "summary": "Motionstur · 10 km",
-   "venue": "Dansk Vandrelaug København",
-   "address": "",
-   "city": "Storkøbenhavn",
-   "start": "2027-02-18T10:00+01:00",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "vandrelaug-6e913aa9f6ed",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
   },
@@ -13547,6 +14380,28 @@
    "id": "drkoncerthuset-1f236def5722",
    "last_verified": "2026-12-23",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Kors, kaos og comeback",
+   "url": "https://www.smk.dk/event/kors-kaos-og-comeback/",
+   "source": "smk",
+   "source_name": "SMK – Statens Museum for Kunst",
+   "summary": "Et påskedrama med Jesus som main character",
+   "venue": "SMK",
+   "address": "Sølvgade 48-50, 1307",
+   "city": "København K",
+   "start": "2027-03-25T13:00+01:00",
+   "end": "2027-03-25T14:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "smk-7c0447714f84",
+   "last_verified": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "title": "Brandi Carlile",
