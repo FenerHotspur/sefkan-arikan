@@ -1,16 +1,18 @@
 {
- "last_checked": "2026-12-23T15:54:12Z",
+ "last_checked": "2026-12-23T21:59:33Z",
  "checked": 158,
- "ok": 150,
+ "ok": 148,
  "restricted": [
   "https://bib.kk.dk/",
   "https://bua.io/",
   "https://louisiana.dk/",
+  "https://malmo.se/stadsbiblioteket",
   "https://www.frivilligjob.dk/",
   "https://www.helmet.fi/",
   "https://www.hsl.fi/",
   "https://www.kredslob.dk/",
-  "https://www.repaircafe.org/en/"
+  "https://www.repaircafe.org/en/",
+  "https://www.volontarbyran.org/"
  ],
  "broken_curated": [],
  "broken_events": []
