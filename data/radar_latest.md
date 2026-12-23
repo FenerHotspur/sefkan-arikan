@@ -1,17 +1,17 @@
 # SEFKAN DAILY RADAR — 2026-12-23
-Generated: 2026-12-23T11:02:25Z (UTC)
+Generated: 2026-12-23T15:54:41Z (UTC)
 
 - Active verified records: 74
-- New discoveries: 7
-- Happening today: 4
+- New discoveries: 3
+- Happening today: 3
 - Next 7 days: 26
-- Plan ahead: 32
+- Plan ahead: 33
 
 ## Highlights
-- Morgensang #497: Nu er det jul igen (Hovedbiblioteket) — https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23
 - Pil (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/
 - Den Tid På Året vol: 1 (Amager Bio) — https://ab-b.dk/k/den-tid-paa-aaret-vol-1/
 - Sort Sol - Ekstrakoncert (Store VEGA) — https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28
+- Outlandish (Store VEGA) — https://vega.dk/event/outlandish-2026-12-29
 - VisitCopenhagen — Official Event Calendar (Copenhagen) — https://www.visitcopenhagen.com/
 - Louisiana Museum of Modern Art — Udstillinger & Video Art (Humlebæk / Greater Copenhagen) — https://louisiana.dk/
 
@@ -24,10 +24,11 @@ Generated: 2026-12-23T11:02:25Z (UTC)
 - 2026-12-31T18:00+01:00: Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?' — https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op
 - 2027-01-01T11:30+01:00: Årets Første tur - Køge Bugt Strandpark — https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark
 - 2027-01-02T10:00+01:00: Nytårsforsæt-skattejagt — https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt
+- 2027-01-02T10:30+01:00: Repair Café — https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02
 - 2027-01-02T13:00+01:00: Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle. — https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all
 - 2027-01-03T10:55+01:00: Nytårstur til Charlottenlund — https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund
 - 2027-01-03T13:00+01:00: Collage & Krea for voksne — https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03
-- 2027-01-03T13:00+01:00: Familietur: Fyld kurven — https://www.smk.dk/event/familietur-fyld-kurven/
+- 2027-01-03T13:00+01:00: Fyld kurven — https://www.smk.dk/event/familietur-fyld-kurven/
 - 2027-01-04T10:00+01:00: Fars Legestue — https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/fars-legestue/2027-01-04
 - 2027-01-04T10:00+01:00: Motionstur fra Ballerup St. — https://www.dvl.dk/ture/6a1526d5-eee0-5132-aac4-01e6f1b64ca6/motionstur-fra-ballerup-st
 - 2027-01-04T13:00+01:00: Fælleslæsning — https://bibliotek.kk.dk/valby-bibliotek/arrangementer/litteratur-og-lyrik/faelleslaesning/2027-01-04

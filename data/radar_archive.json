@@ -2,14 +2,14 @@
   "reports": [
     {
       "date": "2026-12-23",
-      "generated_at": "2026-12-23T11:02:25Z",
+      "generated_at": "2026-12-23T15:54:41Z",
       "counts": {
         "total_active": 74,
-        "new_discoveries": 7,
-        "previously_known": 67,
-        "happening_today": 4,
+        "new_discoveries": 3,
+        "previously_known": 71,
+        "happening_today": 3,
         "next_7_days": 26,
-        "plan_ahead": 32,
+        "plan_ahead": 33,
         "evergreen_directories": 12,
         "kung_fu_entries": 11
       },
@@ -28,10 +28,9 @@
         "cult-loppen-christiania",
         "cult-cc-refshaleoen",
         "cult-cc-greenland-2026",
-        "kk-bibliotek-491c697e60bd",
         "vandrelaug-2f10a2c0ca1d",
-        "gladsaxe-bibliotek-49b8a1fd8196",
         "kk-bibliotek-3a8389b60f7a",
+        "roedovre-bibliotek-31f79e4aa344",
         "vandrelaug-ba1a83e4071b",
         "kk-bibliotek-aebc442e3069",
         "vandrelaug-20fd15fa1659",
@@ -64,10 +63,11 @@
         "gladsaxe-bibliotek-4a0fe4ef003b",
         "vandrelaug-d29634625aaa",
         "kk-bibliotek-f3ad7f11c659",
+        "roedovre-bibliotek-5800b6c2bca0",
         "vandrelaug-5540393abeff",
         "vandrelaug-f01754fcb97d",
         "kk-bibliotek-a1b8df37c034",
-        "smk-bbba772130f0",
+        "smk-5200b755863b",
         "hvidovre-bibliotek-b7dbf36e6b51",
         "vandrelaug-9f5de4d4e970",
         "kk-bibliotek-e07b85362c51",
@@ -90,15 +90,6 @@
         "drkoncerthuset-e28e788bf60c"
       ],
       "highlights": [
-        {
-          "id": "kk-bibliotek-491c697e60bd",
-          "title": "Morgensang #497: Nu er det jul igen",
-          "category": "dating",
-          "area": "Hovedbiblioteket",
-          "date": "2026-12-23T08:30+01:00",
-          "price": null,
-          "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-23"
-        },
         {
           "id": "drkoncerthuset-2b4349bdaf7c",
           "title": "Pil",
@@ -125,6 +116,15 @@
           "date": "2026-12-28T20:00+01:00",
           "price": "540 DKK",
           "source_url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
+        },
+        {
+          "id": "vega-a908fb383684",
+          "title": "Outlandish",
+          "category": "culture",
+          "area": "Store VEGA",
+          "date": "2026-12-29T20:00+01:00",
+          "price": "340 DKK",
+          "source_url": "https://vega.dk/event/outlandish-2026-12-29"
         }
       ]
     },
