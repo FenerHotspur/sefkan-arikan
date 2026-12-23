@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-23T14:17:24Z",
+ "updated_at": "2026-12-23T15:38:58Z",
  "items": [
   {
    "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "43e6d1b0ccc3",
+   "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-23T15:00+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -63,16 +63,16 @@
   },
   {
    "type": "news",
-   "id": "b4cd195f2183",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source_name": "NASA",
+   "id": "35d8f55e5d3a",
+   "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-22T23:28+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T13:30+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -124,16 +124,16 @@
   },
   {
    "type": "news",
-   "id": "32735b7ec05b",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source_name": "NASA",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-22T22:57+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -185,16 +185,16 @@
   },
   {
    "type": "news",
-   "id": "45472c856a0c",
-   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-   "source_name": "Good News Network",
+   "id": "b4cd195f2183",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-22T20:30+01:00",
-   "stype": "curated"
+   "published": "2026-12-22T23:28+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -245,16 +245,16 @@
   },
   {
    "type": "news",
-   "id": "e460b5541774",
-   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-   "source_name": "Good News Network",
+   "id": "32735b7ec05b",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-22T17:30+01:00",
-   "stype": "curated"
+   "published": "2026-12-22T22:57+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
