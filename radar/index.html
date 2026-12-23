@@ -150,7 +150,9 @@
         document.getElementById("radar-new").textContent = String(c.new_discoveries ?? 0);
         document.getElementById("radar-soon").textContent = String((c.happening_today ?? 0) + (c.next_7_days ?? 0));
         document.getElementById("radar-ahead").textContent = String(c.plan_ahead ?? 0);
-        document.getElementById("radar-meta").innerHTML =
+        const meta = document.getElementById("radar-meta");
+        meta.removeAttribute("data-i18n");
+        meta.innerHTML =
           `<strong>${esc(t("radar_latest_label"))}</strong> ${esc(day(latest.date))} · ${esc(t("radar_generated_label"))} ${esc(stamp(latest.generated_at))} · ` +
           `<a href="https://github.com/FenerHotspur/sefkan-arikan/blob/main/data/radar_latest.md" target="_blank" rel="noopener noreferrer">${esc(t("radar_md_link"))}</a>`;
 
