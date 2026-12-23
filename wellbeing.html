@@ -295,7 +295,7 @@
         const np = document.getElementById("noPressureBtn");
         np.textContent = noPressure ? t("np_on") : t("np_off");
         np.classList.toggle("active", noPressure);
-        document.querySelectorAll("[data-lang]").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+        document.querySelectorAll("[data-lang]").forEach(b => { const on = b.dataset.lang === lang; b.classList.toggle("active", on); if (b.tagName === "BUTTON") b.setAttribute("aria-pressed", String(on)); });
       }
 
       function renderMoods() {

@@ -277,7 +277,7 @@
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t(el.getAttribute("data-t")); });
     document.querySelectorAll("[data-tp]").forEach(function (el) { el.placeholder = t(el.getAttribute("data-tp")); });
-    document.querySelectorAll(".lang-btn").forEach(function (b) { b.classList.toggle("active", b.dataset.lang === lang); });
+    document.querySelectorAll(".lang-btn").forEach(function (b) { var on = b.dataset.lang === lang; b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
     document.title = t("title") + " — Sefkan Arıkan";
     var c = curCity();
     $("today").textContent = new Intl.DateTimeFormat(LOCALE[lang] || "en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: cityTz() }).format(new Date()) + (c ? " · " + cityName(c) : "");
