@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-24T01:30:55Z",
+ "updated_at": "2026-12-24T10:30:39Z",
  "items": [
+  {
+   "id": "8667bf6967c0",
+   "title": "Det nye Magasinet KBH er lanceret",
+   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
+   "source": "magasinetkbh",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "stype": "journalism",
+   "published": "2026-12-24T08:48+01:00"
+  },
+  {
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "source": "magasinetkbh",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "stype": "journalism",
+   "published": "2026-12-24T07:42+01:00"
+  },
   {
    "id": "6fce98a4af64",
    "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
@@ -405,19 +431,6 @@
    "published": "2026-12-17T09:00+01:00"
   },
   {
-   "id": "a3fc26918232",
-   "title": "Broget karré på Nørrebro får flere nye byggerier",
-   "url": "https://www.magasinetkbh.dk/indhold/nybyggeri-baldersgade-noerrebro",
-   "source": "magasinetkbh",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "stype": "journalism",
-   "published": "2026-12-17T06:59+01:00"
-  },
-  {
    "id": "a4a475ecdeb2",
    "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
    "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
@@ -520,19 +533,6 @@
    "kind": "good_news",
    "stype": "advocacy",
    "published": "2026-12-10T14:43+01:00"
-  },
-  {
-   "id": "18de811a27ce",
-   "title": "Nyt hus passer sig ind i hulrum på Vesterbro",
-   "url": "https://www.magasinetkbh.dk/indhold/infill-byggeri-gasvaerksvej",
-   "source": "magasinetkbh",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "stype": "journalism",
-   "published": "2026-12-08T07:12+01:00"
   },
   {
    "id": "a2723f259efb",

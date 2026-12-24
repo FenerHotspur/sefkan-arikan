@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T01:30:55Z",
+ "updated_at": "2026-12-24T10:30:39Z",
  "items": [
   {
    "type": "news",
@@ -32,15 +32,15 @@
   },
   {
    "type": "news",
-   "id": "ae94ff9776a4",
-   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
-   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "id": "8667bf6967c0",
+   "title": "Det nye Magasinet KBH er lanceret",
+   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-23T09:08+01:00",
+   "published": "2026-12-24T08:48+01:00",
    "stype": "journalism"
   },
   {
@@ -90,15 +90,15 @@
   },
   {
    "type": "news",
-   "id": "8b283777543c",
-   "title": "Grønt lys til at vokse i højden ved Østerport",
-   "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-22T13:59+01:00",
+   "published": "2026-12-24T07:42+01:00",
    "stype": "journalism"
   },
   {
@@ -150,15 +150,15 @@
   },
   {
    "type": "news",
-   "id": "90d9bbaf8b53",
-   "title": "København vil mere end fordoble byens trækronedække",
-   "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-21T16:26+01:00",
+   "published": "2026-12-23T09:08+01:00",
    "stype": "journalism"
   },
   {
