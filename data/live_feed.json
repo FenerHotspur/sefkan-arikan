@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:49:35Z",
+ "updated_at": "2026-12-24T23:13:52Z",
  "items": [
   {
    "type": "news",
@@ -45,17 +45,18 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-10bbf0a3db25",
-   "title": "LæseCamp",
-   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
+   "id": "kk-bibliotek-3d8fc9dc13ac",
+   "title": "Morgensang #498: Nytår",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
    "source_name": "Københavns Biblioteker",
-   "venue": "Kulturstationen Vanløse",
-   "city": "Vanløse",
-   "start": "2026-12-27T10:30+01:00",
-   "end": "2026-12-27T13:30+01:00",
-   "free": true,
+   "venue": "Hovedbiblioteket",
+   "city": "København K",
+   "start": "2026-12-30T08:30+01:00",
+   "end": "2026-12-30T09:00+01:00",
+   "free": null,
    "topics": [
-    "family"
+    "community",
+    "music"
    ],
    "lang": "da"
   },
@@ -103,18 +104,17 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-f8bd90341f03",
-   "title": "Afspænding med kvindeforeningen",
-   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Vigerslev Bibliotek",
-   "city": "Valby",
-   "start": "2026-12-29T17:00+01:00",
-   "end": "2026-12-29T18:30+01:00",
+   "id": "drkoncerthuset-aa23d93edf97",
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-30T15:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "community",
-    "sports"
+    "music"
    ],
    "lang": "da"
   },
@@ -133,13 +133,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-ba1a83e4071b",
-   "title": "Motionstur fra Lergravsparksen Metro St.",
-   "url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st",
+   "id": "vandrelaug-20fd15fa1659",
+   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
+   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
    "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
    "city": "Storkøbenhavn",
-   "start": "2026-12-24T10:00+01:00",
+   "start": "2026-12-26T10:05+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -164,18 +164,19 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "vandrelaug-10bb412cc9bb",
+   "title": "Motionstur fra Gentofte St.",
+   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-28T10:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community",
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -194,19 +195,17 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-20fd15fa1659",
-   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-26T10:05+01:00",
-   "end": null,
-   "free": null,
+   "id": "kk-bibliotek-10bbf0a3db25",
+   "title": "LæseCamp",
+   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Kulturstationen Vanløse",
+   "city": "Vanløse",
+   "start": "2026-12-27T10:30+01:00",
+   "end": "2026-12-27T13:30+01:00",
+   "free": true,
    "topics": [
-    "community",
-    "outdoor",
-    "sports"
+    "family"
    ],
    "lang": "da"
   },
@@ -225,18 +224,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "free": null,
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "free": true,
    "topics": [
-    "family",
-    "workshop"
+    "family"
    ],
    "lang": "da"
   },
@@ -285,17 +283,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:00+01:00",
-   "end": "2026-12-29T12:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
-    "community",
+    "family",
     "workshop"
    ],
    "lang": "da"
@@ -344,14 +342,14 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-146b1a568db5",
-   "title": "Familieworkshop – Pynt din egen Nytårshat",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:30+01:00",
-   "end": "2026-12-29T12:30+01:00",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -403,17 +401,18 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-aa23d93edf97",
-   "title": "Nytårsgalla 2026",
-   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-30T15:00+01:00",
-   "end": null,
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:00+01:00",
+   "end": "2026-12-29T12:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "community",
+    "workshop"
    ],
    "lang": "da"
   },
