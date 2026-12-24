@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:30:39Z",
+ "updated_at": "2026-12-24T17:26:08Z",
  "items": [
   {
    "type": "news",
@@ -45,17 +45,17 @@
   },
   {
    "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "kk-bibliotek-10bbf0a3db25",
+   "title": "LæseCamp",
+   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Kulturstationen Vanløse",
+   "city": "Vanløse",
+   "start": "2026-12-27T10:30+01:00",
+   "end": "2026-12-27T13:30+01:00",
+   "free": true,
    "topics": [
-    "music"
+    "family"
    ],
    "lang": "da"
   },
@@ -103,17 +103,18 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-10bbf0a3db25",
-   "title": "LæseCamp",
-   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
+   "id": "kk-bibliotek-f8bd90341f03",
+   "title": "Afspænding med kvindeforeningen",
+   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
    "source_name": "Københavns Biblioteker",
-   "venue": "Kulturstationen Vanløse",
-   "city": "Vanløse",
-   "start": "2026-12-27T10:30+01:00",
-   "end": "2026-12-27T13:30+01:00",
-   "free": true,
+   "venue": "Vigerslev Bibliotek",
+   "city": "Valby",
+   "start": "2026-12-29T17:00+01:00",
+   "end": "2026-12-29T18:30+01:00",
+   "free": null,
    "topics": [
-    "family"
+    "community",
+    "sports"
    ],
    "lang": "da"
   },
@@ -193,17 +194,18 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-aebc442e3069",
-   "title": "Skak for børn på BIBLIOTEKET",
-   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13",
-   "source_name": "Københavns Biblioteker",
-   "venue": "BIBLIOTEKET Rentemestervej",
-   "city": "København NV",
-   "start": "2026-12-24T16:00+01:00",
-   "end": "2026-12-24T17:30+01:00",
+   "id": "vandrelaug-20fd15fa1659",
+   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
+   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-26T10:05+01:00",
+   "end": null,
    "free": null,
    "topics": [
-    "family",
+    "community",
+    "outdoor",
     "sports"
    ],
    "lang": "da"
@@ -253,19 +255,18 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-20fd15fa1659",
-   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-26T10:05+01:00",
-   "end": null,
+   "id": "hvidovre-bibliotek-110d385edb26",
+   "title": "KreaLørdag",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-26T10:30+01:00",
+   "end": "2026-12-26T15:00+01:00",
    "free": null,
    "topics": [
-    "community",
-    "outdoor",
-    "sports"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -314,18 +315,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-110d385edb26",
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
-   "free": null,
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
+   "end": null,
+   "free": false,
    "topics": [
-    "family",
-    "workshop"
+    "music"
    ],
    "lang": "da"
   },
@@ -374,13 +374,13 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
    "source_name": "VEGA",
    "venue": "Store VEGA",
    "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
+   "start": "2026-12-29T20:00+01:00",
    "end": null,
    "free": false,
    "topics": [

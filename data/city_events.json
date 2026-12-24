@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:17:06Z",
+ "updated_at": "2026-12-24T17:26:08Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -23,123 +23,6 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-ba1a83e4071b",
-   "last_verified": "2026-12-24",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Netværkstedet - Hjælp til IT",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-24",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Har du brug for hjælp til IT? Så kig forbi Netværkstedet på Hovedbiblioteket.",
-   "venue": "Tårnby Hovedbibliotek",
-   "address": "Kamillevej 10, 2770",
-   "city": "Kastrup",
-   "start": "2026-12-24T14:00+01:00",
-   "end": "2026-12-24T16:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "service"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-24T14:00+01:00",
-     "end": "2026-12-24T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-24"
-    },
-    {
-     "start": "2026-12-31T14:00+01:00",
-     "end": "2026-12-31T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-31"
-    },
-    {
-     "start": "2027-01-07T14:00+01:00",
-     "end": "2027-01-07T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-07"
-    },
-    {
-     "start": "2027-01-14T14:00+01:00",
-     "end": "2027-01-14T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-14"
-    },
-    {
-     "start": "2027-01-21T14:00+01:00",
-     "end": "2027-01-21T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-21"
-    },
-    {
-     "start": "2027-01-28T14:00+01:00",
-     "end": "2027-01-28T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-28"
-    },
-    {
-     "start": "2027-02-04T14:00+01:00",
-     "end": "2027-02-04T16:00+01:00",
-     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-02-04"
-    }
-   ],
-   "id": "taarnby-bibliotek-25acacf7e735",
-   "last_verified": "2026-12-24",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Skak for børn på BIBLIOTEKET",
-   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Er du mellem 6 og 18 år? Og har du lyst til at spille skak?",
-   "venue": "BIBLIOTEKET Rentemestervej",
-   "address": "Rentemestervej 76, 2400",
-   "city": "København NV",
-   "start": "2026-12-24T16:00+01:00",
-   "end": "2026-12-24T17:30+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "sports"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-24T16:00+01:00",
-     "end": "2026-12-24T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13"
-    },
-    {
-     "start": "2026-12-31T16:00+01:00",
-     "end": "2026-12-31T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14"
-    },
-    {
-     "start": "2027-01-07T16:00+01:00",
-     "end": "2027-01-07T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
-    },
-    {
-     "start": "2027-01-14T16:00+01:00",
-     "end": "2027-01-14T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-0"
-    },
-    {
-     "start": "2027-01-21T16:00+01:00",
-     "end": "2027-01-21T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-1"
-    },
-    {
-     "start": "2027-01-28T16:00+01:00",
-     "end": "2027-01-28T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-2"
-    },
-    {
-     "start": "2027-02-04T16:00+01:00",
-     "end": "2027-02-04T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-02"
-    }
-   ],
-   "id": "kk-bibliotek-aebc442e3069",
    "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
@@ -1155,6 +1038,113 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Netværkstedet - Hjælp til IT",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-31",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Har du brug for hjælp til IT? Så kig forbi Netværkstedet på Hovedbiblioteket.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2026-12-31T14:00+01:00",
+   "end": "2026-12-31T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-31T14:00+01:00",
+     "end": "2026-12-31T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2026-12-31"
+    },
+    {
+     "start": "2027-01-07T14:00+01:00",
+     "end": "2027-01-07T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-07"
+    },
+    {
+     "start": "2027-01-14T14:00+01:00",
+     "end": "2027-01-14T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-14"
+    },
+    {
+     "start": "2027-01-21T14:00+01:00",
+     "end": "2027-01-21T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-21"
+    },
+    {
+     "start": "2027-01-28T14:00+01:00",
+     "end": "2027-01-28T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-01-28"
+    },
+    {
+     "start": "2027-02-04T14:00+01:00",
+     "end": "2027-02-04T16:00+01:00",
+     "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/radgivning/netvaerkstedet-hjaelp-til-it/2027-02-04"
+    }
+   ],
+   "id": "taarnby-bibliotek-25acacf7e735",
+   "last_verified": "2026-12-24",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Skak for børn på BIBLIOTEKET",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Er du mellem 6 og 18 år? Og har du lyst til at spille skak?",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "address": "Rentemestervej 76, 2400",
+   "city": "København NV",
+   "start": "2026-12-31T16:00+01:00",
+   "end": "2026-12-31T17:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-31T16:00+01:00",
+     "end": "2026-12-31T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14"
+    },
+    {
+     "start": "2027-01-07T16:00+01:00",
+     "end": "2027-01-07T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
+    },
+    {
+     "start": "2027-01-14T16:00+01:00",
+     "end": "2027-01-14T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-0"
+    },
+    {
+     "start": "2027-01-21T16:00+01:00",
+     "end": "2027-01-21T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-1"
+    },
+    {
+     "start": "2027-01-28T16:00+01:00",
+     "end": "2027-01-28T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-2"
+    },
+    {
+     "start": "2027-02-04T16:00+01:00",
+     "end": "2027-02-04T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-02"
+    }
+   ],
+   "id": "kk-bibliotek-aebc442e3069",
+   "last_verified": "2026-12-24",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
    "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
    "source": "gladsaxe-bibliotek",
@@ -1819,28 +1809,6 @@
   },
   {
    "title": "Bogmærkekonkurrence",
-   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
-   "venue": "Vestamager Bibliotek",
-   "address": "Ugandavej 111, 2770",
-   "city": "Kastrup",
-   "start": "2027-01-05",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "taarnby-bibliotek-a339ae017828",
-   "last_verified": "2026-12-24",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Bogmærkekonkurrence",
    "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
@@ -1858,6 +1826,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-e9e98dbaa569",
+   "last_verified": "2026-12-24",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogmærkekonkurrence",
+   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
+   "venue": "Vestamager Bibliotek",
+   "address": "Ugandavej 111, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-a339ae017828",
    "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
@@ -10922,29 +10912,6 @@
   },
   {
    "title": "Bogmærkeudstilling og afstemning",
-   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Kom og se alle de flotte bogmærker og stem på din favorit.",
-   "venue": "Vestamager Bibliotek",
-   "address": "Ugandavej 111, 2770",
-   "city": "Kastrup",
-   "start": "2027-02-05",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "culture",
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "taarnby-bibliotek-858983c024ff",
-   "last_verified": "2026-12-24",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "title": "Bogmærkeudstilling og afstemning",
    "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
@@ -10963,6 +10930,29 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-21a13472eabd",
+   "last_verified": "2026-12-24",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Bogmærkeudstilling og afstemning",
+   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom og se alle de flotte bogmærker og stem på din favorit.",
+   "venue": "Vestamager Bibliotek",
+   "address": "Ugandavej 111, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-858983c024ff",
    "last_verified": "2026-12-24",
    "first_seen": "2026-12-22"
   },
