@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T00:47:17Z",
+ "updated_at": "2026-12-24T09:17:06Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -5901,7 +5901,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2690a79704d5",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -7392,7 +7392,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-6327706fffff",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -8733,7 +8733,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-09fd871b0eb9",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -8943,7 +8943,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-0ae953fc963c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -9147,7 +9147,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-49c99d9f0b75",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -9523,7 +9523,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-5507be23f80c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -9597,7 +9597,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-f01c7840309b",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -10680,7 +10680,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-a581c73d8eee",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -10917,7 +10917,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-c6b1ac18ee77",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11033,7 +11033,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-20e631bfb94a",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11216,7 +11216,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-e2d8571c9369",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11308,7 +11308,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d371dcfc87cb",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11656,7 +11656,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d14b4e8c470d",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11722,7 +11722,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-b3ff327d9a7c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11748,7 +11748,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d2c5b6f8e25e",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -11912,7 +11912,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-82aa57db675e",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12039,7 +12039,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-d3051ea0edfc",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12235,7 +12235,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-bac2cea739bc",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12321,7 +12321,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-234060ecd2a9",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12369,7 +12369,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d27963367881",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12529,7 +12529,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-a5303766e95c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12744,7 +12744,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-b3d972d38476",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12869,7 +12869,7 @@
     }
    ],
    "id": "kbhallen-a8d265ecbee7",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -12950,7 +12950,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-657fad121270",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13042,7 +13042,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-083854f62f2b",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13141,7 +13141,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-24daad18d5d7",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13167,7 +13167,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-6830f9438fca",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13189,7 +13189,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-78ba3652f670",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13259,7 +13259,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-c545a44c84b7",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13336,7 +13336,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-04a53ba86b50",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13402,7 +13402,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-b4a394e24a82",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13490,7 +13490,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-acb7c8df99dd",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13829,7 +13829,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-63d148d41939",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13884,7 +13884,7 @@
     }
    ],
    "id": "kbhallen-e5f1b7e23450",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -13906,7 +13906,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-53485902139f",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14311,7 +14311,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-037cf6269f9c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14481,7 +14481,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-c69f378027da",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14529,7 +14529,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-cca47b8292a0",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14599,7 +14599,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-88ef6b7b449d",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14779,7 +14779,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-db9d69e937f2",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -14900,7 +14900,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-531ee8da011a",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15179,7 +15179,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-6c3406d1fc43",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15205,7 +15205,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d07ccb43663c",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15391,7 +15391,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-24f11b3dbdb9",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15589,7 +15589,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2eee64dfb60b",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15655,7 +15655,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-834ad223fae9",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -15919,7 +15919,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-feb412246619",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -16349,7 +16349,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-59ba4ff3f440",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -16551,7 +16551,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d4a804bc007e",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -16772,7 +16772,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-edb1f58ed17e",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -16794,7 +16794,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-fd1ba0f1d4be",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
@@ -16929,7 +16929,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-382ed8fa9d24",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "first_seen": "2026-12-21"
   },
   {
