@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-24T00:47:17Z",
+ "updated_at": "2026-12-24T01:30:55Z",
  "items": [
   {
    "type": "news",
-   "id": "c1b642f09203",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source_name": "NASA",
+   "id": "6fce98a4af64",
+   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T18:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T22:20+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -61,15 +61,15 @@
   },
   {
    "type": "news",
-   "id": "5155d07bcda5",
-   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+   "id": "43398ad98005",
+   "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T17:30+01:00",
+   "published": "2026-12-23T20:30+01:00",
    "stype": "curated"
   },
   {
@@ -119,15 +119,15 @@
   },
   {
    "type": "news",
-   "id": "7980afe341d9",
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "id": "c1b642f09203",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
    "source_name": "NASA",
    "lang": "en",
    "region": "world",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-23T17:02+01:00",
+   "published": "2026-12-23T18:00+01:00",
    "stype": "press_release"
   },
   {
@@ -180,15 +180,15 @@
   },
   {
    "type": "news",
-   "id": "a91ec1c6b7f7",
-   "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
-   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+   "id": "5155d07bcda5",
+   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T17:00+01:00",
+   "published": "2026-12-23T17:30+01:00",
    "stype": "curated"
   },
   {
@@ -240,16 +240,16 @@
   },
   {
    "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "7980afe341d9",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-23T17:02+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -301,16 +301,16 @@
   },
   {
    "type": "news",
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source_name": "Good Good Good",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-21T21:32+01:00",
-   "stype": "curated"
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -361,16 +361,16 @@
   },
   {
    "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-21T21:32+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -419,9 +419,9 @@
   },
   {
    "type": "news",
-   "id": "add57e10b954",
-   "title": "Study finds the brain knows when its sensory perceptions may be off",
-   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "id": "4201902a9a0d",
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
    "source_name": "MIT News",
    "lang": "en",
    "region": "world",
@@ -445,16 +445,16 @@
   },
   {
    "type": "news",
-   "id": "231503f1f971",
-   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "add57e10b954",
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "source_name": "MIT News",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-21T11:00+01:00",
+   "stype": "press_release"
   }
  ]
 }
