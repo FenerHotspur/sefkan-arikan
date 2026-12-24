@@ -1,6 +1,58 @@
 {
- "updated_at": "2026-12-24T10:30:39Z",
+ "updated_at": "2026-12-24T18:49:35Z",
  "items": [
+  {
+   "id": "62b2959deaa2",
+   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-24T17:30+01:00"
+  },
+  {
+   "id": "bba4d7c984b5",
+   "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-24T16:00+01:00"
+  },
+  {
+   "id": "5e39f0c14fac",
+   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-24T14:00+01:00"
+  },
+  {
+   "id": "cd77e614d6c1",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-24T11:00+01:00"
+  },
   {
    "id": "8667bf6967c0",
    "title": "Det nye Magasinet KBH er lanceret",
@@ -106,32 +158,6 @@
    "published": "2026-12-23T17:00+01:00"
   },
   {
-   "id": "43e6d1b0ccc3",
-   "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
-   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-23T15:00+01:00"
-  },
-  {
-   "id": "35d8f55e5d3a",
-   "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-23T13:30+01:00"
-  },
-  {
    "id": "ae94ff9776a4",
    "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
    "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
@@ -195,32 +221,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-22T21:29+01:00"
-  },
-  {
-   "id": "45472c856a0c",
-   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-22T20:30+01:00"
-  },
-  {
-   "id": "6d2aa140b855",
-   "title": "Space Out in the Large Magellanic Cloud",
-   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-22T16:57+01:00"
   },
   {
    "id": "8b283777543c",
