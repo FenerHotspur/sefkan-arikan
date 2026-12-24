@@ -1,11 +1,11 @@
-# SEFKAN DAILY RADAR — 2026-12-23
-Generated: 2026-12-23T15:54:41Z (UTC)
+# SEFKAN DAILY RADAR — 2026-12-24
+Generated: 2026-12-24T11:03:27Z (UTC)
 
 - Active verified records: 74
-- New discoveries: 3
-- Happening today: 3
-- Next 7 days: 26
-- Plan ahead: 33
+- New discoveries: 2
+- Happening today: 2
+- Next 7 days: 30
+- Plan ahead: 30
 
 ## Highlights
 - Pil (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/
@@ -17,11 +17,6 @@ Generated: 2026-12-23T15:54:41Z (UTC)
 
 ## Plan Ahead
 - 2027-02-12: Inside Other Spaces — Women Pioneers of Installation Art — https://copenhagencontemporary.org/en
-- 2026-12-31: On Belonging and Becoming in Kalaallit Nunaat (Greenland) — https://copenhagencontemporary.org/en
-- 2026-12-31: Nytårsløbet 2026 — https://sparta.dk/events/nytaarsloebet-2026/
-- 2026-12-31T10:00+01:00: Motionstur fra Farum St. — https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st
-- 2026-12-31T12:00+01:00: Årets sidste tur - Nordhavn - nyt og gammelt — https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt
-- 2026-12-31T18:00+01:00: Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?' — https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op
 - 2027-01-01T11:30+01:00: Årets Første tur - Køge Bugt Strandpark — https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark
 - 2027-01-02T10:00+01:00: Nytårsforsæt-skattejagt — https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt
 - 2027-01-02T10:30+01:00: Repair Café — https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02
@@ -49,5 +44,7 @@ Generated: 2026-12-23T15:54:41Z (UTC)
 - 2027-01-05T16:00+01:00: Repair Café — https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-05
 - 2027-01-05T17:00+01:00: Con altre ord. Italiensk-dansk snakkeklub — https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/con-altre-ord-italiensk-dansk-12
 - 2027-01-05T19:30+01:00: Original Schönbrunn Slottsfilharmonikere — https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/
+- 2027-01-06T08:30+01:00: Morgensang — https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06
+- 2027-01-06T09:00+01:00: Morgensang — https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06
 
 Notification delivery: No external channel connected yet. See docs/NOTIFICATION_SETUP.md.

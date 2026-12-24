@@ -1,34 +1,29 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T15:54:41Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:03:27Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 74,
-    "new_discoveries": 3,
-    "previously_known": 71,
-    "happening_today": 3,
-    "next_7_days": 26,
-    "plan_ahead": 33,
+    "new_discoveries": 2,
+    "previously_known": 72,
+    "happening_today": 2,
+    "next_7_days": 30,
+    "plan_ahead": 30,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
   },
   "classification": {
     "new_discoveries": [
       {
-        "id": "roedovre-bibliotek-31f79e4aa344",
-        "title": "Samtalecafé på dansk/Conversation café in Danish",
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
+        "id": "kk-bibliotek-a0c2f855a7cc",
+        "title": "Morgensang",
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
       },
       {
-        "id": "roedovre-bibliotek-5800b6c2bca0",
-        "title": "Repair Café",
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02"
-      },
-      {
-        "id": "smk-5200b755863b",
-        "title": "Fyld kurven",
-        "source_url": "https://www.smk.dk/event/familietur-fyld-kurven/"
+        "id": "kk-bibliotek-0cc5a16c3a90",
+        "title": "Morgensang",
+        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
       }
     ],
     "previously_known": [
@@ -101,16 +96,6 @@
         "id": "cult-cc-greenland-2026",
         "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-2f10a2c0ca1d",
-        "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-        "source_url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km"
-      },
-      {
-        "id": "kk-bibliotek-3a8389b60f7a",
-        "title": "Vild vævning og garnkunst for børn og unge",
-        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3"
       },
       {
         "id": "vandrelaug-ba1a83e4071b",
@@ -243,6 +228,11 @@
         "source_url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/"
       },
       {
+        "id": "roedovre-bibliotek-31f79e4aa344",
+        "title": "Samtalecafé på dansk/Conversation café in Danish",
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21"
+      },
+      {
         "id": "sparta-de24b0c57807",
         "title": "Nytårsløbet 2026",
         "source_url": "https://sparta.dk/events/nytaarsloebet-2026/"
@@ -273,6 +263,11 @@
         "source_url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt"
       },
       {
+        "id": "roedovre-bibliotek-5800b6c2bca0",
+        "title": "Repair Café",
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02"
+      },
+      {
         "id": "vandrelaug-5540393abeff",
         "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
         "source_url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all"
@@ -286,6 +281,11 @@
         "id": "kk-bibliotek-a1b8df37c034",
         "title": "Collage & Krea for voksne",
         "source_url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03"
+      },
+      {
+        "id": "smk-5200b755863b",
+        "title": "Fyld kurven",
+        "source_url": "https://www.smk.dk/event/familietur-fyld-kurven/"
       },
       {
         "id": "hvidovre-bibliotek-b7dbf36e6b51",
@@ -390,26 +390,6 @@
     ],
     "happening_today": [
       {
-        "id": "vandrelaug-2f10a2c0ca1d",
-        "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-        "date": "2026-12-23T13:00+01:00",
-        "source_url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km"
-      },
-      {
-        "id": "kk-bibliotek-3a8389b60f7a",
-        "title": "Vild vævning og garnkunst for børn og unge",
-        "date": "2026-12-23T14:00+01:00",
-        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3"
-      },
-      {
-        "id": "roedovre-bibliotek-31f79e4aa344",
-        "title": "Samtalecafé på dansk/Conversation café in Danish",
-        "date": "2026-12-23T17:00+01:00",
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
-      }
-    ],
-    "next_7_days": [
-      {
         "id": "vandrelaug-ba1a83e4071b",
         "title": "Motionstur fra Lergravsparksen Metro St.",
         "date": "2026-12-24T10:00+01:00",
@@ -420,6 +400,14 @@
         "title": "Skak for børn på BIBLIOTEKET",
         "date": "2026-12-24T16:00+01:00",
         "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13"
+      }
+    ],
+    "next_7_days": [
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "date": "2026-12-31",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "vandrelaug-20fd15fa1659",
@@ -564,20 +552,12 @@
         "title": "Nytårsgalla 2026",
         "date": "2026-12-30T15:00+01:00",
         "source_url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/"
-      }
-    ],
-    "plan_ahead": [
-      {
-        "id": "cult-cc-women-pioneers-2027",
-        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
-        "date": "2027-02-12",
-        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "date": "2026-12-31",
-        "source_url": "https://copenhagencontemporary.org/en"
+        "id": "roedovre-bibliotek-31f79e4aa344",
+        "title": "Samtalecafé på dansk/Conversation café in Danish",
+        "date": "2026-12-30T17:00+01:00",
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21"
       },
       {
         "id": "sparta-de24b0c57807",
@@ -602,6 +582,14 @@
         "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
         "date": "2026-12-31T18:00+01:00",
         "source_url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op"
+      }
+    ],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "vandrelaug-d29634625aaa",
@@ -764,6 +752,18 @@
         "title": "Original Schönbrunn Slottsfilharmonikere",
         "date": "2027-01-05T19:30+01:00",
         "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
+      },
+      {
+        "id": "kk-bibliotek-a0c2f855a7cc",
+        "title": "Morgensang",
+        "date": "2027-01-06T08:30+01:00",
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-0cc5a16c3a90",
+        "title": "Morgensang",
+        "date": "2027-01-06T09:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
       }
     ]
   },
@@ -896,6 +896,24 @@
         "date": "2027-01-05T19:30+01:00",
         "price": null,
         "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
+      },
+      {
+        "id": "kk-bibliotek-a0c2f855a7cc",
+        "title": "Morgensang",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2027-01-06T08:30+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-0cc5a16c3a90",
+        "title": "Morgensang",
+        "category": "dating",
+        "area": "Brønshøj Bibliotek",
+        "date": "2027-01-06T09:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
       }
     ],
     "exhibitions_and_art": [
@@ -925,15 +943,6 @@
         "date": "2026-12-31",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "kk-bibliotek-3a8389b60f7a",
-        "title": "Vild vævning og garnkunst for børn og unge",
-        "category": "culture",
-        "area": "Tingbjerg Bibliotek · Kulturhus",
-        "date": "2026-12-23T14:00+01:00",
-        "price": null,
-        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3"
       },
       {
         "id": "smk-5200b755863b",
@@ -1050,33 +1059,6 @@
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
       },
       {
-        "id": "vandrelaug-2f10a2c0ca1d",
-        "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-23T13:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km"
-      },
-      {
-        "id": "kk-bibliotek-3a8389b60f7a",
-        "title": "Vild vævning og garnkunst for børn og unge",
-        "category": "culture",
-        "area": "Tingbjerg Bibliotek · Kulturhus",
-        "date": "2026-12-23T14:00+01:00",
-        "price": null,
-        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/vild-vaevning-og-garnkunst-3"
-      },
-      {
-        "id": "roedovre-bibliotek-31f79e4aa344",
-        "title": "Samtalecafé på dansk/Conversation café in Danish",
-        "category": "dating",
-        "area": "Islev Bibliotek og Medborgerhus",
-        "date": "2026-12-23T17:00+01:00",
-        "price": null,
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
-      },
-      {
         "id": "vandrelaug-ba1a83e4071b",
         "title": "Motionstur fra Lergravsparksen Metro St.",
         "category": "dating",
@@ -1147,6 +1129,33 @@
         "date": "2026-12-29T10:00+01:00",
         "price": null,
         "source_url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st"
+      },
+      {
+        "id": "vandrelaug-2a5436d44c3a",
+        "title": "Københavns passager - fra Østerport til Sydhavnen",
+        "category": "dating",
+        "area": "Dansk Vandrelaug København",
+        "date": "2026-12-29T10:00+01:00",
+        "price": null,
+        "source_url": "https://www.dvl.dk/ture/c6673203-564a-4654-b50b-e32d99f2fb8f/koebenhavns-passager-fra-oesterport-til-sydhavnen"
+      },
+      {
+        "id": "roedovre-bibliotek-981fb01a78c4",
+        "title": "Strikkecafé",
+        "category": "dating",
+        "area": "Islev Bibliotek og Medborgerhus",
+        "date": "2026-12-29T10:00+01:00",
+        "price": null,
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29"
+      },
+      {
+        "id": "roedovre-bibliotek-146b1a568db5",
+        "title": "Familieworkshop – Pynt din egen Nytårshat",
+        "category": "copenhagen",
+        "area": "Rødovre Bibliotek",
+        "date": "2026-12-29T10:30+01:00",
+        "price": null,
+        "source_url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat"
       }
     ],
     "social_and_meet_people": [
@@ -1176,24 +1185,6 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
-      },
-      {
-        "id": "vandrelaug-2f10a2c0ca1d",
-        "title": "Korte vandreture - Enghave Brygge til Islands Brygge - 7 km",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-23T13:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/8cc3cd72-bba2-5aeb-a140-d8cb8b68fbbb/korte-vandreture-enghave-brygge-til-islands-brygge-7-km"
-      },
-      {
-        "id": "roedovre-bibliotek-31f79e4aa344",
-        "title": "Samtalecafé på dansk/Conversation café in Danish",
-        "category": "dating",
-        "area": "Islev Bibliotek og Medborgerhus",
-        "date": "2026-12-23T17:00+01:00",
-        "price": null,
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-20"
       },
       {
         "id": "vandrelaug-ba1a83e4071b",
@@ -1257,6 +1248,24 @@
         "date": "2026-12-29T10:00+01:00",
         "price": null,
         "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-f8bd90341f03",
+        "title": "Afspænding med kvindeforeningen",
+        "category": "dating",
+        "area": "Vigerslev Bibliotek",
+        "date": "2026-12-29T17:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-1df2fecd7b08",
+        "title": "Fællesspisning tirsdag i FLOK",
+        "category": "dating",
+        "area": "BIBLIOTEKET Rentemestervej",
+        "date": "2026-12-29T17:00+01:00",
+        "price": "35 DKK",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2026-12-29"
       }
     ],
     "dating_friendly": [
@@ -1389,51 +1398,6 @@
         "date": "2027-02-12",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "category": "culture",
-        "area": "Refshaleøen",
-        "date": "2026-12-31",
-        "price": "18+: 140 DKK / Student: 95 DKK",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "sparta-de24b0c57807",
-        "title": "Nytårsløbet 2026",
-        "category": "copenhagen",
-        "area": "Sparta Atletik & Løb",
-        "date": "2026-12-31",
-        "price": null,
-        "source_url": "https://sparta.dk/events/nytaarsloebet-2026/"
-      },
-      {
-        "id": "vandrelaug-b80cb1584a5d",
-        "title": "Motionstur fra Farum St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-31T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st"
-      },
-      {
-        "id": "vandrelaug-3cfa830d213f",
-        "title": "Årets sidste tur - Nordhavn - nyt og gammelt",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-31T12:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt"
-      },
-      {
-        "id": "gladsaxe-bibliotek-4a0fe4ef003b",
-        "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
-        "category": "dating",
-        "area": "Bibliografen Bagsværd",
-        "date": "2026-12-31T18:00+01:00",
-        "price": "180 DKK",
-        "source_url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op"
       },
       {
         "id": "vandrelaug-d29634625aaa",
@@ -1677,6 +1641,24 @@
         "date": "2027-01-05T19:30+01:00",
         "price": null,
         "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
+      },
+      {
+        "id": "kk-bibliotek-a0c2f855a7cc",
+        "title": "Morgensang",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2027-01-06T08:30+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-0cc5a16c3a90",
+        "title": "Morgensang",
+        "category": "dating",
+        "area": "Brønshøj Bibliotek",
+        "date": "2027-01-06T09:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
       }
     ]
   },
@@ -1696,9 +1678,6 @@
     "cult-loppen-christiania",
     "cult-cc-refshaleoen",
     "cult-cc-greenland-2026",
-    "vandrelaug-2f10a2c0ca1d",
-    "kk-bibliotek-3a8389b60f7a",
-    "roedovre-bibliotek-31f79e4aa344",
     "vandrelaug-ba1a83e4071b",
     "kk-bibliotek-aebc442e3069",
     "vandrelaug-20fd15fa1659",
@@ -1725,6 +1704,7 @@
     "gentofte-bibliotek-e8e3465c00c4",
     "vandrelaug-fa3fdb52f68c",
     "drkoncerthuset-aa23d93edf97",
+    "roedovre-bibliotek-31f79e4aa344",
     "sparta-de24b0c57807",
     "vandrelaug-b80cb1584a5d",
     "vandrelaug-3cfa830d213f",
@@ -1755,6 +1735,8 @@
     "frb-bibliotek-49bde712eb98",
     "gladsaxe-bibliotek-6e58cccd33b3",
     "kk-bibliotek-82b50a7c0d20",
-    "drkoncerthuset-e28e788bf60c"
+    "drkoncerthuset-e28e788bf60c",
+    "kk-bibliotek-a0c2f855a7cc",
+    "kk-bibliotek-0cc5a16c3a90"
   ]
 }
