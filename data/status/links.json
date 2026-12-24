@@ -1,7 +1,7 @@
 {
- "last_checked": "2026-12-23T21:59:33Z",
+ "last_checked": "2026-12-24T12:37:08Z",
  "checked": 158,
- "ok": 148,
+ "ok": 149,
  "restricted": [
   "https://bib.kk.dk/",
   "https://bua.io/",
@@ -11,8 +11,7 @@
   "https://www.helmet.fi/",
   "https://www.hsl.fi/",
   "https://www.kredslob.dk/",
-  "https://www.repaircafe.org/en/",
-  "https://www.volontarbyran.org/"
+  "https://www.repaircafe.org/en/"
  ],
  "broken_curated": [],
  "broken_events": []
