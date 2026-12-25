@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-25T10:41:36Z",
+ "updated_at": "2026-12-25T18:45:59Z",
  "items": [
+  {
+   "id": "a9441ef92364",
+   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-25T17:30+01:00"
+  },
+  {
+   "id": "c66e9ff80cab",
+   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-25T15:00+01:00"
+  },
+  {
+   "id": "428479acd3b6",
+   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-25T14:00+01:00"
+  },
   {
    "id": "04450396754a",
    "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
@@ -39,19 +78,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-24T16:00+01:00"
-  },
-  {
-   "id": "5e39f0c14fac",
-   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-24T14:00+01:00"
   },
   {
    "id": "cd77e614d6c1",
@@ -106,19 +132,6 @@
    "published": "2026-12-23T22:20+01:00"
   },
   {
-   "id": "43398ad98005",
-   "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-23T20:30+01:00"
-  },
-  {
    "id": "c1b642f09203",
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -130,19 +143,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-23T18:00+01:00"
-  },
-  {
-   "id": "5155d07bcda5",
-   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-23T17:30+01:00"
   },
   {
    "id": "7980afe341d9",
