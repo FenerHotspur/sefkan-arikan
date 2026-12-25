@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-24T18:49:35Z",
+ "updated_at": "2026-12-25T01:23:15Z",
  "items": [
+  {
+   "id": "04450396754a",
+   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-24T21:00+01:00"
+  },
   {
    "id": "62b2959deaa2",
    "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
@@ -143,19 +156,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-23T17:02+01:00"
-  },
-  {
-   "id": "a91ec1c6b7f7",
-   "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
-   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-23T17:00+01:00"
   },
   {
    "id": "ae94ff9776a4",
