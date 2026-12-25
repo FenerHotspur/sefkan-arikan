@@ -1,10 +1,10 @@
-# SEFKAN DAILY RADAR — 2026-12-24
-Generated: 2026-12-24T11:03:27Z (UTC)
+# SEFKAN DAILY RADAR — 2026-12-25
+Generated: 2026-12-25T11:14:21Z (UTC)
 
 - Active verified records: 74
-- New discoveries: 2
-- Happening today: 2
-- Next 7 days: 30
+- New discoveries: 1
+- Happening today: 0
+- Next 7 days: 32
 - Plan ahead: 30
 
 ## Highlights
@@ -17,7 +17,6 @@ Generated: 2026-12-24T11:03:27Z (UTC)
 
 ## Plan Ahead
 - 2027-02-12: Inside Other Spaces — Women Pioneers of Installation Art — https://copenhagencontemporary.org/en
-- 2027-01-01T11:30+01:00: Årets Første tur - Køge Bugt Strandpark — https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark
 - 2027-01-02T10:00+01:00: Nytårsforsæt-skattejagt — https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt
 - 2027-01-02T10:30+01:00: Repair Café — https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02
 - 2027-01-02T13:00+01:00: Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle. — https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all
@@ -33,8 +32,8 @@ Generated: 2026-12-24T11:03:27Z (UTC)
 - 2027-01-04T18:15+01:00: Nørklerne fra Vestegnen — https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/norklerne-fra-vestegnen/2027-01-04
 - 2027-01-04T19:00+01:00: FilmFavoritter — https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/film/filmfavoritter/2027-01-04
 - 2027-01-04T19:00+01:00: Strikkesalon i Ordrup — https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53
-- 2027-01-05: Bogmærkekonkurrence — https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence
 - 2027-01-05: Bogmærkekonkurrence — https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence
+- 2027-01-05: Bogmærkekonkurrence — https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence
 - 2027-01-05T10:00+01:00: Dansk snakkeklub — https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-05
 - 2027-01-05T10:00+01:00: Gå dig Glad fra Ordrup St. — https://www.dvl.dk/ture/ec447986-1d39-4227-9c86-ee306bcc3ebe/gaa-dig-glad-fra-ordrup-st
 - 2027-01-05T10:00+01:00: Legestuen — https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/legestuen/2027-01-05
@@ -46,5 +45,6 @@ Generated: 2026-12-24T11:03:27Z (UTC)
 - 2027-01-05T19:30+01:00: Original Schönbrunn Slottsfilharmonikere — https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/
 - 2027-01-06T08:30+01:00: Morgensang — https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06
 - 2027-01-06T09:00+01:00: Morgensang — https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06
+- 2027-01-06T10:15+01:00: Dagdriverbanden: Rundt i Dyrehaven — https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven
 
 Notification delivery: No external channel connected yet. See docs/NOTIFICATION_SETUP.md.

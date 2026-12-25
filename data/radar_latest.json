@@ -1,14 +1,14 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:03:27Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:14:21Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 74,
-    "new_discoveries": 2,
-    "previously_known": 72,
-    "happening_today": 2,
-    "next_7_days": 30,
+    "new_discoveries": 1,
+    "previously_known": 73,
+    "happening_today": 0,
+    "next_7_days": 32,
     "plan_ahead": 30,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
@@ -16,14 +16,9 @@
   "classification": {
     "new_discoveries": [
       {
-        "id": "kk-bibliotek-a0c2f855a7cc",
-        "title": "Morgensang",
-        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
-      },
-      {
-        "id": "kk-bibliotek-0cc5a16c3a90",
-        "title": "Morgensang",
-        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
+        "id": "vandrelaug-08f67656712d",
+        "title": "Dagdriverbanden: Rundt i Dyrehaven",
+        "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
       }
     ],
     "previously_known": [
@@ -96,16 +91,6 @@
         "id": "cult-cc-greenland-2026",
         "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-ba1a83e4071b",
-        "title": "Motionstur fra Lergravsparksen Metro St.",
-        "source_url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st"
-      },
-      {
-        "id": "kk-bibliotek-aebc442e3069",
-        "title": "Skak for børn på BIBLIOTEKET",
-        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13"
       },
       {
         "id": "vandrelaug-20fd15fa1659",
@@ -248,6 +233,11 @@
         "source_url": "https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt"
       },
       {
+        "id": "kk-bibliotek-aebc442e3069",
+        "title": "Skak for børn på BIBLIOTEKET",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14"
+      },
+      {
         "id": "gladsaxe-bibliotek-4a0fe4ef003b",
         "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
         "source_url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op"
@@ -333,14 +323,14 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-a339ae017828",
-        "title": "Bogmærkekonkurrence",
-        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-e9e98dbaa569",
         "title": "Bogmærkekonkurrence",
         "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-a339ae017828",
+        "title": "Bogmærkekonkurrence",
+        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -386,22 +376,19 @@
         "id": "drkoncerthuset-e28e788bf60c",
         "title": "Original Schönbrunn Slottsfilharmonikere",
         "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
-      }
-    ],
-    "happening_today": [
-      {
-        "id": "vandrelaug-ba1a83e4071b",
-        "title": "Motionstur fra Lergravsparksen Metro St.",
-        "date": "2026-12-24T10:00+01:00",
-        "source_url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st"
       },
       {
-        "id": "kk-bibliotek-aebc442e3069",
-        "title": "Skak for børn på BIBLIOTEKET",
-        "date": "2026-12-24T16:00+01:00",
-        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-13"
+        "id": "kk-bibliotek-a0c2f855a7cc",
+        "title": "Morgensang",
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-0cc5a16c3a90",
+        "title": "Morgensang",
+        "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
       }
     ],
+    "happening_today": [],
     "next_7_days": [
       {
         "id": "cult-cc-greenland-2026",
@@ -578,10 +565,22 @@
         "source_url": "https://www.dvl.dk/ture/99162a5b-078b-42c1-ab70-79249f9fa1fe/aarets-sidste-tur-nordhavn-nyt-og-gammelt"
       },
       {
+        "id": "kk-bibliotek-aebc442e3069",
+        "title": "Skak for børn på BIBLIOTEKET",
+        "date": "2026-12-31T16:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14"
+      },
+      {
         "id": "gladsaxe-bibliotek-4a0fe4ef003b",
         "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
         "date": "2026-12-31T18:00+01:00",
         "source_url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op"
+      },
+      {
+        "id": "vandrelaug-d29634625aaa",
+        "title": "Årets Første tur - Køge Bugt Strandpark",
+        "date": "2027-01-01T11:30+01:00",
+        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
       }
     ],
     "plan_ahead": [
@@ -590,12 +589,6 @@
         "title": "Inside Other Spaces — Women Pioneers of Installation Art",
         "date": "2027-02-12",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "date": "2027-01-01T11:30+01:00",
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
       },
       {
         "id": "kk-bibliotek-f3ad7f11c659",
@@ -688,16 +681,16 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-a339ae017828",
-        "title": "Bogmærkekonkurrence",
-        "date": "2027-01-05",
-        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-e9e98dbaa569",
         "title": "Bogmærkekonkurrence",
         "date": "2027-01-05",
         "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-a339ae017828",
+        "title": "Bogmærkekonkurrence",
+        "date": "2027-01-05",
+        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -764,6 +757,12 @@
         "title": "Morgensang",
         "date": "2027-01-06T09:00+01:00",
         "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "vandrelaug-08f67656712d",
+        "title": "Dagdriverbanden: Rundt i Dyrehaven",
+        "date": "2027-01-06T10:15+01:00",
+        "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
       }
     ]
   },
@@ -1059,15 +1058,6 @@
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
       },
       {
-        "id": "vandrelaug-ba1a83e4071b",
-        "title": "Motionstur fra Lergravsparksen Metro St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-24T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st"
-      },
-      {
         "id": "vandrelaug-20fd15fa1659",
         "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
         "category": "dating",
@@ -1156,6 +1146,15 @@
         "date": "2026-12-29T10:30+01:00",
         "price": null,
         "source_url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat"
+      },
+      {
+        "id": "hvidovre-bibliotek-f4855f5071f9",
+        "title": "Sjove nytårshatte for alle",
+        "category": "copenhagen",
+        "area": "Hvidovre Hovedbibliotek",
+        "date": "2026-12-29T13:00+01:00",
+        "price": null,
+        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29"
       }
     ],
     "social_and_meet_people": [
@@ -1185,15 +1184,6 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
-      },
-      {
-        "id": "vandrelaug-ba1a83e4071b",
-        "title": "Motionstur fra Lergravsparksen Metro St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-24T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/3d3e5ae7-d4b0-5db9-aefa-858b9df8d469/motionstur-fra-lergravsparksen-metro-st"
       },
       {
         "id": "vandrelaug-20fd15fa1659",
@@ -1266,6 +1256,15 @@
         "date": "2026-12-29T17:00+01:00",
         "price": "35 DKK",
         "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-3d8fc9dc13ac",
+        "title": "Morgensang #498: Nytår",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2026-12-30T08:30+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30"
       }
     ],
     "dating_friendly": [
@@ -1398,15 +1397,6 @@
         "date": "2027-02-12",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-01T11:30+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
       },
       {
         "id": "kk-bibliotek-f3ad7f11c659",
@@ -1544,15 +1534,6 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-a339ae017828",
-        "title": "Bogmærkekonkurrence",
-        "category": "copenhagen",
-        "area": "Vestamager Bibliotek",
-        "date": "2027-01-05",
-        "price": null,
-        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-e9e98dbaa569",
         "title": "Bogmærkekonkurrence",
         "category": "copenhagen",
@@ -1560,6 +1541,15 @@
         "date": "2027-01-05",
         "price": null,
         "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-a339ae017828",
+        "title": "Bogmærkekonkurrence",
+        "category": "copenhagen",
+        "area": "Vestamager Bibliotek",
+        "date": "2027-01-05",
+        "price": null,
+        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -1659,6 +1649,15 @@
         "date": "2027-01-06T09:00+01:00",
         "price": null,
         "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "vandrelaug-08f67656712d",
+        "title": "Dagdriverbanden: Rundt i Dyrehaven",
+        "category": "dating",
+        "area": "Dansk Vandrelaug Gentofte-Lyngby",
+        "date": "2027-01-06T10:15+01:00",
+        "price": null,
+        "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
       }
     ]
   },
@@ -1678,8 +1677,6 @@
     "cult-loppen-christiania",
     "cult-cc-refshaleoen",
     "cult-cc-greenland-2026",
-    "vandrelaug-ba1a83e4071b",
-    "kk-bibliotek-aebc442e3069",
     "vandrelaug-20fd15fa1659",
     "hvidovre-bibliotek-110d385edb26",
     "drkoncerthuset-2b4349bdaf7c",
@@ -1708,6 +1705,7 @@
     "sparta-de24b0c57807",
     "vandrelaug-b80cb1584a5d",
     "vandrelaug-3cfa830d213f",
+    "kk-bibliotek-aebc442e3069",
     "gladsaxe-bibliotek-4a0fe4ef003b",
     "vandrelaug-d29634625aaa",
     "kk-bibliotek-f3ad7f11c659",
@@ -1725,8 +1723,8 @@
     "hvidovre-bibliotek-5e15fa8b8e80",
     "kk-bibliotek-56b34d71184e",
     "gentofte-bibliotek-03108466b34f",
-    "taarnby-bibliotek-a339ae017828",
     "taarnby-bibliotek-e9e98dbaa569",
+    "taarnby-bibliotek-a339ae017828",
     "gladsaxe-bibliotek-71f1b5c71dfa",
     "vandrelaug-5071af71ceb6",
     "hvidovre-bibliotek-f56d114eb979",
@@ -1737,6 +1735,7 @@
     "kk-bibliotek-82b50a7c0d20",
     "drkoncerthuset-e28e788bf60c",
     "kk-bibliotek-a0c2f855a7cc",
-    "kk-bibliotek-0cc5a16c3a90"
+    "kk-bibliotek-0cc5a16c3a90",
+    "vandrelaug-08f67656712d"
   ]
 }
