@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:23:15Z",
+ "updated_at": "2026-12-25T10:41:36Z",
  "items": [
   {
    "type": "news",
@@ -211,15 +211,15 @@
   },
   {
    "type": "news",
-   "id": "e20686bb05b5",
-   "title": "Ny Avengers-film slår rekord for billetsalg",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
-   "source_name": "DR Kultur",
+   "id": "d93c6f24f3ad",
+   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
+   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
+   "source_name": "Videnskab.dk",
    "lang": "da",
    "region": "denmark",
-   "topic": "culture",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-21T06:00+01:00",
+   "published": "2026-12-18T14:34+01:00",
    "stype": "journalism"
   },
   {
@@ -270,15 +270,15 @@
   },
   {
    "type": "news",
-   "id": "d93c6f24f3ad",
-   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
-   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
-   "source_name": "Videnskab.dk",
+   "id": "a4a475ecdeb2",
+   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
+   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
+   "source_name": "DR Viden",
    "lang": "da",
    "region": "denmark",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-18T14:34+01:00",
+   "published": "2026-12-16T16:11+01:00",
    "stype": "journalism"
   },
   {
@@ -329,15 +329,15 @@
   },
   {
    "type": "news",
-   "id": "a4a475ecdeb2",
-   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
-   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
+   "id": "17b733fdf111",
+   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
+   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
    "source_name": "DR Viden",
    "lang": "da",
    "region": "denmark",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-16T16:11+01:00",
+   "published": "2026-12-14T16:29+01:00",
    "stype": "journalism"
   },
   {
@@ -388,16 +388,16 @@
   },
   {
    "type": "news",
-   "id": "17b733fdf111",
-   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
-   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
-   "source_name": "DR Viden",
-   "lang": "da",
+   "id": "eb24bcd61594",
+   "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
+   "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
+   "source_name": "State of Green",
+   "lang": "en",
    "region": "denmark",
-   "topic": "science",
+   "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-14T16:29+01:00",
-   "stype": "journalism"
+   "published": "2026-12-10T14:43+01:00",
+   "stype": "advocacy"
   },
   {
    "type": "event",
@@ -431,15 +431,15 @@
   },
   {
    "type": "news",
-   "id": "eb24bcd61594",
-   "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
-   "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
+   "id": "a2723f259efb",
+   "title": "World first: Offshore wind helps restart Denmark’s power grid",
+   "url": "https://stateofgreen.com/en/news/world-first-offshore-wind-helps-restart-denmarks-power-grid/",
    "source_name": "State of Green",
    "lang": "en",
    "region": "denmark",
    "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-10T14:43+01:00",
+   "published": "2026-11-26T10:58+01:00",
    "stype": "advocacy"
   },
   {

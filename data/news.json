@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:23:15Z",
+ "updated_at": "2026-12-25T10:41:36Z",
  "items": [
   {
    "id": "04450396754a",
@@ -210,19 +210,6 @@
    "published": "2026-12-22T22:57+01:00"
   },
   {
-   "id": "8e794b3c946a",
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-22T21:29+01:00"
-  },
-  {
    "id": "8b283777543c",
    "title": "Grønt lys til at vokse i højden ved Østerport",
    "url": "https://www.magasinetkbh.dk/indhold/groent-lys-til-at-vokse-i-hoejden-ved-oesterport",
@@ -299,19 +286,6 @@
    "kind": "good_news",
    "stype": "journalism",
    "published": "2026-12-21T09:00+01:00"
-  },
-  {
-   "id": "e20686bb05b5",
-   "title": "Ny Avengers-film slår rekord for billetsalg",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
-   "source": "dr-kultur",
-   "source_name": "DR Kultur",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-21T06:00+01:00"
   },
   {
    "id": "4d435120d5f9",
@@ -507,19 +481,6 @@
    "kind": "good_news",
    "stype": "journalism",
    "published": "2026-12-14T07:22+01:00"
-  },
-  {
-   "id": "7068cafddba8",
-   "title": "How Himalayan Homes Stay Toasty Without Heaters",
-   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-   "source": "cheerful",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-11T09:00+01:00"
   },
   {
    "id": "eb24bcd61594",

@@ -1,14 +1,14 @@
 {
  "section": "news",
- "last_checked": "2026-12-25T01:23:15Z",
- "last_success": "2026-12-25T01:23:15Z",
- "last_change": "2026-12-25T01:23:15Z",
+ "last_checked": "2026-12-25T10:41:36Z",
+ "last_success": "2026-12-25T10:41:36Z",
+ "last_change": "2026-12-25T10:41:36Z",
  "counts": {
-  "total": 44,
-  "world": 29,
-  "denmark": 15,
-  "new": 1,
-  "expired_removed": 1,
+  "total": 41,
+  "world": 27,
+  "denmark": 14,
+  "new": 0,
+  "expired_removed": 3,
   "duplicates_merged": 0
  },
  "sources": {
@@ -17,55 +17,55 @@
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "cheerful": {
    "name": "Reasons to be Cheerful",
    "ok": true,
-   "records": 6,
+   "records": 5,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "goodgoodgood": {
    "name": "Good Good Good",
    "ok": true,
    "records": 6,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "mongabay": {
    "name": "Mongabay",
    "ok": true,
    "records": 1,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "nasa": {
    "name": "NASA",
    "ok": true,
-   "records": 6,
+   "records": 5,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "mit": {
    "name": "MIT News",
    "ok": true,
    "records": 4,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "magasinetkbh": {
    "name": "Magasinet KBH",
    "ok": true,
    "records": 7,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "videnskab": {
    "name": "Videnskab.dk",
-   "ok": true,
+   "ok": false,
    "records": 1,
-   "error": null,
+   "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
    "last_ok": "2026-12-25T01:23:15Z"
   },
   "stateofgreen": {
@@ -73,21 +73,21 @@
    "ok": true,
    "records": 4,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "dr-viden": {
    "name": "DR Viden",
    "ok": true,
    "records": 2,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   },
   "dr-kultur": {
    "name": "DR Kultur",
    "ok": true,
-   "records": 1,
+   "records": 0,
    "error": null,
-   "last_ok": "2026-12-25T01:23:15Z"
+   "last_ok": "2026-12-25T10:41:36Z"
   }
  }
 }
