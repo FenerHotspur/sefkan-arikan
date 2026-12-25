@@ -1,14 +1,14 @@
 {
  "section": "city",
- "last_checked": "2026-12-25T06:54:51Z",
- "last_success": "2026-12-25T06:54:51Z",
+ "last_checked": "2026-12-25T15:57:17Z",
+ "last_success": "2026-12-25T15:57:17Z",
  "last_change": "2026-12-25T06:54:51Z",
  "counts": {
   "total": 618,
   "new": 2,
   "updated": 0,
   "expired_removed": 0,
-  "duplicates_merged": 2,
+  "duplicates_merged": 1,
   "broken_links_hidden": 0
  },
  "sources": {
@@ -17,85 +17,85 @@
    "ok": true,
    "records": 184,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
    "records": 75,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
    "records": 57,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
    "records": 43,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
    "records": 37,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
    "records": 59,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
    "records": 40,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
    "records": 20,
    "error": null,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 25,
+   "records": 20,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
    "ok": true,
-   "records": 20,
+   "records": 22,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-24T23:13:52Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "loppen": {
    "name": "Loppen",
    "ok": true,
    "records": 32,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-24T23:13:52Z"
+   "last_ok": "2026-12-25T15:57:17Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 215,
+   "records": 138,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "amagerbio": {
@@ -103,20 +103,23 @@
    "ok": true,
    "records": 66,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "smk": {
    "name": "SMK",
    "ok": true,
-   "records": 75,
+   "records": 11,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "vandrelaug": {
    "name": "Dansk Vandrelaug",
    "ok": true,
-   "records": 67,
+   "records": 59,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "fck": {
@@ -124,6 +127,7 @@
    "ok": true,
    "records": 5,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   },
   "sparta": {
@@ -131,6 +135,7 @@
    "ok": true,
    "records": 6,
    "error": null,
+   "resting": true,
    "last_ok": "2026-12-25T06:54:51Z"
   }
  }
