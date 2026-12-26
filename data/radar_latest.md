@@ -1,11 +1,11 @@
-# SEFKAN DAILY RADAR — 2026-12-25
-Generated: 2026-12-25T11:14:21Z (UTC)
+# SEFKAN DAILY RADAR — 2026-12-26
+Generated: 2026-12-26T10:43:25Z (UTC)
 
 - Active verified records: 74
-- New discoveries: 1
-- Happening today: 0
-- Next 7 days: 32
-- Plan ahead: 30
+- New discoveries: 0
+- Happening today: 4
+- Next 7 days: 31
+- Plan ahead: 27
 
 ## Highlights
 - Pil (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/
@@ -17,9 +17,6 @@ Generated: 2026-12-25T11:14:21Z (UTC)
 
 ## Plan Ahead
 - 2027-02-12: Inside Other Spaces — Women Pioneers of Installation Art — https://copenhagencontemporary.org/en
-- 2027-01-02T10:00+01:00: Nytårsforsæt-skattejagt — https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt
-- 2027-01-02T10:30+01:00: Repair Café — https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02
-- 2027-01-02T13:00+01:00: Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle. — https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all
 - 2027-01-03T10:55+01:00: Nytårstur til Charlottenlund — https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund
 - 2027-01-03T13:00+01:00: Collage & Krea for voksne — https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03
 - 2027-01-03T13:00+01:00: Fyld kurven — https://www.smk.dk/event/familietur-fyld-kurven/

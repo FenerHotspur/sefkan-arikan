@@ -1,26 +1,20 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:14:21Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:43:25Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 74,
-    "new_discoveries": 1,
-    "previously_known": 73,
-    "happening_today": 0,
-    "next_7_days": 32,
-    "plan_ahead": 30,
+    "new_discoveries": 0,
+    "previously_known": 74,
+    "happening_today": 4,
+    "next_7_days": 31,
+    "plan_ahead": 27,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
   },
   "classification": {
-    "new_discoveries": [
-      {
-        "id": "vandrelaug-08f67656712d",
-        "title": "Dagdriverbanden: Rundt i Dyrehaven",
-        "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
-      }
-    ],
+    "new_discoveries": [],
     "previously_known": [
       {
         "id": "cph-visit-events",
@@ -386,16 +380,14 @@
         "id": "kk-bibliotek-0cc5a16c3a90",
         "title": "Morgensang",
         "source_url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06"
+      },
+      {
+        "id": "vandrelaug-08f67656712d",
+        "title": "Dagdriverbanden: Rundt i Dyrehaven",
+        "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
       }
     ],
-    "happening_today": [],
-    "next_7_days": [
-      {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "date": "2026-12-31",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
+    "happening_today": [
       {
         "id": "vandrelaug-20fd15fa1659",
         "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
@@ -419,6 +411,14 @@
         "title": "Den Tid På Året vol: 1",
         "date": "2026-12-26T20:00+01:00",
         "source_url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/"
+      }
+    ],
+    "next_7_days": [
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "date": "2026-12-31",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "kk-bibliotek-10bbf0a3db25",
@@ -581,14 +581,6 @@
         "title": "Årets Første tur - Køge Bugt Strandpark",
         "date": "2027-01-01T11:30+01:00",
         "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
-      }
-    ],
-    "plan_ahead": [
-      {
-        "id": "cult-cc-women-pioneers-2027",
-        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
-        "date": "2027-02-12",
-        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "kk-bibliotek-f3ad7f11c659",
@@ -607,6 +599,14 @@
         "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
         "date": "2027-01-02T13:00+01:00",
         "source_url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all"
+      }
+    ],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "vandrelaug-f01754fcb97d",
@@ -1397,33 +1397,6 @@
         "date": "2027-02-12",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "kk-bibliotek-f3ad7f11c659",
-        "title": "Nytårsforsæt-skattejagt",
-        "category": "copenhagen",
-        "area": "Islands Brygge Bibliotek",
-        "date": "2027-01-02T10:00+01:00",
-        "price": null,
-        "source_url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt"
-      },
-      {
-        "id": "roedovre-bibliotek-5800b6c2bca0",
-        "title": "Repair Café",
-        "category": "dating",
-        "area": "Islev Bibliotek og Medborgerhus",
-        "date": "2027-01-02T10:30+01:00",
-        "price": null,
-        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02"
-      },
-      {
-        "id": "vandrelaug-5540393abeff",
-        "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-02T13:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all"
       },
       {
         "id": "vandrelaug-f01754fcb97d",
