@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:55:43Z",
+ "updated_at": "2026-12-26T23:59:17Z",
  "items": [
   {
    "type": "news",
@@ -18,11 +18,11 @@
    "type": "event",
    "id": "drkoncerthuset-2b4349bdaf7c",
    "title": "Pil",
-   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/",
+   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/",
    "source_name": "DR Koncerthuset",
    "venue": "DR Koncerthuset · Koncertsalen",
    "city": "København S",
-   "start": "2026-12-26T16:00+01:00",
+   "start": "2026-12-27T16:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -45,14 +45,14 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -75,15 +75,15 @@
   },
   {
    "type": "event",
-   "id": "amagerbio-6045662a7c42",
-   "title": "Den Tid På Året vol: 1",
-   "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
-   "source_name": "Amager Bio & BETA",
-   "venue": "Amager Bio",
-   "city": "København S",
-   "start": "2026-12-26T20:00+01:00",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
    "end": null,
-   "free": null,
+   "free": false,
    "topics": [
     "music"
    ],
@@ -104,17 +104,18 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f26bcd963913",
-   "title": "Slægtsforskningscafé",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
    "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
+   "venue": "Avedøre Bibliotek og Kulturhus",
    "city": "Hvidovre",
-   "start": "2026-12-28T15:00+01:00",
-   "end": "2026-12-28T18:00+01:00",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
-    "community"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -133,13 +134,13 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
    "source_name": "VEGA",
    "venue": "Store VEGA",
    "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
+   "start": "2026-12-29T20:00+01:00",
    "end": null,
    "free": false,
    "topics": [
@@ -162,17 +163,17 @@
   },
   {
    "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "hvidovre-bibliotek-f26bcd963913",
+   "title": "Slægtsforskningscafé",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-28T15:00+01:00",
+   "end": "2026-12-28T18:00+01:00",
+   "free": null,
    "topics": [
-    "music"
+    "community"
    ],
    "lang": "da"
   },
@@ -188,67 +189,6 @@
    "kind": "good_news",
    "published": "2026-12-24T11:00+01:00",
    "stype": "press_release"
-  },
-  {
-   "type": "event",
-   "id": "vandrelaug-20fd15fa1659",
-   "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-   "url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-26T10:05+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "de2cc3a92761",
-   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
-   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T07:42+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "kk-bibliotek-3d8fc9dc13ac",
-   "title": "Morgensang #498: Nytår",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Hovedbiblioteket",
-   "city": "København K",
-   "start": "2026-12-30T08:30+01:00",
-   "end": "2026-12-30T09:00+01:00",
-   "free": null,
-   "topics": [
-    "community",
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "6fce98a4af64",
-   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-23T22:20+01:00",
-   "stype": "curated"
   },
   {
    "type": "event",
@@ -268,6 +208,67 @@
   },
   {
    "type": "news",
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-24T07:42+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:00+01:00",
+   "end": "2026-12-29T12:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "6fce98a4af64",
+   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-23T22:20+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-10bb412cc9bb",
+   "title": "Motionstur fra Gentofte St.",
+   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-28T10:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
    "id": "ae94ff9776a4",
    "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
    "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
@@ -281,17 +282,18 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-aa23d93edf97",
-   "title": "Nytårsgalla 2026",
-   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-30T15:00+01:00",
-   "end": null,
+   "id": "roedovre-bibliotek-146b1a568db5",
+   "title": "Familieworkshop – Pynt din egen Nytårshat",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:30+01:00",
+   "end": "2026-12-29T12:30+01:00",
    "free": null,
    "topics": [
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -310,13 +312,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-10bb412cc9bb",
-   "title": "Motionstur fra Gentofte St.",
-   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
+   "id": "vandrelaug-59d81f5b8c1a",
+   "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
+   "url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-28T10:00+01:00",
+   "start": "2026-12-29T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -341,17 +343,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-14ef71b842d9",
-   "title": "Faster Cools Familiediskotek holder Nytårsfest",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-30T10:30+01:00",
-   "end": "2026-12-30T11:20+01:00",
-   "free": true,
+   "id": "drkoncerthuset-aa23d93edf97",
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-30T15:00+01:00",
+   "end": null,
+   "free": null,
    "topics": [
-    "family"
+    "music"
    ],
    "lang": "da"
   },
@@ -370,18 +372,18 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "kk-bibliotek-f8bd90341f03",
+   "title": "Afspænding med kvindeforeningen",
+   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Vigerslev Bibliotek",
+   "city": "Valby",
+   "start": "2026-12-29T17:00+01:00",
+   "end": "2026-12-29T18:30+01:00",
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community",
+    "sports"
    ],
    "lang": "da"
   },

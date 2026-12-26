@@ -1,13 +1,13 @@
 {
  "section": "city",
- "last_checked": "2026-12-26T20:25:30Z",
- "last_success": "2026-12-26T20:25:30Z",
- "last_change": "2026-12-26T20:25:30Z",
+ "last_checked": "2026-12-26T23:59:17Z",
+ "last_success": "2026-12-26T23:59:17Z",
+ "last_change": "2026-12-26T23:59:17Z",
  "counts": {
-  "total": 628,
-  "new": 0,
-  "updated": 1,
-  "expired_removed": 0,
+  "total": 629,
+  "new": 3,
+  "updated": 15,
+  "expired_removed": 2,
   "duplicates_merged": 1,
   "broken_links_hidden": 0
  },
@@ -15,58 +15,58 @@
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 192,
+   "records": 196,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
-   "records": 81,
+   "records": 85,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
-   "records": 59,
+   "records": 60,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
-   "records": 44,
+   "records": 47,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
-   "records": 38,
+   "records": 40,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
-   "records": 61,
+   "records": 63,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
-   "records": 42,
+   "records": 43,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
-   "records": 21,
+   "records": 22,
    "error": null,
-   "last_ok": "2026-12-26T20:25:30Z"
+   "last_ok": "2026-12-26T23:59:17Z"
   },
   "vega": {
    "name": "VEGA",
