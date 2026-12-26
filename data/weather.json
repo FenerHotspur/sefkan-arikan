@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:35:53Z",
+ "updated_at": "2026-12-26T21:38:22Z",
  "place": "København",
  "source_name": "Open-Meteo",
  "source_url": "https://open-meteo.com/",
@@ -150,7 +150,7 @@
   },
   {
    "time": "2026-12-26T18:00",
-   "temp": 8,
+   "temp": 9,
    "rain": 3,
    "code": 3,
    "wind": 6,
@@ -166,7 +166,7 @@
   },
   {
    "time": "2026-12-26T20:00",
-   "temp": 8,
+   "temp": 9,
    "rain": 3,
    "code": 3,
    "wind": 6,
@@ -176,13 +176,13 @@
    "time": "2026-12-26T21:00",
    "temp": 8,
    "rain": 3,
-   "code": 51,
+   "code": 3,
    "wind": 6,
    "day": 0
   },
   {
    "time": "2026-12-26T22:00",
-   "temp": 9,
+   "temp": 8,
    "rain": 4,
    "code": 51,
    "wind": 5,
@@ -193,15 +193,15 @@
    "temp": 8,
    "rain": 3,
    "code": 51,
-   "wind": 6,
+   "wind": 5,
    "day": 0
   },
   {
    "time": "2026-12-27T00:00",
    "temp": 8,
    "rain": 1,
-   "code": 51,
-   "wind": 6,
+   "code": 3,
+   "wind": 7,
    "day": 0
   },
   {
@@ -209,7 +209,7 @@
    "temp": 8,
    "rain": 2,
    "code": 3,
-   "wind": 6,
+   "wind": 5,
    "day": 0
   },
   {
@@ -217,12 +217,12 @@
    "temp": 8,
    "rain": 4,
    "code": 3,
-   "wind": 6,
+   "wind": 5,
    "day": 0
   },
   {
    "time": "2026-12-27T03:00",
-   "temp": 8,
+   "temp": 7,
    "rain": 7,
    "code": 3,
    "wind": 6,
@@ -230,7 +230,7 @@
   },
   {
    "time": "2026-12-27T04:00",
-   "temp": 8,
+   "temp": 7,
    "rain": 18,
    "code": 51,
    "wind": 7,
@@ -241,7 +241,7 @@
    "temp": 8,
    "rain": 45,
    "code": 53,
-   "wind": 8,
+   "wind": 7,
    "day": 0
   },
   {
@@ -249,7 +249,7 @@
    "temp": 7,
    "rain": 79,
    "code": 53,
-   "wind": 6,
+   "wind": 8,
    "day": 0
   },
   {
@@ -257,12 +257,12 @@
    "temp": 7,
    "rain": 98,
    "code": 53,
-   "wind": 9,
+   "wind": 7,
    "day": 0
   },
   {
    "time": "2026-12-27T08:00",
-   "temp": 7,
+   "temp": 6,
    "rain": 91,
    "code": 61,
    "wind": 8,
@@ -272,16 +272,16 @@
    "time": "2026-12-27T09:00",
    "temp": 6,
    "rain": 70,
-   "code": 51,
-   "wind": 7,
+   "code": 55,
+   "wind": 6,
    "day": 1
   },
   {
    "time": "2026-12-27T10:00",
-   "temp": 7,
+   "temp": 6,
    "rain": 49,
-   "code": 3,
-   "wind": 7,
+   "code": 51,
+   "wind": 6,
    "day": 1
   },
   {
@@ -296,7 +296,7 @@
    "time": "2026-12-27T12:00",
    "temp": 7,
    "rain": 12,
-   "code": 0,
+   "code": 1,
    "wind": 6,
    "day": 1
   },
@@ -328,7 +328,7 @@
    "time": "2026-12-27T16:00",
    "temp": 7,
    "rain": 4,
-   "code": 3,
+   "code": 2,
    "wind": 6,
    "day": 0
   },
@@ -336,7 +336,7 @@
    "time": "2026-12-27T17:00",
    "temp": 6,
    "rain": 3,
-   "code": 2,
+   "code": 3,
    "wind": 6,
    "day": 0
   },
@@ -353,7 +353,7 @@
    "temp": 6,
    "rain": 8,
    "code": 3,
-   "wind": 6,
+   "wind": 5,
    "day": 0
   },
   {
@@ -361,7 +361,7 @@
    "temp": 6,
    "rain": 25,
    "code": 3,
-   "wind": 7,
+   "wind": 6,
    "day": 0
   },
   {
@@ -376,7 +376,7 @@
    "time": "2026-12-27T22:00",
    "temp": 6,
    "rain": 67,
-   "code": 51,
+   "code": 3,
    "wind": 6,
    "day": 0
   },
@@ -384,16 +384,16 @@
    "time": "2026-12-27T23:00",
    "temp": 6,
    "rain": 82,
-   "code": 53,
-   "wind": 7,
+   "code": 3,
+   "wind": 6,
    "day": 0
   },
   {
    "time": "2026-12-28T00:00",
    "temp": 6,
    "rain": 93,
-   "code": 53,
-   "wind": 8,
+   "code": 51,
+   "wind": 6,
    "day": 0
   },
   {
@@ -401,14 +401,14 @@
    "temp": 6,
    "rain": 100,
    "code": 53,
-   "wind": 8,
+   "wind": 7,
    "day": 0
   },
   {
    "time": "2026-12-28T02:00",
    "temp": 6,
    "rain": 100,
-   "code": 61,
+   "code": 53,
    "wind": 8,
    "day": 0
   },
@@ -416,31 +416,31 @@
    "time": "2026-12-28T03:00",
    "temp": 6,
    "rain": 97,
-   "code": 53,
-   "wind": 7,
+   "code": 55,
+   "wind": 8,
    "day": 0
   },
   {
    "time": "2026-12-28T04:00",
-   "temp": 7,
+   "temp": 6,
    "rain": 86,
-   "code": 3,
-   "wind": 5,
+   "code": 51,
+   "wind": 6,
    "day": 0
   },
   {
    "time": "2026-12-28T05:00",
-   "temp": 8,
+   "temp": 7,
    "rain": 63,
-   "code": 55,
-   "wind": 6,
+   "code": 3,
+   "wind": 5,
    "day": 0
   },
   {
    "time": "2026-12-28T06:00",
    "temp": 8,
    "rain": 32,
-   "code": 51,
+   "code": 3,
    "wind": 5,
    "day": 0
   },
@@ -449,30 +449,30 @@
    "temp": 8,
    "rain": 10,
    "code": 51,
-   "wind": 6,
+   "wind": 5,
    "day": 0
   },
   {
    "time": "2026-12-28T08:00",
    "temp": 8,
    "rain": 3,
-   "code": 53,
-   "wind": 7,
+   "code": 51,
+   "wind": 6,
    "day": 0
   },
   {
    "time": "2026-12-28T09:00",
    "temp": 8,
    "rain": 5,
-   "code": 3,
-   "wind": 7,
+   "code": 51,
+   "wind": 6,
    "day": 1
   },
   {
    "time": "2026-12-28T10:00",
    "temp": 8,
    "rain": 6,
-   "code": 1,
+   "code": 51,
    "wind": 7,
    "day": 1
   },
@@ -480,15 +480,15 @@
    "time": "2026-12-28T11:00",
    "temp": 8,
    "rain": 5,
-   "code": 2,
-   "wind": 8,
+   "code": 1,
+   "wind": 7,
    "day": 1
   },
   {
    "time": "2026-12-28T12:00",
    "temp": 8,
    "rain": 5,
-   "code": 2,
+   "code": 51,
    "wind": 8,
    "day": 1
   },
@@ -496,7 +496,7 @@
    "time": "2026-12-28T13:00",
    "temp": 8,
    "rain": 4,
-   "code": 2,
+   "code": 3,
    "wind": 8,
    "day": 1
   },
@@ -504,8 +504,8 @@
    "time": "2026-12-28T14:00",
    "temp": 8,
    "rain": 3,
-   "code": 51,
-   "wind": 8,
+   "code": 53,
+   "wind": 7,
    "day": 1
   },
   {
@@ -521,38 +521,38 @@
    "temp": 7,
    "rain": 0,
    "code": 3,
-   "wind": 9,
+   "wind": 8,
    "day": 0
   },
   {
    "time": "2026-12-28T17:00",
    "temp": 7,
    "rain": 0,
-   "code": 51,
-   "wind": 8,
+   "code": 61,
+   "wind": 7,
    "day": 0
   },
   {
    "time": "2026-12-28T18:00",
    "temp": 7,
    "rain": 0,
-   "code": 2,
-   "wind": 7,
+   "code": 51,
+   "wind": 9,
    "day": 0
   },
   {
    "time": "2026-12-28T19:00",
    "temp": 7,
    "rain": 0,
-   "code": 1,
-   "wind": 8,
+   "code": 3,
+   "wind": 7,
    "day": 0
   },
   {
    "time": "2026-12-28T20:00",
    "temp": 6,
    "rain": 1,
-   "code": 3,
+   "code": 51,
    "wind": 7,
    "day": 0
   },
@@ -560,7 +560,7 @@
    "time": "2026-12-28T21:00",
    "temp": 6,
    "rain": 3,
-   "code": 3,
+   "code": 2,
    "wind": 8,
    "day": 0
   },
@@ -576,8 +576,8 @@
    "time": "2026-12-28T23:00",
    "temp": 6,
    "rain": 4,
-   "code": 1,
-   "wind": 8,
+   "code": 3,
+   "wind": 7,
    "day": 0
   }
  ],
@@ -598,7 +598,7 @@
    "max": 8,
    "min": 6,
    "rain": 98,
-   "wind": 9,
+   "wind": 8,
    "sunrise": "08:39",
    "sunset": "15:42"
   },
@@ -614,8 +614,8 @@
   },
   {
    "date": "2026-12-29",
-   "code": 51,
-   "max": 7,
+   "code": 3,
+   "max": 6,
    "min": 5,
    "rain": 51,
    "wind": 8,
@@ -626,19 +626,19 @@
    "date": "2026-12-30",
    "code": 53,
    "max": 7,
-   "min": 4,
+   "min": 5,
    "rain": 71,
-   "wind": 7,
+   "wind": 8,
    "sunrise": "08:39",
    "sunset": "15:45"
   },
   {
    "date": "2026-12-31",
-   "code": 53,
+   "code": 55,
    "max": 5,
    "min": 4,
    "rain": 24,
-   "wind": 6,
+   "wind": 7,
    "sunrise": "08:38",
    "sunset": "15:46"
   }
