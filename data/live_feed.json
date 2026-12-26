@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:08:47Z",
+ "updated_at": "2026-12-26T16:38:49Z",
  "items": [
   {
    "type": "news",
@@ -45,14 +45,14 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -104,18 +104,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "id": "hvidovre-bibliotek-f26bcd963913",
+   "title": "Slægtsforskningscafé",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
    "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
+   "venue": "Hvidovre Hovedbibliotek",
    "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
+   "start": "2026-12-28T15:00+01:00",
+   "end": "2026-12-28T18:00+01:00",
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community"
    ],
    "lang": "da"
   },
@@ -371,14 +370,14 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-110d385edb26",
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
     "family",

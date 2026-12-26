@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T02:37:38Z",
+ "updated_at": "2026-12-26T16:38:47Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -23,29 +23,6 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-20fd15fa1659",
-   "last_verified": "2026-12-26",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "KreaLørdag",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26",
-   "source": "hvidovre-bibliotek",
-   "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Kom og vær kreativ.",
-   "venue": "Hvidovre Hovedbibliotek",
-   "address": "Hvidovrevej 280, 2650",
-   "city": "Hvidovre",
-   "start": "2026-12-26T10:30+01:00",
-   "end": "2026-12-26T15:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "hvidovre-bibliotek-110d385edb26",
    "last_verified": "2026-12-26",
    "first_seen": "2026-12-21"
   },
