@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-25T18:45:59Z",
+ "updated_at": "2026-12-26T01:15:07Z",
  "items": [
   {
    "type": "news",
-   "id": "a9441ef92364",
-   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "id": "0434f347a6a3",
+   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-25T17:30+01:00",
+   "published": "2026-12-25T20:00+01:00",
    "stype": "curated"
   },
   {
@@ -45,32 +45,32 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-3d8fc9dc13ac",
-   "title": "Morgensang #498: Nytår",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Hovedbiblioteket",
-   "city": "København K",
-   "start": "2026-12-30T08:30+01:00",
-   "end": "2026-12-30T09:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
-    "community",
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
   {
    "type": "news",
-   "id": "c66e9ff80cab",
-   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "id": "a9441ef92364",
+   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-25T15:00+01:00",
+   "published": "2026-12-25T17:30+01:00",
    "stype": "curated"
   },
   {
@@ -104,17 +104,18 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-aa23d93edf97",
-   "title": "Nytårsgalla 2026",
-   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-30T15:00+01:00",
-   "end": null,
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -130,6 +131,64 @@
    "kind": "good_news",
    "published": "2026-12-24T11:00+01:00",
    "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
+   "end": null,
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-23T09:08+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-29T20:00+01:00",
+   "end": null,
+   "free": false,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "6fce98a4af64",
+   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-23T22:20+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -151,15 +210,103 @@
   },
   {
    "type": "news",
-   "id": "ae94ff9776a4",
-   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
-   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
-   "source_name": "Magasinet KBH",
+   "id": "d93c6f24f3ad",
+   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
+   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
+   "source_name": "Videnskab.dk",
    "lang": "da",
    "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-23T09:08+01:00",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-18T14:34+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-3d8fc9dc13ac",
+   "title": "Morgensang #498: Nytår",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Hovedbiblioteket",
+   "city": "København K",
+   "start": "2026-12-30T08:30+01:00",
+   "end": "2026-12-30T09:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "c1b642f09203",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-23T18:00+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-10bbf0a3db25",
+   "title": "LæseCamp",
+   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Kulturstationen Vanløse",
+   "city": "Vanløse",
+   "start": "2026-12-27T10:30+01:00",
+   "end": "2026-12-27T13:30+01:00",
+   "free": true,
+   "topics": [
+    "family"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "a4a475ecdeb2",
+   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
+   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
+   "source_name": "DR Viden",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-16T16:11+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "drkoncerthuset-aa23d93edf97",
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-30T15:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
+   "lang": "en",
+   "region": "world",
+   "topic": "society",
+   "kind": "good_news",
+   "published": "2026-12-23T09:00+01:00",
    "stype": "journalism"
   },
   {
@@ -182,44 +329,15 @@
   },
   {
    "type": "news",
-   "id": "6fce98a4af64",
-   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-23T22:20+01:00",
-   "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "kk-bibliotek-10bbf0a3db25",
-   "title": "LæseCamp",
-   "url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Kulturstationen Vanløse",
-   "city": "Vanløse",
-   "start": "2026-12-27T10:30+01:00",
-   "end": "2026-12-27T13:30+01:00",
-   "free": true,
-   "topics": [
-    "family"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "d93c6f24f3ad",
-   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
-   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
-   "source_name": "Videnskab.dk",
+   "id": "17b733fdf111",
+   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
+   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
+   "source_name": "DR Viden",
    "lang": "da",
    "region": "denmark",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-18T14:34+01:00",
+   "published": "2026-12-14T16:29+01:00",
    "stype": "journalism"
   },
   {
@@ -240,16 +358,16 @@
   },
   {
    "type": "news",
-   "id": "c1b642f09203",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source_name": "NASA",
+   "id": "13382261161f",
+   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T18:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-21T21:32+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -270,124 +388,6 @@
   },
   {
    "type": "news",
-   "id": "a4a475ecdeb2",
-   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
-   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
-   "source_name": "DR Viden",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-16T16:11+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
-   "end": null,
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "17b733fdf111",
-   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
-   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
-   "source_name": "DR Viden",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-14T16:29+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-21T21:32+01:00",
-   "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
    "id": "eb24bcd61594",
    "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
    "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
@@ -401,18 +401,18 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:00+01:00",
-   "end": "2026-12-29T12:00+01:00",
+   "id": "sparta-de24b0c57807",
+   "title": "Nytårsløbet 2026",
+   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
+   "source_name": "Sparta Atletik & Løb",
+   "venue": "Sparta Atletik & Løb",
+   "city": "København",
+   "start": "2026-12-31",
+   "end": null,
    "free": null,
    "topics": [
-    "community",
-    "workshop"
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },

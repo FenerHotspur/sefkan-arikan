@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-25T18:45:59Z",
+ "updated_at": "2026-12-26T01:15:07Z",
  "items": [
+  {
+   "id": "0434f347a6a3",
+   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-25T20:00+01:00"
+  },
   {
    "id": "a9441ef92364",
    "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
@@ -39,19 +52,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-25T14:00+01:00"
-  },
-  {
-   "id": "04450396754a",
-   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-24T21:00+01:00"
   },
   {
    "id": "62b2959deaa2",
