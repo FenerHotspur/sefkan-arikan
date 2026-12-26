@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:15:07Z",
+ "updated_at": "2026-12-26T10:08:47Z",
  "items": [
   {
    "type": "news",
@@ -32,15 +32,15 @@
   },
   {
    "type": "news",
-   "id": "8667bf6967c0",
-   "title": "Det nye Magasinet KBH er lanceret",
-   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
-   "source_name": "Magasinet KBH",
+   "id": "cd0a349f7b36",
+   "title": "Birthe Kjær hylder manden bag smølferne",
+   "url": "https://www.dr.dk/musik/reels/birthe-kjaer-hylder-manden-bag-smoelferne",
+   "source_name": "DR Kultur",
    "lang": "da",
    "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T08:48+01:00",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-26T07:15+01:00",
    "stype": "journalism"
   },
   {
@@ -91,15 +91,15 @@
   },
   {
    "type": "news",
-   "id": "de2cc3a92761",
-   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
-   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
-   "source_name": "Magasinet KBH",
+   "id": "979cb16773a9",
+   "title": "Hvorfor udtaler danskerne ordet 'euro' så forskelligt?",
+   "url": "https://videnskab.dk/kultur-samfund/hvorfor-udtaler-danskerne-ordet-euro-saa-forskelligt/",
+   "source_name": "Videnskab.dk",
    "lang": "da",
    "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T07:42+01:00",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-26T04:30+01:00",
    "stype": "journalism"
   },
   {
@@ -150,15 +150,15 @@
   },
   {
    "type": "news",
-   "id": "ae94ff9776a4",
-   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
-   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "id": "8667bf6967c0",
+   "title": "Det nye Magasinet KBH er lanceret",
+   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-23T09:08+01:00",
+   "published": "2026-12-24T08:48+01:00",
    "stype": "journalism"
   },
   {
@@ -210,15 +210,15 @@
   },
   {
    "type": "news",
-   "id": "d93c6f24f3ad",
-   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
-   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
-   "source_name": "Videnskab.dk",
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-18T14:34+01:00",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-24T07:42+01:00",
    "stype": "journalism"
   },
   {
@@ -269,15 +269,15 @@
   },
   {
    "type": "news",
-   "id": "a4a475ecdeb2",
-   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
-   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
-   "source_name": "DR Viden",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-16T16:11+01:00",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-23T09:08+01:00",
    "stype": "journalism"
   },
   {
@@ -329,15 +329,15 @@
   },
   {
    "type": "news",
-   "id": "17b733fdf111",
-   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
-   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
-   "source_name": "DR Viden",
+   "id": "d93c6f24f3ad",
+   "title": "Dansk professor løser matematisk LEGO-gåde efter 20 år",
+   "url": "https://videnskab.dk/naturvidenskab/dansk-professor-loeser-matematisk-lego-gaade-efter-20-aar/",
+   "source_name": "Videnskab.dk",
    "lang": "da",
    "region": "denmark",
    "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-14T16:29+01:00",
+   "published": "2026-12-18T14:34+01:00",
    "stype": "journalism"
   },
   {
@@ -388,16 +388,16 @@
   },
   {
    "type": "news",
-   "id": "eb24bcd61594",
-   "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
-   "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
-   "source_name": "State of Green",
-   "lang": "en",
+   "id": "a4a475ecdeb2",
+   "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
+   "url": "https://www.dr.dk/nyheder/viden/natur/reels/kaempe-projekt-73-000-ton-sten-skal-faa-fisk-tilbage-i-havet",
+   "source_name": "DR Viden",
+   "lang": "da",
    "region": "denmark",
-   "topic": "nature",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-10T14:43+01:00",
-   "stype": "advocacy"
+   "published": "2026-12-16T16:11+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -431,16 +431,16 @@
   },
   {
    "type": "news",
-   "id": "a2723f259efb",
-   "title": "World first: Offshore wind helps restart Denmark’s power grid",
-   "url": "https://stateofgreen.com/en/news/world-first-offshore-wind-helps-restart-denmarks-power-grid/",
-   "source_name": "State of Green",
-   "lang": "en",
+   "id": "17b733fdf111",
+   "title": "Forskere tættere på svar: Sådan ældes gopler baglæns",
+   "url": "https://www.dr.dk/nyheder/viden/forskere-taettere-paa-svar-saadan-aeldes-gopler-baglaens",
+   "source_name": "DR Viden",
+   "lang": "da",
    "region": "denmark",
-   "topic": "nature",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-11-26T10:58+01:00",
-   "stype": "advocacy"
+   "published": "2026-12-14T16:29+01:00",
+   "stype": "journalism"
   },
   {
    "type": "news",

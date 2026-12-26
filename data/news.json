@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-26T01:15:07Z",
+ "updated_at": "2026-12-26T10:08:47Z",
  "items": [
+  {
+   "id": "cd0a349f7b36",
+   "title": "Birthe Kjær hylder manden bag smølferne",
+   "url": "https://www.dr.dk/musik/reels/birthe-kjaer-hylder-manden-bag-smoelferne",
+   "source": "dr-kultur",
+   "source_name": "DR Kultur",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "culture",
+   "kind": "good_news",
+   "stype": "journalism",
+   "published": "2026-12-26T07:15+01:00"
+  },
+  {
+   "id": "979cb16773a9",
+   "title": "Hvorfor udtaler danskerne ordet 'euro' så forskelligt?",
+   "url": "https://videnskab.dk/kultur-samfund/hvorfor-udtaler-danskerne-ordet-euro-saa-forskelligt/",
+   "source": "videnskab",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "journalism",
+   "published": "2026-12-26T04:30+01:00"
+  },
   {
    "id": "0434f347a6a3",
    "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
@@ -195,19 +221,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-22T23:28+01:00"
-  },
-  {
-   "id": "32735b7ec05b",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-22T22:57+01:00"
   },
   {
    "id": "8b283777543c",
