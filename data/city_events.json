@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:38:47Z",
+ "updated_at": "2026-12-26T20:25:30Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -5367,7 +5367,7 @@
    "topics": [
     "community"
    ],
-   "status": "scheduled",
+   "status": "sold_out",
    "dates": null,
    "id": "gladsaxe-bibliotek-492574e84e0d",
    "last_verified": "2026-12-26",
