@@ -1,142 +1,135 @@
 {
  "section": "city",
- "last_checked": "2026-12-25T15:57:17Z",
- "last_success": "2026-12-25T15:57:17Z",
- "last_change": "2026-12-25T06:54:51Z",
+ "last_checked": "2026-12-26T02:37:38Z",
+ "last_success": "2026-12-26T02:37:38Z",
+ "last_change": "2026-12-26T02:37:38Z",
  "counts": {
-  "total": 618,
-  "new": 2,
-  "updated": 0,
+  "total": 629,
+  "new": 11,
+  "updated": 14,
   "expired_removed": 0,
-  "duplicates_merged": 1,
+  "duplicates_merged": 2,
   "broken_links_hidden": 0
  },
  "sources": {
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 184,
+   "records": 192,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
-   "records": 75,
+   "records": 81,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
-   "records": 57,
+   "records": 60,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
-   "records": 43,
+   "records": 44,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
-   "records": 37,
+   "records": 38,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
-   "records": 59,
+   "records": 61,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
-   "records": 40,
+   "records": 42,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
-   "records": 20,
+   "records": 21,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 20,
+   "records": 25,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
    "ok": true,
    "records": 22,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "loppen": {
    "name": "Loppen",
    "ok": true,
    "records": 32,
    "error": null,
-   "last_ok": "2026-12-25T15:57:17Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 138,
+   "records": 216,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "amagerbio": {
    "name": "Amager Bio & BETA",
    "ok": true,
    "records": 66,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "smk": {
    "name": "SMK",
    "ok": true,
-   "records": 11,
+   "records": 75,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "vandrelaug": {
    "name": "Dansk Vandrelaug",
    "ok": true,
-   "records": 59,
+   "records": 69,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "fck": {
    "name": "F.C. København",
    "ok": true,
    "records": 5,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   },
   "sparta": {
    "name": "Sparta Atletik & Løb",
    "ok": true,
    "records": 6,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-25T06:54:51Z"
+   "last_ok": "2026-12-26T02:37:38Z"
   }
  }
 }
