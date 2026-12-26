@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-26T16:38:49Z",
+ "updated_at": "2026-12-26T17:42:48Z",
  "items": [
   {
    "type": "news",
-   "id": "0434f347a6a3",
-   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "id": "33dade407d17",
+   "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-25T20:00+01:00",
+   "published": "2026-12-26T17:18+01:00",
    "stype": "curated"
   },
   {
@@ -62,15 +62,15 @@
   },
   {
    "type": "news",
-   "id": "a9441ef92364",
-   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "id": "711642d03fff",
+   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-25T17:30+01:00",
+   "published": "2026-12-26T15:51+01:00",
    "stype": "curated"
   },
   {
@@ -120,16 +120,16 @@
   },
   {
    "type": "news",
-   "id": "cd77e614d6c1",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "source_name": "NASA",
+   "id": "cc4d479f50b5",
+   "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-24T11:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-26T14:00+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -178,16 +178,16 @@
   },
   {
    "type": "news",
-   "id": "6fce98a4af64",
-   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
-   "source_name": "Good Good Good",
+   "id": "cd77e614d6c1",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-23T22:20+01:00",
-   "stype": "curated"
+   "published": "2026-12-24T11:00+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -239,16 +239,16 @@
   },
   {
    "type": "news",
-   "id": "c1b642f09203",
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source_name": "NASA",
+   "id": "6fce98a4af64",
+   "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+   "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T18:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T22:20+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -297,16 +297,16 @@
   },
   {
    "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "c1b642f09203",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-23T18:00+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -357,16 +357,16 @@
   },
   {
    "type": "news",
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source_name": "Good Good Good",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-21T21:32+01:00",
-   "stype": "curated"
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
