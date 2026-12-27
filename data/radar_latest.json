@@ -1,20 +1,36 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T10:43:25Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:48:49Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 74,
-    "new_discoveries": 0,
-    "previously_known": 74,
-    "happening_today": 4,
-    "next_7_days": 31,
+    "new_discoveries": 3,
+    "previously_known": 71,
+    "happening_today": 2,
+    "next_7_days": 33,
     "plan_ahead": 27,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
   },
   "classification": {
-    "new_discoveries": [],
+    "new_discoveries": [
+      {
+        "id": "taarnby-bibliotek-3010892a6440",
+        "title": "Fransk samtalegruppe",
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-06"
+      },
+      {
+        "id": "frb-bibliotek-a341be8d67fa",
+        "title": "Fælleslæsning uden forberedelse",
+        "source_url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faellesskaber/faelleslaesning-uden-forberedelse/2027-01"
+      },
+      {
+        "id": "roedovre-bibliotek-b738d8d0fa48",
+        "title": "Fars Legestue",
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06"
+      }
+    ],
     "previously_known": [
       {
         "id": "cph-visit-events",
@@ -87,29 +103,14 @@
         "source_url": "https://copenhagencontemporary.org/en"
       },
       {
-        "id": "vandrelaug-20fd15fa1659",
-        "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-        "source_url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov"
-      },
-      {
-        "id": "hvidovre-bibliotek-110d385edb26",
-        "title": "KreaLørdag",
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26"
+        "id": "kk-bibliotek-10bbf0a3db25",
+        "title": "LæseCamp",
+        "source_url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp"
       },
       {
         "id": "drkoncerthuset-2b4349bdaf7c",
         "title": "Pil",
-        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/"
-      },
-      {
-        "id": "amagerbio-6045662a7c42",
-        "title": "Den Tid På Året vol: 1",
-        "source_url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/"
-      },
-      {
-        "id": "kk-bibliotek-10bbf0a3db25",
-        "title": "LæseCamp",
-        "source_url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp"
+        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/"
       },
       {
         "id": "vandrelaug-10bb412cc9bb",
@@ -317,14 +318,14 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-e9e98dbaa569",
-        "title": "Bogmærkekonkurrence",
-        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-a339ae017828",
         "title": "Bogmærkekonkurrence",
         "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-e9e98dbaa569",
+        "title": "Bogmærkekonkurrence",
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -389,28 +390,16 @@
     ],
     "happening_today": [
       {
-        "id": "vandrelaug-20fd15fa1659",
-        "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-        "date": "2026-12-26T10:05+01:00",
-        "source_url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov"
-      },
-      {
-        "id": "hvidovre-bibliotek-110d385edb26",
-        "title": "KreaLørdag",
-        "date": "2026-12-26T10:30+01:00",
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26"
+        "id": "kk-bibliotek-10bbf0a3db25",
+        "title": "LæseCamp",
+        "date": "2026-12-27T10:30+01:00",
+        "source_url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp"
       },
       {
         "id": "drkoncerthuset-2b4349bdaf7c",
         "title": "Pil",
-        "date": "2026-12-26T16:00+01:00",
-        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/"
-      },
-      {
-        "id": "amagerbio-6045662a7c42",
-        "title": "Den Tid På Året vol: 1",
-        "date": "2026-12-26T20:00+01:00",
-        "source_url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/"
+        "date": "2026-12-27T16:00+01:00",
+        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/"
       }
     ],
     "next_7_days": [
@@ -419,12 +408,6 @@
         "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
         "date": "2026-12-31",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "kk-bibliotek-10bbf0a3db25",
-        "title": "LæseCamp",
-        "date": "2026-12-27T10:30+01:00",
-        "source_url": "https://bibliotek.kk.dk/kulturstationen-vanlose/arrangementer/born-og-unge/laesecamp"
       },
       {
         "id": "vandrelaug-10bb412cc9bb",
@@ -599,14 +582,6 @@
         "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
         "date": "2027-01-02T13:00+01:00",
         "source_url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all"
-      }
-    ],
-    "plan_ahead": [
-      {
-        "id": "cult-cc-women-pioneers-2027",
-        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
-        "date": "2027-02-12",
-        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "vandrelaug-f01754fcb97d",
@@ -625,6 +600,14 @@
         "title": "Fyld kurven",
         "date": "2027-01-03T13:00+01:00",
         "source_url": "https://www.smk.dk/event/familietur-fyld-kurven/"
+      }
+    ],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "hvidovre-bibliotek-b7dbf36e6b51",
@@ -681,16 +664,16 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-e9e98dbaa569",
-        "title": "Bogmærkekonkurrence",
-        "date": "2027-01-05",
-        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-a339ae017828",
         "title": "Bogmærkekonkurrence",
         "date": "2027-01-05",
         "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-e9e98dbaa569",
+        "title": "Bogmærkekonkurrence",
+        "date": "2027-01-05",
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -763,6 +746,24 @@
         "title": "Dagdriverbanden: Rundt i Dyrehaven",
         "date": "2027-01-06T10:15+01:00",
         "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
+      },
+      {
+        "id": "taarnby-bibliotek-3010892a6440",
+        "title": "Fransk samtalegruppe",
+        "date": "2027-01-06T10:30+01:00",
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-06"
+      },
+      {
+        "id": "frb-bibliotek-a341be8d67fa",
+        "title": "Fælleslæsning uden forberedelse",
+        "date": "2027-01-06T10:30+01:00",
+        "source_url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faellesskaber/faelleslaesning-uden-forberedelse/2027-01"
+      },
+      {
+        "id": "roedovre-bibliotek-b738d8d0fa48",
+        "title": "Fars Legestue",
+        "date": "2027-01-06T11:30+01:00",
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06"
       }
     ]
   },
@@ -773,18 +774,9 @@
         "title": "Pil",
         "category": "culture",
         "area": "DR Koncerthuset · Koncertsalen",
-        "date": "2026-12-26T16:00+01:00",
+        "date": "2026-12-27T16:00+01:00",
         "price": null,
-        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/"
-      },
-      {
-        "id": "amagerbio-6045662a7c42",
-        "title": "Den Tid På Året vol: 1",
-        "category": "culture",
-        "area": "Amager Bio",
-        "date": "2026-12-26T20:00+01:00",
-        "price": null,
-        "source_url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/"
+        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/"
       },
       {
         "id": "vega-383d9b9ff442",
@@ -803,6 +795,15 @@
         "date": "2026-12-29T20:00+01:00",
         "price": "340 DKK",
         "source_url": "https://vega.dk/event/outlandish-2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-3d8fc9dc13ac",
+        "title": "Morgensang #498: Nytår",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2026-12-30T08:30+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30"
       },
       {
         "id": "cph-visit-events",
@@ -838,18 +839,9 @@
         "title": "Pil",
         "category": "culture",
         "area": "DR Koncerthuset · Koncertsalen",
-        "date": "2026-12-26T16:00+01:00",
+        "date": "2026-12-27T16:00+01:00",
         "price": null,
-        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-ekstrakoncert-2/"
-      },
-      {
-        "id": "amagerbio-6045662a7c42",
-        "title": "Den Tid På Året vol: 1",
-        "category": "culture",
-        "area": "Amager Bio",
-        "date": "2026-12-26T20:00+01:00",
-        "price": null,
-        "source_url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/"
+        "source_url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/"
       },
       {
         "id": "vega-383d9b9ff442",
@@ -1058,24 +1050,6 @@
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
       },
       {
-        "id": "vandrelaug-20fd15fa1659",
-        "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-        "category": "dating",
-        "area": "Dansk Vandrelaug Gentofte-Lyngby",
-        "date": "2026-12-26T10:05+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov"
-      },
-      {
-        "id": "hvidovre-bibliotek-110d385edb26",
-        "title": "KreaLørdag",
-        "category": "copenhagen",
-        "area": "Hvidovre Hovedbibliotek",
-        "date": "2026-12-26T10:30+01:00",
-        "price": null,
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/krealordag/2026-12-26"
-      },
-      {
         "id": "vandrelaug-10bb412cc9bb",
         "title": "Motionstur fra Gentofte St.",
         "category": "dating",
@@ -1155,6 +1129,24 @@
         "date": "2026-12-29T13:00+01:00",
         "price": null,
         "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-375d23a6fa25",
+        "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
+        "category": "copenhagen",
+        "area": "Vesterbro Bibliotek og Kulturhus",
+        "date": "2026-12-29T15:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9"
+      },
+      {
+        "id": "kk-bibliotek-f8bd90341f03",
+        "title": "Afspænding med kvindeforeningen",
+        "category": "dating",
+        "area": "Vigerslev Bibliotek",
+        "date": "2026-12-29T17:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29"
       }
     ],
     "social_and_meet_people": [
@@ -1184,15 +1176,6 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
-      },
-      {
-        "id": "vandrelaug-20fd15fa1659",
-        "title": "Top(Mave)tur med 7 bjerge, 2 toppe, 1 gravplads og flere søer i Rude Skov",
-        "category": "dating",
-        "area": "Dansk Vandrelaug Gentofte-Lyngby",
-        "date": "2026-12-26T10:05+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/e4cbc81a-20f8-55fb-a621-ba058c01dc44/top-mave-tur-med-7-bjerge-2-toppe-1-gravplads-og-flere-soeer-i-rude-skov"
       },
       {
         "id": "vandrelaug-10bb412cc9bb",
@@ -1265,6 +1248,15 @@
         "date": "2026-12-30T08:30+01:00",
         "price": null,
         "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30"
+      },
+      {
+        "id": "vandrelaug-fa3fdb52f68c",
+        "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
+        "category": "dating",
+        "area": "Dansk Vandrelaug København",
+        "date": "2026-12-30T14:00+01:00",
+        "price": null,
+        "source_url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene"
       }
     ],
     "dating_friendly": [
@@ -1386,6 +1378,15 @@
         "date": "2027-01-05T17:00+01:00",
         "price": "Free",
         "source_url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/con-altre-ord-italiensk-dansk-12"
+      },
+      {
+        "id": "frb-bibliotek-a341be8d67fa",
+        "title": "Fælleslæsning uden forberedelse",
+        "category": "dating",
+        "area": "Frederiksberg Hovedbibliotek",
+        "date": "2027-01-06T10:30+01:00",
+        "price": "Free",
+        "source_url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faellesskaber/faelleslaesning-uden-forberedelse/2027-01"
       }
     ],
     "plan_ahead": [
@@ -1397,33 +1398,6 @@
         "date": "2027-02-12",
         "price": "18+: 140 DKK / Student: 95 DKK",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-f01754fcb97d",
-        "title": "Nytårstur til Charlottenlund",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-03T10:55+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund"
-      },
-      {
-        "id": "kk-bibliotek-a1b8df37c034",
-        "title": "Collage & Krea for voksne",
-        "category": "copenhagen",
-        "area": "Nørrebro Bibliotek",
-        "date": "2027-01-03T13:00+01:00",
-        "price": "Free",
-        "source_url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03"
-      },
-      {
-        "id": "smk-5200b755863b",
-        "title": "Fyld kurven",
-        "category": "culture",
-        "area": "SMK",
-        "date": "2027-01-03T13:00+01:00",
-        "price": null,
-        "source_url": "https://www.smk.dk/event/familietur-fyld-kurven/"
       },
       {
         "id": "hvidovre-bibliotek-b7dbf36e6b51",
@@ -1507,15 +1481,6 @@
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
       },
       {
-        "id": "taarnby-bibliotek-e9e98dbaa569",
-        "title": "Bogmærkekonkurrence",
-        "category": "copenhagen",
-        "area": "Tårnby Hovedbibliotek",
-        "date": "2027-01-05",
-        "price": null,
-        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
         "id": "taarnby-bibliotek-a339ae017828",
         "title": "Bogmærkekonkurrence",
         "category": "copenhagen",
@@ -1523,6 +1488,15 @@
         "date": "2027-01-05",
         "price": null,
         "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
+      },
+      {
+        "id": "taarnby-bibliotek-e9e98dbaa569",
+        "title": "Bogmærkekonkurrence",
+        "category": "copenhagen",
+        "area": "Tårnby Hovedbibliotek",
+        "date": "2027-01-05",
+        "price": null,
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
       },
       {
         "id": "gladsaxe-bibliotek-71f1b5c71dfa",
@@ -1631,6 +1605,33 @@
         "date": "2027-01-06T10:15+01:00",
         "price": null,
         "source_url": "https://www.dvl.dk/ture/c0fdeb74-2417-571b-9ee9-fa9cb14bcc5e/dagdriverbanden-rundt-i-dyrehaven"
+      },
+      {
+        "id": "taarnby-bibliotek-3010892a6440",
+        "title": "Fransk samtalegruppe",
+        "category": "copenhagen",
+        "area": "Tårnby Hovedbibliotek",
+        "date": "2027-01-06T10:30+01:00",
+        "price": null,
+        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/workshop/fransk-samtalegruppe/2027-01-06"
+      },
+      {
+        "id": "frb-bibliotek-a341be8d67fa",
+        "title": "Fælleslæsning uden forberedelse",
+        "category": "dating",
+        "area": "Frederiksberg Hovedbibliotek",
+        "date": "2027-01-06T10:30+01:00",
+        "price": "Free",
+        "source_url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faellesskaber/faelleslaesning-uden-forberedelse/2027-01"
+      },
+      {
+        "id": "roedovre-bibliotek-b738d8d0fa48",
+        "title": "Fars Legestue",
+        "category": "copenhagen",
+        "area": "Islev Bibliotek og Medborgerhus",
+        "date": "2027-01-06T11:30+01:00",
+        "price": null,
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06"
       }
     ]
   },
@@ -1650,11 +1651,8 @@
     "cult-loppen-christiania",
     "cult-cc-refshaleoen",
     "cult-cc-greenland-2026",
-    "vandrelaug-20fd15fa1659",
-    "hvidovre-bibliotek-110d385edb26",
-    "drkoncerthuset-2b4349bdaf7c",
-    "amagerbio-6045662a7c42",
     "kk-bibliotek-10bbf0a3db25",
+    "drkoncerthuset-2b4349bdaf7c",
     "vandrelaug-10bb412cc9bb",
     "gentofte-bibliotek-af58fcfde52f",
     "hvidovre-bibliotek-85d5c6285275",
@@ -1696,8 +1694,8 @@
     "hvidovre-bibliotek-5e15fa8b8e80",
     "kk-bibliotek-56b34d71184e",
     "gentofte-bibliotek-03108466b34f",
-    "taarnby-bibliotek-e9e98dbaa569",
     "taarnby-bibliotek-a339ae017828",
+    "taarnby-bibliotek-e9e98dbaa569",
     "gladsaxe-bibliotek-71f1b5c71dfa",
     "vandrelaug-5071af71ceb6",
     "hvidovre-bibliotek-f56d114eb979",
@@ -1709,6 +1707,9 @@
     "drkoncerthuset-e28e788bf60c",
     "kk-bibliotek-a0c2f855a7cc",
     "kk-bibliotek-0cc5a16c3a90",
-    "vandrelaug-08f67656712d"
+    "vandrelaug-08f67656712d",
+    "taarnby-bibliotek-3010892a6440",
+    "frb-bibliotek-a341be8d67fa",
+    "roedovre-bibliotek-b738d8d0fa48"
   ]
 }
