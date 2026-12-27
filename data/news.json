@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:55:43Z",
+ "updated_at": "2026-12-27T13:26:59Z",
  "items": [
   {
    "id": "144a8a2200b0",
@@ -221,19 +221,6 @@
    "kind": "good_news",
    "stype": "journalism",
    "published": "2026-12-23T09:00+01:00"
-  },
-  {
-   "id": "b4cd195f2183",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-22T23:28+01:00"
   },
   {
    "id": "8b283777543c",
