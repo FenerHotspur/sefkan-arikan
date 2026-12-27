@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-27T13:26:59Z",
+ "updated_at": "2026-12-27T19:50:54Z",
  "items": [
+  {
+   "id": "5878b062b733",
+   "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-27T20:28+01:00"
+  },
+  {
+   "id": "43c6a5bd5b5a",
+   "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-27T17:39+01:00"
+  },
   {
    "id": "144a8a2200b0",
    "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
@@ -91,32 +117,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-25T20:00+01:00"
-  },
-  {
-   "id": "a9441ef92364",
-   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-25T17:30+01:00"
-  },
-  {
-   "id": "c66e9ff80cab",
-   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-25T15:00+01:00"
   },
   {
    "id": "cd77e614d6c1",
