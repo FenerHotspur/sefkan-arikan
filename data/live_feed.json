@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:55:19Z",
+ "updated_at": "2026-12-27T19:06:59Z",
  "items": [
   {
    "type": "news",
@@ -18,11 +18,11 @@
    "type": "event",
    "id": "drkoncerthuset-2b4349bdaf7c",
    "title": "Pil",
-   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/",
+   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-1/",
    "source_name": "DR Koncerthuset",
    "venue": "DR Koncerthuset · Koncertsalen",
    "city": "København S",
-   "start": "2026-12-27T16:00+01:00",
+   "start": "2026-12-27T20:00+01:00",
    "end": null,
    "free": null,
    "topics": [

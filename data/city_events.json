@@ -1,40 +1,7 @@
 {
- "updated_at": "2026-12-27T13:55:19Z",
+ "updated_at": "2026-12-27T19:06:58Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "Pil",
-   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/",
-   "source": "drkoncerthuset",
-   "source_name": "DR Koncerthuset",
-   "summary": "Pil indtager Koncertsalen med nyt album og en koncert fuld af store følelser.",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "address": "Ørestads Boulevard 13, 2300",
-   "city": "København S",
-   "start": "2026-12-27T16:00+01:00",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "music"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-27T16:00+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil/"
-    },
-    {
-     "start": "2026-12-27T20:00+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-1/"
-    }
-   ],
-   "id": "drkoncerthuset-2b4349bdaf7c",
-   "last_verified": "2026-12-27",
-   "first_seen": "2026-12-21"
-  },
   {
    "title": "Magtens Korridorer",
    "url": "https://ab-b.dk/k/magtens-korridorer/",
@@ -54,6 +21,28 @@
    "status": "sold_out",
    "dates": null,
    "id": "amagerbio-0510bfeffca9",
+   "last_verified": "2026-12-27",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Pil",
+   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-1/",
+   "source": "drkoncerthuset",
+   "source_name": "DR Koncerthuset",
+   "summary": "Pil indtager Koncertsalen med nyt album og en koncert fuld af store følelser.",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "address": "Ørestads Boulevard 13, 2300",
+   "city": "København S",
+   "start": "2026-12-27T20:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "drkoncerthuset-2b4349bdaf7c",
    "last_verified": "2026-12-27",
    "first_seen": "2026-12-21"
   },
@@ -1111,6 +1100,30 @@
    "id": "vandrelaug-5540393abeff",
    "last_verified": "2026-12-27",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Lyngbytraver: Ordrupkrat-batteriet",
+   "url": "https://www.dvl.dk/ture/fa467cdc-0b02-4af5-8d97-e5a7b58f7da2/lyngbytraver-ordrupkrat-batteriet",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandring plus · 7 km · En lørdagstraver i historiens tegn – en tur man bliver klogere af.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-02T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-b1ea4925a887",
+   "last_verified": "2026-12-27",
+   "first_seen": "2026-12-27"
   },
   {
    "title": "Nytårstur til Charlottenlund",
