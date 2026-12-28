@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T11:40:21Z",
+ "updated_at": "2026-12-28T19:24:33Z",
  "items": [
   {
    "type": "news",
@@ -103,17 +103,17 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:00+01:00",
+   "end": "2026-12-29T12:00+01:00",
    "free": null,
    "topics": [
-    "family",
+    "community",
     "workshop"
    ],
    "lang": "da"
@@ -163,14 +163,14 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-29T11:00+01:00",
+   "end": "2026-12-29T13:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -222,17 +222,18 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f26bcd963913",
-   "title": "Slægtsforskningscafé",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
+   "id": "hvidovre-bibliotek-f4855f5071f9",
+   "title": "Sjove nytårshatte for alle",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
    "source_name": "Hvidovre Bibliotekerne",
    "venue": "Hvidovre Hovedbibliotek",
    "city": "Hvidovre",
-   "start": "2026-12-28T15:00+01:00",
-   "end": "2026-12-28T18:00+01:00",
+   "start": "2026-12-29T13:00+01:00",
+   "end": "2026-12-29T15:00+01:00",
    "free": null,
    "topics": [
-    "community"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -282,17 +283,16 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:00+01:00",
-   "end": "2026-12-29T12:00+01:00",
+   "id": "gentofte-bibliotek-e8e3465c00c4",
+   "title": "Syng nytåret ind",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T14:00+01:00",
    "free": null,
    "topics": [
-    "community",
     "workshop"
    ],
    "lang": "da"
@@ -343,17 +343,18 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-e8e3465c00c4",
-   "title": "Syng nytåret ind",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T14:00+01:00",
+   "id": "sparta-de24b0c57807",
+   "title": "Nytårsløbet 2026",
+   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
+   "source_name": "Sparta Atletik & Løb",
+   "venue": "Sparta Atletik & Løb",
+   "city": "København",
+   "start": "2026-12-31",
+   "end": null,
    "free": null,
    "topics": [
-    "workshop"
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -402,18 +403,17 @@
   },
   {
    "type": "event",
-   "id": "sparta-de24b0c57807",
-   "title": "Nytårsløbet 2026",
-   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
-   "source_name": "Sparta Atletik & Løb",
-   "venue": "Sparta Atletik & Løb",
-   "city": "København",
-   "start": "2026-12-31",
-   "end": null,
-   "free": null,
+   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
+   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Bibliografen Bagsværd",
+   "city": "Bagsværd",
+   "start": "2026-12-31T18:00+01:00",
+   "end": "2026-12-31T20:30+01:00",
+   "free": false,
    "topics": [
-    "outdoor",
-    "sports"
+    "community"
    ],
    "lang": "da"
   },

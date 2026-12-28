@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T07:20:49Z",
+ "updated_at": "2026-12-28T19:24:33Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -23,126 +23,6 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-10bb412cc9bb",
-   "last_verified": "2026-12-28",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source": "gentofte-bibliotek",
-   "source_name": "Gentofte Bibliotekerne",
-   "summary": "Intet årsskifte uden en flot hat!",
-   "venue": "Jægersborg Bibliotek",
-   "address": "Smakkegårdsvej 112, 2820",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-28T11:00+01:00",
-     "end": "2026-12-28T13:00+01:00",
-     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2"
-    },
-    {
-     "start": "2026-12-29T11:00+01:00",
-     "end": "2026-12-29T13:00+01:00",
-     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
-    },
-    {
-     "start": "2026-12-30T11:00+01:00",
-     "end": "2026-12-30T13:00+01:00",
-     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4"
-    }
-   ],
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "last_verified": "2026-12-28",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source": "hvidovre-bibliotek",
-   "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Vi har fundet alle de mest farverige og sjove dimsedutter frem til årets nytårshatte.",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "address": "Hovedstien 14, 2650",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "last_verified": "2026-12-28",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Slægtsforskningscafé",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
-   "source": "hvidovre-bibliotek",
-   "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Er du i gang med at sætte navne på dit familie træ?",
-   "venue": "Hvidovre Hovedbibliotek",
-   "address": "Hvidovrevej 280, 2650",
-   "city": "Hvidovre",
-   "start": "2026-12-28T15:00+01:00",
-   "end": "2026-12-28T18:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-28T15:00+01:00",
-     "end": "2026-12-28T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28"
-    },
-    {
-     "start": "2027-01-04T15:00+01:00",
-     "end": "2027-01-04T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04"
-    },
-    {
-     "start": "2027-01-11T15:00+01:00",
-     "end": "2027-01-11T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-11"
-    },
-    {
-     "start": "2027-01-18T15:00+01:00",
-     "end": "2027-01-18T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-18"
-    },
-    {
-     "start": "2027-01-25T15:00+01:00",
-     "end": "2027-01-25T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-25"
-    },
-    {
-     "start": "2027-02-01T15:00+01:00",
-     "end": "2027-02-01T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-02-01"
-    },
-    {
-     "start": "2027-02-08T15:00+01:00",
-     "end": "2027-02-08T18:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-02-08"
-    }
-   ],
-   "id": "hvidovre-bibliotek-f26bcd963913",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
   },
@@ -299,6 +179,40 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-146b1a568db5",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3",
+   "source": "gentofte-bibliotek",
+   "source_name": "Gentofte Bibliotekerne",
+   "summary": "Intet årsskifte uden en flot hat!",
+   "venue": "Jægersborg Bibliotek",
+   "address": "Smakkegårdsvej 112, 2820",
+   "city": "Gentofte",
+   "start": "2026-12-29T11:00+01:00",
+   "end": "2026-12-29T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-29T11:00+01:00",
+     "end": "2026-12-29T13:00+01:00",
+     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
+    },
+    {
+     "start": "2026-12-30T11:00+01:00",
+     "end": "2026-12-30T13:00+01:00",
+     "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4"
+    }
+   ],
+   "id": "gentofte-bibliotek-af58fcfde52f",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
   },
@@ -1329,6 +1243,59 @@
     }
    ],
    "id": "kk-bibliotek-e07b85362c51",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Slægtsforskningscafé",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Er du i gang med at sætte navne på dit familie træ?",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2027-01-04T15:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-04T15:00+01:00",
+     "end": "2027-01-04T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04"
+    },
+    {
+     "start": "2027-01-11T15:00+01:00",
+     "end": "2027-01-11T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-11"
+    },
+    {
+     "start": "2027-01-18T15:00+01:00",
+     "end": "2027-01-18T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-18"
+    },
+    {
+     "start": "2027-01-25T15:00+01:00",
+     "end": "2027-01-25T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-25"
+    },
+    {
+     "start": "2027-02-01T15:00+01:00",
+     "end": "2027-02-01T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-02-01"
+    },
+    {
+     "start": "2027-02-08T15:00+01:00",
+     "end": "2027-02-08T18:00+01:00",
+     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-02-08"
+    }
+   ],
+   "id": "hvidovre-bibliotek-f26bcd963913",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
   },
@@ -4865,8 +4832,8 @@
    "start": "2027-01-12T17:00+01:00",
    "end": "2027-01-12T19:00+01:00",
    "price": {
-    "min": 145.0,
-    "max": 145.0,
+    "min": 70.0,
+    "max": 70.0,
     "currency": "DKK"
    },
    "free": false,
@@ -7239,32 +7206,6 @@
   },
   {
    "title": "Vinterbogshow",
-   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
-   "venue": "Husum Bibliotek",
-   "address": "Krabbesholmvej 3, 2700",
-   "city": "Brønshøj",
-   "start": "2027-01-21T19:00+01:00",
-   "end": "2027-01-21T21:00+01:00",
-   "price": {
-    "min": 30.0,
-    "max": 30.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-6696a1a1b1fa",
-   "last_verified": "2026-12-28",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vinterbogshow",
    "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
    "source": "kk-bibliotek",
    "source_name": "Københavns Biblioteker",
@@ -7286,6 +7227,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-eca52ca2ded7",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
+   "venue": "Husum Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-6696a1a1b1fa",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
   },
@@ -8977,6 +8944,32 @@
    "id": "lyngby-bibliotek-a52ba90d5b3a",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Foredrag og live cooking med Kristine Melgaard-Mani i BIBLIOTEK+",
+   "url": "https://gladbib.dk/bibliotek/arrangementer/voksne/foredrag-og-live-cooking-med-kristine-melgaard-mani-i-bibliotek",
+   "source": "gladsaxe-bibliotek",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "summary": "De stigende fødevarepriser giver god grund til at holde ekstra øje med madbudgettet. Kogebogsforfatter og blogger Kristine Melgaard-Mani fortæller hvordan hun med simple…",
+   "venue": "BIBLIOTEK+",
+   "address": "Høje Gladsaxe Torv 2A, 2860",
+   "city": "Søborg",
+   "start": "2027-01-28T17:30+01:00",
+   "end": "2027-01-28T20:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "gladsaxe-bibliotek-9ce414e6c016",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-28"
   },
   {
    "title": "Fra hverdagsmod til Atlanterhavskrydsning 100 år efter Lindbergh",
@@ -11143,6 +11136,32 @@
    "first_seen": "2026-12-22"
   },
   {
+   "title": "Fleetwood Mac med Rockhistorier",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/fredagsbar/fleetwood-mac-med-rockhistorier",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Billetsalget starter den 13. januar 2027",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2027-02-05T19:00+01:00",
+   "end": "2027-02-05T21:00+01:00",
+   "price": {
+    "min": 45.0,
+    "max": 45.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-0e9b0230eb24",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
    "title": "Boy With Apple",
    "url": "https://ab-b.dk/k/boy-with-apple/",
    "source": "amagerbio",
@@ -11591,6 +11610,32 @@
    "id": "vandrelaug-c27392631b15",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Skriveworkshop: Systemisk skrivning",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/skriveworkshops/skriveworkshop-systemisk-skrivning",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Få din skrift i nye retninger med en række benspænd, sammen med forfatter Lee Langvad.",
+   "venue": "Hovedbiblioteket",
+   "address": "Krystalgade 15, 1172",
+   "city": "København K",
+   "start": "2027-02-08T10:00+01:00",
+   "end": "2027-02-08T12:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-00eec42c27a9",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-28"
   },
   {
    "title": "Teater: Sikke et vejr (1,5-6 år)",
@@ -12263,6 +12308,32 @@
    "first_seen": "2026-12-28"
   },
   {
+   "title": "Folkekøkken - februar",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faellesskab/folkekokken-februar",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Billetsalget starter den 13. januar 2027",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "address": "Hovedstien 14, 2650",
+   "city": "Hvidovre",
+   "start": "2027-02-11T17:00+01:00",
+   "end": "2027-02-11T20:00+01:00",
+   "price": {
+    "min": 95.0,
+    "max": 95.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-3d6cf205f4d0",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
    "title": "Welcome to Denmark: Unlocking Danish Culture, Part 2 #217",
    "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/international/welcome-denmark-unlocking-danish-culture-part",
    "source": "kk-bibliotek",
@@ -12700,6 +12771,30 @@
    "id": "vandrelaug-3159d75d31af",
    "last_verified": "2026-12-28",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Søndersø - Præstesø – Spor fra tyskerne",
+   "url": "https://www.dvl.dk/ture/2377f233-6d75-4fb3-a451-359ef095ee39/soendersoe-praestesoe-spor-fra-tyskerne",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 9 km · Turen går rundt om Søndersø - Præstesø. Vi går på grusstier og en smule asfalt i let kuperet terræn.",
+   "venue": "Dansk Vandrelaug Frederikssund",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-02-13T10:30+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-5def9b079f6f",
+   "last_verified": "2026-12-28",
+   "first_seen": "2026-12-28"
   },
   {
    "title": "Warhaus",
