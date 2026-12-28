@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T19:50:54Z",
+ "updated_at": "2026-12-28T00:13:01Z",
  "items": [
   {
    "type": "news",
@@ -16,15 +16,15 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-2b4349bdaf7c",
-   "title": "Pil",
-   "url": "https://drkoncerthuset.dk/kalender/2026/pil/pil-1/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-27T20:00+01:00",
+   "id": "vega-383d9b9ff442",
+   "title": "Sort Sol - Ekstrakoncert",
+   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "source_name": "VEGA",
+   "venue": "Store VEGA",
+   "city": "København V",
+   "start": "2026-12-28T20:00+01:00",
    "end": null,
-   "free": null,
+   "free": false,
    "topics": [
     "music"
    ],
@@ -45,18 +45,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-85d5c6285275",
-   "title": "Nytårshatte og konfetti",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2026-12-28T14:00+01:00",
-   "end": "2026-12-28T16:00+01:00",
-   "free": null,
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "free": true,
    "topics": [
-    "family",
-    "workshop"
+    "family"
    ],
    "lang": "da"
   },
@@ -75,13 +74,13 @@
   },
   {
    "type": "event",
-   "id": "vega-383d9b9ff442",
-   "title": "Sort Sol - Ekstrakoncert",
-   "url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28",
+   "id": "vega-a908fb383684",
+   "title": "Outlandish",
+   "url": "https://vega.dk/event/outlandish-2026-12-29",
    "source_name": "VEGA",
    "venue": "Store VEGA",
    "city": "København V",
-   "start": "2026-12-28T20:00+01:00",
+   "start": "2026-12-29T20:00+01:00",
    "end": null,
    "free": false,
    "topics": [
@@ -104,17 +103,18 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f26bcd963913",
-   "title": "Slægtsforskningscafé",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-28T15:00+01:00",
-   "end": "2026-12-28T18:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-28T11:00+01:00",
+   "end": "2026-12-28T13:00+01:00",
    "free": null,
    "topics": [
-    "community"
+    "family",
+    "workshop"
    ],
    "lang": "da"
   },
@@ -133,16 +133,17 @@
   },
   {
    "type": "event",
-   "id": "vega-a908fb383684",
-   "title": "Outlandish",
-   "url": "https://vega.dk/event/outlandish-2026-12-29",
-   "source_name": "VEGA",
-   "venue": "Store VEGA",
-   "city": "København V",
-   "start": "2026-12-29T20:00+01:00",
-   "end": null,
-   "free": false,
+   "id": "kk-bibliotek-3d8fc9dc13ac",
+   "title": "Morgensang #498: Nytår",
+   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Hovedbiblioteket",
+   "city": "København K",
+   "start": "2026-12-30T08:30+01:00",
+   "end": "2026-12-30T09:00+01:00",
+   "free": null,
    "topics": [
+    "community",
     "music"
    ],
    "lang": "da"
@@ -162,17 +163,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:00+01:00",
-   "end": "2026-12-29T12:00+01:00",
+   "id": "hvidovre-bibliotek-85d5c6285275",
+   "title": "Nytårshatte og konfetti",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2026-12-28T14:00+01:00",
+   "end": "2026-12-28T16:00+01:00",
    "free": null,
    "topics": [
-    "community",
+    "family",
     "workshop"
    ],
    "lang": "da"
@@ -192,19 +193,17 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-10bb412cc9bb",
-   "title": "Motionstur fra Gentofte St.",
-   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-28T10:00+01:00",
+   "id": "drkoncerthuset-aa23d93edf97",
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
+   "source_name": "DR Koncerthuset",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "city": "København S",
+   "start": "2026-12-30T15:00+01:00",
    "end": null,
    "free": null,
    "topics": [
-    "community",
-    "outdoor",
-    "sports"
+    "music"
    ],
    "lang": "da"
   },
@@ -223,18 +222,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-146b1a568db5",
-   "title": "Familieworkshop – Pynt din egen Nytårshat",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:30+01:00",
-   "end": "2026-12-29T12:30+01:00",
+   "id": "hvidovre-bibliotek-f26bcd963913",
+   "title": "Slægtsforskningscafé",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-28T15:00+01:00",
+   "end": "2026-12-28T18:00+01:00",
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community"
    ],
    "lang": "da"
   },
@@ -253,13 +251,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-59d81f5b8c1a",
-   "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
-   "url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st",
+   "id": "vandrelaug-10bb412cc9bb",
+   "title": "Motionstur fra Gentofte St.",
+   "url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-29T10:00+01:00",
+   "start": "2026-12-28T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -284,16 +282,17 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-375d23a6fa25",
-   "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "city": "København V",
-   "start": "2026-12-29T15:00+01:00",
-   "end": "2026-12-29T18:00+01:00",
+   "id": "roedovre-bibliotek-981fb01a78c4",
+   "title": "Strikkecafé",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-29T10:00+01:00",
+   "end": "2026-12-29T12:00+01:00",
    "free": null,
    "topics": [
+    "community",
     "workshop"
    ],
    "lang": "da"
@@ -313,17 +312,18 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-f8bd90341f03",
-   "title": "Afspænding med kvindeforeningen",
-   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Vigerslev Bibliotek",
-   "city": "Valby",
-   "start": "2026-12-29T17:00+01:00",
-   "end": "2026-12-29T18:30+01:00",
+   "id": "vandrelaug-59d81f5b8c1a",
+   "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
+   "url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-29T10:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
     "community",
+    "outdoor",
     "sports"
    ],
    "lang": "da"
@@ -343,17 +343,17 @@
   },
   {
    "type": "event",
-   "id": "drkoncerthuset-aa23d93edf97",
-   "title": "Nytårsgalla 2026",
-   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2026-12-30T15:00+01:00",
-   "end": null,
+   "id": "gentofte-bibliotek-e8e3465c00c4",
+   "title": "Syng nytåret ind",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T14:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "workshop"
    ],
    "lang": "da"
   },
@@ -372,18 +372,18 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-28T11:00+01:00",
-   "end": "2026-12-28T13:00+01:00",
+   "id": "kk-bibliotek-f8bd90341f03",
+   "title": "Afspænding med kvindeforeningen",
+   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Vigerslev Bibliotek",
+   "city": "Valby",
+   "start": "2026-12-29T17:00+01:00",
+   "end": "2026-12-29T18:30+01:00",
    "free": null,
    "topics": [
-    "family",
-    "workshop"
+    "community",
+    "sports"
    ],
    "lang": "da"
   },
