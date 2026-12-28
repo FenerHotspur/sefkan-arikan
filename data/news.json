@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:14:57Z",
+ "updated_at": "2026-12-28T11:40:21Z",
  "items": [
   {
    "id": "32aaec0e56a0",
@@ -16,7 +16,7 @@
   },
   {
    "id": "5878b062b733",
-   "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+   "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
    "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
    "source": "gnn",
    "source_name": "Good News Network",
@@ -457,32 +457,6 @@
    "published": "2026-12-14T16:29+01:00"
   },
   {
-   "id": "60583b65e855",
-   "title": "Why Teachers Are Bringing Food Into Classrooms",
-   "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
-   "source": "cheerful",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-14T09:00+01:00"
-  },
-  {
-   "id": "56e77d79948e",
-   "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
-   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-   "source": "mongabay",
-   "source_name": "Mongabay",
-   "lang": "en",
-   "region": "world",
-   "topic": "nature",
-   "kind": "good_news",
-   "stype": "journalism",
-   "published": "2026-12-14T07:22+01:00"
-  },
-  {
    "id": "eb24bcd61594",
    "title": "Less than 7% lost on the way to the tap: Denmark’s water sector in numbers",
    "url": "https://stateofgreen.com/en/news/less-than-7-lost-on-the-way-to-the-tap-denmarks-water-sector-in-numbers/",
@@ -520,19 +494,6 @@
    "kind": "good_news",
    "stype": "advocacy",
    "published": "2026-11-19T10:25+01:00"
-  },
-  {
-   "id": "b0e0b355ed0b",
-   "title": "What will replace coal in Danish district heating?",
-   "url": "https://stateofgreen.com/en/news/what-will-replace-coal-in-danish-district-heating/",
-   "source": "stateofgreen",
-   "source_name": "State of Green",
-   "lang": "en",
-   "region": "denmark",
-   "topic": "nature",
-   "kind": "good_news",
-   "stype": "advocacy",
-   "published": "2026-11-13T10:44+01:00"
   }
  ]
 }
