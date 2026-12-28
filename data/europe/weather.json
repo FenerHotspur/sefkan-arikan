@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-28T11:08:14Z",
+ "updated_at": "2026-12-28T22:16:33Z",
  "source_name": "Open-Meteo",
  "source_url": "https://open-meteo.com/",
  "license": "CC BY 4.0",
  "cities": {
   "copenhagen": {
    "now": {
-    "time": "2026-12-28T12:00",
-    "temp": 8,
+    "time": "2026-12-28T23:15",
+    "temp": 6,
     "code": 2,
     "wind": 8,
-    "day": 1
+    "day": 0
    },
    "days": [
     {
@@ -24,7 +24,7 @@
     },
     {
      "date": "2026-12-29",
-     "code": 53,
+     "code": 55,
      "max": 7,
      "min": 6,
      "rain": 45,
@@ -35,8 +35,8 @@
      "date": "2026-12-30",
      "code": 55,
      "max": 8,
-     "min": 6,
-     "rain": 68,
+     "min": 5,
+     "rain": 54,
      "sunrise": "08:39",
      "sunset": "15:45"
     },
@@ -45,7 +45,7 @@
      "code": 53,
      "max": 6,
      "min": 4,
-     "rain": 34,
+     "rain": 80,
      "sunrise": "08:38",
      "sunset": "15:46"
     }
@@ -53,16 +53,16 @@
   },
   "aarhus": {
    "now": {
-    "time": "2026-12-28T12:00",
-    "temp": 8,
+    "time": "2026-12-28T23:15",
+    "temp": 7,
     "code": 51,
     "wind": 9,
-    "day": 1
+    "day": 0
    },
    "days": [
     {
      "date": "2026-12-28",
-     "code": 55,
+     "code": 61,
      "max": 8,
      "min": 6,
      "rain": 100,
@@ -71,28 +71,28 @@
     },
     {
      "date": "2026-12-29",
-     "code": 51,
+     "code": 55,
      "max": 7,
-     "min": 6,
-     "rain": 63,
+     "min": 5,
+     "rain": 55,
      "sunrise": "08:51",
      "sunset": "15:50"
     },
     {
      "date": "2026-12-30",
-     "code": 55,
+     "code": 61,
      "max": 8,
      "min": 5,
-     "rain": 54,
+     "rain": 59,
      "sunrise": "08:51",
      "sunset": "15:51"
     },
     {
      "date": "2026-12-31",
-     "code": 3,
+     "code": 51,
      "max": 5,
-     "min": 3,
-     "rain": 25,
+     "min": 2,
+     "rain": 43,
      "sunrise": "08:51",
      "sunset": "15:52"
     }
@@ -100,11 +100,11 @@
   },
   "malmo": {
    "now": {
-    "time": "2026-12-28T12:00",
-    "temp": 8,
+    "time": "2026-12-28T23:15",
+    "temp": 6,
     "code": 3,
     "wind": 9,
-    "day": 1
+    "day": 0
    },
    "days": [
     {
@@ -121,16 +121,16 @@
      "code": 51,
      "max": 7,
      "min": 6,
-     "rain": 59,
+     "rain": 61,
      "sunrise": "08:36",
      "sunset": "15:43"
     },
     {
      "date": "2026-12-30",
-     "code": 61,
+     "code": 53,
      "max": 8,
      "min": 6,
-     "rain": 72,
+     "rain": 77,
      "sunrise": "08:36",
      "sunset": "15:44"
     },
@@ -139,7 +139,7 @@
      "code": 53,
      "max": 6,
      "min": 4,
-     "rain": 47,
+     "rain": 91,
      "sunrise": "08:36",
      "sunset": "15:45"
     }
@@ -147,11 +147,11 @@
   },
   "stockholm": {
    "now": {
-    "time": "2026-12-28T12:00",
+    "time": "2026-12-28T23:15",
     "temp": 5,
-    "code": 51,
+    "code": 3,
     "wind": 4,
-    "day": 1
+    "day": 0
    },
    "days": [
     {
@@ -159,7 +159,7 @@
      "code": 51,
      "max": 5,
      "min": 4,
-     "rain": 25,
+     "rain": 49,
      "sunrise": "08:44",
      "sunset": "14:53"
     },
@@ -168,25 +168,25 @@
      "code": 3,
      "max": 4,
      "min": 2,
-     "rain": 10,
+     "rain": 22,
      "sunrise": "08:44",
      "sunset": "14:54"
     },
     {
      "date": "2026-12-30",
-     "code": 51,
+     "code": 53,
      "max": 4,
      "min": 1,
-     "rain": 25,
+     "rain": 51,
      "sunrise": "08:44",
      "sunset": "14:55"
     },
     {
      "date": "2026-12-31",
-     "code": 53,
-     "max": 3,
-     "min": 2,
-     "rain": 31,
+     "code": 71,
+     "max": 4,
+     "min": 1,
+     "rain": 75,
      "sunrise": "08:44",
      "sunset": "14:57"
     }
@@ -194,46 +194,46 @@
   },
   "oslo": {
    "now": {
-    "time": "2026-12-28T12:00",
-    "temp": 3,
-    "code": 3,
-    "wind": 1,
-    "day": 1
+    "time": "2026-12-28T23:15",
+    "temp": 5,
+    "code": 2,
+    "wind": 3,
+    "day": 0
    },
    "days": [
     {
      "date": "2026-12-28",
      "code": 51,
-     "max": 4,
+     "max": 5,
      "min": 2,
-     "rain": 25,
+     "rain": 22,
      "sunrise": "09:19",
      "sunset": "15:17"
     },
     {
      "date": "2026-12-29",
      "code": 3,
-     "max": 3,
-     "min": 0,
+     "max": 4,
+     "min": -1,
      "rain": 0,
      "sunrise": "09:19",
      "sunset": "15:18"
     },
     {
      "date": "2026-12-30",
-     "code": 61,
+     "code": 71,
      "max": 3,
-     "min": -1,
-     "rain": 61,
+     "min": -2,
+     "rain": 86,
      "sunrise": "09:19",
      "sunset": "15:19"
     },
     {
      "date": "2026-12-31",
      "code": 85,
-     "max": 1,
-     "min": 0,
-     "rain": 65,
+     "max": 2,
+     "min": 1,
+     "rain": 82,
      "sunrise": "09:18",
      "sunset": "15:21"
     }
@@ -241,48 +241,48 @@
   },
   "helsinki": {
    "now": {
-    "time": "2026-12-28T13:00",
-    "temp": 5,
-    "code": 53,
-    "wind": 8,
-    "day": 1
+    "time": "2026-12-29T00:15",
+    "temp": 4,
+    "code": 3,
+    "wind": 9,
+    "day": 0
    },
    "days": [
     {
-     "date": "2026-12-28",
-     "code": 53,
-     "max": 5,
-     "min": 4,
-     "rain": 100,
-     "sunrise": "09:25",
-     "sunset": "15:18"
-    },
-    {
      "date": "2026-12-29",
      "code": 53,
-     "max": 5,
+     "max": 4,
      "min": 3,
-     "rain": 97,
+     "rain": 100,
      "sunrise": "09:25",
      "sunset": "15:19"
     },
     {
      "date": "2026-12-30",
-     "code": 51,
+     "code": 3,
      "max": 4,
      "min": 3,
-     "rain": 29,
+     "rain": 44,
      "sunrise": "09:24",
      "sunset": "15:20"
     },
     {
      "date": "2026-12-31",
      "code": 61,
-     "max": 5,
-     "min": 3,
-     "rain": 76,
+     "max": 4,
+     "min": 4,
+     "rain": 100,
      "sunrise": "09:24",
      "sunset": "15:21"
+    },
+    {
+     "date": "2027-01-01",
+     "code": 51,
+     "max": 5,
+     "min": 3,
+     "rain": 89,
+     "sunrise": "09:24",
+     "sunset": "15:23"
     }
    ]
   }
