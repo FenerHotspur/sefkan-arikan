@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:00:40Z",
+ "updated_at": "2026-12-29T21:30:21Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -47,209 +47,6 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-2a5436d44c3a",
-   "last_verified": "2026-12-29",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Sjove nytårshatte for alle",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
-   "source": "hvidovre-bibliotek",
-   "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Vær med på vores populære værksted mellem jul og nytår, hvor du atter kan lave nytårshatte på biblioteket.",
-   "venue": "Hvidovre Hovedbibliotek",
-   "address": "Hvidovrevej 280, 2650",
-   "city": "Hvidovre",
-   "start": "2026-12-29T13:00+01:00",
-   "end": "2026-12-29T15:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-29T13:00+01:00",
-     "end": "2026-12-29T15:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29"
-    },
-    {
-     "start": "2026-12-30T13:00+01:00",
-     "end": "2026-12-30T15:00+01:00",
-     "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30"
-    }
-   ],
-   "id": "hvidovre-bibliotek-f4855f5071f9",
-   "last_verified": "2026-12-29",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
-   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Reparer, genskab, skab og sy sammen i et fællesskab af kreative sjæle. Alle er velkomne, uanset erfaring, alder eller baggrund.",
-   "venue": "Vesterbro Bibliotek og Kulturhus",
-   "address": "Lyrskovgade 4, 1758",
-   "city": "København V",
-   "start": "2026-12-29T15:00+01:00",
-   "end": "2026-12-29T18:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-29T15:00+01:00",
-     "end": "2026-12-29T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-vesterbro-9"
-    },
-    {
-     "start": "2027-01-05T15:00+01:00",
-     "end": "2027-01-05T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-10"
-    },
-    {
-     "start": "2027-01-12T15:00+01:00",
-     "end": "2027-01-12T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-12"
-    },
-    {
-     "start": "2027-01-19T15:00+01:00",
-     "end": "2027-01-19T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-13"
-    },
-    {
-     "start": "2027-01-26T15:00+01:00",
-     "end": "2027-01-26T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-14"
-    },
-    {
-     "start": "2027-02-02T15:00+01:00",
-     "end": "2027-02-02T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-15"
-    },
-    {
-     "start": "2027-02-09T15:00+01:00",
-     "end": "2027-02-09T18:00+01:00",
-     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-16"
-    }
-   ],
-   "id": "kk-bibliotek-375d23a6fa25",
-   "last_verified": "2026-12-29",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Afspænding med kvindeforeningen",
-   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Vær med til rolige afspændingsøvelser med andre kvinder med kvindeforeningen i Folehaven",
-   "venue": "Vigerslev Bibliotek",
-   "address": "Kirsebærhaven 23, 2500",
-   "city": "Valby",
-   "start": "2026-12-29T17:00+01:00",
-   "end": "2026-12-29T18:30+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "sports"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-29T17:00+01:00",
-     "end": "2026-12-29T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29"
-    },
-    {
-     "start": "2027-01-05T17:00+01:00",
-     "end": "2027-01-05T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-05"
-    },
-    {
-     "start": "2027-01-12T17:00+01:00",
-     "end": "2027-01-12T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-12"
-    },
-    {
-     "start": "2027-01-19T17:00+01:00",
-     "end": "2027-01-19T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-19"
-    },
-    {
-     "start": "2027-01-26T17:00+01:00",
-     "end": "2027-01-26T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-26"
-    },
-    {
-     "start": "2027-02-02T17:00+01:00",
-     "end": "2027-02-02T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-02-02"
-    },
-    {
-     "start": "2027-02-09T17:00+01:00",
-     "end": "2027-02-09T18:30+01:00",
-     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-02-09"
-    }
-   ],
-   "id": "kk-bibliotek-f8bd90341f03",
-   "last_verified": "2026-12-29",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Fællesspisning tirsdag i FLOK",
-   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2026-12-29",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Kom forbi caféen i BIBLIOTEKET, og få lækker vegetarisk mad til en hyggelig fællesspisning.",
-   "venue": "BIBLIOTEKET Rentemestervej",
-   "address": "Rentemestervej 76, 2400",
-   "city": "København NV",
-   "start": "2026-12-29T17:00+01:00",
-   "end": "2026-12-29T19:00+01:00",
-   "price": {
-    "min": 35.0,
-    "max": 75.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-29T17:00+01:00",
-     "end": "2026-12-29T19:00+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2026-12-29"
-    },
-    {
-     "start": "2027-01-05T17:00+01:00",
-     "end": "2027-01-05T19:00+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-05"
-    },
-    {
-     "start": "2027-01-12T17:00+01:00",
-     "end": "2027-01-12T19:00+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-12"
-    },
-    {
-     "start": "2027-01-19T17:00+01:00",
-     "end": "2027-01-19T19:00+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-19"
-    },
-    {
-     "start": "2027-01-26T17:00+01:00",
-     "end": "2027-01-26T19:00+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-26"
-    }
-   ],
-   "id": "kk-bibliotek-1df2fecd7b08",
    "last_verified": "2026-12-29",
    "first_seen": "2026-12-21"
   },
@@ -406,6 +203,29 @@
     }
    ],
    "id": "kk-bibliotek-06a250ea5a19",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Sjove nytårshatte for alle",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "Vær med på vores populære værksted mellem jul og nytår, hvor du atter kan lave nytårshatte på biblioteket.",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T15:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-f4855f5071f9",
    "last_verified": "2026-12-29",
    "first_seen": "2026-12-21"
   },
@@ -2015,6 +1835,59 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Syværkstedet i Vesterbro Bibliotek og Kulturhus",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-10",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Reparer, genskab, skab og sy sammen i et fællesskab af kreative sjæle. Alle er velkomne, uanset erfaring, alder eller baggrund.",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2027-01-05T15:00+01:00",
+   "end": "2027-01-05T18:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T15:00+01:00",
+     "end": "2027-01-05T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-10"
+    },
+    {
+     "start": "2027-01-12T15:00+01:00",
+     "end": "2027-01-12T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-12"
+    },
+    {
+     "start": "2027-01-19T15:00+01:00",
+     "end": "2027-01-19T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-13"
+    },
+    {
+     "start": "2027-01-26T15:00+01:00",
+     "end": "2027-01-26T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-14"
+    },
+    {
+     "start": "2027-02-02T15:00+01:00",
+     "end": "2027-02-02T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-15"
+    },
+    {
+     "start": "2027-02-09T15:00+01:00",
+     "end": "2027-02-09T18:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/syvaerkstedet-i-16"
+    }
+   ],
+   "id": "kk-bibliotek-375d23a6fa25",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Lektiecafé",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/born-og-unge/lektiecafe/2027-01-05",
    "source": "kk-bibliotek",
@@ -2107,6 +1980,60 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Afspænding med kvindeforeningen",
+   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-05",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Vær med til rolige afspændingsøvelser med andre kvinder med kvindeforeningen i Folehaven",
+   "venue": "Vigerslev Bibliotek",
+   "address": "Kirsebærhaven 23, 2500",
+   "city": "Valby",
+   "start": "2027-01-05T17:00+01:00",
+   "end": "2027-01-05T18:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T17:00+01:00",
+     "end": "2027-01-05T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T17:00+01:00",
+     "end": "2027-01-12T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T17:00+01:00",
+     "end": "2027-01-19T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T17:00+01:00",
+     "end": "2027-01-26T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-01-26"
+    },
+    {
+     "start": "2027-02-02T17:00+01:00",
+     "end": "2027-02-02T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-02-02"
+    },
+    {
+     "start": "2027-02-09T17:00+01:00",
+     "end": "2027-02-09T18:30+01:00",
+     "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2027-02-09"
+    }
+   ],
+   "id": "kk-bibliotek-f8bd90341f03",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Con altre ord. Italiensk-dansk snakkeklub",
    "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/con-altre-ord-italiensk-dansk-12",
    "source": "kk-bibliotek",
@@ -2145,6 +2072,53 @@
     }
    ],
    "id": "kk-bibliotek-82b50a7c0d20",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fællesspisning tirsdag i FLOK",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-05",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Kom forbi caféen i BIBLIOTEKET, og få lækker vegetarisk mad til en hyggelig fællesspisning.",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "address": "Rentemestervej 76, 2400",
+   "city": "København NV",
+   "start": "2027-01-05T17:00+01:00",
+   "end": "2027-01-05T19:00+01:00",
+   "price": {
+    "min": 35.0,
+    "max": 75.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-05T17:00+01:00",
+     "end": "2027-01-05T19:00+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-05"
+    },
+    {
+     "start": "2027-01-12T17:00+01:00",
+     "end": "2027-01-12T19:00+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-12"
+    },
+    {
+     "start": "2027-01-19T17:00+01:00",
+     "end": "2027-01-19T19:00+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-19"
+    },
+    {
+     "start": "2027-01-26T17:00+01:00",
+     "end": "2027-01-26T19:00+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2027-01-26"
+    }
+   ],
+   "id": "kk-bibliotek-1df2fecd7b08",
    "last_verified": "2026-12-29",
    "first_seen": "2026-12-21"
   },
@@ -6180,6 +6154,44 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Syng og tegn",
+   "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/born-og-unge/syng-og-tegn",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Kendte børnesange og kreativt værksted",
+   "venue": "Nørrebro Bibliotek",
+   "address": "Nørrebrogade 208, 2200",
+   "city": "København N",
+   "start": "2027-01-16T11:00+01:00",
+   "end": "2027-01-16T13:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-16T11:00+01:00",
+     "end": "2027-01-16T13:00+01:00",
+     "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/born-og-unge/syng-og-tegn"
+    },
+    {
+     "start": "2027-01-23T11:00+01:00",
+     "end": "2027-01-23T13:00+01:00",
+     "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/born-og-unge/syng-og-tegn-1"
+    }
+   ],
+   "id": "kk-bibliotek-ba3d7b2081ee",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-29"
+  },
+  {
    "title": "Tyrkisk Læseklub",
    "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/oplevelser-voksne/tyrkisk-laeseklub",
    "source": "roedovre-bibliotek",
@@ -6943,7 +6955,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
@@ -7147,32 +7159,6 @@
   },
   {
    "title": "Vinterbogshow",
-   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
-   "venue": "Husum Bibliotek",
-   "address": "Krabbesholmvej 3, 2700",
-   "city": "Brønshøj",
-   "start": "2027-01-21T19:00+01:00",
-   "end": "2027-01-21T21:00+01:00",
-   "price": {
-    "min": 30.0,
-    "max": 30.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-6696a1a1b1fa",
-   "last_verified": "2026-12-29",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vinterbogshow",
    "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
    "source": "kk-bibliotek",
    "source_name": "Københavns Biblioteker",
@@ -7194,6 +7180,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-eca52ca2ded7",
+   "last_verified": "2026-12-29",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
+   "venue": "Husum Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-6696a1a1b1fa",
    "last_verified": "2026-12-29",
    "first_seen": "2026-12-21"
   },

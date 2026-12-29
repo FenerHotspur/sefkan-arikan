@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T17:19:52Z",
+ "updated_at": "2026-12-29T21:30:21Z",
  "items": [
   {
    "type": "news",
@@ -45,17 +45,17 @@
   },
   {
    "type": "event",
-   "id": "sparta-de24b0c57807",
-   "title": "Nytårsløbet 2026",
-   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
-   "source_name": "Sparta Atletik & Løb",
-   "venue": "Sparta Atletik & Løb",
-   "city": "København",
-   "start": "2026-12-31",
-   "end": null,
+   "id": "kk-bibliotek-aebc442e3069",
+   "title": "Skak for børn på BIBLIOTEKET",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14",
+   "source_name": "Københavns Biblioteker",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "city": "København NV",
+   "start": "2026-12-31T16:00+01:00",
+   "end": "2026-12-31T17:30+01:00",
    "free": null,
    "topics": [
-    "outdoor",
+    "family",
     "sports"
    ],
    "lang": "da"
@@ -105,14 +105,14 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f4855f5071f9",
-   "title": "Sjove nytårshatte for alle",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-29T13:00+01:00",
-   "end": "2026-12-29T15:00+01:00",
+   "id": "gentofte-bibliotek-af58fcfde52f",
+   "title": "Nytårshatteværksted",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-30T11:00+01:00",
+   "end": "2026-12-30T13:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -164,14 +164,14 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-30T11:00+01:00",
-   "end": "2026-12-30T13:00+01:00",
+   "id": "hvidovre-bibliotek-f4855f5071f9",
+   "title": "Sjove nytårshatte for alle",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T15:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -314,18 +314,17 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-f8bd90341f03",
-   "title": "Afspænding med kvindeforeningen",
-   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Vigerslev Bibliotek",
-   "city": "Valby",
-   "start": "2026-12-29T17:00+01:00",
-   "end": "2026-12-29T18:30+01:00",
-   "free": null,
+   "id": "roedovre-bibliotek-14ef71b842d9",
+   "title": "Faster Cools Familiediskotek holder Nytårsfest",
+   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Rødovre Bibliotek",
+   "city": "Rødovre",
+   "start": "2026-12-30T10:30+01:00",
+   "end": "2026-12-30T11:20+01:00",
+   "free": true,
    "topics": [
-    "community",
-    "sports"
+    "family"
    ],
    "lang": "da"
   },
@@ -373,17 +372,18 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-14ef71b842d9",
-   "title": "Faster Cools Familiediskotek holder Nytårsfest",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-30T10:30+01:00",
-   "end": "2026-12-30T11:20+01:00",
-   "free": true,
+   "id": "sparta-de24b0c57807",
+   "title": "Nytårsløbet 2026",
+   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
+   "source_name": "Sparta Atletik & Løb",
+   "venue": "Sparta Atletik & Løb",
+   "city": "København",
+   "start": "2026-12-31",
+   "end": null,
+   "free": null,
    "topics": [
-    "family"
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
