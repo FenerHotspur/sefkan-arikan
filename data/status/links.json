@@ -1,9 +1,10 @@
 {
- "last_checked": "2026-12-29T01:09:54Z",
+ "last_checked": "2026-12-29T13:42:15Z",
  "checked": 158,
- "ok": 150,
+ "ok": 149,
  "restricted": [
   "https://bib.kk.dk/",
+  "https://bua.io/",
   "https://louisiana.dk/",
   "https://malmo.se/stadsbiblioteket",
   "https://www.frivilligjob.dk/",
