@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:33:42Z",
+ "updated_at": "2026-12-29T07:15:11Z",
  "items": [
   {
    "id": "55232927f9b9",
@@ -195,19 +195,6 @@
    "kind": "good_news",
    "stype": "journalism",
    "published": "2026-12-26T04:30+01:00"
-  },
-  {
-   "id": "cd77e614d6c1",
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-24T11:00+01:00"
   },
   {
    "id": "8667bf6967c0",
