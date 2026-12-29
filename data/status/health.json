@@ -1,48 +1,46 @@
 {
- "checked_at": "2026-12-28T14:31:52Z",
+ "checked_at": "2026-12-29T01:09:57Z",
  "sections": {
   "city": {
    "state": "updated",
-   "last_checked": "2026-12-28T07:20:49Z",
-   "last_success": "2026-12-28T07:20:49Z",
-   "last_change": "2026-12-28T07:20:49Z",
+   "last_checked": "2026-12-28T19:24:33Z",
+   "last_success": "2026-12-28T19:24:33Z",
+   "last_change": "2026-12-28T19:24:33Z",
    "failed_sources": [],
    "counts": {
-    "total": 638,
-    "new": 1,
-    "updated": 0,
+    "total": 642,
+    "new": 5,
+    "updated": 3,
     "expired_removed": 0,
     "duplicates_merged": 1,
     "broken_links_hidden": 0,
-    "upcoming": 638,
-    "today": 5
+    "upcoming": 640,
+    "today": 10
    },
    "problems": [],
    "missing_categories": []
   },
   "news": {
    "state": "updated",
-   "last_checked": "2026-12-28T11:40:21Z",
-   "last_success": "2026-12-28T11:40:21Z",
-   "last_change": "2026-12-28T11:40:21Z",
-   "failed_sources": [
-    "Videnskab.dk"
-   ],
+   "last_checked": "2026-12-28T22:33:42Z",
+   "last_success": "2026-12-28T22:33:42Z",
+   "last_change": "2026-12-28T22:33:42Z",
+   "failed_sources": [],
    "counts": {
-    "total": 38,
+    "total": 39,
     "world": 23,
-    "denmark": 15,
-    "new": 0,
-    "expired_removed": 3,
+    "denmark": 16,
+    "new": 11,
+    "expired_removed": 10,
     "duplicates_merged": 0
    },
    "problems": []
   },
   "weather": {
    "state": "updated",
-   "last_checked": "2026-12-28T11:08:14Z",
-   "last_success": "2026-12-28T11:08:14Z",
-   "last_change": "2026-12-28T11:08:14Z",
+   "last_checked": "2026-12-28T22:16:33Z",
+   "last_success": "2026-12-28T22:16:33Z",
+   "last_change": "2026-12-28T22:16:33Z",
    "failed_sources": [],
    "counts": {
     "total": 72
@@ -50,45 +48,45 @@
    "problems": []
   },
   "social": {
-   "last_checked": "2026-12-28T07:20:49Z",
-   "last_success": "2026-12-28T07:20:49Z",
-   "last_change": "2026-12-28T07:20:49Z",
+   "last_checked": "2026-12-28T19:24:33Z",
+   "last_success": "2026-12-28T19:24:33Z",
+   "last_change": "2026-12-28T19:24:33Z",
    "failed_sources": [],
    "state": "updated",
    "problems": [],
    "counts": {
-    "upcoming": 232,
-    "new": 4
+    "upcoming": 233,
+    "new": 0
    },
    "newest_record": "2026-12-28"
   }
  },
  "website": {
   "city_events.json": {
-   "served": "2026-12-28T07:20:49Z",
-   "repository": "2026-12-28T07:20:49Z",
+   "served": "2026-12-28T19:24:33Z",
+   "repository": "2026-12-28T19:24:33Z",
    "ok": true
   },
   "news.json": {
-   "served": "2026-12-28T11:40:21Z",
-   "repository": "2026-12-28T11:40:21Z",
+   "served": "2026-12-28T22:33:42Z",
+   "repository": "2026-12-28T22:33:42Z",
    "ok": true
   },
   "weather.json": {
-   "served": "2026-12-28T11:08:14Z",
-   "repository": "2026-12-28T11:08:14Z",
+   "served": "2026-12-28T22:16:33Z",
+   "repository": "2026-12-28T22:16:33Z",
    "ok": true
   },
   "live_feed.json": {
-   "served": "2026-12-28T11:40:21Z",
-   "repository": "2026-12-28T11:40:21Z",
+   "served": "2026-12-28T22:33:42Z",
+   "repository": "2026-12-28T22:33:42Z",
    "ok": true
   }
  },
  "links": {
-  "last_checked": "2026-12-28T14:31:48Z",
+  "last_checked": "2026-12-29T01:09:54Z",
   "checked": 158,
-  "ok": 149,
+  "ok": 150,
   "broken": 0
  }
 }
