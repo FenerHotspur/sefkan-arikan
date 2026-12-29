@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-29T17:19:52Z",
+ "updated_at": "2026-12-29T23:43:08Z",
  "items": [
+  {
+   "id": "cf2888090249",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-29T22:05+01:00"
+  },
+  {
+   "id": "38f56d23a111",
+   "title": "The reality of living with OCD, and why we should talk about it more",
+   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+   "source": "goodgoodgood",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-29T21:41+01:00"
+  },
+  {
+   "id": "f82c85ef6523",
+   "title": "Over 120K people have spread joy through the world’s largest happiness project",
+   "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+   "source": "goodgoodgood",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-29T21:21+01:00"
+  },
+  {
+   "id": "f5b5615715e9",
+   "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+   "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-29T20:32+01:00"
+  },
+  {
+   "id": "10847faaaae2",
+   "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "source": "gnn",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "stype": "curated",
+   "published": "2026-12-29T20:00+01:00"
+  },
   {
    "id": "73c8038cd8d1",
    "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
@@ -117,32 +182,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-28T16:13+01:00"
-  },
-  {
-   "id": "a5c67eb8739f",
-   "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
-   "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-28T15:00+01:00"
-  },
-  {
-   "id": "4331b125e306",
-   "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
-   "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-   "source": "gnn",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-28T14:21+01:00"
   },
   {
    "id": "8344871389a0",
@@ -275,19 +314,6 @@
    "published": "2026-12-22T13:59+01:00"
   },
   {
-   "id": "13382261161f",
-   "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-   "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-   "source": "goodgoodgood",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-21T21:32+01:00"
-  },
-  {
    "id": "90d9bbaf8b53",
    "title": "København vil mere end fordoble byens trækronedække",
    "url": "https://www.magasinetkbh.dk/indhold/koebenhavn-nyt-maal-traekronedaekke",
@@ -364,19 +390,6 @@
    "kind": "city_news",
    "stype": "journalism",
    "published": "2026-12-20T07:32+01:00"
-  },
-  {
-   "id": "5da291cb70d6",
-   "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-   "source": "goodgoodgood",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "stype": "curated",
-   "published": "2026-12-19T14:00+01:00"
   },
   {
    "id": "62f3be1cf131",
