@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:12:15Z",
+ "updated_at": "2026-12-29T13:00:40Z",
  "items": [
   {
    "type": "news",
@@ -105,17 +105,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-981fb01a78c4",
-   "title": "Strikkecafé",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/strikkecafe/2026-12-29",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-29T10:00+01:00",
-   "end": "2026-12-29T12:00+01:00",
+   "id": "hvidovre-bibliotek-f4855f5071f9",
+   "title": "Sjove nytårshatte for alle",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-29T13:00+01:00",
+   "end": "2026-12-29T15:00+01:00",
    "free": null,
    "topics": [
-    "community",
+    "family",
     "workshop"
    ],
    "lang": "da"
@@ -166,12 +166,12 @@
    "type": "event",
    "id": "gentofte-bibliotek-af58fcfde52f",
    "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4",
    "source_name": "Gentofte Bibliotekerne",
    "venue": "Jægersborg Bibliotek",
    "city": "Gentofte",
-   "start": "2026-12-29T11:00+01:00",
-   "end": "2026-12-29T13:00+01:00",
+   "start": "2026-12-30T11:00+01:00",
+   "end": "2026-12-30T13:00+01:00",
    "free": null,
    "topics": [
     "family",
@@ -225,17 +225,16 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f4855f5071f9",
-   "title": "Sjove nytårshatte for alle",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-29",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-29T13:00+01:00",
-   "end": "2026-12-29T15:00+01:00",
+   "id": "gentofte-bibliotek-e8e3465c00c4",
+   "title": "Syng nytåret ind",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T14:00+01:00",
    "free": null,
    "topics": [
-    "family",
     "workshop"
    ],
    "lang": "da"
@@ -286,17 +285,17 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-e8e3465c00c4",
-   "title": "Syng nytåret ind",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T14:00+01:00",
+   "id": "roedovre-bibliotek-31f79e4aa344",
+   "title": "Samtalecafé på dansk/Conversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-30T17:00+01:00",
+   "end": "2026-12-30T18:30+01:00",
    "free": null,
    "topics": [
-    "workshop"
+    "community"
    ],
    "lang": "da"
   },

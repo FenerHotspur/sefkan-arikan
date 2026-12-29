@@ -1,13 +1,13 @@
 {
  "section": "city",
- "last_checked": "2026-12-29T03:12:15Z",
- "last_success": "2026-12-29T03:12:15Z",
- "last_change": "2026-12-29T03:12:15Z",
+ "last_checked": "2026-12-29T13:00:40Z",
+ "last_success": "2026-12-29T13:00:40Z",
+ "last_change": "2026-12-29T13:00:40Z",
  "counts": {
-  "total": 643,
-  "new": 3,
-  "updated": 1,
-  "expired_removed": 2,
+  "total": 644,
+  "new": 2,
+  "updated": 4,
+  "expired_removed": 0,
   "duplicates_merged": 1,
   "broken_links_hidden": 0
  },
@@ -15,130 +15,121 @@
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 207,
+   "records": 212,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
    "records": 88,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
    "records": 63,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
-   "records": 49,
+   "records": 47,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
-   "records": 44,
+   "records": 45,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
-   "records": 66,
+   "records": 65,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
    "records": 45,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
    "records": 22,
    "error": null,
-   "last_ok": "2026-12-29T03:12:15Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 20,
+   "records": 25,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
    "ok": true,
-   "records": 20,
+   "records": 22,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "loppen": {
    "name": "Loppen",
    "ok": true,
    "records": 32,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 138,
+   "records": 212,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "amagerbio": {
    "name": "Amager Bio & BETA",
    "ok": true,
    "records": 64,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "smk": {
    "name": "SMK",
    "ok": true,
-   "records": 11,
+   "records": 75,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "vandrelaug": {
    "name": "Dansk Vandrelaug",
    "ok": true,
-   "records": 61,
+   "records": 69,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "fck": {
    "name": "F.C. København",
    "ok": true,
    "records": 5,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   },
   "sparta": {
    "name": "Sparta Atletik & Løb",
    "ok": true,
    "records": 6,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-28T19:24:33Z"
+   "last_ok": "2026-12-29T13:00:40Z"
   }
  }
 }
