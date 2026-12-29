@@ -1,29 +1,34 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T12:39:20Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:49:44Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 74,
-    "new_discoveries": 2,
-    "previously_known": 72,
-    "happening_today": 5,
-    "next_7_days": 38,
-    "plan_ahead": 19,
+    "new_discoveries": 3,
+    "previously_known": 71,
+    "happening_today": 10,
+    "next_7_days": 41,
+    "plan_ahead": 11,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
   },
   "classification": {
     "new_discoveries": [
       {
-        "id": "vandrelaug-b1ea4925a887",
-        "title": "Lyngbytraver: Ordrupkrat-batteriet",
-        "source_url": "https://www.dvl.dk/ture/fa467cdc-0b02-4af5-8d97-e5a7b58f7da2/lyngbytraver-ordrupkrat-batteriet"
+        "id": "kk-bibliotek-a10acf7b9ddd",
+        "title": "Bogklub",
+        "source_url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/born-og-unge/bogklub/2027-01-06"
       },
       {
-        "id": "vandrelaug-2c3f691d6a67",
-        "title": "Korte ture - Ballerup - Pederstrup - Måløv",
-        "source_url": "https://www.dvl.dk/ture/34bde6a4-e892-46d0-80ab-c9b8d1f32cc3/korte-ture-ballerup-pederstrup-maaloev"
+        "id": "kk-bibliotek-ea8b12d9b5e8",
+        "title": "Guidet Fælleslæsning",
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/guidet-faelleslaesning/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-b7f0592720d8",
+        "title": "Åbent værksted",
+        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/abent-vaerksted/2027-01-06"
       }
     ],
     "previously_known": [
@@ -98,31 +103,6 @@
         "source_url": "https://copenhagencontemporary.org/en"
       },
       {
-        "id": "vandrelaug-10bb412cc9bb",
-        "title": "Motionstur fra Gentofte St.",
-        "source_url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st"
-      },
-      {
-        "id": "gentofte-bibliotek-af58fcfde52f",
-        "title": "Nytårshatteværksted",
-        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2"
-      },
-      {
-        "id": "hvidovre-bibliotek-85d5c6285275",
-        "title": "Nytårshatte og konfetti",
-        "source_url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0"
-      },
-      {
-        "id": "hvidovre-bibliotek-f26bcd963913",
-        "title": "Slægtsforskningscafé",
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28"
-      },
-      {
-        "id": "vega-383d9b9ff442",
-        "title": "Sort Sol - Ekstrakoncert",
-        "source_url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
-      },
-      {
         "id": "vandrelaug-59d81f5b8c1a",
         "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
         "source_url": "https://www.dvl.dk/ture/ec77c001-a734-5c5f-b737-48af4dbc0342/gaa-dig-glad-fra-raadhuspladsen-metro-st"
@@ -141,6 +121,11 @@
         "id": "roedovre-bibliotek-146b1a568db5",
         "title": "Familieworkshop – Pynt din egen Nytårshat",
         "source_url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat"
+      },
+      {
+        "id": "gentofte-bibliotek-af58fcfde52f",
+        "title": "Nytårshatteværksted",
+        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
       },
       {
         "id": "hvidovre-bibliotek-f4855f5071f9",
@@ -243,6 +228,11 @@
         "source_url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all"
       },
       {
+        "id": "vandrelaug-b1ea4925a887",
+        "title": "Lyngbytraver: Ordrupkrat-batteriet",
+        "source_url": "https://www.dvl.dk/ture/fa467cdc-0b02-4af5-8d97-e5a7b58f7da2/lyngbytraver-ordrupkrat-batteriet"
+      },
+      {
         "id": "vandrelaug-f01754fcb97d",
         "title": "Nytårstur til Charlottenlund",
         "source_url": "https://www.dvl.dk/ture/5d333e83-56ec-4bfa-a256-f5f073ddfbe9/nytaarstur-til-charlottenlund"
@@ -271,6 +261,11 @@
         "id": "kk-bibliotek-e07b85362c51",
         "title": "Fælleslæsning",
         "source_url": "https://bibliotek.kk.dk/valby-bibliotek/arrangementer/litteratur-og-lyrik/faelleslaesning/2027-01-04"
+      },
+      {
+        "id": "hvidovre-bibliotek-f26bcd963913",
+        "title": "Slægtsforskningscafé",
+        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04"
       },
       {
         "id": "taarnby-bibliotek-d2559737c26e",
@@ -386,47 +381,14 @@
         "id": "roedovre-bibliotek-b738d8d0fa48",
         "title": "Fars Legestue",
         "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/oplevelser-born-og-voksne/fars-legestue/2027-01-06"
+      },
+      {
+        "id": "vandrelaug-2c3f691d6a67",
+        "title": "Korte ture - Ballerup - Pederstrup - Måløv",
+        "source_url": "https://www.dvl.dk/ture/34bde6a4-e892-46d0-80ab-c9b8d1f32cc3/korte-ture-ballerup-pederstrup-maaloev"
       }
     ],
     "happening_today": [
-      {
-        "id": "vandrelaug-10bb412cc9bb",
-        "title": "Motionstur fra Gentofte St.",
-        "date": "2026-12-28T10:00+01:00",
-        "source_url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st"
-      },
-      {
-        "id": "gentofte-bibliotek-af58fcfde52f",
-        "title": "Nytårshatteværksted",
-        "date": "2026-12-28T11:00+01:00",
-        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2"
-      },
-      {
-        "id": "hvidovre-bibliotek-85d5c6285275",
-        "title": "Nytårshatte og konfetti",
-        "date": "2026-12-28T14:00+01:00",
-        "source_url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0"
-      },
-      {
-        "id": "hvidovre-bibliotek-f26bcd963913",
-        "title": "Slægtsforskningscafé",
-        "date": "2026-12-28T15:00+01:00",
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28"
-      },
-      {
-        "id": "vega-383d9b9ff442",
-        "title": "Sort Sol - Ekstrakoncert",
-        "date": "2026-12-28T20:00+01:00",
-        "source_url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
-      }
-    ],
-    "next_7_days": [
-      {
-        "id": "cult-cc-greenland-2026",
-        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
-        "date": "2026-12-31",
-        "source_url": "https://copenhagencontemporary.org/en"
-      },
       {
         "id": "vandrelaug-59d81f5b8c1a",
         "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
@@ -450,6 +412,12 @@
         "title": "Familieworkshop – Pynt din egen Nytårshat",
         "date": "2026-12-29T10:30+01:00",
         "source_url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat"
+      },
+      {
+        "id": "gentofte-bibliotek-af58fcfde52f",
+        "title": "Nytårshatteværksted",
+        "date": "2026-12-29T11:00+01:00",
+        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
       },
       {
         "id": "hvidovre-bibliotek-f4855f5071f9",
@@ -480,6 +448,14 @@
         "title": "Outlandish",
         "date": "2026-12-29T20:00+01:00",
         "source_url": "https://vega.dk/event/outlandish-2026-12-29"
+      }
+    ],
+    "next_7_days": [
+      {
+        "id": "cult-cc-greenland-2026",
+        "title": "On Belonging and Becoming in Kalaallit Nunaat (Greenland)",
+        "date": "2026-12-31",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "kk-bibliotek-3d8fc9dc13ac",
@@ -614,6 +590,12 @@
         "source_url": "https://bibliotek.kk.dk/valby-bibliotek/arrangementer/litteratur-og-lyrik/faelleslaesning/2027-01-04"
       },
       {
+        "id": "hvidovre-bibliotek-f26bcd963913",
+        "title": "Slægtsforskningscafé",
+        "date": "2027-01-04T15:00+01:00",
+        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04"
+      },
+      {
         "id": "taarnby-bibliotek-d2559737c26e",
         "title": "Filmperler på Hovedbiblioteket",
         "date": "2027-01-04T16:00+01:00",
@@ -648,14 +630,6 @@
         "title": "Strikkesalon i Ordrup",
         "date": "2027-01-04T19:00+01:00",
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53"
-      }
-    ],
-    "plan_ahead": [
-      {
-        "id": "cult-cc-women-pioneers-2027",
-        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
-        "date": "2027-02-12",
-        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "taarnby-bibliotek-a339ae017828",
@@ -722,6 +696,14 @@
         "title": "Original Schönbrunn Slottsfilharmonikere",
         "date": "2027-01-05T19:30+01:00",
         "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
+      }
+    ],
+    "plan_ahead": [
+      {
+        "id": "cult-cc-women-pioneers-2027",
+        "title": "Inside Other Spaces — Women Pioneers of Installation Art",
+        "date": "2027-02-12",
+        "source_url": "https://copenhagencontemporary.org/en"
       },
       {
         "id": "kk-bibliotek-a0c2f855a7cc",
@@ -764,20 +746,29 @@
         "title": "Korte ture - Ballerup - Pederstrup - Måløv",
         "date": "2027-01-06T13:00+01:00",
         "source_url": "https://www.dvl.dk/ture/34bde6a4-e892-46d0-80ab-c9b8d1f32cc3/korte-ture-ballerup-pederstrup-maaloev"
+      },
+      {
+        "id": "kk-bibliotek-a10acf7b9ddd",
+        "title": "Bogklub",
+        "date": "2027-01-06T15:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/born-og-unge/bogklub/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-ea8b12d9b5e8",
+        "title": "Guidet Fælleslæsning",
+        "date": "2027-01-06T15:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/guidet-faelleslaesning/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-b7f0592720d8",
+        "title": "Åbent værksted",
+        "date": "2027-01-06T15:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/abent-vaerksted/2027-01-06"
       }
     ]
   },
   "sections": {
     "copenhagen_highlights": [
-      {
-        "id": "vega-383d9b9ff442",
-        "title": "Sort Sol - Ekstrakoncert",
-        "category": "culture",
-        "area": "Store VEGA",
-        "date": "2026-12-28T20:00+01:00",
-        "price": "540 DKK",
-        "source_url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
-      },
       {
         "id": "vega-a908fb383684",
         "title": "Outlandish",
@@ -804,6 +795,15 @@
         "date": "2026-12-30T15:00+01:00",
         "price": null,
         "source_url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/"
+      },
+      {
+        "id": "drkoncerthuset-e28e788bf60c",
+        "title": "Original Schönbrunn Slottsfilharmonikere",
+        "category": "culture",
+        "area": "DR Koncerthuset · Koncertsalen",
+        "date": "2027-01-05T19:30+01:00",
+        "price": null,
+        "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
       },
       {
         "id": "cph-visit-events",
@@ -833,15 +833,6 @@
         "date": null,
         "price": "Varies by concert",
         "source_url": "https://loppen.dk/"
-      },
-      {
-        "id": "vega-383d9b9ff442",
-        "title": "Sort Sol - Ekstrakoncert",
-        "category": "culture",
-        "area": "Store VEGA",
-        "date": "2026-12-28T20:00+01:00",
-        "price": "540 DKK",
-        "source_url": "https://vega.dk/event/sort-sol-ekstrakoncert-2026-12-28"
       },
       {
         "id": "vega-a908fb383684",
@@ -970,6 +961,15 @@
         "date": "2027-01-05T10:00+01:00",
         "price": null,
         "source_url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her"
+      },
+      {
+        "id": "kk-bibliotek-ea8b12d9b5e8",
+        "title": "Guidet Fælleslæsning",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2027-01-06T15:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/guidet-faelleslaesning/2027-01-06"
       }
     ],
     "cinema_and_video_art": [
@@ -1041,42 +1041,6 @@
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
       },
       {
-        "id": "vandrelaug-10bb412cc9bb",
-        "title": "Motionstur fra Gentofte St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-28T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st"
-      },
-      {
-        "id": "gentofte-bibliotek-af58fcfde52f",
-        "title": "Nytårshatteværksted",
-        "category": "copenhagen",
-        "area": "Jægersborg Bibliotek",
-        "date": "2026-12-28T11:00+01:00",
-        "price": null,
-        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-2"
-      },
-      {
-        "id": "hvidovre-bibliotek-85d5c6285275",
-        "title": "Nytårshatte og konfetti",
-        "category": "copenhagen",
-        "area": "Avedøre Bibliotek og Kulturhus",
-        "date": "2026-12-28T14:00+01:00",
-        "price": null,
-        "source_url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/workshop/nytarshatte-og-konfetti-0"
-      },
-      {
-        "id": "hvidovre-bibliotek-f26bcd963913",
-        "title": "Slægtsforskningscafé",
-        "category": "dating",
-        "area": "Hvidovre Hovedbibliotek",
-        "date": "2026-12-28T15:00+01:00",
-        "price": null,
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28"
-      },
-      {
         "id": "vandrelaug-59d81f5b8c1a",
         "title": "Gå dig Glad fra Rådhuspladsen Metro St.",
         "category": "dating",
@@ -1113,6 +1077,15 @@
         "source_url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/familieworkshop-pynt-din-egen-nytarshat"
       },
       {
+        "id": "gentofte-bibliotek-af58fcfde52f",
+        "title": "Nytårshatteværksted",
+        "category": "copenhagen",
+        "area": "Jægersborg Bibliotek",
+        "date": "2026-12-29T11:00+01:00",
+        "price": null,
+        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-3"
+      },
+      {
         "id": "hvidovre-bibliotek-f4855f5071f9",
         "title": "Sjove nytårshatte for alle",
         "category": "copenhagen",
@@ -1138,6 +1111,33 @@
         "date": "2026-12-29T17:00+01:00",
         "price": null,
         "source_url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/faellesskaber/afspaending-med-kvindeforeningen/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-1df2fecd7b08",
+        "title": "Fællesspisning tirsdag i FLOK",
+        "category": "dating",
+        "area": "BIBLIOTEKET Rentemestervej",
+        "date": "2026-12-29T17:00+01:00",
+        "price": "35 DKK",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellesspisning-tirsdag-i-flok/2026-12-29"
+      },
+      {
+        "id": "kk-bibliotek-3d8fc9dc13ac",
+        "title": "Morgensang #498: Nytår",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2026-12-30T08:30+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30"
+      },
+      {
+        "id": "gentofte-bibliotek-e8e3465c00c4",
+        "title": "Syng nytåret ind",
+        "category": "copenhagen",
+        "area": "Jægersborg Bibliotek",
+        "date": "2026-12-30T13:00+01:00",
+        "price": null,
+        "source_url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind"
       }
     ],
     "social_and_meet_people": [
@@ -1167,24 +1167,6 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
-      },
-      {
-        "id": "vandrelaug-10bb412cc9bb",
-        "title": "Motionstur fra Gentofte St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2026-12-28T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/16db408e-6d03-5996-ad61-bb9ef29ab8ae/motionstur-fra-gentofte-st"
-      },
-      {
-        "id": "hvidovre-bibliotek-f26bcd963913",
-        "title": "Slægtsforskningscafé",
-        "category": "dating",
-        "area": "Hvidovre Hovedbibliotek",
-        "date": "2026-12-28T15:00+01:00",
-        "price": null,
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2026-12-28"
       },
       {
         "id": "vandrelaug-59d81f5b8c1a",
@@ -1248,6 +1230,24 @@
         "date": "2026-12-30T14:00+01:00",
         "price": null,
         "source_url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene"
+      },
+      {
+        "id": "roedovre-bibliotek-31f79e4aa344",
+        "title": "Samtalecafé på dansk/Conversation café in Danish",
+        "category": "dating",
+        "area": "Islev Bibliotek og Medborgerhus",
+        "date": "2026-12-30T17:00+01:00",
+        "price": null,
+        "source_url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21"
+      },
+      {
+        "id": "vandrelaug-b80cb1584a5d",
+        "title": "Motionstur fra Farum St.",
+        "category": "dating",
+        "area": "Dansk Vandrelaug København",
+        "date": "2026-12-31T10:00+01:00",
+        "price": null,
+        "source_url": "https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st"
       }
     ],
     "dating_friendly": [
@@ -1382,105 +1382,6 @@
         "source_url": "https://copenhagencontemporary.org/en"
       },
       {
-        "id": "taarnby-bibliotek-a339ae017828",
-        "title": "Bogmærkekonkurrence",
-        "category": "copenhagen",
-        "area": "Vestamager Bibliotek",
-        "date": "2027-01-05",
-        "price": null,
-        "source_url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
-        "id": "taarnby-bibliotek-e9e98dbaa569",
-        "title": "Bogmærkekonkurrence",
-        "category": "copenhagen",
-        "area": "Tårnby Hovedbibliotek",
-        "date": "2027-01-05",
-        "price": null,
-        "source_url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence"
-      },
-      {
-        "id": "gladsaxe-bibliotek-71f1b5c71dfa",
-        "title": "Dansk snakkeklub",
-        "category": "dating",
-        "area": "Mørkhøj Bibliotek",
-        "date": "2027-01-05T10:00+01:00",
-        "price": null,
-        "source_url": "https://gladbib.dk/morkhoj-bibliotek/arrangementer/voksne/dansk-snakkeklub/2027-01-05"
-      },
-      {
-        "id": "vandrelaug-5071af71ceb6",
-        "title": "Gå dig Glad fra Ordrup St.",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-05T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/ec447986-1d39-4227-9c86-ee306bcc3ebe/gaa-dig-glad-fra-ordrup-st"
-      },
-      {
-        "id": "hvidovre-bibliotek-f56d114eb979",
-        "title": "Legestuen",
-        "category": "dating",
-        "area": "Avedøre Bibliotek og Kulturhus",
-        "date": "2027-01-05T10:00+01:00",
-        "price": null,
-        "source_url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/legestuen/2027-01-05"
-      },
-      {
-        "id": "gentofte-bibliotek-5583085080fe",
-        "title": "Udstilling: Kaj er her!",
-        "category": "culture",
-        "area": "Dyssegård Bibliotek",
-        "date": "2027-01-05T10:00+01:00",
-        "price": null,
-        "source_url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her"
-      },
-      {
-        "id": "kk-bibliotek-59c5a2566eef",
-        "title": "Vores verden - sammen om nyhederne",
-        "category": "dating",
-        "area": "Vesterbro Bibliotek og Kulturhus",
-        "date": "2027-01-05T10:00+01:00",
-        "price": null,
-        "source_url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/vores-verden-sammen-om-nyhederne/2027"
-      },
-      {
-        "id": "frb-bibliotek-49bde712eb98",
-        "title": "Højtlæsning for voksne",
-        "category": "dating",
-        "area": "Frederiksberg Hovedbibliotek",
-        "date": "2027-01-05T11:00+01:00",
-        "price": null,
-        "source_url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/arrangementer-voksne/hojtlaesning-voksne/2027-01-05"
-      },
-      {
-        "id": "gladsaxe-bibliotek-6e58cccd33b3",
-        "title": "Repair Café",
-        "category": "dating",
-        "area": "Telefonfabrikken - Gladsaxe Kulturhus",
-        "date": "2027-01-05T16:00+01:00",
-        "price": null,
-        "source_url": "https://gladbib.dk/telefonfabrikken-gladsaxe-kulturhus/arrangementer/voksne/repair-cafe/2027-01-05"
-      },
-      {
-        "id": "kk-bibliotek-82b50a7c0d20",
-        "title": "Con altre ord. Italiensk-dansk snakkeklub",
-        "category": "dating",
-        "area": "Vesterbro Bibliotek og Kulturhus",
-        "date": "2027-01-05T17:00+01:00",
-        "price": "Free",
-        "source_url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/faellesskaber/con-altre-ord-italiensk-dansk-12"
-      },
-      {
-        "id": "drkoncerthuset-e28e788bf60c",
-        "title": "Original Schönbrunn Slottsfilharmonikere",
-        "category": "culture",
-        "area": "DR Koncerthuset · Koncertsalen",
-        "date": "2027-01-05T19:30+01:00",
-        "price": null,
-        "source_url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/"
-      },
-      {
         "id": "kk-bibliotek-a0c2f855a7cc",
         "title": "Morgensang",
         "category": "dating",
@@ -1542,6 +1443,33 @@
         "date": "2027-01-06T13:00+01:00",
         "price": null,
         "source_url": "https://www.dvl.dk/ture/34bde6a4-e892-46d0-80ab-c9b8d1f32cc3/korte-ture-ballerup-pederstrup-maaloev"
+      },
+      {
+        "id": "kk-bibliotek-a10acf7b9ddd",
+        "title": "Bogklub",
+        "category": "dating",
+        "area": "Sydhavnens Bibliotek",
+        "date": "2027-01-06T15:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/sydhavnens-bibliotek/arrangementer/born-og-unge/bogklub/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-ea8b12d9b5e8",
+        "title": "Guidet Fælleslæsning",
+        "category": "dating",
+        "area": "Hovedbiblioteket",
+        "date": "2027-01-06T15:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/litteratur-og-lyrik/guidet-faelleslaesning/2027-01-06"
+      },
+      {
+        "id": "kk-bibliotek-b7f0592720d8",
+        "title": "Åbent værksted",
+        "category": "copenhagen",
+        "area": "Tingbjerg Bibliotek · Kulturhus",
+        "date": "2027-01-06T15:00+01:00",
+        "price": null,
+        "source_url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/vaerksteder-og-workshops/abent-vaerksted/2027-01-06"
       }
     ]
   },
@@ -1561,15 +1489,11 @@
     "cult-loppen-christiania",
     "cult-cc-refshaleoen",
     "cult-cc-greenland-2026",
-    "vandrelaug-10bb412cc9bb",
-    "gentofte-bibliotek-af58fcfde52f",
-    "hvidovre-bibliotek-85d5c6285275",
-    "hvidovre-bibliotek-f26bcd963913",
-    "vega-383d9b9ff442",
     "vandrelaug-59d81f5b8c1a",
     "vandrelaug-2a5436d44c3a",
     "roedovre-bibliotek-981fb01a78c4",
     "roedovre-bibliotek-146b1a568db5",
+    "gentofte-bibliotek-af58fcfde52f",
     "hvidovre-bibliotek-f4855f5071f9",
     "kk-bibliotek-375d23a6fa25",
     "kk-bibliotek-f8bd90341f03",
@@ -1597,6 +1521,7 @@
     "hvidovre-bibliotek-b7dbf36e6b51",
     "vandrelaug-9f5de4d4e970",
     "kk-bibliotek-e07b85362c51",
+    "hvidovre-bibliotek-f26bcd963913",
     "taarnby-bibliotek-d2559737c26e",
     "gentofte-bibliotek-808e5850a9c0",
     "gladsaxe-bibliotek-a95b468272be",
@@ -1620,6 +1545,9 @@
     "taarnby-bibliotek-3010892a6440",
     "frb-bibliotek-a341be8d67fa",
     "roedovre-bibliotek-b738d8d0fa48",
-    "vandrelaug-2c3f691d6a67"
+    "vandrelaug-2c3f691d6a67",
+    "kk-bibliotek-a10acf7b9ddd",
+    "kk-bibliotek-ea8b12d9b5e8",
+    "kk-bibliotek-b7f0592720d8"
   ]
 }
