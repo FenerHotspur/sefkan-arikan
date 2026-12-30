@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-30T12:13:13Z",
+ "updated_at": "2026-12-30T17:03:58Z",
  "items": [
   {
    "type": "news",
-   "id": "cf2888090249",
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "source_name": "NASA",
+   "id": "8292a407ffc2",
+   "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-29T22:05+01:00",
-   "stype": "press_release"
+   "published": "2026-12-30T17:46+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -61,15 +61,15 @@
   },
   {
    "type": "news",
-   "id": "38f56d23a111",
-   "title": "The reality of living with OCD, and why we should talk about it more",
-   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-   "source_name": "Good Good Good",
+   "id": "74da19d98b95",
+   "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-29T21:41+01:00",
+   "published": "2026-12-30T17:30+01:00",
    "stype": "curated"
   },
   {
@@ -121,16 +121,16 @@
   },
   {
    "type": "news",
-   "id": "f82c85ef6523",
-   "title": "Over 120K people have spread joy through the world’s largest happiness project",
-   "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
-   "source_name": "Good Good Good",
+   "id": "cf2888090249",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-29T21:21+01:00",
-   "stype": "curated"
+   "published": "2026-12-29T22:05+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -180,15 +180,15 @@
   },
   {
    "type": "news",
-   "id": "f5b5615715e9",
-   "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
-   "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
-   "source_name": "Good News Network",
+   "id": "38f56d23a111",
+   "title": "The reality of living with OCD, and why we should talk about it more",
+   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-29T20:32+01:00",
+   "published": "2026-12-29T21:41+01:00",
    "stype": "curated"
   },
   {
@@ -240,15 +240,15 @@
   },
   {
    "type": "news",
-   "id": "10847faaaae2",
-   "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-   "source_name": "Good News Network",
+   "id": "f82c85ef6523",
+   "title": "Over 120K people have spread joy through the world’s largest happiness project",
+   "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-29T20:00+01:00",
+   "published": "2026-12-29T21:21+01:00",
    "stype": "curated"
   },
   {
