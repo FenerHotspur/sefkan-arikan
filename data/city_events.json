@@ -1,79 +1,7 @@
 {
- "updated_at": "2026-12-30T03:01:52Z",
+ "updated_at": "2026-12-30T12:13:12Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "Morgensang #498: Nytår",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Start din dag ud med morgensang på Hovedbibliotekets 4. sal.",
-   "venue": "Hovedbiblioteket",
-   "address": "Krystalgade 15, 1172",
-   "city": "København K",
-   "start": "2026-12-30T08:30+01:00",
-   "end": "2026-12-30T09:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "music"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-3d8fc9dc13ac",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "title": "Faster Cools Familiediskotek holder Nytårsfest",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
-   "source": "roedovre-bibliotek",
-   "source_name": "Rødovre Bibliotek",
-   "summary": "For i børn i alderen 3-12 år og deres voksne",
-   "venue": "Rødovre Bibliotek",
-   "address": "Rødovre Parkvej 140, 2610",
-   "city": "Rødovre",
-   "start": "2026-12-30T10:30+01:00",
-   "end": "2026-12-30T11:20+01:00",
-   "price": {
-    "min": 0.0,
-    "max": 0.0,
-    "currency": "DKK"
-   },
-   "free": true,
-   "topics": [
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "roedovre-bibliotek-14ef71b842d9",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4",
-   "source": "gentofte-bibliotek",
-   "source_name": "Gentofte Bibliotekerne",
-   "summary": "Intet årsskifte uden en flot hat!",
-   "venue": "Jægersborg Bibliotek",
-   "address": "Smakkegårdsvej 112, 2820",
-   "city": "Gentofte",
-   "start": "2026-12-30T11:00+01:00",
-   "end": "2026-12-30T13:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
   {
    "title": "IT-café",
    "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30",
@@ -739,7 +667,7 @@
     }
    ],
    "id": "smk-5200b755863b",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -4148,7 +4076,23 @@
     "workshop"
    ],
    "status": "scheduled",
-   "dates": null,
+   "dates": [
+    {
+     "start": "2027-01-11T15:00+01:00",
+     "end": "2027-01-11T17:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/strikke-og-kreacafe/2027-01"
+    },
+    {
+     "start": "2027-01-25T15:00+01:00",
+     "end": "2027-01-25T17:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/strikke-og-kreacafe/2027-1"
+    },
+    {
+     "start": "2027-02-08T15:00+01:00",
+     "end": "2027-02-08T17:00+01:00",
+     "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/strikke-og-kreacafe/2027-02"
+    }
+   ],
    "id": "kk-bibliotek-932b44082188",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
@@ -5778,7 +5722,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2690a79704d5",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -6740,7 +6684,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-60d712e76a97",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -7111,32 +7055,6 @@
   },
   {
    "title": "Vinterbogshow",
-   "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer.",
-   "venue": "Brønshøj Bibliotek",
-   "address": "Krabbesholmvej 3, 2700",
-   "city": "Brønshøj",
-   "start": "2027-01-21T19:00+01:00",
-   "end": "2027-01-21T21:00+01:00",
-   "price": {
-    "min": 30.0,
-    "max": 30.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-eca52ca2ded7",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vinterbogshow",
    "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
    "source": "kk-bibliotek",
    "source_name": "Københavns Biblioteker",
@@ -7158,6 +7076,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-6696a1a1b1fa",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer.",
+   "venue": "Brønshøj Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-eca52ca2ded7",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
@@ -7333,7 +7277,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-6327706fffff",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -8538,7 +8482,7 @@
     }
    ],
    "id": "smk-3b8ab244f5e1",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -9554,7 +9498,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-5507be23f80c",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -10402,6 +10346,29 @@
    "id": "kk-bibliotek-e4b76df55d79",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Skrivekreds på biblioteket",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faellesskab/skrivekreds-pa-biblioteket",
+   "source": "hvidovre-bibliotek",
+   "source_name": "Hvidovre Bibliotekerne",
+   "summary": "At skrive er noget, vi ofte gør alene. 'Skrivekreds på biblioteket' er for dig, som gerne vil blive bedre til at skrive ved at dele dine skønlitterære tekster med andre.",
+   "venue": "Hvidovre Hovedbibliotek",
+   "address": "Hvidovrevej 280, 2650",
+   "city": "Hvidovre",
+   "start": "2027-02-03T09:00+01:00",
+   "end": "2027-02-03T12:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "hvidovre-bibliotek-3a8aa49230da",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Gå grønt gennem byen fra Åmarken St. til Flintholm. - gratis for alle.",
@@ -11395,7 +11362,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-e2d8571c9369",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -12685,7 +12652,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-b3ff327d9a7c",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -12847,7 +12814,7 @@
     }
    ],
    "id": "smk-d7d8a0f9f1b8",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -13227,7 +13194,7 @@
     }
    ],
    "id": "smk-d1f60189f3da",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -13249,7 +13216,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-fec57e4d11c7",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -13271,7 +13238,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-d3051ea0edfc",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -13408,7 +13375,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-2a6a7fc012b9",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -13505,7 +13472,7 @@
     }
    ],
    "id": "smk-8944bb2695b0",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14184,7 +14151,7 @@
     }
    ],
    "id": "kbhallen-a8d265ecbee7",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14456,7 +14423,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-24daad18d5d7",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14504,7 +14471,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-78ba3652f670",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14651,7 +14618,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-04a53ba86b50",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14805,7 +14772,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-acb7c8df99dd",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -14850,7 +14817,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-201b7acd29b9",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -15063,7 +15030,7 @@
     }
    ],
    "id": "smk-1f0df78ebd32",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -15199,7 +15166,7 @@
     }
    ],
    "id": "kbhallen-e5f1b7e23450",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -15221,7 +15188,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-53485902139f",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -15730,7 +15697,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-7c0447714f84",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
   },
   {
@@ -15796,7 +15763,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-c69f378027da",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -16215,7 +16182,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-531ee8da011a",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -16904,7 +16871,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2eee64dfb60b",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -16970,7 +16937,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-834ad223fae9",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -17234,7 +17201,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-feb412246619",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -18087,7 +18054,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-edb1f58ed17e",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {
@@ -18109,7 +18076,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-fd1ba0f1d4be",
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:43:08Z",
+ "updated_at": "2026-12-30T12:13:13Z",
  "items": [
   {
    "type": "news",
@@ -13,66 +13,6 @@
    "kind": "good_news",
    "published": "2026-12-29T22:05+01:00",
    "stype": "press_release"
-  },
-  {
-   "type": "event",
-   "id": "kk-bibliotek-3d8fc9dc13ac",
-   "title": "Morgensang #498: Nytår",
-   "url": "https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2026-12-30",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Hovedbiblioteket",
-   "city": "København K",
-   "start": "2026-12-30T08:30+01:00",
-   "end": "2026-12-30T09:00+01:00",
-   "free": null,
-   "topics": [
-    "community",
-    "music"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "55232927f9b9",
-   "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
-   "source_name": "DR Kultur",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "published": "2026-12-28T23:14+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "gentofte-bibliotek-af58fcfde52f",
-   "title": "Nytårshatteværksted",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/born-og-unge/nytarshattevaerksted-4",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-30T11:00+01:00",
-   "end": "2026-12-30T13:00+01:00",
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "38f56d23a111",
-   "title": "The reality of living with OCD, and why we should talk about it more",
-   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-   "source_name": "Good Good Good",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2026-12-29T21:41+01:00",
-   "stype": "curated"
   },
   {
    "type": "event",
@@ -92,6 +32,66 @@
   },
   {
    "type": "news",
+   "id": "55232927f9b9",
+   "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
+   "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
+   "source_name": "DR Kultur",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-28T23:14+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "roedovre-bibliotek-31f79e4aa344",
+   "title": "Samtalecafé på dansk/Conversation café in Danish",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2026-12-30T17:00+01:00",
+   "end": "2026-12-30T18:30+01:00",
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "38f56d23a111",
+   "title": "The reality of living with OCD, and why we should talk about it more",
+   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2026-12-29T21:41+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "vandrelaug-fa3fdb52f68c",
+   "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
+   "url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug København",
+   "city": "Storkøbenhavn",
+   "start": "2026-12-30T14:00+01:00",
+   "end": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
    "id": "8344871389a0",
    "title": "Folk i storbyerne ved mindre om naturen end dem på landet, viser nyt dansk studie",
    "url": "https://videnskab.dk/naturvidenskab/folk-i-storbyerne-ved-mindre-om-naturen-end-dem-paa-landet-viser-nyt-dansk-studie/",
@@ -105,18 +105,17 @@
   },
   {
    "type": "event",
-   "id": "hvidovre-bibliotek-f4855f5071f9",
-   "title": "Sjove nytårshatte for alle",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Hvidovre Hovedbibliotek",
-   "city": "Hvidovre",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T15:00+01:00",
-   "free": null,
+   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
+   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Bibliografen Bagsværd",
+   "city": "Bagsværd",
+   "start": "2026-12-31T18:00+01:00",
+   "end": "2026-12-31T20:30+01:00",
+   "free": false,
    "topics": [
-    "family",
-    "workshop"
+    "community"
    ],
    "lang": "da"
   },
@@ -135,17 +134,18 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-14ef71b842d9",
-   "title": "Faster Cools Familiediskotek holder Nytårsfest",
-   "url": "https://www.rdb.dk/rodovre-bibliotek/arrangementer/faster-cools-familiediskotek-holder-nytarsfest-0",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Rødovre Bibliotek",
-   "city": "Rødovre",
-   "start": "2026-12-30T10:30+01:00",
-   "end": "2026-12-30T11:20+01:00",
-   "free": true,
+   "id": "sparta-de24b0c57807",
+   "title": "Nytårsløbet 2026",
+   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
+   "source_name": "Sparta Atletik & Løb",
+   "venue": "Sparta Atletik & Løb",
+   "city": "København",
+   "start": "2026-12-31",
+   "end": null,
+   "free": null,
    "topics": [
-    "family"
+    "outdoor",
+    "sports"
    ],
    "lang": "da"
   },
@@ -164,17 +164,17 @@
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-e8e3465c00c4",
-   "title": "Syng nytåret ind",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Jægersborg Bibliotek",
-   "city": "Gentofte",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T14:00+01:00",
-   "free": null,
+   "id": "taarnby-bibliotek-d2559737c26e",
+   "title": "Filmperler på Hovedbiblioteket",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "venue": "Tårnby Hovedbibliotek",
+   "city": "Kastrup",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
+   "free": true,
    "topics": [
-    "workshop"
+    "culture"
    ],
    "lang": "da"
   },
@@ -193,13 +193,13 @@
   },
   {
    "type": "event",
-   "id": "vandrelaug-fa3fdb52f68c",
-   "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
-   "url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene",
+   "id": "vandrelaug-b80cb1584a5d",
+   "title": "Motionstur fra Farum St.",
+   "url": "https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st",
    "source_name": "Dansk Vandrelaug",
    "venue": "Dansk Vandrelaug København",
    "city": "Storkøbenhavn",
-   "start": "2026-12-30T14:00+01:00",
+   "start": "2026-12-31T10:00+01:00",
    "end": null,
    "free": null,
    "topics": [
@@ -224,17 +224,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-31f79e4aa344",
-   "title": "Samtalecafé på dansk/Conversation café in Danish",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2026-12-30T17:00+01:00",
-   "end": "2026-12-30T18:30+01:00",
-   "free": null,
+   "id": "kk-bibliotek-56b34d71184e",
+   "title": "FilmFavoritter",
+   "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/film/filmfavoritter/2027-01-04",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Nørrebro Bibliotek",
+   "city": "København N",
+   "start": "2027-01-04T19:00+01:00",
+   "end": "2027-01-04T21:00+01:00",
+   "free": true,
    "topics": [
-    "community"
+    "culture"
    ],
    "lang": "da"
   },
@@ -250,125 +250,6 @@
    "kind": "good_news",
    "published": "2026-12-29T20:00+01:00",
    "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "sparta-de24b0c57807",
-   "title": "Nytårsløbet 2026",
-   "url": "https://sparta.dk/events/nytaarsloebet-2026/",
-   "source_name": "Sparta Atletik & Løb",
-   "venue": "Sparta Atletik & Løb",
-   "city": "København",
-   "start": "2026-12-31",
-   "end": null,
-   "free": null,
-   "topics": [
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "8667bf6967c0",
-   "title": "Det nye Magasinet KBH er lanceret",
-   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T08:48+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
-   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
-   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
-   "source_name": "Gladsaxe Bibliotekerne",
-   "venue": "Bibliografen Bagsværd",
-   "city": "Bagsværd",
-   "start": "2026-12-31T18:00+01:00",
-   "end": "2026-12-31T20:30+01:00",
-   "free": false,
-   "topics": [
-    "community"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "01733e69ea28",
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-28T21:58+01:00",
-   "stype": "press_release"
-  },
-  {
-   "type": "event",
-   "id": "vandrelaug-b80cb1584a5d",
-   "title": "Motionstur fra Farum St.",
-   "url": "https://www.dvl.dk/ture/2ebab2c9-0eb4-5116-bd16-1ce6aa9789ec/motionstur-fra-farum-st",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-31T10:00+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "de2cc3a92761",
-   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
-   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T07:42+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "taarnby-bibliotek-d2559737c26e",
-   "title": "Filmperler på Hovedbiblioteket",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "venue": "Tårnby Hovedbibliotek",
-   "city": "Kastrup",
-   "start": "2027-01-04T16:00+01:00",
-   "end": "2027-01-04T18:00+01:00",
-   "free": true,
-   "topics": [
-    "culture"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
   },
   {
    "type": "event",
@@ -389,15 +270,15 @@
   },
   {
    "type": "news",
-   "id": "ae94ff9776a4",
-   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
-   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "id": "8667bf6967c0",
+   "title": "Det nye Magasinet KBH er lanceret",
+   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-23T09:08+01:00",
+   "published": "2026-12-24T08:48+01:00",
    "stype": "journalism"
   },
   {
@@ -414,6 +295,124 @@
    "topics": [
     "culture",
     "family"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "01733e69ea28",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-28T21:58+01:00",
+   "stype": "press_release"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-f4855f5071f9",
+   "title": "Sjove nytårshatte for alle",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T15:00+01:00",
+   "free": null,
+   "topics": [
+    "family",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-24T07:42+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "gladsaxe-bibliotek-a95b468272be",
+   "title": "Pusterummet - Højtlæsning for voksne",
+   "url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/pusterummet-hojtlaesning-voksne-39",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Gladsaxe Hovedbibliotek",
+   "city": "Søborg",
+   "start": "2027-01-04T16:30+01:00",
+   "end": "2027-01-04T17:30+01:00",
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
+   "lang": "en",
+   "region": "world",
+   "topic": "society",
+   "kind": "good_news",
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "gentofte-bibliotek-e8e3465c00c4",
+   "title": "Syng nytåret ind",
+   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Jægersborg Bibliotek",
+   "city": "Gentofte",
+   "start": "2026-12-30T13:00+01:00",
+   "end": "2026-12-30T14:00+01:00",
+   "free": null,
+   "topics": [
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-23T09:08+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "roedovre-bibliotek-5800b6c2bca0",
+   "title": "Repair Café",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2027-01-02T10:30+01:00",
+   "end": "2027-01-02T13:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
    ],
    "lang": "da"
   },
