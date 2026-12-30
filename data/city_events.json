@@ -1,110 +1,7 @@
 {
- "updated_at": "2026-12-30T12:13:12Z",
+ "updated_at": "2026-12-30T19:52:45Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "IT-café",
-   "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Caféen er et åbent tilbud til alle, der har brug for hjælp til computer, tablet eller smartphone.",
-   "venue": "Christianshavns Bibliotek",
-   "address": "Dronningensgade 53, 1., 1420",
-   "city": "København K",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T16:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "service"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-30T13:00+01:00",
-     "end": "2026-12-30T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2026-12-30"
-    },
-    {
-     "start": "2027-01-06T13:00+01:00",
-     "end": "2027-01-06T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-06"
-    },
-    {
-     "start": "2027-01-13T13:00+01:00",
-     "end": "2027-01-13T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-13"
-    },
-    {
-     "start": "2027-01-20T13:00+01:00",
-     "end": "2027-01-20T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-20"
-    },
-    {
-     "start": "2027-01-27T13:00+01:00",
-     "end": "2027-01-27T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-27"
-    },
-    {
-     "start": "2027-02-03T13:00+01:00",
-     "end": "2027-02-03T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-03"
-    },
-    {
-     "start": "2027-02-10T13:00+01:00",
-     "end": "2027-02-10T16:00+01:00",
-     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-10"
-    }
-   ],
-   "id": "kk-bibliotek-06a250ea5a19",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Sjove nytårshatte for alle",
-   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/workshop/sjove-nytarshatte-alle/2026-12-30",
-   "source": "hvidovre-bibliotek",
-   "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Vær med på vores populære værksted mellem jul og nytår, hvor du atter kan lave nytårshatte på biblioteket.",
-   "venue": "Hvidovre Hovedbibliotek",
-   "address": "Hvidovrevej 280, 2650",
-   "city": "Hvidovre",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T15:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "hvidovre-bibliotek-f4855f5071f9",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Syng nytåret ind",
-   "url": "https://genbib.dk/jaegersborg-bibliotek/arrangementer/voksne/syng-nytaret-ind",
-   "source": "gentofte-bibliotek",
-   "source_name": "Gentofte Bibliotekerne",
-   "summary": "Kom og syng året ud på Jægersborg Bibliotek.",
-   "venue": "Jægersborg Bibliotek",
-   "address": "Smakkegårdsvej 112, 2820",
-   "city": "Gentofte",
-   "start": "2026-12-30T13:00+01:00",
-   "end": "2026-12-30T14:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "gentofte-bibliotek-e8e3465c00c4",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
   {
    "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
    "url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene",
@@ -128,71 +25,6 @@
    "id": "vandrelaug-fa3fdb52f68c",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Nytårsgalla 2026",
-   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/",
-   "source": "drkoncerthuset",
-   "source_name": "DR Koncerthuset",
-   "summary": "Perlende nytårsmelodier, skønne divaer og musikalske fristelser skaber den perfekte feststemning.",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "address": "Ørestads Boulevard 13, 2300",
-   "city": "København S",
-   "start": "2026-12-30T15:00+01:00",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "music"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-30T15:00+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026/"
-    },
-    {
-     "start": "2026-12-30T18:30+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-1/"
-    },
-    {
-     "start": "2026-12-31T13:00+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-2/"
-    },
-    {
-     "start": "2026-12-31T16:00+01:00",
-     "end": null,
-     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-3/"
-    }
-   ],
-   "id": "drkoncerthuset-aa23d93edf97",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Samtalecafé på dansk/Conversation café in Danish",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/samtalecafe-pa-dansk-21",
-   "source": "roedovre-bibliotek",
-   "source_name": "Rødovre Bibliotek",
-   "summary": "For dig der vil øve det danske sprog",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "address": "Rødovrevej 405, 2610",
-   "city": "Rødovre",
-   "start": "2026-12-30T17:00+01:00",
-   "end": "2026-12-30T18:30+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "roedovre-bibliotek-31f79e4aa344",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-23"
   },
   {
    "title": "VEGA BACKSTAGE",
@@ -314,6 +146,39 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-3cfa830d213f",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Nytårsgalla 2026",
+   "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-2/",
+   "source": "drkoncerthuset",
+   "source_name": "DR Koncerthuset",
+   "summary": "Perlende nytårsmelodier, skønne divaer og musikalske fristelser skaber den perfekte feststemning.",
+   "venue": "DR Koncerthuset · Koncertsalen",
+   "address": "Ørestads Boulevard 13, 2300",
+   "city": "København S",
+   "start": "2026-12-31T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "music"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2026-12-31T13:00+01:00",
+     "end": null,
+     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-2/"
+    },
+    {
+     "start": "2026-12-31T16:00+01:00",
+     "end": null,
+     "url": "https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-3/"
+    }
+   ],
+   "id": "drkoncerthuset-aa23d93edf97",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
@@ -1143,28 +1008,6 @@
   },
   {
    "title": "Bogmærkekonkurrence",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
-   "venue": "Tårnby Hovedbibliotek",
-   "address": "Kamillevej 10, 2770",
-   "city": "Kastrup",
-   "start": "2027-01-05",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "taarnby-bibliotek-e9e98dbaa569",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Bogmærkekonkurrence",
    "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkekonkurrence",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
@@ -1182,6 +1025,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-a339ae017828",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogmærkekonkurrence",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkekonkurrence",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom på biblioteket og deltag i konkurrencen om at få trykt dit bogmærke!",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-01-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-e9e98dbaa569",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
@@ -2277,6 +2142,59 @@
    "id": "roedovre-bibliotek-b738d8d0fa48",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "IT-café",
+   "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-06",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Caféen er et åbent tilbud til alle, der har brug for hjælp til computer, tablet eller smartphone.",
+   "venue": "Christianshavns Bibliotek",
+   "address": "Dronningensgade 53, 1., 1420",
+   "city": "København K",
+   "start": "2027-01-06T13:00+01:00",
+   "end": "2027-01-06T16:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "service"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-06T13:00+01:00",
+     "end": "2027-01-06T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-06"
+    },
+    {
+     "start": "2027-01-13T13:00+01:00",
+     "end": "2027-01-13T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-13"
+    },
+    {
+     "start": "2027-01-20T13:00+01:00",
+     "end": "2027-01-20T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-20"
+    },
+    {
+     "start": "2027-01-27T13:00+01:00",
+     "end": "2027-01-27T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-01-27"
+    },
+    {
+     "start": "2027-02-03T13:00+01:00",
+     "end": "2027-02-03T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-03"
+    },
+    {
+     "start": "2027-02-10T13:00+01:00",
+     "end": "2027-02-10T16:00+01:00",
+     "url": "https://bibliotek.kk.dk/christianshavns-bibliotek/arrangementer/hjaelp-og-radgivning/it-cafe/2027-02-10"
+    }
+   ],
+   "id": "kk-bibliotek-06a250ea5a19",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Korte ture - Ballerup - Pederstrup - Måløv",
@@ -3868,6 +3786,30 @@
    "id": "gentofte-bibliotek-4b432e9e7557",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Dyrehavens Vandrere",
+   "url": "https://www.dvl.dk/ture/bc9053e7-6316-49d2-8115-c2db42973348/dyrehavens-vandrere",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 9 km · Gå med på vores traditionsrige, månedlige vandretur i den dejlige gamle dyrehave, hvor vi følger dyre-og plantelivet på skiftende årstider.",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-10T14:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-4a02a045b6ef",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Leg, lær og læs",
@@ -6737,6 +6679,28 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Litterær årskavalkade på BIBLIOTEKET",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/litteratur-og-lyrik/litteraer-arskavalkade-pa-biblioteket",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Kom og bliv inspireret til meget mere læsning i 2027 når BIBLIOTEKETs litteraturformidlere øser ud af deres egne bedste boganbefalinger fra 2026.",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "address": "Rentemestervej 76, 2400",
+   "city": "København NV",
+   "start": "2027-01-20T19:00+01:00",
+   "end": "2027-01-20T20:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-c93f561ffaa8",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
    "title": "Danmarks Underholdningsorkester hylder Kim Larsen",
    "url": "https://drkoncerthuset.dk/kalender/2027/danmarks-underholdningsorkester-hylder-kim-larsen/danmarks-underholdningsorkester-hylder-kim-larsen-8-ekstrakoncert/",
    "source": "drkoncerthuset",
@@ -6857,6 +6821,28 @@
    "id": "kk-bibliotek-cb52b71a7576",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Forældrecafé ved sundhedsplejerskerne - dagens tema: Søvn",
+   "url": "https://bibliotek.kk.dk/vigerslev-bibliotek/arrangementer/hjaelp-og-radgivning/foraeldrecafe-ved-sundhedsplejerskerne-13",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Forældrecaféen er for dig, der har lyst til at mødes med andre forældre med småbørn, som du kan dele viden og erfaringer med. Sundhedsplejerskerne faciliterer oplæg og…",
+   "venue": "Vigerslev Bibliotek",
+   "address": "Kirsebærhaven 23, 2500",
+   "city": "Valby",
+   "start": "2027-01-21T13:00+01:00",
+   "end": "2027-01-21T14:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-dc07156cf1f9",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Læseforening - højtlæsning for voksne",
@@ -7055,32 +7041,6 @@
   },
   {
    "title": "Vinterbogshow",
-   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
-   "venue": "Husum Bibliotek",
-   "address": "Krabbesholmvej 3, 2700",
-   "city": "Brønshøj",
-   "start": "2027-01-21T19:00+01:00",
-   "end": "2027-01-21T21:00+01:00",
-   "price": {
-    "min": 30.0,
-    "max": 30.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-6696a1a1b1fa",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vinterbogshow",
    "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
    "source": "kk-bibliotek",
    "source_name": "Københavns Biblioteker",
@@ -7102,6 +7062,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-eca52ca2ded7",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer. OBS: Foregår på Brønshøj Bibliotek.",
+   "venue": "Husum Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-6696a1a1b1fa",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
   },
@@ -7584,6 +7570,30 @@
    "id": "drkoncerthuset-2f16452066c4",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Langs Harrestrup Å – fra Skovlunde til Hvidovre",
+   "url": "https://www.dvl.dk/ture/d9c012a0-8a03-4eb0-a640-92dc6218e62e/langs-harrestrup-aa-fra-skovlunde-til-hvidovre",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 12 km · Fra Lorteå til grøn livsnerve. Oplev Harrestrup Ås forvandling",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-24T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-849369d1717c",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Teater: Den lunefulde måne",
@@ -8713,6 +8723,30 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Langs Kalveboderne til Sydhavnen",
+   "url": "https://www.dvl.dk/ture/3909d562-1836-4d3a-87da-d6e9fdeb6a9b/langs-kalveboderne-til-sydhavnen",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 10 km · Vi går langs Kalveboderne via sydhavnstippen til Fiskerhavnen og Slusen. Til sidst igennem de nye bebyggelser i sydhavnen. Undervejs fortællinger om…",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-28T10:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-ebc24bcb82e0",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
    "title": "Motionstur fra Hvidovre St.",
    "url": "https://www.dvl.dk/ture/b7f301d5-65e3-4c9f-b45a-9b5c0e3f45cf/motionstur-fra-hvidovre-st",
    "source": "vandrelaug",
@@ -8946,6 +8980,32 @@
    "id": "vega-5091f2ed01f2",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Bogstaveligt talt",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/faellesskaber/bogstaveligt-talt",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Drop-in fyraftenshygge for dig der elsker krydsord, Wordfeud, Scrabble, Wordle og lignende ordlege",
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300",
+   "city": "København S",
+   "start": "2027-01-29T14:30+01:00",
+   "end": "2027-01-29T17:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-fbdb87516687",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Male-eftermiddag",
@@ -9313,6 +9373,32 @@
    "id": "roedovre-bibliotek-3d19eb5bd55e",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Det meget, meget, MEGET farlige monster",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/born-og-unge/det-meget-meget-meget-farlige-monster",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Workshop med illustrator Charlotte Pardi",
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300",
+   "city": "København S",
+   "start": "2027-01-30T11:00+01:00",
+   "end": "2027-01-30T12:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-5fb21a04ddd9",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Familieworkshop: Fastelavnsmasker!",
@@ -10224,7 +10310,7 @@
    "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/laeseklubber/laeseklub-om-udregning-af-rumfang-den-18-november",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Vi læser Om udregning af rumfang, serien der har taget den internationale litterære verden med storm. Den er både blevet kaldt en sensation og en litterær Groundhog Day.",
+   "summary": "Vi læser Solvej Balles serie Om udregning af rumfang, der har taget den internationale litterære verden med storm.",
    "venue": "Tårnby Hovedbibliotek",
    "address": "Kamillevej 10, 2770",
    "city": "Kastrup",
@@ -10856,6 +10942,32 @@
    "first_seen": "2026-12-21"
   },
   {
+   "title": "Iggy & Ziggy",
+   "url": "https://bibliotek.kk.dk/orestad-bibliotek/arrangementer/foredrag-og-debat/iggy-ziggy",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Foredrag om David Bowie og Iggy Pops Berlin-æra ved musikjournalist Jan Poulsen",
+   "venue": "Ørestad Bibliotek",
+   "address": "Arne Jacobsens Allé 19, 2300",
+   "city": "København S",
+   "start": "2027-02-04T19:00+01:00",
+   "end": "2027-02-04T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 75.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-c5b93c8f3fae",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
    "title": "Popelka & Missa Solemnis",
    "url": "https://drkoncerthuset.dk/kalender/2027/popelka-missa-solemnis/popelka-missa-solemnis/",
    "source": "drkoncerthuset",
@@ -11042,29 +11154,6 @@
   },
   {
    "title": "Bogmærkeudstilling og afstemning",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Kom og se alle de flotte bogmærker og stem på din favorit.",
-   "venue": "Tårnby Hovedbibliotek",
-   "address": "Kamillevej 10, 2770",
-   "city": "Kastrup",
-   "start": "2027-02-05",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "culture",
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "taarnby-bibliotek-21a13472eabd",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "title": "Bogmærkeudstilling og afstemning",
    "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
@@ -11083,6 +11172,29 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-858983c024ff",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Bogmærkeudstilling og afstemning",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/bogmaerkeudstilling-og-afstemning",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Kom og se alle de flotte bogmærker og stem på din favorit.",
+   "venue": "Tårnby Hovedbibliotek",
+   "address": "Kamillevej 10, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-05",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "culture",
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-21a13472eabd",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-22"
   },
@@ -12705,28 +12817,6 @@
   },
   {
    "title": "Den Store Eventyr Camp Skattejagt",
-   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/den-store-eventyr-camp-skattejagt",
-   "source": "taarnby-bibliotek",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "summary": "Velkommen til DEN STORE EVENTYR CAMP for nye eventyrere! Her lærer du alt, du skal vide om at være eventyrer, såsom magiske trylleord, det hemmelige eventyr-alfabet…",
-   "venue": "Vestamager Bibliotek",
-   "address": "Ugandavej 111, 2770",
-   "city": "Kastrup",
-   "start": "2027-02-13",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "taarnby-bibliotek-2bf574b81df2",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "title": "Den Store Eventyr Camp Skattejagt",
    "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/born/den-store-eventyr-camp-skattejagt",
    "source": "taarnby-bibliotek",
    "source_name": "Tårnby Kommunebiblioteker",
@@ -12744,6 +12834,28 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-1773026d6ace",
+   "last_verified": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Den Store Eventyr Camp Skattejagt",
+   "url": "https://taarnbybib.dk/vestamager-bibliotek/arrangementer/born/den-store-eventyr-camp-skattejagt",
+   "source": "taarnby-bibliotek",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "summary": "Velkommen til DEN STORE EVENTYR CAMP for nye eventyrere! Her lærer du alt, du skal vide om at være eventyrer, såsom magiske trylleord, det hemmelige eventyr-alfabet…",
+   "venue": "Vestamager Bibliotek",
+   "address": "Ugandavej 111, 2770",
+   "city": "Kastrup",
+   "start": "2027-02-13",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "family"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "taarnby-bibliotek-2bf574b81df2",
    "last_verified": "2026-12-30",
    "first_seen": "2026-12-30"
   },
