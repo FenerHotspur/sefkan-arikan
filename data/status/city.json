@@ -1,13 +1,13 @@
 {
  "section": "city",
- "last_checked": "2026-12-29T21:30:21Z",
- "last_success": "2026-12-29T21:30:21Z",
- "last_change": "2026-12-29T21:30:21Z",
+ "last_checked": "2026-12-30T03:01:52Z",
+ "last_success": "2026-12-30T03:01:52Z",
+ "last_change": "2026-12-30T03:01:52Z",
  "counts": {
-  "total": 645,
-  "new": 1,
-  "updated": 5,
-  "expired_removed": 0,
+  "total": 653,
+  "new": 11,
+  "updated": 4,
+  "expired_removed": 3,
   "duplicates_merged": 1,
   "broken_links_hidden": 0
  },
@@ -15,73 +15,71 @@
   "kk-bibliotek": {
    "name": "Københavns Biblioteker",
    "ok": true,
-   "records": 211,
+   "records": 214,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "frb-bibliotek": {
    "name": "Frederiksberg Bibliotek",
    "ok": true,
    "records": 88,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "hvidovre-bibliotek": {
    "name": "Hvidovre Bibliotekerne",
    "ok": true,
-   "records": 62,
+   "records": 63,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "roedovre-bibliotek": {
    "name": "Rødovre Bibliotek",
    "ok": true,
-   "records": 47,
+   "records": 49,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "taarnby-bibliotek": {
    "name": "Tårnby Kommunebiblioteker",
    "ok": true,
-   "records": 45,
+   "records": 49,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "gentofte-bibliotek": {
    "name": "Gentofte Bibliotekerne",
    "ok": true,
-   "records": 65,
+   "records": 68,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "gladsaxe-bibliotek": {
    "name": "Gladsaxe Bibliotekerne",
    "ok": true,
-   "records": 45,
+   "records": 46,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "lyngby-bibliotek": {
    "name": "Lyngby-Taarbæk Bibliotekerne",
    "ok": true,
    "records": 22,
    "error": null,
-   "last_ok": "2026-12-29T21:30:21Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "vega": {
    "name": "VEGA",
    "ok": true,
-   "records": 20,
+   "records": 25,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "kbhallen": {
    "name": "K.B. Hallen",
-   "ok": true,
+   "ok": false,
    "records": 20,
-   "error": null,
-   "resting": true,
+   "error": "RuntimeError: the site asks for a browser check, which is respected and not bypassed",
    "last_ok": "2026-12-29T13:00:40Z"
   },
   "loppen": {
@@ -89,56 +87,49 @@
    "ok": true,
    "records": 32,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "drkoncerthuset": {
    "name": "DR Koncerthuset",
    "ok": true,
-   "records": 138,
+   "records": 212,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "amagerbio": {
    "name": "Amager Bio & BETA",
    "ok": true,
    "records": 64,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "smk": {
    "name": "SMK",
-   "ok": true,
+   "ok": false,
    "records": 11,
-   "error": null,
-   "resting": true,
+   "error": "RuntimeError: URLError: <urlopen error timed out>",
    "last_ok": "2026-12-29T13:00:40Z"
   },
   "vandrelaug": {
    "name": "Dansk Vandrelaug",
    "ok": true,
-   "records": 60,
+   "records": 67,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "fck": {
    "name": "F.C. København",
    "ok": true,
    "records": 5,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   },
   "sparta": {
    "name": "Sparta Atletik & Løb",
    "ok": true,
    "records": 6,
    "error": null,
-   "resting": true,
-   "last_ok": "2026-12-29T13:00:40Z"
+   "last_ok": "2026-12-30T03:01:52Z"
   }
  }
 }
