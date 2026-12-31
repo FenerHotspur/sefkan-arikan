@@ -1,83 +1,7 @@
 {
- "updated_at": "2026-12-30T19:52:45Z",
+ "updated_at": "2026-12-31T01:17:56Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "Kort & Godt fra Frederiksberg Metro St. (ved spisevognene)",
-   "url": "https://www.dvl.dk/ture/5d623dbd-e9ad-5e00-94fe-497f8ae8218f/kort-godt-fra-frederiksberg-metro-st-ved-spisevognene",
-   "source": "vandrelaug",
-   "source_name": "Dansk Vandrelaug",
-   "summary": "Vandretur · 4 km · Vi går max. 4 km i roligt tempo med tid til at se på hvad vi kommer forbi, og få en snak om hvad vi ser. Fokus skifter fra tur til tur.",
-   "venue": "Dansk Vandrelaug København",
-   "address": "",
-   "city": "Storkøbenhavn",
-   "start": "2026-12-30T14:00+01:00",
-   "end": null,
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "vandrelaug-fa3fdb52f68c",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "VEGA BACKSTAGE",
-   "url": "https://vega.dk/event/vega-backstage-2026-12-30",
-   "source": "vega",
-   "source_name": "VEGA",
-   "summary": "Special edition med besøg af Johan Olsen! · Andre arrangementer",
-   "venue": "VEGA",
-   "address": "Enghavevej 40, 1674",
-   "city": "København V",
-   "start": "2026-12-30T17:30+01:00",
-   "end": null,
-   "price": {
-    "min": 175.0,
-    "max": 175.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "status": "sold_out",
-   "dates": null,
-   "id": "vega-6afa52500abb",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Magtens Korridorer",
-   "url": "https://vega.dk/event/magtens-korridorer-2026-12-30",
-   "source": "vega",
-   "source_name": "VEGA",
-   "summary": "Rock",
-   "venue": "Store VEGA",
-   "address": "Enghavevej 40, 1674",
-   "city": "København V",
-   "start": "2026-12-30T20:00+01:00",
-   "end": null,
-   "price": {
-    "min": 430.0,
-    "max": 430.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "music"
-   ],
-   "status": "sold_out",
-   "dates": null,
-   "id": "vega-ad3a9d55c9b4",
-   "last_verified": "2026-12-30",
-   "first_seen": "2026-12-21"
-  },
   {
    "title": "Nytårsløbet 2026",
    "url": "https://sparta.dk/events/nytaarsloebet-2026/",
@@ -238,7 +162,7 @@
     }
    ],
    "id": "kk-bibliotek-aebc442e3069",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -264,7 +188,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-4a0fe4ef003b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -310,7 +234,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f3ad7f11c659",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -344,7 +268,7 @@
     }
    ],
    "id": "roedovre-bibliotek-5800b6c2bca0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -470,10 +394,15 @@
      "start": "2027-02-07T13:00+01:00",
      "end": "2027-02-07T15:00+01:00",
      "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-02-07"
+    },
+    {
+     "start": "2027-02-14T13:00+01:00",
+     "end": "2027-02-14T15:00+01:00",
+     "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-02-14"
     }
    ],
    "id": "kk-bibliotek-a1b8df37c034",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -532,7 +461,7 @@
     }
    ],
    "id": "smk-5200b755863b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -586,7 +515,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-b7dbf36e6b51",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -664,7 +593,7 @@
     }
    ],
    "id": "kk-bibliotek-e07b85362c51",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -717,7 +646,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-f26bcd963913",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -754,7 +683,7 @@
     }
    ],
    "id": "taarnby-bibliotek-d2559737c26e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -807,7 +736,7 @@
     }
    ],
    "id": "gentofte-bibliotek-808e5850a9c0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -844,7 +773,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-a95b468272be",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -883,7 +812,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-5e15fa8b8e80",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -920,7 +849,7 @@
     }
    ],
    "id": "kk-bibliotek-56b34d71184e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1003,7 +932,7 @@
     }
    ],
    "id": "gentofte-bibliotek-03108466b34f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1025,7 +954,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-a339ae017828",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1047,7 +976,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-e9e98dbaa569",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1090,7 +1019,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-71f1b5c71dfa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1198,7 +1127,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-f56d114eb979",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1252,7 +1181,7 @@
     }
    ],
    "id": "roedovre-bibliotek-981fb01a78c4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1275,7 +1204,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-5583085080fe",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1328,7 +1257,7 @@
     }
    ],
    "id": "kk-bibliotek-59c5a2566eef",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1361,7 +1290,7 @@
     }
    ],
    "id": "lyngby-bibliotek-0da4cf8214ca",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1414,7 +1343,7 @@
     }
    ],
    "id": "frb-bibliotek-49bde712eb98",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1497,7 +1426,7 @@
     }
    ],
    "id": "frb-bibliotek-68efb7a27ba4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1550,7 +1479,7 @@
     }
    ],
    "id": "frb-bibliotek-459bd0409ef9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1603,7 +1532,7 @@
     }
    ],
    "id": "kk-bibliotek-375d23a6fa25",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1656,7 +1585,7 @@
     }
    ],
    "id": "kk-bibliotek-f589d7c7c7c6",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1695,7 +1624,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-6e58cccd33b3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1749,7 +1678,7 @@
     }
    ],
    "id": "kk-bibliotek-f8bd90341f03",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1791,7 +1720,7 @@
     }
    ],
    "id": "kk-bibliotek-82b50a7c0d20",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1838,7 +1767,7 @@
     }
    ],
    "id": "kk-bibliotek-1df2fecd7b08",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -1914,7 +1843,7 @@
     }
    ],
    "id": "kk-bibliotek-a0c2f855a7cc",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -1968,7 +1897,7 @@
     }
    ],
    "id": "kk-bibliotek-0cc5a16c3a90",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2030,7 +1959,7 @@
     }
    ],
    "id": "taarnby-bibliotek-3010892a6440",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2087,7 +2016,7 @@
     }
    ],
    "id": "frb-bibliotek-a341be8d67fa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2140,7 +2069,7 @@
     }
    ],
    "id": "roedovre-bibliotek-b738d8d0fa48",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -2193,7 +2122,7 @@
     }
    ],
    "id": "kk-bibliotek-06a250ea5a19",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2251,7 +2180,7 @@
     }
    ],
    "id": "kk-bibliotek-a10acf7b9ddd",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2285,7 +2214,7 @@
     }
    ],
    "id": "kk-bibliotek-ea8b12d9b5e8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2328,7 +2257,7 @@
     }
    ],
    "id": "kk-bibliotek-b7f0592720d8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2367,7 +2296,7 @@
     }
    ],
    "id": "roedovre-bibliotek-765e14acf09a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -2393,7 +2322,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-79a7b2d40bd3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -2450,7 +2379,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-3595159d423b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2503,7 +2432,7 @@
     }
    ],
    "id": "roedovre-bibliotek-385df760e043",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -2529,7 +2458,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-7ddddf46d436",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2605,7 +2534,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-62165d012585",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2643,7 +2572,7 @@
     }
    ],
    "id": "lyngby-bibliotek-cf987b3842cf",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2680,7 +2609,7 @@
     }
    ],
    "id": "gentofte-bibliotek-9e6f7bdd1078",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2734,7 +2663,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-fff26dd0446e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2796,7 +2725,7 @@
     }
    ],
    "id": "kk-bibliotek-24f6a4d73cca",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2850,7 +2779,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-ad5cf1e91251",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2888,7 +2817,7 @@
     }
    ],
    "id": "lyngby-bibliotek-2ff4c2529c50",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2922,7 +2851,7 @@
     }
    ],
    "id": "kk-bibliotek-4b51f7872290",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -2965,7 +2894,7 @@
     }
    ],
    "id": "kk-bibliotek-56d5f2e77b46",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3018,7 +2947,7 @@
     }
    ],
    "id": "taarnby-bibliotek-25acacf7e735",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3061,7 +2990,7 @@
     }
    ],
    "id": "frb-bibliotek-7fe10d23a0fb",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3114,7 +3043,7 @@
     }
    ],
    "id": "frb-bibliotek-30bceaca3f6b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3152,7 +3081,7 @@
     }
    ],
    "id": "kk-bibliotek-c3f05575e094",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3185,7 +3114,7 @@
     }
    ],
    "id": "taarnby-bibliotek-201f47014713",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3238,7 +3167,7 @@
     }
    ],
    "id": "kk-bibliotek-1ddd50d536a8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3260,7 +3189,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-47031cdac628",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3297,7 +3226,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-eb63c22f924f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3331,7 +3260,7 @@
     }
    ],
    "id": "kk-bibliotek-1287a7ae36ba",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3441,7 +3370,7 @@
     }
    ],
    "id": "taarnby-bibliotek-d08c2192e559",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3468,7 +3397,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ccbd93a65c6c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3495,7 +3424,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b4ac14797f9c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3533,7 +3462,7 @@
     }
    ],
    "id": "kk-bibliotek-ad1dc66a6832",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3732,7 +3661,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-348ac9e58903",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3758,7 +3687,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ef9abec2c9e1",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3784,7 +3713,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-4b432e9e7557",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3857,7 +3786,7 @@
     }
    ],
    "id": "kk-bibliotek-bb2b87572166",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -3924,7 +3853,7 @@
     }
    ],
    "id": "kk-bibliotek-fbb14d046295",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -3997,7 +3926,7 @@
     }
    ],
    "id": "frb-bibliotek-174d17016017",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4036,7 +3965,7 @@
     }
    ],
    "id": "kk-bibliotek-932b44082188",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4109,7 +4038,7 @@
     }
    ],
    "id": "frb-bibliotek-adbc98a8bae6",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -4151,7 +4080,7 @@
     }
    ],
    "id": "frb-bibliotek-9ae90d4a651c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4173,7 +4102,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f521096c2559",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4225,7 +4154,7 @@
     }
    ],
    "id": "frb-bibliotek-45fd73a7bb6d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4248,7 +4177,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f00d24b75beb",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4308,7 +4237,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-192381031a5b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4375,7 +4304,7 @@
     }
    ],
    "id": "frb-bibliotek-0f5ec1cb90c8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4412,7 +4341,7 @@
     }
    ],
    "id": "kk-bibliotek-203f46b853ce",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4474,7 +4403,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-8e5533cdbe26",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4512,7 +4441,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-01a6757ff300",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4550,7 +4479,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-197929d3eaae",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4576,7 +4505,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-71a6286bd77e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4645,7 +4574,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-45598250606c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4672,7 +4601,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-66758acb93ab",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4709,7 +4638,7 @@
     }
    ],
    "id": "frb-bibliotek-0d40581c2c30",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4747,7 +4676,7 @@
     }
    ],
    "id": "taarnby-bibliotek-d41b9f61765f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4774,7 +4703,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-6894b850bbfa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4832,7 +4761,7 @@
     }
    ],
    "id": "taarnby-bibliotek-c0715b3df508",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4869,7 +4798,7 @@
     }
    ],
    "id": "lyngby-bibliotek-cd06b5e000a0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4907,7 +4836,7 @@
     }
    ],
    "id": "gentofte-bibliotek-032e6f91add3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4929,7 +4858,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-cb4d61576f75",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -4996,7 +4925,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-31040fcf4d7d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5022,7 +4951,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-433deadb1460",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5048,7 +4977,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "gladsaxe-bibliotek-492574e84e0d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5075,7 +5004,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-9f881c1f8395",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5112,7 +5041,7 @@
     }
    ],
    "id": "kk-bibliotek-cda6ab61b57e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5169,7 +5098,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-f0d041e7da9a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -5217,7 +5146,7 @@
     }
    ],
    "id": "gentofte-bibliotek-20ee1ff762d0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5243,7 +5172,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-6a20c5f936bb",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5276,7 +5205,7 @@
     }
    ],
    "id": "roedovre-bibliotek-29ada8533eb3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -5318,7 +5247,7 @@
     }
    ],
    "id": "gentofte-bibliotek-f30ea2d4f537",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5344,7 +5273,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-6c12e868cd07",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5378,7 +5307,7 @@
     }
    ],
    "id": "kk-bibliotek-437e69952d7c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5426,7 +5355,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-db8e3e7be201",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5508,7 +5437,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-2bdd26d69842",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -5557,7 +5486,7 @@
     }
    ],
    "id": "kk-bibliotek-5b9d72a092e0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5579,7 +5508,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-140afd29eebc",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -5642,7 +5571,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-8e14ec10dced",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5664,7 +5593,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2690a79704d5",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5764,7 +5693,7 @@
     }
    ],
    "id": "kk-bibliotek-f8f931aac74e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -5802,7 +5731,7 @@
     }
    ],
    "id": "gentofte-bibliotek-76cd51612875",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5854,7 +5783,7 @@
     }
    ],
    "id": "kk-bibliotek-6777e0fcc41d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -5887,7 +5816,7 @@
     }
    ],
    "id": "kk-bibliotek-b15c355cc2d5",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5914,7 +5843,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-b862799b92e3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5936,7 +5865,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-c73d48c94e64",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5962,7 +5891,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-f5e0150630ca",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -5988,7 +5917,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-0ad3f9e98735",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6026,7 +5955,7 @@
     }
    ],
    "id": "kk-bibliotek-ba3d7b2081ee",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-29"
   },
   {
@@ -6048,7 +5977,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-dde495c1f73a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -6146,7 +6075,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-3af5ea99ed99",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6173,7 +6102,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-2faf74e1cef0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6217,7 +6146,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-1cd413d6a1ff",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -6285,7 +6214,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-dfabac3a11d1",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6359,7 +6288,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ea2f57d45e2d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6433,7 +6362,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-8828a1ae12ed",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6459,7 +6388,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-1d1ea69cd389",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -6544,7 +6473,7 @@
     }
    ],
    "id": "gentofte-bibliotek-a5ba06a16895",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6578,7 +6507,7 @@
     }
    ],
    "id": "gentofte-bibliotek-55804915339d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6604,7 +6533,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-205e957f5a79",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6626,7 +6555,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-60d712e76a97",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6653,7 +6582,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-e67b4ecdad3d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6675,7 +6604,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-58410a5c947c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6697,7 +6626,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-c93f561ffaa8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -6819,7 +6748,7 @@
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6841,7 +6770,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-dc07156cf1f9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -6863,7 +6792,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-8f8b9a3fa484",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6905,7 +6834,7 @@
     }
    ],
    "id": "kk-bibliotek-937f72281371",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6931,7 +6860,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-236443c3ce3a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6957,7 +6886,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-4585a4f99611",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -6983,7 +6912,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-2b78ec00872a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7009,7 +6938,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-d3b4aa9fa896",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7036,7 +6965,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-c7af7c733863",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7062,7 +6991,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-eca52ca2ded7",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7088,7 +7017,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-6696a1a1b1fa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7169,7 +7098,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-ecd32258f4d8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -7263,7 +7192,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-6327706fffff",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7301,7 +7230,7 @@
     }
    ],
    "id": "gladsaxe-bibliotek-bab94a34ab50",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7338,7 +7267,7 @@
     }
    ],
    "id": "kk-bibliotek-4023251f3757",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7360,7 +7289,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-96bb55948394",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -7398,7 +7327,7 @@
     }
    ],
    "id": "kk-bibliotek-eab4d6ab4194",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7421,7 +7350,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-70d94a0844e2",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7449,7 +7378,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-1c14454eac9b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7475,7 +7404,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-1703eb00693f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7498,7 +7427,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-9a5d550c73c1",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7619,7 +7548,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-36f4d80e51ba",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7641,7 +7570,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-130f0851c462",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7663,7 +7592,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b8dc11da8835",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7685,7 +7614,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-9d2187c6267a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7735,7 +7664,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-45ad76872266",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7772,7 +7701,7 @@
     }
    ],
    "id": "gentofte-bibliotek-21555a44e91f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7799,7 +7728,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b6cf135da531",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-29"
   },
   {
@@ -7821,7 +7750,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-7c90d39590e8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7847,7 +7776,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-c3951bd6a6d4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7873,7 +7802,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-fbb05c4daf2d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7899,7 +7828,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-bb8ae96cce40",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -7980,7 +7909,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-f164cb0221a6",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -8003,7 +7932,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-126b432d477a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8025,7 +7954,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-6882de95dedd",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8076,7 +8005,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-f60b43843d1d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8099,7 +8028,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-2d556ea26b59",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8125,7 +8054,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-722a105b572a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8151,7 +8080,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-61dd800f4b2d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8177,7 +8106,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-0e74d53f0965",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -8203,7 +8132,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f8d4f2f3e718",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8229,7 +8158,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-efa2fb554695",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-27"
   },
   {
@@ -8256,7 +8185,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-c485dadd485b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8284,7 +8213,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-bedd98163298",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8306,7 +8235,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-1ec02451c825",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -8334,7 +8263,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-fda665b05a9a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8385,7 +8314,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-71891edda629",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -8492,7 +8421,7 @@
     }
    ],
    "id": "smk-3b8ab244f5e1",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8519,7 +8448,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b4b2361893c9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8545,7 +8474,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-c730ad2063ea",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8571,7 +8500,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-fd018480f34a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8597,7 +8526,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-1e7349ed3038",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8719,7 +8648,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-76ea32cc1da2",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8793,7 +8722,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-577c1c4c6305",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8826,7 +8755,7 @@
     }
    ],
    "id": "roedovre-bibliotek-5d5f041dde56",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -8852,7 +8781,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-a52ba90d5b3a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -8878,7 +8807,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-9ce414e6c016",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -8904,7 +8833,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-72304238085f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9004,7 +8933,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-fbdb87516687",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -9027,7 +8956,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-b49e572d6075",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9053,7 +8982,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-d424a978f40c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9075,7 +9004,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-5d7782642dd9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9205,7 +9134,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-9fdf6d5c07d5",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9231,7 +9160,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-9f560eb767e3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9257,7 +9186,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-98cf4862ed0d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9318,7 +9247,7 @@
     }
    ],
    "id": "kk-bibliotek-f1247ae53ee6",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9345,7 +9274,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-13fbff2f25d4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9371,7 +9300,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-3d19eb5bd55e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -9397,7 +9326,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-5fb21a04ddd9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -9424,7 +9353,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-a61d8ac752a3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9450,7 +9379,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-4e359f585321",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9485,7 +9414,7 @@
     }
    ],
    "id": "kk-bibliotek-4084c3f5c4e8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9512,7 +9441,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-dbc982ff7242",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9562,7 +9491,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-9ab7a5d8d0ef",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9584,7 +9513,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-5507be23f80c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9709,7 +9638,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-a3e43a1faa6a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9735,7 +9664,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-6b5622eafc14",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9761,7 +9690,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-1d756e3a1a3a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -9787,7 +9716,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-5971c2066400",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -9845,7 +9774,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-601216579dfa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -9878,7 +9807,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-a01535f26010",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9906,7 +9835,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-a176efc76337",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9932,7 +9861,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-0f33bce37818",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9958,7 +9887,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-ffa654ceedd9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -9984,7 +9913,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-d597391d7843",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10010,7 +9939,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-9c9c1cabc4fa",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -10067,7 +9996,7 @@
     }
    ],
    "id": "hvidovre-bibliotek-db818da54117",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10089,7 +10018,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-7f97f6374b26",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10139,7 +10068,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-bc89d37dd133",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10172,7 +10101,7 @@
     }
    ],
    "id": "kk-bibliotek-286f366d0470",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10199,7 +10128,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-f663574ba751",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10222,7 +10151,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-4c633fad5f0c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10248,7 +10177,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-431868a1c058",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -10276,7 +10205,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-21fe0b55ab63",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10302,7 +10231,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-14dba75e968b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10328,7 +10257,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-62fd1f742169",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10378,7 +10307,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-5f6589499f18",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -10404,7 +10333,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-3ae7510b588d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10430,7 +10359,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-e4b76df55d79",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10453,7 +10382,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-3a8aa49230da",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -10503,7 +10432,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-637bb8d54f43",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10529,7 +10458,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-39bd4ee170a2",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -10563,7 +10492,7 @@
     }
    ],
    "id": "kk-bibliotek-15e7c41c0533",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10589,7 +10518,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-090ff5b2ab05",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10611,7 +10540,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-c7a8c9f6f4ab",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -10634,7 +10563,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-92ccf044f25e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10656,7 +10585,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-508a62d7d94d",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10682,7 +10611,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-eec1ee4c6787",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10708,7 +10637,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-388e9691e7d6",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10734,7 +10663,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-553bdb297180",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10834,7 +10763,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-45728b129058",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10860,7 +10789,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-a4e9b75afd1b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10886,7 +10815,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-ab829f23172f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -10912,7 +10841,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-1dfec3fb616a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10938,7 +10867,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-4c8e9dda4aea",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -10964,7 +10893,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-c5b93c8f3fae",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -11023,7 +10952,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-c4c75a913d80",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -11172,7 +11101,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-858983c024ff",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -11195,7 +11124,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-21a13472eabd",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-22"
   },
   {
@@ -11221,7 +11150,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-0e9b0230eb24",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -11318,7 +11247,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-c423403ab305",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11345,7 +11274,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-280742c2ab19",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11372,7 +11301,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-20ad5a9e3052",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11399,7 +11328,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-f0b72e6ca305",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11426,7 +11355,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-a757c3433fca",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11452,7 +11381,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-bc9115ebb3df",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -11474,7 +11403,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-e2d8571c9369",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -11592,7 +11521,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-025262c76813",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-24"
   },
   {
@@ -11697,7 +11626,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-00eec42c27a9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -11740,7 +11669,7 @@
     }
    ],
    "id": "frb-bibliotek-0dc1995dd778",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-25"
   },
   {
@@ -11766,7 +11695,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-447ee42c7a4e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-25"
   },
   {
@@ -11793,7 +11722,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-584936063e42",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-25"
   },
   {
@@ -11819,7 +11748,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-5128ae16fd9b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -11865,7 +11794,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-9140b6a088f4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -11916,7 +11845,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-64afe228f540",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -11945,7 +11874,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-14a2e40d43eb",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -11971,7 +11900,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-93e0e20553ed",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -11997,7 +11926,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b79fc5f65884",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -12023,7 +11952,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "frb-bibliotek-98e9d1f14f5c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -12045,7 +11974,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-de8259ef78f5",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -12071,7 +12000,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-8a23527b3210",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-26"
   },
   {
@@ -12167,7 +12096,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-cc0f7d1c4319",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-27"
   },
   {
@@ -12193,7 +12122,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-8894798a7e0a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-27"
   },
   {
@@ -12219,7 +12148,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "lyngby-bibliotek-5cd8536dde8a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-27"
   },
   {
@@ -12289,7 +12218,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-24437bf0adce",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12315,7 +12244,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-b2d7f5cee6d8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12341,7 +12270,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-687329f94ca3",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12367,7 +12296,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-ea5d7eaf7eae",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12393,7 +12322,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-3d6cf205f4d0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12415,7 +12344,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-4eaeea6500d0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12441,7 +12370,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-967c9fb5d53b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12463,7 +12392,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-68ab4c521bb9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12490,7 +12419,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-9ee0b92d859f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12517,7 +12446,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-586e0bab50d8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12598,7 +12527,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-141fc86071f4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-28"
   },
   {
@@ -12646,7 +12575,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-315bd54ba2f5",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-29"
   },
   {
@@ -12672,7 +12601,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-c25569b41cc0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-29"
   },
   {
@@ -12698,7 +12627,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-fd1498aaf313",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-29"
   },
   {
@@ -12764,7 +12693,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-b3ff327d9a7c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -12834,7 +12763,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-1773026d6ace",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -12856,7 +12785,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-2bf574b81df2",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -12926,7 +12855,7 @@
     }
    ],
    "id": "smk-d7d8a0f9f1b8",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -12973,7 +12902,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-b0b530647d3c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13000,7 +12929,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "roedovre-bibliotek-4128022a6409",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13051,7 +12980,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "hvidovre-bibliotek-bc499c4e5f58",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13078,7 +13007,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "taarnby-bibliotek-8f308f98771c",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13104,7 +13033,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-db5de0ff43a4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13127,7 +13056,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-296baff30a88",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13153,7 +13082,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gentofte-bibliotek-e171b5ef96c9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13175,7 +13104,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "gladsaxe-bibliotek-fd08e5334ed4",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-30"
   },
   {
@@ -13306,8 +13235,34 @@
     }
    ],
    "id": "smk-d1f60189f3da",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Prøv en hobby: Væveworkshop med Laura Jørgensen",
+   "url": "https://bibliotek.kk.dk/vesterbro-bibliotek-og-kulturhus/arrangementer/vaerksteder-og-workshops/prov-en-hobby-0",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "På denne workshop lærer du at væve et tekstil fra start til slut. Det kan være alt fra et dekorativt vægtæppe til en karklud. Tekstilformidler Laura Jørgensen viser dig…",
+   "venue": "Vesterbro Bibliotek og Kulturhus",
+   "address": "Lyrskovgade 4, 1758",
+   "city": "København V",
+   "start": "2027-02-14T11:00+01:00",
+   "end": "2027-02-14T13:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-5c3db33a9096",
+   "last_verified": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "title": "Kærlighedens kunst",
@@ -13328,8 +13283,34 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-fec57e4d11c7",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Weekendbøger - Valentinsdag!",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-voksne/weekendboger-valentinsdag",
+   "source": "lyngby-bibliotek",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "summary": "Litteraturformidlerne Agnete og Marie anbefaler bøger om kærlighed og forelskelse",
+   "venue": "Stadsbiblioteket",
+   "address": "Lyngby Hovedgade 28, 2800",
+   "city": "Kongens Lyngby",
+   "start": "2027-02-14T13:00+01:00",
+   "end": "2027-02-14T14:00+01:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "currency": "DKK"
+   },
+   "free": true,
+   "topics": [
+    "community"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "lyngby-bibliotek-b1601f392c90",
+   "last_verified": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "title": "Malcolm Todd - Support: Natanya",
@@ -13350,7 +13331,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-d3051ea0edfc",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -13487,7 +13468,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-2a6a7fc012b9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -13584,7 +13565,7 @@
     }
    ],
    "id": "smk-8944bb2695b0",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14263,7 +14244,7 @@
     }
    ],
    "id": "kbhallen-a8d265ecbee7",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14535,7 +14516,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-24daad18d5d7",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14583,7 +14564,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-78ba3652f670",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14730,7 +14711,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-04a53ba86b50",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14884,7 +14865,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-acb7c8df99dd",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -14929,7 +14910,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-201b7acd29b9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -15142,7 +15123,7 @@
     }
    ],
    "id": "smk-1f0df78ebd32",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -15278,7 +15259,7 @@
     }
    ],
    "id": "kbhallen-e5f1b7e23450",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -15300,7 +15281,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-53485902139f",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -15809,7 +15790,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-7c0447714f84",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-23"
   },
   {
@@ -15875,7 +15856,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-c69f378027da",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -16294,7 +16275,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-531ee8da011a",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -16983,7 +16964,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2eee64dfb60b",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -17049,7 +17030,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-834ad223fae9",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -17313,7 +17294,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-feb412246619",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -18166,7 +18147,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-edb1f58ed17e",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
@@ -18188,7 +18169,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-fd1ba0f1d4be",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
   {
