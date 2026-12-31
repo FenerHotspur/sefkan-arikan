@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:49:51Z",
+ "updated_at": "2026-12-31T18:06:25Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -103,65 +103,6 @@
     }
    ],
    "id": "drkoncerthuset-aa23d93edf97",
-   "last_verified": "2026-12-31",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Skak for børn på BIBLIOTEKET",
-   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Er du mellem 6 og 18 år? Og har du lyst til at spille skak?",
-   "venue": "BIBLIOTEKET Rentemestervej",
-   "address": "Rentemestervej 76, 2400",
-   "city": "København NV",
-   "start": "2026-12-31T16:00+01:00",
-   "end": "2026-12-31T17:30+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family",
-    "sports"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2026-12-31T16:00+01:00",
-     "end": "2026-12-31T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14"
-    },
-    {
-     "start": "2027-01-07T16:00+01:00",
-     "end": "2027-01-07T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
-    },
-    {
-     "start": "2027-01-14T16:00+01:00",
-     "end": "2027-01-14T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-0"
-    },
-    {
-     "start": "2027-01-21T16:00+01:00",
-     "end": "2027-01-21T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-1"
-    },
-    {
-     "start": "2027-01-28T16:00+01:00",
-     "end": "2027-01-28T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-2"
-    },
-    {
-     "start": "2027-02-04T16:00+01:00",
-     "end": "2027-02-04T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-02"
-    },
-    {
-     "start": "2027-02-11T16:00+01:00",
-     "end": "2027-02-11T17:30+01:00",
-     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-3"
-    }
-   ],
-   "id": "kk-bibliotek-aebc442e3069",
    "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },
@@ -2990,6 +2931,60 @@
     }
    ],
    "id": "frb-bibliotek-7fe10d23a0fb",
+   "last_verified": "2026-12-31",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Skak for børn på BIBLIOTEKET",
+   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Er du mellem 6 og 18 år? Og har du lyst til at spille skak?",
+   "venue": "BIBLIOTEKET Rentemestervej",
+   "address": "Rentemestervej 76, 2400",
+   "city": "København NV",
+   "start": "2027-01-07T16:00+01:00",
+   "end": "2027-01-07T17:30+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "family",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": [
+    {
+     "start": "2027-01-07T16:00+01:00",
+     "end": "2027-01-07T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
+    },
+    {
+     "start": "2027-01-14T16:00+01:00",
+     "end": "2027-01-14T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-0"
+    },
+    {
+     "start": "2027-01-21T16:00+01:00",
+     "end": "2027-01-21T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-1"
+    },
+    {
+     "start": "2027-01-28T16:00+01:00",
+     "end": "2027-01-28T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-2"
+    },
+    {
+     "start": "2027-02-04T16:00+01:00",
+     "end": "2027-02-04T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-02"
+    },
+    {
+     "start": "2027-02-11T16:00+01:00",
+     "end": "2027-02-11T17:30+01:00",
+     "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-3"
+    }
+   ],
+   "id": "kk-bibliotek-aebc442e3069",
    "last_verified": "2026-12-31",
    "first_seen": "2026-12-21"
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:16:11Z",
+ "updated_at": "2026-12-31T18:06:25Z",
  "items": [
   {
    "type": "news",
@@ -45,18 +45,17 @@
   },
   {
    "type": "event",
-   "id": "roedovre-bibliotek-5800b6c2bca0",
-   "title": "Repair Café",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2027-01-02T10:30+01:00",
-   "end": "2027-01-02T13:00+01:00",
-   "free": null,
+   "id": "taarnby-bibliotek-d2559737c26e",
+   "title": "Filmperler på Hovedbiblioteket",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "venue": "Tårnby Hovedbibliotek",
+   "city": "Kastrup",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
+   "free": true,
    "topics": [
-    "community",
-    "workshop"
+    "culture"
    ],
    "lang": "da"
   },
@@ -105,14 +104,14 @@
   },
   {
    "type": "event",
-   "id": "taarnby-bibliotek-d2559737c26e",
-   "title": "Filmperler på Hovedbiblioteket",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "venue": "Tårnby Hovedbibliotek",
-   "city": "Kastrup",
-   "start": "2027-01-04T16:00+01:00",
-   "end": "2027-01-04T18:00+01:00",
+   "id": "kk-bibliotek-56b34d71184e",
+   "title": "FilmFavoritter",
+   "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/film/filmfavoritter/2027-01-04",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Nørrebro Bibliotek",
+   "city": "København N",
+   "start": "2027-01-04T19:00+01:00",
+   "end": "2027-01-04T21:00+01:00",
    "free": true,
    "topics": [
     "culture"
@@ -256,18 +255,17 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-aebc442e3069",
-   "title": "Skak for børn på BIBLIOTEKET",
-   "url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2026-14",
-   "source_name": "Københavns Biblioteker",
-   "venue": "BIBLIOTEKET Rentemestervej",
-   "city": "København NV",
-   "start": "2026-12-31T16:00+01:00",
-   "end": "2026-12-31T17:30+01:00",
-   "free": null,
+   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
+   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
+   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
+   "source_name": "Gladsaxe Bibliotekerne",
+   "venue": "Bibliografen Bagsværd",
+   "city": "Bagsværd",
+   "start": "2026-12-31T18:00+01:00",
+   "end": "2026-12-31T20:30+01:00",
+   "free": false,
    "topics": [
-    "family",
-    "sports"
+    "community"
    ],
    "lang": "da"
   },
@@ -315,17 +313,17 @@
   },
   {
    "type": "event",
-   "id": "gladsaxe-bibliotek-4a0fe4ef003b",
-   "title": "Nytårsarrangement i Bibliografen med 'Hvad stiller vi op med far?'",
-   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/nytarsarrangement-i-bibliografen-med-hvad-stiller-vi-op",
-   "source_name": "Gladsaxe Bibliotekerne",
-   "venue": "Bibliografen Bagsværd",
-   "city": "Bagsværd",
-   "start": "2026-12-31T18:00+01:00",
-   "end": "2026-12-31T20:30+01:00",
-   "free": false,
+   "id": "kk-bibliotek-f3ad7f11c659",
+   "title": "Nytårsforsæt-skattejagt",
+   "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Islands Brygge Bibliotek",
+   "city": "København S",
+   "start": "2027-01-02T10:00+01:00",
+   "end": "2027-01-02T14:00+01:00",
+   "free": null,
    "topics": [
-    "community"
+    "family"
    ],
    "lang": "da"
   },
@@ -373,17 +371,18 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-f3ad7f11c659",
-   "title": "Nytårsforsæt-skattejagt",
-   "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Islands Brygge Bibliotek",
-   "city": "København S",
-   "start": "2027-01-02T10:00+01:00",
-   "end": "2027-01-02T14:00+01:00",
+   "id": "roedovre-bibliotek-5800b6c2bca0",
+   "title": "Repair Café",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2027-01-02T10:30+01:00",
+   "end": "2027-01-02T13:00+01:00",
    "free": null,
    "topics": [
-    "family"
+    "community",
+    "workshop"
    ],
    "lang": "da"
   },
