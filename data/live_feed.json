@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-30T23:40:19Z",
+ "updated_at": "2026-12-31T17:16:11Z",
  "items": [
   {
    "type": "news",
-   "id": "aa2657853539",
-   "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-   "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-   "source_name": "Good Good Good",
+   "id": "03b2f4782ea0",
+   "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-30T23:46+01:00",
+   "published": "2026-12-31T17:30+01:00",
    "stype": "curated"
   },
   {
@@ -62,16 +62,16 @@
   },
   {
    "type": "news",
-   "id": "fe636f90c1e4",
-   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
-   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
-   "source_name": "Mongabay",
+   "id": "c8d7925a4158",
+   "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "nature",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-30T22:56+01:00",
-   "stype": "journalism"
+   "published": "2026-12-31T15:00+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -121,16 +121,16 @@
   },
   {
    "type": "news",
-   "id": "ef13f578d656",
-   "title": "2026 NASA Engineering & Safety Center Honor Awards",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "source_name": "NASA",
+   "id": "2ed6fb5548e9",
+   "title": "The Year in Cheer",
+   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-30T21:20+01:00",
-   "stype": "press_release"
+   "published": "2026-12-31T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -182,15 +182,15 @@
   },
   {
    "type": "news",
-   "id": "0ea9414d16db",
-   "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
-   "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
-   "source_name": "Good News Network",
+   "id": "aa2657853539",
+   "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+   "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-30T21:00+01:00",
+   "published": "2026-12-30T23:46+01:00",
    "stype": "curated"
   },
   {
@@ -243,16 +243,16 @@
   },
   {
    "type": "news",
-   "id": "7f54bf699954",
-   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-   "source_name": "NASA",
+   "id": "fe636f90c1e4",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "source_name": "Mongabay",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-30T20:21+01:00",
-   "stype": "press_release"
+   "published": "2026-12-30T22:56+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -302,16 +302,16 @@
   },
   {
    "type": "news",
-   "id": "8292a407ffc2",
-   "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
-   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
-   "source_name": "Good News Network",
+   "id": "ef13f578d656",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-30T17:46+01:00",
-   "stype": "curated"
+   "published": "2026-12-30T21:20+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -360,16 +360,16 @@
   },
   {
    "type": "news",
-   "id": "38f56d23a111",
-   "title": "The reality of living with OCD, and why we should talk about it more",
-   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-   "source_name": "Good Good Good",
+   "id": "7f54bf699954",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-29T21:41+01:00",
-   "stype": "curated"
+   "published": "2026-12-30T20:21+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -419,16 +419,16 @@
   },
   {
    "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "38f56d23a111",
+   "title": "The reality of living with OCD, and why we should talk about it more",
+   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-29T21:41+01:00",
+   "stype": "curated"
   },
   {
    "type": "news",
@@ -445,16 +445,16 @@
   },
   {
    "type": "news",
-   "id": "4201902a9a0d",
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "source_name": "MIT News",
+   "id": "3d3bbc54bfd9",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-21T11:00+01:00",
-   "stype": "press_release"
+   "published": "2026-12-23T09:00+01:00",
+   "stype": "journalism"
   }
  ]
 }
