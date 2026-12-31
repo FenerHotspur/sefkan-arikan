@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-31T17:16:11Z",
+ "updated_at": "2026-12-31T23:40:12Z",
  "items": [
+  {
+   "id": "22f4483aac81",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source": "nasa",
+   "source_name": "NASA",
+   "lang": "en",
+   "region": "world",
+   "topic": "science",
+   "kind": "good_news",
+   "stype": "press_release",
+   "published": "2026-12-31T18:00+01:00"
+  },
   {
    "id": "03b2f4782ea0",
    "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
@@ -143,19 +156,6 @@
    "kind": "good_news",
    "stype": "curated",
    "published": "2026-12-30T17:46+01:00"
-  },
-  {
-   "id": "cf2888090249",
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "source": "nasa",
-   "source_name": "NASA",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-29T22:05+01:00"
   },
   {
    "id": "38f56d23a111",
@@ -429,19 +429,6 @@
    "kind": "good_news",
    "stype": "press_release",
    "published": "2026-12-18T19:55+01:00"
-  },
-  {
-   "id": "b4976b7971d8",
-   "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
-   "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
-   "source": "mit",
-   "source_name": "MIT News",
-   "lang": "en",
-   "region": "world",
-   "topic": "science",
-   "kind": "good_news",
-   "stype": "press_release",
-   "published": "2026-12-17T22:55+01:00"
   },
   {
    "id": "a4a475ecdeb2",
