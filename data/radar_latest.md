@@ -1,17 +1,17 @@
-# SEFKAN DAILY RADAR — 2026-12-31
-Generated: 2026-12-31T11:44:04Z (UTC)
+# SEFKAN DAILY RADAR — 2027-01-01
+Generated: 2027-01-01T11:57:31Z (UTC)
 
-- Active verified records: 74
-- New discoveries: 7
-- Happening today: 7
-- Next 7 days: 54
+- Active verified records: 73
+- New discoveries: 6
+- Happening today: 1
+- Next 7 days: 59
 - Plan ahead: 1
 
 ## Highlights
-- Nytårsgalla 2026 (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2026/nytaarsgalla-2026/nytaarsgalla-2026-2/
 - Original Schönbrunn Slottsfilharmonikere (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/
 - Morgensang (Hovedbiblioteket) — https://bibliotek.kk.dk/hovedbiblioteket/arrangementer/musik/morgensang/2027-01-06
 - Morgensang (Brønshøj Bibliotek) — https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/musik/morgensang/2027-01-06
+- David Bowie (DR Koncerthuset · Koncertsalen) — https://drkoncerthuset.dk/kalender/2027/david-bowie/david-bowie-80-aars-hyldestkoncert-2-ekstrakoncert/
 - VisitCopenhagen — Official Event Calendar (Copenhagen) — https://www.visitcopenhagen.com/
 - Louisiana Museum of Modern Art — Udstillinger & Video Art (Humlebæk / Greater Copenhagen) — https://louisiana.dk/
 
