@@ -1,18 +1,18 @@
 {
- "updated_at": "2027-01-01T16:54:20Z",
+ "updated_at": "2027-01-01T17:30:34Z",
  "items": [
   {
    "type": "news",
-   "id": "22f4483aac81",
-   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-   "source_name": "NASA",
+   "id": "fd2bfb2c57cf",
+   "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-31T18:00+01:00",
-   "stype": "press_release"
+   "published": "2027-01-01T15:00+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -63,15 +63,15 @@
   },
   {
    "type": "news",
-   "id": "03b2f4782ea0",
-   "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
-   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "id": "021e21f701f8",
+   "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-31T17:30+01:00",
+   "published": "2027-01-01T13:00+01:00",
    "stype": "curated"
   },
   {
@@ -123,16 +123,16 @@
   },
   {
    "type": "news",
-   "id": "c8d7925a4158",
-   "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
-   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
-   "source_name": "Good News Network",
+   "id": "19ceceedf325",
+   "title": "Why Teens Are Becoming Doulas",
+   "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-31T15:00+01:00",
-   "stype": "curated"
+   "published": "2027-01-01T09:00+01:00",
+   "stype": "journalism"
   },
   {
    "type": "event",
@@ -183,15 +183,15 @@
   },
   {
    "type": "news",
-   "id": "2ed6fb5548e9",
-   "title": "The Year in Cheer",
-   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "196b82c473b3",
+   "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+   "source_name": "Mongabay",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-31T09:00+01:00",
+   "published": "2027-01-01T08:50+01:00",
    "stype": "journalism"
   },
   {
@@ -241,16 +241,16 @@
   },
   {
    "type": "news",
-   "id": "aa2657853539",
-   "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-   "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-   "source_name": "Good Good Good",
+   "id": "22f4483aac81",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-30T23:46+01:00",
-   "stype": "curated"
+   "published": "2026-12-31T18:00+01:00",
+   "stype": "press_release"
   },
   {
    "type": "event",
@@ -299,15 +299,15 @@
   },
   {
    "type": "news",
-   "id": "fe636f90c1e4",
-   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
-   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
-   "source_name": "Mongabay",
+   "id": "2ed6fb5548e9",
+   "title": "The Year in Cheer",
+   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "source_name": "Reasons to be Cheerful",
    "lang": "en",
    "region": "world",
-   "topic": "nature",
+   "topic": "society",
    "kind": "good_news",
-   "published": "2026-12-30T22:56+01:00",
+   "published": "2026-12-31T09:00+01:00",
    "stype": "journalism"
   },
   {
@@ -358,16 +358,16 @@
   },
   {
    "type": "news",
-   "id": "ef13f578d656",
-   "title": "2026 NASA Engineering & Safety Center Honor Awards",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "source_name": "NASA",
+   "id": "aa2657853539",
+   "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+   "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+   "source_name": "Good Good Good",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "people",
    "kind": "good_news",
-   "published": "2026-12-30T21:20+01:00",
-   "stype": "press_release"
+   "published": "2026-12-30T23:46+01:00",
+   "stype": "curated"
   },
   {
    "type": "event",
@@ -417,16 +417,16 @@
   },
   {
    "type": "news",
-   "id": "38f56d23a111",
-   "title": "The reality of living with OCD, and why we should talk about it more",
-   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-   "source_name": "Good Good Good",
+   "id": "fe636f90c1e4",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "source_name": "Mongabay",
    "lang": "en",
    "region": "world",
-   "topic": "people",
+   "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-29T21:41+01:00",
-   "stype": "curated"
+   "published": "2026-12-30T22:56+01:00",
+   "stype": "journalism"
   },
   {
    "type": "news",
@@ -443,16 +443,16 @@
   },
   {
    "type": "news",
-   "id": "3d3bbc54bfd9",
-   "title": "Reasons to be Cheerful’s 2026 Annual Report",
-   "url": "https://reasonstobecheerful.world/2026-annual-report/",
-   "source_name": "Reasons to be Cheerful",
+   "id": "ef13f578d656",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "source_name": "NASA",
    "lang": "en",
    "region": "world",
-   "topic": "society",
+   "topic": "science",
    "kind": "good_news",
-   "published": "2026-12-23T09:00+01:00",
-   "stype": "journalism"
+   "published": "2026-12-30T21:20+01:00",
+   "stype": "press_release"
   }
  ]
 }
