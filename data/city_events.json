@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:52:38Z",
+ "updated_at": "2027-01-01T07:34:58Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -272,7 +272,7 @@
     }
    ],
    "id": "smk-5200b755863b",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -5488,7 +5488,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2690a79704d5",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -6479,7 +6479,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-60d712e76a97",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -7116,7 +7116,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-6327706fffff",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -8369,7 +8369,7 @@
     }
    ],
    "id": "smk-3b8ab244f5e1",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -9461,7 +9461,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-5507be23f80c",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -11393,7 +11393,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-e2d8571c9369",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -12683,7 +12683,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-b3ff327d9a7c",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -12845,7 +12845,7 @@
     }
    ],
    "id": "smk-d7d8a0f9f1b8",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -13225,7 +13225,7 @@
     }
    ],
    "id": "smk-d1f60189f3da",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -13273,7 +13273,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-fec57e4d11c7",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -13321,7 +13321,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-d3051ea0edfc",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -13560,7 +13560,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-2a6a7fc012b9",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -13657,7 +13657,7 @@
     }
    ],
    "id": "smk-8944bb2695b0",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -14336,7 +14336,7 @@
     }
    ],
    "id": "kbhallen-a8d265ecbee7",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -14632,7 +14632,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-24daad18d5d7",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -14680,7 +14680,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-78ba3652f670",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -14827,7 +14827,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-04a53ba86b50",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -14981,7 +14981,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-acb7c8df99dd",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -15026,7 +15026,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-201b7acd29b9",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -15239,7 +15239,7 @@
     }
    ],
    "id": "smk-1f0df78ebd32",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -15375,7 +15375,7 @@
     }
    ],
    "id": "kbhallen-e5f1b7e23450",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -15397,7 +15397,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-53485902139f",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -15906,7 +15906,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "smk-7c0447714f84",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-23"
   },
   {
@@ -15972,7 +15972,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-c69f378027da",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -16391,7 +16391,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-531ee8da011a",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -17080,7 +17080,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-2eee64dfb60b",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -17146,7 +17146,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-834ad223fae9",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -17410,7 +17410,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-feb412246619",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -18263,7 +18263,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-edb1f58ed17e",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
@@ -18285,7 +18285,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "kbhallen-fd1ba0f1d4be",
-   "last_verified": "2026-12-31",
+   "last_verified": "2027-01-01",
    "first_seen": "2026-12-21"
   },
   {
