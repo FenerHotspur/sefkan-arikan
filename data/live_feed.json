@@ -1,17 +1,135 @@
 {
- "updated_at": "2027-01-01T17:30:34Z",
+ "updated_at": "2027-01-01T23:45:30Z",
  "items": [
   {
    "type": "news",
-   "id": "fd2bfb2c57cf",
-   "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
-   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "id": "4528e5139381",
+   "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
    "source_name": "Good News Network",
    "lang": "en",
    "region": "world",
    "topic": "people",
    "kind": "good_news",
-   "published": "2027-01-01T15:00+01:00",
+   "published": "2027-01-01T20:30+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "taarnby-bibliotek-d2559737c26e",
+   "title": "Filmperler på Hovedbiblioteket",
+   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
+   "source_name": "Tårnby Kommunebiblioteker",
+   "venue": "Tårnby Hovedbibliotek",
+   "city": "Kastrup",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "55232927f9b9",
+   "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
+   "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
+   "source_name": "DR Kultur",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "culture",
+   "kind": "good_news",
+   "published": "2026-12-28T23:14+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "roedovre-bibliotek-5800b6c2bca0",
+   "title": "Repair Café",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
+   "source_name": "Rødovre Bibliotek",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "city": "Rødovre",
+   "start": "2027-01-02T10:30+01:00",
+   "end": "2027-01-02T13:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "b1862f7683af",
+   "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+   "url": "https://www.goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+   "source_name": "Good Good Good",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2027-01-01T20:25+01:00",
+   "stype": "curated"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-56b34d71184e",
+   "title": "FilmFavoritter",
+   "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/film/filmfavoritter/2027-01-04",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Nørrebro Bibliotek",
+   "city": "København N",
+   "start": "2027-01-04T19:00+01:00",
+   "end": "2027-01-04T21:00+01:00",
+   "free": true,
+   "topics": [
+    "culture"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "8344871389a0",
+   "title": "Folk i storbyerne ved mindre om naturen end dem på landet, viser nyt dansk studie",
+   "url": "https://videnskab.dk/naturvidenskab/folk-i-storbyerne-ved-mindre-om-naturen-end-dem-paa-landet-viser-nyt-dansk-studie/",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-28T08:35+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "hvidovre-bibliotek-b7dbf36e6b51",
+   "title": "Fars Legestue",
+   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/fars-legestue/2027-01-04",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Avedøre Bibliotek og Kulturhus",
+   "city": "Hvidovre",
+   "start": "2027-01-04T10:00+01:00",
+   "end": "2027-01-04T13:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "family"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "ef609215df41",
+   "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+   "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+   "source_name": "Good News Network",
+   "lang": "en",
+   "region": "world",
+   "topic": "people",
+   "kind": "good_news",
+   "published": "2027-01-01T18:30+01:00",
    "stype": "curated"
   },
   {
@@ -33,91 +151,30 @@
   },
   {
    "type": "news",
-   "id": "55232927f9b9",
-   "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
-   "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
+   "id": "cd0a349f7b36",
+   "title": "Birthe Kjær hylder manden bag smølferne",
+   "url": "https://www.dr.dk/musik/reels/birthe-kjaer-hylder-manden-bag-smoelferne",
    "source_name": "DR Kultur",
    "lang": "da",
    "region": "denmark",
    "topic": "culture",
    "kind": "good_news",
-   "published": "2026-12-28T23:14+01:00",
+   "published": "2026-12-26T07:15+01:00",
    "stype": "journalism"
   },
   {
    "type": "event",
-   "id": "gentofte-bibliotek-5583085080fe",
-   "title": "Udstilling: Kaj er her!",
-   "url": "https://genbib.dk/dyssegard-bibliotek/arrangementer/born-og-unge/udstilling-kaj-er-her",
-   "source_name": "Gentofte Bibliotekerne",
-   "venue": "Dyssegård Bibliotek",
-   "city": "Hellerup",
-   "start": "2027-01-05T10:00+01:00",
-   "end": "2027-01-21T16:00+01:00",
+   "id": "hvidovre-bibliotek-f26bcd963913",
+   "title": "Slægtsforskningscafé",
+   "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04",
+   "source_name": "Hvidovre Bibliotekerne",
+   "venue": "Hvidovre Hovedbibliotek",
+   "city": "Hvidovre",
+   "start": "2027-01-04T15:00+01:00",
+   "end": "2027-01-04T18:00+01:00",
    "free": null,
    "topics": [
-    "culture",
-    "family"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "021e21f701f8",
-   "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
-   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-   "source_name": "Good News Network",
-   "lang": "en",
-   "region": "world",
-   "topic": "people",
-   "kind": "good_news",
-   "published": "2027-01-01T13:00+01:00",
-   "stype": "curated"
-  },
-  {
-   "type": "event",
-   "id": "vandrelaug-d29634625aaa",
-   "title": "Årets Første tur - Køge Bugt Strandpark",
-   "url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark",
-   "source_name": "Dansk Vandrelaug",
-   "venue": "Dansk Vandrelaug København",
-   "city": "Storkøbenhavn",
-   "start": "2027-01-01T11:35+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "community",
-    "outdoor",
-    "sports"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "8344871389a0",
-   "title": "Folk i storbyerne ved mindre om naturen end dem på landet, viser nyt dansk studie",
-   "url": "https://videnskab.dk/naturvidenskab/folk-i-storbyerne-ved-mindre-om-naturen-end-dem-paa-landet-viser-nyt-dansk-studie/",
-   "source_name": "Videnskab.dk",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-28T08:35+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "drkoncerthuset-e28e788bf60c",
-   "title": "Original Schönbrunn Slottsfilharmonikere",
-   "url": "https://drkoncerthuset.dk/kalender/2027/original-schoenbrunn-slottsfilharmonikere/original-schoenbrunn-slottsfilharmonikere/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2027-01-05T19:30+01:00",
-   "end": null,
-   "free": null,
-   "topics": [
-    "music"
+    "community"
    ],
    "lang": "da"
   },
@@ -132,6 +189,65 @@
    "topic": "society",
    "kind": "good_news",
    "published": "2027-01-01T09:00+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "kk-bibliotek-e07b85362c51",
+   "title": "Fælleslæsning",
+   "url": "https://bibliotek.kk.dk/valby-bibliotek/arrangementer/litteratur-og-lyrik/faelleslaesning/2027-01-04",
+   "source_name": "Københavns Biblioteker",
+   "venue": "Valby Bibliotek",
+   "city": "Valby",
+   "start": "2027-01-04T13:00+01:00",
+   "end": "2027-01-04T14:00+01:00",
+   "free": null,
+   "topics": [
+    "community",
+    "culture"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "979cb16773a9",
+   "title": "Hvorfor udtaler danskerne ordet 'euro' så forskelligt?",
+   "url": "https://videnskab.dk/kultur-samfund/hvorfor-udtaler-danskerne-ordet-euro-saa-forskelligt/",
+   "source_name": "Videnskab.dk",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "science",
+   "kind": "good_news",
+   "published": "2026-12-26T04:30+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "gentofte-bibliotek-808e5850a9c0",
+   "title": "Spansk salon",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-29",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Ordrup Bibliotek",
+   "city": "Charlottenlund",
+   "start": "2027-01-04T16:00+01:00",
+   "end": "2027-01-04T17:30+01:00",
+   "free": null,
+   "topics": [
+    "community"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "196b82c473b3",
+   "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+   "source_name": "Mongabay",
+   "lang": "en",
+   "region": "world",
+   "topic": "nature",
+   "kind": "good_news",
+   "published": "2027-01-01T08:50+01:00",
    "stype": "journalism"
   },
   {
@@ -154,88 +270,30 @@
   },
   {
    "type": "news",
-   "id": "cd0a349f7b36",
-   "title": "Birthe Kjær hylder manden bag smølferne",
-   "url": "https://www.dr.dk/musik/reels/birthe-kjaer-hylder-manden-bag-smoelferne",
-   "source_name": "DR Kultur",
+   "id": "8667bf6967c0",
+   "title": "Det nye Magasinet KBH er lanceret",
+   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
+   "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
-   "topic": "culture",
-   "kind": "good_news",
-   "published": "2026-12-26T07:15+01:00",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-24T08:48+01:00",
    "stype": "journalism"
   },
   {
    "type": "event",
-   "id": "gladsaxe-bibliotek-7ddddf46d436",
-   "title": "Bibliografen Scenekunst: The Audience - National Theatre Live",
-   "url": "https://gladbib.dk/bibliografen-bagsvaerd/arrangementer/voksne/bibliografen-scenekunst-audience-national-theatre-live",
-   "source_name": "Gladsaxe Bibliotekerne",
-   "venue": "Bibliografen Bagsværd",
-   "city": "Bagsværd",
-   "start": "2027-01-06T18:30+01:00",
-   "end": "2027-01-06T21:00+01:00",
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "196b82c473b3",
-   "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
-   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
-   "source_name": "Mongabay",
-   "lang": "en",
-   "region": "world",
-   "topic": "nature",
-   "kind": "good_news",
-   "published": "2027-01-01T08:50+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "kk-bibliotek-a1b8df37c034",
-   "title": "Collage & Krea for voksne",
-   "url": "https://bibliotek.kk.dk/norrebro-bibliotek/arrangementer/vaerksteder-og-workshops/collage-krea-voksne/2027-01-03",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Nørrebro Bibliotek",
-   "city": "København N",
-   "start": "2027-01-03T13:00+01:00",
-   "end": "2027-01-03T15:00+01:00",
-   "free": true,
-   "topics": [
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "979cb16773a9",
-   "title": "Hvorfor udtaler danskerne ordet 'euro' så forskelligt?",
-   "url": "https://videnskab.dk/kultur-samfund/hvorfor-udtaler-danskerne-ordet-euro-saa-forskelligt/",
-   "source_name": "Videnskab.dk",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "science",
-   "kind": "good_news",
-   "published": "2026-12-26T04:30+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "drkoncerthuset-b26db49d9eb6",
-   "title": "David Bowie",
-   "url": "https://drkoncerthuset.dk/kalender/2027/david-bowie/david-bowie-80-aars-hyldestkoncert-2-ekstrakoncert/",
-   "source_name": "DR Koncerthuset",
-   "venue": "DR Koncerthuset · Koncertsalen",
-   "city": "København S",
-   "start": "2027-01-06T20:00+01:00",
-   "end": null,
+   "id": "gentofte-bibliotek-03108466b34f",
+   "title": "Strikkesalon i Ordrup",
+   "url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/strikkesalon-i-ordrup-53",
+   "source_name": "Gentofte Bibliotekerne",
+   "venue": "Ordrup Bibliotek",
+   "city": "Charlottenlund",
+   "start": "2027-01-04T19:00+01:00",
+   "end": "2027-01-04T21:00+01:00",
    "free": null,
    "topics": [
-    "music"
+    "workshop"
    ],
    "lang": "da"
   },
@@ -254,31 +312,63 @@
   },
   {
    "type": "event",
-   "id": "kk-bibliotek-f3ad7f11c659",
-   "title": "Nytårsforsæt-skattejagt",
-   "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt",
-   "source_name": "Københavns Biblioteker",
-   "venue": "Islands Brygge Bibliotek",
-   "city": "København S",
-   "start": "2027-01-02T10:00+01:00",
-   "end": "2027-01-02T14:00+01:00",
+   "id": "vandrelaug-b1ea4925a887",
+   "title": "Lyngbytraver: Ordrupkrat-batteriet",
+   "url": "https://www.dvl.dk/ture/fa467cdc-0b02-4af5-8d97-e5a7b58f7da2/lyngbytraver-ordrupkrat-batteriet",
+   "source_name": "Dansk Vandrelaug",
+   "venue": "Dansk Vandrelaug Gentofte-Lyngby",
+   "city": "Storkøbenhavn",
+   "start": "2027-01-02T13:00+01:00",
+   "end": null,
    "free": null,
    "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "lang": "da"
+  },
+  {
+   "type": "news",
+   "id": "de2cc3a92761",
+   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
+   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "source_name": "Magasinet KBH",
+   "lang": "da",
+   "region": "denmark",
+   "topic": "city",
+   "kind": "city_news",
+   "published": "2026-12-24T07:42+01:00",
+   "stype": "journalism"
+  },
+  {
+   "type": "event",
+   "id": "lyngby-bibliotek-cf987b3842cf",
+   "title": "Historie½timen (1-3 år)",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-1-3-ar-10",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "venue": "Stadsbiblioteket",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-07T09:30+01:00",
+   "end": "2027-01-07T10:00+01:00",
+   "free": true,
+   "topics": [
+    "culture",
     "family"
    ],
    "lang": "da"
   },
   {
    "type": "news",
-   "id": "8667bf6967c0",
-   "title": "Det nye Magasinet KBH er lanceret",
-   "url": "https://www.magasinetkbh.dk/indhold/magasinet-kbh-version4-udgivet",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-24T08:48+01:00",
+   "id": "2ed6fb5548e9",
+   "title": "The Year in Cheer",
+   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "source_name": "Reasons to be Cheerful",
+   "lang": "en",
+   "region": "world",
+   "topic": "society",
+   "kind": "good_news",
+   "published": "2026-12-31T09:00+01:00",
    "stype": "journalism"
   },
   {
@@ -299,60 +389,31 @@
   },
   {
    "type": "news",
-   "id": "2ed6fb5548e9",
-   "title": "The Year in Cheer",
-   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
-   "source_name": "Reasons to be Cheerful",
-   "lang": "en",
-   "region": "world",
-   "topic": "society",
-   "kind": "good_news",
-   "published": "2026-12-31T09:00+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "roedovre-bibliotek-5800b6c2bca0",
-   "title": "Repair Café",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
-   "source_name": "Rødovre Bibliotek",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "city": "Rødovre",
-   "start": "2027-01-02T10:30+01:00",
-   "end": "2027-01-02T13:00+01:00",
-   "free": null,
-   "topics": [
-    "community",
-    "workshop"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "de2cc3a92761",
-   "title": "Renere luft på stenbroen: Vesterbros fossilfri zone får grønt lys",
-   "url": "https://www.magasinetkbh.dk/indhold/vesterbro-fossilfri-zone-godkendt",
+   "id": "ae94ff9776a4",
+   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
+   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
    "source_name": "Magasinet KBH",
    "lang": "da",
    "region": "denmark",
    "topic": "city",
    "kind": "city_news",
-   "published": "2026-12-24T07:42+01:00",
+   "published": "2026-12-23T09:08+01:00",
    "stype": "journalism"
   },
   {
    "type": "event",
-   "id": "frb-bibliotek-a341be8d67fa",
-   "title": "Fælleslæsning uden forberedelse",
-   "url": "https://fkb.dk/frederiksberg-hovedbibliotek/arrangementer/faellesskaber/faelleslaesning-uden-forberedelse/2027-01",
-   "source_name": "Frederiksberg Bibliotek",
-   "venue": "Frederiksberg Hovedbibliotek",
-   "city": "Frederiksberg",
-   "start": "2027-01-06T10:30+01:00",
-   "end": "2027-01-06T12:00+01:00",
+   "id": "lyngby-bibliotek-2ff4c2529c50",
+   "title": "Historie½timen (3-6 år)",
+   "url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10",
+   "source_name": "Lyngby-Taarbæk Bibliotekerne",
+   "venue": "Stadsbiblioteket",
+   "city": "Kongens Lyngby",
+   "start": "2027-01-07T10:15+01:00",
+   "end": "2027-01-07T10:45+01:00",
    "free": true,
    "topics": [
-    "community"
+    "culture",
+    "family"
    ],
    "lang": "da"
   },
@@ -370,65 +431,6 @@
    "stype": "curated"
   },
   {
-   "type": "event",
-   "id": "taarnby-bibliotek-d2559737c26e",
-   "title": "Filmperler på Hovedbiblioteket",
-   "url": "https://taarnbybib.dk/tarnby-hovedbibliotek/arrangementer/film/filmperler-pa-hovedbiblioteket/2027-01-04",
-   "source_name": "Tårnby Kommunebiblioteker",
-   "venue": "Tårnby Hovedbibliotek",
-   "city": "Kastrup",
-   "start": "2027-01-04T16:00+01:00",
-   "end": "2027-01-04T18:00+01:00",
-   "free": true,
-   "topics": [
-    "culture"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "ae94ff9776a4",
-   "title": "Lynetten flytter — og giver plads til en meget større Refshaleø",
-   "url": "https://www.magasinetkbh.dk/indhold/lynetten-renseanlaeg-flytter",
-   "source_name": "Magasinet KBH",
-   "lang": "da",
-   "region": "denmark",
-   "topic": "city",
-   "kind": "city_news",
-   "published": "2026-12-23T09:08+01:00",
-   "stype": "journalism"
-  },
-  {
-   "type": "event",
-   "id": "hvidovre-bibliotek-b7dbf36e6b51",
-   "title": "Fars Legestue",
-   "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/faste-faellesskaber/fars-legestue/2027-01-04",
-   "source_name": "Hvidovre Bibliotekerne",
-   "venue": "Avedøre Bibliotek og Kulturhus",
-   "city": "Hvidovre",
-   "start": "2027-01-04T10:00+01:00",
-   "end": "2027-01-04T13:00+01:00",
-   "free": null,
-   "topics": [
-    "community",
-    "family"
-   ],
-   "lang": "da"
-  },
-  {
-   "type": "news",
-   "id": "fe636f90c1e4",
-   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
-   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
-   "source_name": "Mongabay",
-   "lang": "en",
-   "region": "world",
-   "topic": "nature",
-   "kind": "good_news",
-   "published": "2026-12-30T22:56+01:00",
-   "stype": "journalism"
-  },
-  {
    "type": "news",
    "id": "a4a475ecdeb2",
    "title": "Kæmpe projekt: 73.000 ton sten skal få fisk tilbage i havet",
@@ -443,16 +445,16 @@
   },
   {
    "type": "news",
-   "id": "ef13f578d656",
-   "title": "2026 NASA Engineering & Safety Center Honor Awards",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "source_name": "NASA",
+   "id": "fe636f90c1e4",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "source_name": "Mongabay",
    "lang": "en",
    "region": "world",
-   "topic": "science",
+   "topic": "nature",
    "kind": "good_news",
-   "published": "2026-12-30T21:20+01:00",
-   "stype": "press_release"
+   "published": "2026-12-30T22:56+01:00",
+   "stype": "journalism"
   }
  ]
 }
