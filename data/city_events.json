@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T07:34:58Z",
+ "updated_at": "2027-01-01T16:54:20Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -11,7 +11,7 @@
    "venue": "Dansk Vandrelaug København",
    "address": "",
    "city": "Storkøbenhavn",
-   "start": "2027-01-01T11:30+01:00",
+   "start": "2027-01-01T11:35+01:00",
    "end": null,
    "price": null,
    "free": null,
@@ -4382,7 +4382,7 @@
    "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/foredrag/maren-uthaug-er-du-klar-til-den-sidste",
    "source": "hvidovre-bibliotek",
    "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Billetsalget starter den 1. januar 2027!",
+   "summary": "Mød prisvindende Maren Uthaug til en aften om 1%, det afsluttende bind i den omtalte fremtidstrilogi, der også tæller 11% og 88%.",
    "venue": "Avedøre Bibliotek og Kulturhus",
    "address": "Hovedstien 14, 2650",
    "city": "Hvidovre",
@@ -10572,7 +10572,7 @@
    "url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/foredrag/mikkel-hansen-i-samtale-med-malte-tellerup",
    "source": "hvidovre-bibliotek",
    "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Billetsalget starter den 1. januar 2027!",
+   "summary": "Med stribevis af verdensmesterskaber har Danmark cementeret sin position som verdens førende håndboldnation. Men hvad er det egentlig, der gør dansk herrehåndbold så…",
    "venue": "Hvidovre Hovedbibliotek",
    "address": "Hvidovrevej 280, 2650",
    "city": "Hvidovre",
@@ -12951,7 +12951,7 @@
    "url": "https://www.hvidovrebib.dk/avedore-bibliotek-og-kulturhus/arrangementer/musik/beat-brol-i-dinosaurland",
    "source": "hvidovre-bibliotek",
    "source_name": "Hvidovre Bibliotekerne",
-   "summary": "Billetsalget starter den 1. januar 2027!",
+   "summary": "Spænd sikkerhedsselen og gør dig klar til en eventyrlig rejse millioner af år tilbage i tiden!",
    "venue": "Avedøre Bibliotek og Kulturhus",
    "address": "Hovedstien 14, 2650",
    "city": "Hvidovre",
