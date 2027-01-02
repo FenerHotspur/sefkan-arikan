@@ -1,16 +1,19 @@
 {
- "last_checked": "2027-01-02T12:24:40Z",
+ "last_checked": "2027-01-02T21:43:47Z",
  "checked": 158,
- "ok": 150,
+ "ok": 146,
  "restricted": [
   "https://bib.kk.dk/",
-  "https://louisiana.dk/",
+  "https://internationalcommunity.dk/",
   "https://malmo.se/stadsbiblioteket",
   "https://www.frivilligjob.dk/",
   "https://www.helmet.fi/",
   "https://www.hsl.fi/",
+  "https://www.informationsverige.se/",
+  "https://www.kierratyskeskus.fi/",
   "https://www.kredslob.dk/",
-  "https://www.repaircafe.org/en/"
+  "https://www.nyidanmark.dk/",
+  "https://www.rf.se/"
  ],
  "broken_curated": [],
  "broken_events": []
