@@ -1,14 +1,14 @@
 {
   "title": "SEFKAN DAILY RADAR",
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T11:57:31Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:57:47Z",
   "timezone": "Europe/Copenhagen",
   "counts": {
     "total_active": 73,
-    "new_discoveries": 6,
-    "previously_known": 67,
-    "happening_today": 1,
-    "next_7_days": 59,
+    "new_discoveries": 1,
+    "previously_known": 72,
+    "happening_today": 4,
+    "next_7_days": 56,
     "plan_ahead": 1,
     "evergreen_directories": 12,
     "kung_fu_entries": 11
@@ -16,34 +16,9 @@
   "classification": {
     "new_discoveries": [
       {
-        "id": "kk-bibliotek-24f6a4d73cca",
-        "title": "Strik & Lyt",
-        "source_url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/strik-lyt/2027-01-07"
-      },
-      {
-        "id": "hvidovre-bibliotek-ad5cf1e91251",
-        "title": "Strikcafé",
-        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/strikcafe/2027-01-07"
-      },
-      {
-        "id": "lyngby-bibliotek-2ff4c2529c50",
-        "title": "Historie½timen (3-6 år)",
-        "source_url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10"
-      },
-      {
-        "id": "kk-bibliotek-4b51f7872290",
-        "title": "Fællessang på BIBLIOTEKET",
-        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellessang-pa-biblioteket/2027-01-07"
-      },
-      {
-        "id": "kk-bibliotek-56d5f2e77b46",
-        "title": "Nørklehygge",
-        "source_url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/faellesskaber/norklehygge/2027-01-07"
-      },
-      {
-        "id": "frb-bibliotek-7fe10d23a0fb",
-        "title": "Frederiksberg Gamelab",
-        "source_url": "https://fkb.dk/biblioteket-danasvej/arrangementer/arrangementer-alle/frederiksberg-gamelab/2027-01-07"
+        "id": "kk-bibliotek-aebc442e3069",
+        "title": "Skak for børn på BIBLIOTEKET",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
       }
     ],
     "previously_known": [
@@ -111,11 +86,6 @@
         "id": "cult-cc-refshaleoen",
         "title": "Copenhagen Contemporary — Installation & Video Art",
         "source_url": "https://copenhagencontemporary.org/en"
-      },
-      {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
       },
       {
         "id": "kk-bibliotek-f3ad7f11c659",
@@ -381,17 +351,39 @@
         "id": "vandrelaug-e1d31ab0c30f",
         "title": "Motionstur fra Ballerup St",
         "source_url": "https://www.dvl.dk/ture/b4da6dcc-e944-4b88-acdd-9b0023fe5fe8/motionstur-fra-ballerup-st"
+      },
+      {
+        "id": "kk-bibliotek-24f6a4d73cca",
+        "title": "Strik & Lyt",
+        "source_url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/strik-lyt/2027-01-07"
+      },
+      {
+        "id": "hvidovre-bibliotek-ad5cf1e91251",
+        "title": "Strikcafé",
+        "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/strikcafe/2027-01-07"
+      },
+      {
+        "id": "lyngby-bibliotek-2ff4c2529c50",
+        "title": "Historie½timen (3-6 år)",
+        "source_url": "https://www.lyngbybib.dk/stadsbiblioteket/arrangementer/arrangementer-born/historie-1/2timen-3-6-ar-10"
+      },
+      {
+        "id": "kk-bibliotek-4b51f7872290",
+        "title": "Fællessang på BIBLIOTEKET",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/faellesskaber/faellessang-pa-biblioteket/2027-01-07"
+      },
+      {
+        "id": "kk-bibliotek-56d5f2e77b46",
+        "title": "Nørklehygge",
+        "source_url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/faellesskaber/norklehygge/2027-01-07"
+      },
+      {
+        "id": "frb-bibliotek-7fe10d23a0fb",
+        "title": "Frederiksberg Gamelab",
+        "source_url": "https://fkb.dk/biblioteket-danasvej/arrangementer/arrangementer-alle/frederiksberg-gamelab/2027-01-07"
       }
     ],
     "happening_today": [
-      {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "date": "2027-01-01T11:30+01:00",
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
-      }
-    ],
-    "next_7_days": [
       {
         "id": "kk-bibliotek-f3ad7f11c659",
         "title": "Nytårsforsæt-skattejagt",
@@ -415,7 +407,9 @@
         "title": "Lyngbytraver: Ordrupkrat-batteriet",
         "date": "2027-01-02T13:00+01:00",
         "source_url": "https://www.dvl.dk/ture/fa467cdc-0b02-4af5-8d97-e5a7b58f7da2/lyngbytraver-ordrupkrat-batteriet"
-      },
+      }
+    ],
+    "next_7_days": [
       {
         "id": "vandrelaug-f01754fcb97d",
         "title": "Nytårstur til Charlottenlund",
@@ -745,6 +739,12 @@
         "title": "Frederiksberg Gamelab",
         "date": "2027-01-07T16:00+01:00",
         "source_url": "https://fkb.dk/biblioteket-danasvej/arrangementer/arrangementer-alle/frederiksberg-gamelab/2027-01-07"
+      },
+      {
+        "id": "kk-bibliotek-aebc442e3069",
+        "title": "Skak for børn på BIBLIOTEKET",
+        "date": "2027-01-07T16:00+01:00",
+        "source_url": "https://bibliotek.kk.dk/biblioteket-rentemestervej/arrangementer/spil-gaming-og-teknologi/skak-born-pa-biblioteket/2027-01"
       }
     ],
     "plan_ahead": [
@@ -1048,15 +1048,6 @@
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
       },
       {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-01T11:30+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
-      },
-      {
         "id": "roedovre-bibliotek-5800b6c2bca0",
         "title": "Repair Café",
         "category": "dating",
@@ -1145,6 +1136,15 @@
         "date": "2027-01-04T16:00+01:00",
         "price": null,
         "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-29"
+      },
+      {
+        "id": "gladsaxe-bibliotek-a95b468272be",
+        "title": "Pusterummet - Højtlæsning for voksne",
+        "category": "dating",
+        "area": "Gladsaxe Hovedbibliotek",
+        "date": "2027-01-04T16:30+01:00",
+        "price": "Free",
+        "source_url": "https://gladbib.dk/gladsaxe-hovedbibliotek/arrangementer/voksne/pusterummet-hojtlaesning-voksne-39"
       }
     ],
     "social_and_meet_people": [
@@ -1174,15 +1174,6 @@
         "date": null,
         "price": "Varies by activity (many events affordable/low-cost)",
         "source_url": "https://www.visitcopenhagen.com/copenhagen/planning/absalon-gdk1079905"
-      },
-      {
-        "id": "vandrelaug-d29634625aaa",
-        "title": "Årets Første tur - Køge Bugt Strandpark",
-        "category": "dating",
-        "area": "Dansk Vandrelaug København",
-        "date": "2027-01-01T11:30+01:00",
-        "price": null,
-        "source_url": "https://www.dvl.dk/ture/cb802394-507f-4e30-8782-79bd7496fde8/aarets-foerste-tur-koege-bugt-strandpark"
       },
       {
         "id": "roedovre-bibliotek-5800b6c2bca0",
@@ -1255,6 +1246,15 @@
         "date": "2027-01-04T15:00+01:00",
         "price": null,
         "source_url": "https://www.hvidovrebib.dk/hvidovre-hovedbibliotek/arrangementer/faste-faellesskaber/slaegtsforskningscafe/2027-01-04"
+      },
+      {
+        "id": "gentofte-bibliotek-808e5850a9c0",
+        "title": "Spansk salon",
+        "category": "dating",
+        "area": "Ordrup Bibliotek",
+        "date": "2027-01-04T16:00+01:00",
+        "price": null,
+        "source_url": "https://genbib.dk/ordrup-bibliotek/arrangementer/faste-aktiviteter/spansk-salon-29"
       }
     ],
     "dating_friendly": [
@@ -1450,7 +1450,6 @@
     "dating-absalon-vesterbro",
     "cult-loppen-christiania",
     "cult-cc-refshaleoen",
-    "vandrelaug-d29634625aaa",
     "kk-bibliotek-f3ad7f11c659",
     "roedovre-bibliotek-5800b6c2bca0",
     "vandrelaug-5540393abeff",
@@ -1509,6 +1508,7 @@
     "lyngby-bibliotek-2ff4c2529c50",
     "kk-bibliotek-4b51f7872290",
     "kk-bibliotek-56d5f2e77b46",
-    "frb-bibliotek-7fe10d23a0fb"
+    "frb-bibliotek-7fe10d23a0fb",
+    "kk-bibliotek-aebc442e3069"
   ]
 }

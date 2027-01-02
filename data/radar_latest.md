@@ -1,10 +1,10 @@
-# SEFKAN DAILY RADAR — 2027-01-01
-Generated: 2027-01-01T11:57:31Z (UTC)
+# SEFKAN DAILY RADAR — 2027-01-02
+Generated: 2027-01-02T10:57:47Z (UTC)
 
 - Active verified records: 73
-- New discoveries: 6
-- Happening today: 1
-- Next 7 days: 59
+- New discoveries: 1
+- Happening today: 4
+- Next 7 days: 56
 - Plan ahead: 1
 
 ## Highlights
