@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:04:14Z",
+ "updated_at": "2027-01-02T07:02:12Z",
  "timezone": "Europe/Copenhagen",
  "events": [
   {
@@ -79,7 +79,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-5540393abeff",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -103,7 +103,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-b1ea4925a887",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-27"
   },
   {
@@ -127,7 +127,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-f01754fcb97d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -331,7 +331,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-9f5de4d4e970",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -850,7 +850,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-5071af71ceb6",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -1631,7 +1631,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-e28e788bf60c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -1763,7 +1763,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-08f67656712d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -1988,7 +1988,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-2c3f691d6a67",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-24"
   },
   {
@@ -2353,7 +2353,7 @@
     }
    ],
    "id": "drkoncerthuset-b26db49d9eb6",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -2529,7 +2529,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-e1d31ab0c30f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -3182,7 +3182,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "vega-57b857f4db9e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3208,7 +3208,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "vega-bd0b487742eb",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3232,7 +3232,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-9a02a773b2ff",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -3382,7 +3382,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-d4de45611a96",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3406,7 +3406,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-3d1916ae8a6c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3450,7 +3450,7 @@
     }
    ],
    "id": "drkoncerthuset-93747030e3f1",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3483,7 +3483,7 @@
     }
    ],
    "id": "drkoncerthuset-95d754906be5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3505,7 +3505,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9a6de1a60270",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3531,7 +3531,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-e9844ee63d7a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -3633,7 +3633,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-4a02a045b6ef",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-30"
   },
   {
@@ -3711,7 +3711,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-581667f57608",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4121,7 +4121,7 @@
     }
    ],
    "id": "drkoncerthuset-23ba33695699",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4167,7 +4167,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-dac5b663f2c8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4282,7 +4282,7 @@
     }
    ],
    "id": "vandrelaug-3140dae273ff",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4435,7 +4435,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-4982ab89566c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -4457,7 +4457,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-d0e33502f0e4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4633,7 +4633,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-592b928713ac",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4809,7 +4809,7 @@
     }
    ],
    "id": "vandrelaug-f008afcc91ad",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -4982,7 +4982,7 @@
     }
    ],
    "id": "vandrelaug-6e913aa9f6ed",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5235,7 +5235,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-438122fb1e9c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5294,7 +5294,7 @@
     }
    ],
    "id": "drkoncerthuset-33d2c14b5416",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5320,7 +5320,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-6b51cdcf7e31",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5451,7 +5451,7 @@
     }
    ],
    "id": "vega-d8da0684ea27",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5525,7 +5525,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-5f6900ea23e2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5547,7 +5547,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-b9d004789575",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5931,7 +5931,7 @@
     }
    ],
    "id": "drkoncerthuset-100ebd7c3715",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -5955,7 +5955,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-75d6c744d371",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -6030,7 +6030,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-5c0655f2284d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6087,7 +6087,7 @@
     }
    ],
    "id": "vandrelaug-03f185a51ba8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -6177,7 +6177,7 @@
     }
    ],
    "id": "vega-b19f36f1eaa0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6223,7 +6223,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-ceb1c5312a01",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6247,7 +6247,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-429faca2b2e0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6297,7 +6297,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-47aedf01b97f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-31"
   },
   {
@@ -6347,7 +6347,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-74694705208b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6371,7 +6371,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-40f95ef46c4c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -6644,7 +6644,7 @@
     }
    ],
    "id": "drkoncerthuset-de9a442e0cad",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -6985,7 +6985,7 @@
     }
    ],
    "id": "drkoncerthuset-7b7f1254d807",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7011,7 +7011,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-53db65406942",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7057,7 +7057,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-4d73b1f5fc4e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7079,7 +7079,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-fbb3ed8e4477",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7105,7 +7105,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-8a1885c7c6b3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7388,7 +7388,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "vega-c556429359cb",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7410,7 +7410,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-f6cb70630128",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7432,7 +7432,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-2f16452066c4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7456,7 +7456,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-849369d1717c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-30"
   },
   {
@@ -7480,7 +7480,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-26f26d7b3d89",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-31"
   },
   {
@@ -7597,7 +7597,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-54f4c134590b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7811,7 +7811,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-52e86af4f012",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -7835,7 +7835,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-43086f229f52",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -7937,7 +7937,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-0a298fc83904",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8246,7 +8246,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-691297a15159",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8297,7 +8297,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-510572096455",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8528,7 +8528,7 @@
     }
    ],
    "id": "drkoncerthuset-9aa4ba505e8f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8554,7 +8554,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-557a06130b1d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8580,7 +8580,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-09fd871b0eb9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8631,7 +8631,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-ebc24bcb82e0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-30"
   },
   {
@@ -8655,7 +8655,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-9071d0ef15a7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -8814,7 +8814,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-78389eb44d3f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8840,7 +8840,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-0ae953fc963c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8866,7 +8866,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-5091f2ed01f2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -8996,7 +8996,7 @@
     }
    ],
    "id": "drkoncerthuset-88b5b99d5e1c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9018,7 +9018,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-09e38137862f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9044,7 +9044,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-f76de9b59c38",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -9070,7 +9070,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-49c99d9f0b75",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9169,7 +9169,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-a12a831e1781",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -9424,7 +9424,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-1a8054db2d8b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -9498,7 +9498,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "vega-ccf31563cd3e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -9520,7 +9520,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "amagerbio-58ea1223129e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9546,7 +9546,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-f01c7840309b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9570,7 +9570,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-5eb8dc10ec1f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -9710,7 +9710,7 @@
     }
    ],
    "id": "vandrelaug-4f860bbb940b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -9927,7 +9927,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-6a2899c1c8ba",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -10011,7 +10011,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-95923eb1b1e5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -10255,7 +10255,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-dbea977844a2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -10380,7 +10380,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-694e557f95d4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -10659,7 +10659,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-de1df9f84835",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -10685,7 +10685,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-94dcbf6e13fb",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -10711,7 +10711,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-a581c73d8eee",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -10900,7 +10900,7 @@
     }
    ],
    "id": "drkoncerthuset-b0bd3af75153",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -10952,7 +10952,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-980288edce10",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-30"
   },
   {
@@ -10978,7 +10978,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vega-050779e691b7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-28"
   },
   {
@@ -11000,7 +11000,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-1d644d237746",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11037,7 +11037,7 @@
     }
    ],
    "id": "vega-fa7af139cb2f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-29"
   },
   {
@@ -11063,7 +11063,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-c6b1ac18ee77",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11157,7 +11157,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-34b87cd8984d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11179,7 +11179,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-b5701a1fcb43",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11205,7 +11205,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "vega-078c8c45ac75",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-31"
   },
   {
@@ -11231,7 +11231,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-20e631bfb94a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11436,7 +11436,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d9df46c7b806",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11458,7 +11458,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-df314a5cf454",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11480,7 +11480,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0e2e9188986d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11506,7 +11506,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d371dcfc87cb",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11554,7 +11554,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-4931196af7de",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11576,7 +11576,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-432bf60ca5d0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11611,7 +11611,7 @@
     }
    ],
    "id": "vandrelaug-c27392631b15",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11783,7 +11783,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-96e6c456b81a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -11829,7 +11829,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-52aa6fa2014c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12033,7 +12033,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-7b457a4c5a1e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12057,7 +12057,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-fb228f2417ae",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12081,7 +12081,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-cb2733fed5de",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12181,7 +12181,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0947ccdd1406",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12203,7 +12203,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-391e7e481c75",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12490,7 +12490,7 @@
     }
    ],
    "id": "drkoncerthuset-8a722fd04723",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12512,7 +12512,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-5695ab68cb90",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12564,7 +12564,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d14b4e8c470d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12660,7 +12660,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-add20c02468c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12682,7 +12682,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-d0a71bf6f3cd",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12730,7 +12730,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d2c5b6f8e25e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12752,7 +12752,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-564479fd3d5c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12890,7 +12890,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-3159d75d31af",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -12964,7 +12964,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-5def9b079f6f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-28"
   },
   {
@@ -13137,7 +13137,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-52d296848dc8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13163,7 +13163,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-82aa57db675e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13366,7 +13366,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-1bfb437b9625",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13503,7 +13503,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-89b01b4932ef",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13626,7 +13626,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-6caf1773a04a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13648,7 +13648,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-8e939756adbc",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13670,7 +13670,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-72ac176af478",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13726,7 +13726,7 @@
     }
    ],
    "id": "drkoncerthuset-12494592ce82",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13752,7 +13752,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-bac2cea739bc",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13812,7 +13812,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-eadbca6d598b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13838,7 +13838,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-234060ecd2a9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13860,7 +13860,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9fa3e0af9d08",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13886,7 +13886,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d27963367881",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13910,7 +13910,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-d7289c6aad2f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -13932,7 +13932,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-ba6870eb4e8f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13954,7 +13954,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-cf3e0dd96877",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13976,7 +13976,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-eec18d1ded72",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -13998,7 +13998,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-9e5c0150a16f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14020,7 +14020,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "fck-ccd5659a10cd",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14046,7 +14046,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-a5303766e95c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14068,7 +14068,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-3f7184a3a1c7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14101,7 +14101,7 @@
     }
    ],
    "id": "drkoncerthuset-216938ed372d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14136,7 +14136,7 @@
     }
    ],
    "id": "vandrelaug-d5233a534358",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-24"
   },
   {
@@ -14158,7 +14158,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-16a812aef893",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14180,7 +14180,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-1a23645903fd",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14204,7 +14204,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-90be6aacb379",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-25"
   },
   {
@@ -14228,7 +14228,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-ae9cfc194f53",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-25"
   },
   {
@@ -14250,7 +14250,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-b5d6febe5df5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14274,7 +14274,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-1ddd83551a7c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-26"
   },
   {
@@ -14296,7 +14296,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0921d961a592",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14318,7 +14318,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-d73deba36a9d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14344,7 +14344,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-b3d972d38476",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14366,7 +14366,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "fck-8d5743d379b9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14388,7 +14388,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-33963204fdc9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14436,7 +14436,7 @@
     }
    ],
    "id": "drkoncerthuset-2ea27a6acd4a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14502,7 +14502,7 @@
     }
    ],
    "id": "drkoncerthuset-071391cdfd10",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14524,7 +14524,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a80d346c743b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14550,7 +14550,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-657fad121270",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14572,7 +14572,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0a9b501c8b15",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14594,7 +14594,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-4b8ab630791a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14616,7 +14616,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-fa4ef2483850",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14642,7 +14642,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-083854f62f2b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14664,7 +14664,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-90d1ea1e3e6c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14697,7 +14697,7 @@
     }
    ],
    "id": "drkoncerthuset-6f1303f42d6e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14721,7 +14721,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "vandrelaug-26f72e04003f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2027-01-01"
   },
   {
@@ -14743,7 +14743,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-144caaebeece",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14791,8 +14791,56 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-6830f9438fca",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Korte ture - Østerport",
+   "url": "https://www.dvl.dk/ture/dde75c01-b4db-4845-b099-a0b277909419/korte-ture-oesterport",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 7 km · Korte vandreture for dig, der ikke går så langt og så hurtigt. Vi går i et roligt tempo.",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-03-03T13:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-5a92a27a1721",
+   "last_verified": "2027-01-02",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Kort & Godt fra Kildebakke St.",
+   "url": "https://www.dvl.dk/ture/e750a7fd-83a0-4bda-9925-926ae71d3adf/kort-godt-fra-kildebakke-st",
+   "source": "vandrelaug",
+   "source_name": "Dansk Vandrelaug",
+   "summary": "Vandretur · 4 km",
+   "venue": "Dansk Vandrelaug København",
+   "address": "",
+   "city": "Storkøbenhavn",
+   "start": "2027-03-03T16:00+01:00",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "vandrelaug-ba1a25a8ffa0",
+   "last_verified": "2027-01-02",
+   "first_seen": "2027-01-02"
   },
   {
    "title": "Bicep",
@@ -14835,7 +14883,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9e3b93cdd172",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14857,7 +14905,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-7722f60741bf",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14883,7 +14931,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-c545a44c84b7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14905,7 +14953,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9fc509064347",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14938,7 +14986,7 @@
     }
    ],
    "id": "drkoncerthuset-7c46658458a2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -14982,7 +15030,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-4eb24c399578",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15004,7 +15052,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-32983c1c06da",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15026,7 +15074,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-b4a394e24a82",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15048,7 +15096,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-2fb74bb30a48",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15070,7 +15118,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0ca1932a6916",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15092,7 +15140,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-efe4591adbe0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15137,7 +15185,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "sparta-d79bdcdf6390",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15181,7 +15229,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-b7608615e080",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15203,7 +15251,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "fck-26bf7ce84048",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15225,7 +15273,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-f5c146a33e51",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15247,7 +15295,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-57f7ce2bcf45",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15269,7 +15317,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c27894c7092b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15291,7 +15339,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "fck-c46740efe920",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15339,7 +15387,7 @@
     }
    ],
    "id": "drkoncerthuset-f72a21905fa6",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15405,7 +15453,7 @@
     }
    ],
    "id": "drkoncerthuset-5d9f29e7790d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15427,7 +15475,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d241b0995574",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15453,7 +15501,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-63d148d41939",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15475,7 +15523,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-3091cb1eaa54",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15568,7 +15616,7 @@
     }
    ],
    "id": "drkoncerthuset-684cc667461f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15590,7 +15638,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-efb9963b2a32",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15612,7 +15660,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "amagerbio-5c3b99e42ede",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15634,7 +15682,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-eddb90b367b3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15656,7 +15704,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-4fd325c8183e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15678,7 +15726,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "fck-21162f92c7fa",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15700,7 +15748,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-bcd92d9f07b8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15722,7 +15770,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d564513bb46d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15744,7 +15792,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-661db16ace5e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15766,7 +15814,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-605866425100",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15788,7 +15836,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-8252900c776c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15810,7 +15858,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-785f6a7022fc",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15832,7 +15880,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-fe25d5068ea6",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15854,7 +15902,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-709ac89623d9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15876,7 +15924,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-ff29fc2d98aa",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15909,7 +15957,7 @@
     }
    ],
    "id": "drkoncerthuset-4e8d9c8f0e1a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15935,7 +15983,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-037cf6269f9c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15957,7 +16005,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-ddbb8a5dc1e3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -15979,7 +16027,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-fdc2322c3af3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16017,7 +16065,7 @@
     }
    ],
    "id": "drkoncerthuset-1f236def5722",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16061,7 +16109,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-2a709c5ff808",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16083,7 +16131,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-73685f5f0762",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16127,7 +16175,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-20c842579c6f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16153,7 +16201,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-cca47b8292a0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16175,7 +16223,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a5946084ca04",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16197,7 +16245,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-6afd865cd74d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16223,7 +16271,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-88ef6b7b449d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16245,7 +16293,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-e760d1c53b5a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16267,7 +16315,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-e9fbfc3e6690",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16300,7 +16348,7 @@
     }
    ],
    "id": "drkoncerthuset-f198a71054b4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16322,7 +16370,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-b18145a2963d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16355,7 +16403,7 @@
     }
    ],
    "id": "drkoncerthuset-581d1eab7732",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16377,7 +16425,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d2134cae7836",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16403,7 +16451,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-db9d69e937f2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16425,7 +16473,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c4b6c31668ce",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16447,7 +16495,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-ad48d0238a1b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16469,7 +16517,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-5f67b10fa29d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16502,7 +16550,7 @@
     }
    ],
    "id": "drkoncerthuset-96f6e3fb4685",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16546,7 +16594,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-ca46c765f18d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16568,7 +16616,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-729c9bc5b701",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16590,7 +16638,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-6c3431bb3c37",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16612,7 +16660,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-cd9d988f5180",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16634,7 +16682,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-56f4b52edba9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16656,7 +16704,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-7336cc7a3ba1",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16678,7 +16726,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-54410e28a089",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16700,7 +16748,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-e48827a401b4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16722,7 +16770,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-ff5fdaf2ae4d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16744,7 +16792,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-1a5d5159e874",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16777,7 +16825,7 @@
     }
    ],
    "id": "drkoncerthuset-9c9604cfbf8c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16803,7 +16851,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-6c3406d1fc43",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16829,7 +16877,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d07ccb43663c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16868,7 +16916,7 @@
     }
    ],
    "id": "drkoncerthuset-9824ab31afb7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16901,7 +16949,7 @@
     }
    ],
    "id": "drkoncerthuset-e33e1706be90",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16923,7 +16971,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-0c1e9642dc92",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16945,7 +16993,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-2f6018f9b365",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16967,7 +17015,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-286636225664",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -16989,7 +17037,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-261337e775f6",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17015,7 +17063,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-24f11b3dbdb9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17048,7 +17096,7 @@
     }
    ],
    "id": "drkoncerthuset-cfbdc1856b46",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17070,7 +17118,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a35da9e05898",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17092,7 +17140,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9fc62ed9ac6a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17114,7 +17162,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-8f6f00e799c3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17136,7 +17184,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-39d89ec8559c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17169,7 +17217,7 @@
     }
    ],
    "id": "drkoncerthuset-60bd444b752b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17191,7 +17239,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-aa37a015cde8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17235,7 +17283,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-8a10d5adfdab",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17257,7 +17305,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-57a339dca443",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17301,7 +17349,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-28ddcab57afe",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17323,7 +17371,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-e7777e5b90ad",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17345,7 +17393,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c92fd0a33d7d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17367,7 +17415,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-596d534e1161",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17389,7 +17437,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-8a63e6be5958",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17411,7 +17459,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-2acdb660b360",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17433,7 +17481,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c3cfbf41f449",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17455,7 +17503,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-4252edc72312",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17477,7 +17525,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c07569296718",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17499,7 +17547,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-514f2890dba9",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17521,7 +17569,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-f7e064646fa8",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17565,7 +17613,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-9d6cc03c04cd",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17588,7 +17636,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "sparta-cefb5a064c6c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17610,7 +17658,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-cf6b9cae7651",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17632,7 +17680,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a80ebffc0104",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17655,7 +17703,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "sparta-4fad91178388",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17677,7 +17725,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-52ec7353dcb0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17699,7 +17747,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-fdcbf81a9d3c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17732,7 +17780,7 @@
     }
    ],
    "id": "drkoncerthuset-0574c7e67ff5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17754,7 +17802,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-06e421ee90c5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17776,7 +17824,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d371fd7c2e58",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17798,7 +17846,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-fd45e9978bf1",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17820,7 +17868,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-0d0fe7368d25",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17842,7 +17890,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-a6d9db9cbb64",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17864,7 +17912,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-f312a9988a99",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17902,7 +17950,7 @@
     }
    ],
    "id": "drkoncerthuset-bb5ee215427f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17925,7 +17973,7 @@
    "status": "sold_out",
    "dates": null,
    "id": "sparta-3e264c976d82",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17947,7 +17995,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-ec087fd39347",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17973,7 +18021,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-59ba4ff3f440",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -17995,7 +18043,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-4196a08febbc",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18017,7 +18065,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-f79459995b03",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18050,7 +18098,7 @@
     }
    ],
    "id": "drkoncerthuset-21e08739b439",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18072,7 +18120,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-abc554bb7d2f",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18094,7 +18142,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-4e2299e64b0b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18127,7 +18175,7 @@
     }
    ],
    "id": "drkoncerthuset-c847a7b22c90",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18149,7 +18197,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-0272cc3db4a0",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18175,7 +18223,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-d4a804bc007e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18197,7 +18245,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-799a8e31ecf4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18220,7 +18268,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c89106f4779c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18242,7 +18290,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-40d4be9866f2",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18264,7 +18312,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d135955f2bf4",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18286,7 +18334,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-62ef1074a79b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18308,7 +18356,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-f975efb2213e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18330,7 +18378,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-b4808936b6a7",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18352,7 +18400,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-57b176732eea",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18374,7 +18422,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-9159a7e728f5",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18461,7 +18509,7 @@
     }
    ],
    "id": "drkoncerthuset-07cab7083269",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18483,7 +18531,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-92c9678b6012",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18505,7 +18553,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-5bfe8aee83c3",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18527,7 +18575,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-1ad6db1d128d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18553,7 +18601,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "loppen-382ed8fa9d24",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18575,7 +18623,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-2bfe6c97918e",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18597,7 +18645,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-dbbd786148d1",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18619,7 +18667,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-5fb12905123d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18641,7 +18689,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-dd32d51a609b",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18663,7 +18711,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-750b7c0b8322",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18685,7 +18733,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "amagerbio-4efce72b5c40",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18707,7 +18755,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-65095ea7a79d",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18729,7 +18777,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-751f9351b547",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18751,7 +18799,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-a3142dd299ed",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18773,7 +18821,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-c1ddbffc9471",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
   {
@@ -18796,7 +18844,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "sparta-fdfbf890d43a",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-22"
   },
   {
@@ -18818,7 +18866,7 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-d3f6dccf666c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
   },
   {
@@ -18840,8 +18888,31 @@
    "status": "scheduled",
    "dates": null,
    "id": "drkoncerthuset-75b4e5a01f6c",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "first_seen": "2026-12-26"
+  },
+  {
+   "title": "DHL Stafetten København",
+   "url": "https://sparta.dk/event-oversigt/",
+   "source": "sparta",
+   "source_name": "Sparta Atletik & Løb",
+   "summary": "Løb · tilmelding åbner 2. marts",
+   "venue": "Sparta Atletik & Løb",
+   "address": "",
+   "city": "København",
+   "start": "2027-08-30",
+   "end": null,
+   "price": null,
+   "free": null,
+   "topics": [
+    "outdoor",
+    "sports"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "sparta-715808bf7ee6",
+   "last_verified": "2027-01-02",
+   "first_seen": "2027-01-02"
   }
  ]
 }
