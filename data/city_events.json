@@ -1,63 +1,7 @@
 {
- "updated_at": "2027-01-02T07:02:12Z",
+ "updated_at": "2027-01-02T15:47:44Z",
  "timezone": "Europe/Copenhagen",
  "events": [
-  {
-   "title": "Nytårsforsæt-skattejagt",
-   "url": "https://bibliotek.kk.dk/islands-brygge-bibliotek/arrangementer/nytarsforsaet-skattejagt",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Hvad tror du, dine bedste bogvenner har af nytårsforsæt?",
-   "venue": "Islands Brygge Bibliotek",
-   "address": "Njalsgade 15, 2300",
-   "city": "København S",
-   "start": "2027-01-02T10:00+01:00",
-   "end": "2027-01-02T14:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "family"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-f3ad7f11c659",
-   "last_verified": "2027-01-02",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Repair Café",
-   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02",
-   "source": "roedovre-bibliotek",
-   "source_name": "Rødovre Bibliotek",
-   "summary": "Næsten alt kan fikses!",
-   "venue": "Islev Bibliotek og Medborgerhus",
-   "address": "Rødovrevej 405, 2610",
-   "city": "Rødovre",
-   "start": "2027-01-02T10:30+01:00",
-   "end": "2027-01-02T13:00+01:00",
-   "price": null,
-   "free": null,
-   "topics": [
-    "community",
-    "workshop"
-   ],
-   "status": "scheduled",
-   "dates": [
-    {
-     "start": "2027-01-02T10:30+01:00",
-     "end": "2027-01-02T13:00+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-01-02"
-    },
-    {
-     "start": "2027-02-06T10:30+01:00",
-     "end": "2027-02-06T13:00+01:00",
-     "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-02-06"
-    }
-   ],
-   "id": "roedovre-bibliotek-5800b6c2bca0",
-   "last_verified": "2027-01-02",
-   "first_seen": "2026-12-23"
-  },
   {
    "title": "Gå grønt gennem København - fra Carlsberg St. til Brønshøj Torv - gratis for alle.",
    "url": "https://www.dvl.dk/ture/01429359-ef9a-474c-9029-f88758658210/gaa-groent-gennem-koebenhavn-fra-carlsberg-st-til-broenshoej-torv-gratis-for-all",
@@ -6679,7 +6623,7 @@
     {
      "start": "2027-01-22T10:15+01:00",
      "end": "2027-01-22T10:45+01:00",
-     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-2"
+     "url": "https://bibliotek.kk.dk/tingbjerg-bibliotekkulturhus/arrangementer/forestillinger-og-fortaellinger/borneteater-der-kommer-3"
     }
    ],
    "id": "kk-bibliotek-cb52b71a7576",
@@ -6905,32 +6849,6 @@
   },
   {
    "title": "Vinterbogshow",
-   "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
-   "source": "kk-bibliotek",
-   "source_name": "Københavns Biblioteker",
-   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer.",
-   "venue": "Brønshøj Bibliotek",
-   "address": "Krabbesholmvej 3, 2700",
-   "city": "Brønshøj",
-   "start": "2027-01-21T19:00+01:00",
-   "end": "2027-01-21T21:00+01:00",
-   "price": {
-    "min": 30.0,
-    "max": 30.0,
-    "currency": "DKK"
-   },
-   "free": false,
-   "topics": [
-    "culture"
-   ],
-   "status": "scheduled",
-   "dates": null,
-   "id": "kk-bibliotek-eca52ca2ded7",
-   "last_verified": "2027-01-02",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Vinterbogshow",
    "url": "https://bibliotek.kk.dk/husum-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
    "source": "kk-bibliotek",
    "source_name": "Københavns Biblioteker",
@@ -6952,6 +6870,32 @@
    "status": "scheduled",
    "dates": null,
    "id": "kk-bibliotek-6696a1a1b1fa",
+   "last_verified": "2027-01-02",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Vinterbogshow",
+   "url": "https://bibliotek.kk.dk/bronshoj-bibliotek/arrangementer/litteratur-og-lyrik/vinterbogshow",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Fyld vinterens læseliste op med inspiration fra dine lokale bibliotekarer.",
+   "venue": "Brønshøj Bibliotek",
+   "address": "Krabbesholmvej 3, 2700",
+   "city": "Brønshøj",
+   "start": "2027-01-21T19:00+01:00",
+   "end": "2027-01-21T21:00+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-eca52ca2ded7",
    "last_verified": "2027-01-02",
    "first_seen": "2026-12-21"
   },
@@ -11260,6 +11204,55 @@
    "id": "lyngby-bibliotek-c423403ab305",
    "last_verified": "2027-01-02",
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Repair Café",
+   "url": "https://www.rdb.dk/islev-bibliotek-og-medborgerhus/arrangementer/faste-aktiviteter/repair-cafe/2027-02-06",
+   "source": "roedovre-bibliotek",
+   "source_name": "Rødovre Bibliotek",
+   "summary": "Næsten alt kan fikses!",
+   "venue": "Islev Bibliotek og Medborgerhus",
+   "address": "Rødovrevej 405, 2610",
+   "city": "Rødovre",
+   "start": "2027-02-06T10:30+01:00",
+   "end": "2027-02-06T13:00+01:00",
+   "price": null,
+   "free": null,
+   "topics": [
+    "community",
+    "workshop"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "roedovre-bibliotek-5800b6c2bca0",
+   "last_verified": "2027-01-02",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Det er min!",
+   "url": "https://bibliotek.kk.dk/solvang-bibliotek/arrangementer/forestillinger-og-fortaellinger/det-er-min",
+   "source": "kk-bibliotek",
+   "source_name": "Københavns Biblioteker",
+   "summary": "Dukketeater i et forunderligt og eftertænksomt univers",
+   "venue": "Solvang Bibliotek",
+   "address": "Remisevej 14, 2300",
+   "city": "København S",
+   "start": "2027-02-06T11:00+01:00",
+   "end": "2027-02-06T11:30+01:00",
+   "price": {
+    "min": 30.0,
+    "max": 30.0,
+    "currency": "DKK"
+   },
+   "free": false,
+   "topics": [
+    "culture"
+   ],
+   "status": "scheduled",
+   "dates": null,
+   "id": "kk-bibliotek-f7e6fe7b76a8",
+   "last_verified": "2027-01-02",
+   "first_seen": "2027-01-02"
   },
   {
    "title": "TEATER: Otto er et næsehorn (fra 6 år)",
